@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>강남·개포 동네 공지·혜택 모음 (프로토타입)</title>
-<meta name="description" content="강남구청·강남구 보건소·개포1~4동 주민센터·서울시의 공지, 행사·이벤트, 혜택·지원, 육아·보건 소식을 한 곳에서 모아 보는 프로토타입.">
+<meta name="description" content="강남구청·강남구 보건소·개포1~4동 주민센터·서울시의 공지, 행사·이벤트, 혜택·지원, 육아·보건 소식을 한 곳에서 모아 보고, 지도에서 관공서를 눌러 그 기관 소식만 골라 보는 프로토타입.">
 <meta name="theme-color" content="#f5f6f8">
 <meta property="og:title" content="강남·개포 동네 공지·혜택 모음 (프로토타입)">
-<meta property="og:description" content="강남구청, 강남구 보건소, 개포동 주민센터, 서울시 공식 게시판의 최신 공지·행사·혜택을 모아 봅니다.">
+<meta property="og:description" content="강남구청, 강남구 보건소, 개포동 주민센터, 서울시 공식 게시판의 최신 공지·행사·혜택을 지도에서 관공서별로 모아 봅니다.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f6feb'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle'%3E%F0%9F%8F%9B%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,78 +29,122 @@
       <span class="dot" aria-hidden="true">·</span>
       <span>전체 <strong id="totalCount">–</strong>건</span>
     </p>
-    <p class="head-desc">강남구청 · 강남구 보건소 · 개포1~4동 주민센터 · 서울시 공식 게시판을 한 곳에 모았습니다.</p>
+    <p class="head-desc">강남구청 · 강남구 보건소 · 개포1~4동 주민센터 · 서울시 공식 게시판을 한 곳에 모았습니다. 지도의 관공서 핀을 누르면 그 기관의 소식만 골라 볼 수 있어요.</p>
   </div>
 </header>
 
 <main class="wrap" id="main">
+  <div class="app-layout" id="appLayout">
 
-  <section class="controls" aria-label="검색과 필터">
-    <div class="filter-group">
-      <span class="filter-label" id="sourceLabel">기관</span>
-      <div class="chips" role="group" aria-labelledby="sourceLabel" id="sourceChips">
-        <button type="button" class="chip active" data-source="전체" aria-pressed="true">전체</button>
-        <button type="button" class="chip" data-source="강남구청" aria-pressed="false">강남구청</button>
-        <button type="button" class="chip" data-source="보건소" aria-pressed="false">보건소</button>
-        <button type="button" class="chip" data-source="개포동" aria-pressed="false">개포동</button>
-        <button type="button" class="chip" data-source="서울시" aria-pressed="false">서울시</button>
+    <aside class="map-col" aria-label="주변 관공서 지도">
+      <section class="map-panel" id="mapPanel">
+        <div class="map-head">
+          <div class="map-heading">
+            <h2 class="map-title"><span aria-hidden="true">📍</span> 주변 관공서 지도</h2>
+            <p class="map-sub">핀을 누르면 그 기관의 공지·행사·혜택만 모아 보여드려요.</p>
+          </div>
+          <button type="button" id="locateBtn" class="locate-btn"><span aria-hidden="true">📍</span> 내 위치 찾기</button>
+        </div>
+
+        <div class="map-wrap">
+          <div id="map" class="map-canvas" role="application" aria-label="강남·개포 주변 관공서 위치 지도"></div>
+          <p class="map-notice" id="mapNotice" role="status" hidden></p>
+        </div>
+
+        <div class="agency-strip" id="agencyStrip" role="group" aria-label="관공서 바로 선택"></div>
+        <p class="location-status" id="locationStatus" role="status">위치 권한을 허용하면 각 관공서까지의 거리를 보여드려요.</p>
+      </section>
+    </aside>
+
+    <section class="content-col">
+
+      <section class="controls" aria-label="검색과 필터">
+        <div class="filter-group">
+          <span class="filter-label" id="sourceLabel">기관</span>
+          <div class="chips" role="group" aria-labelledby="sourceLabel" id="sourceChips">
+            <button type="button" class="chip active" data-source="전체" aria-pressed="true">전체</button>
+            <button type="button" class="chip" data-source="강남구청" aria-pressed="false">강남구청</button>
+            <button type="button" class="chip" data-source="보건소" aria-pressed="false">보건소</button>
+            <button type="button" class="chip" data-source="개포동" aria-pressed="false">개포동</button>
+            <button type="button" class="chip" data-source="서울시" aria-pressed="false">서울시</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label" id="categoryLabel">분류</span>
+          <div class="chips" role="group" aria-labelledby="categoryLabel" id="categoryChips">
+            <button type="button" class="chip active" data-category="전체" aria-pressed="true">전체</button>
+            <button type="button" class="chip" data-category="공지" aria-pressed="false">공지</button>
+            <button type="button" class="chip" data-category="행사·이벤트" aria-pressed="false">행사·이벤트</button>
+            <button type="button" class="chip" data-category="혜택·지원" aria-pressed="false">혜택·지원</button>
+            <button type="button" class="chip" data-category="육아·보건" aria-pressed="false">육아·보건</button>
+          </div>
+        </div>
+
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">공지 검색</label>
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M10.5 3a7.5 7.5 0 1 0 4.55 13.45l4.75 4.75 1.41-1.41-4.75-4.75A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z" fill="currentColor"/>
+          </svg>
+          <input type="search" id="searchInput" placeholder="제목·기관·내용 검색 (예: 아기, 접종)" autocomplete="off" enterkeyhint="search" aria-controls="noticeList">
+          <button type="button" id="clearSearch" class="clear-btn" aria-label="검색어 지우기" hidden>✕</button>
+        </div>
+
+        <div class="quick-tags" aria-label="빠른 검색어">
+          <span class="quick-label">빠른 검색</span>
+          <button type="button" class="quick-tag" data-q="아기">아기</button>
+          <button type="button" class="quick-tag" data-q="접종">접종</button>
+          <button type="button" class="quick-tag" data-q="지원">지원</button>
+          <button type="button" class="quick-tag" data-q="축제">축제</button>
+          <button type="button" class="quick-tag" data-q="무료">무료</button>
+          <button type="button" class="quick-tag" data-q="공연">공연</button>
+        </div>
+      </section>
+
+      <div id="agencyBanner" class="agency-banner" hidden>
+        <div class="banner-top">
+          <div class="banner-title-wrap">
+            <p class="banner-kicker">선택한 관공서</p>
+            <h2 class="banner-name" id="bannerName">–</h2>
+            <p class="banner-meta">
+              <span class="banner-address" id="bannerAddress">–</span>
+              <span class="banner-dist" id="bannerDist" hidden></span>
+            </p>
+            <p class="banner-links">
+              <a id="bannerSite" href="#" target="_blank" rel="noopener">기관 홈페이지 ↗</a>
+              <a id="bannerMap" href="#" target="_blank" rel="noopener">카카오맵에서 보기 ↗</a>
+            </p>
+          </div>
+          <button type="button" class="banner-clear" id="bannerClear">전체 보기</button>
+        </div>
+        <p class="banner-count">이 관공서 소식 <strong id="bannerCount">0</strong>건</p>
       </div>
-    </div>
 
-    <div class="filter-group">
-      <span class="filter-label" id="categoryLabel">분류</span>
-      <div class="chips" role="group" aria-labelledby="categoryLabel" id="categoryChips">
-        <button type="button" class="chip active" data-category="전체" aria-pressed="true">전체</button>
-        <button type="button" class="chip" data-category="공지" aria-pressed="false">공지</button>
-        <button type="button" class="chip" data-category="행사·이벤트" aria-pressed="false">행사·이벤트</button>
-        <button type="button" class="chip" data-category="혜택·지원" aria-pressed="false">혜택·지원</button>
-        <button type="button" class="chip" data-category="육아·보건" aria-pressed="false">육아·보건</button>
+      <div class="result-bar" aria-live="polite">
+        <span id="resultSummary">공지를 불러오는 중…</span>
+        <button type="button" id="resetFilters" class="reset-btn" hidden>필터 초기화</button>
       </div>
-    </div>
 
-    <div class="search-box">
-      <label class="sr-only" for="searchInput">공지 검색</label>
-      <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-        <path d="M10.5 3a7.5 7.5 0 1 0 4.55 13.45l4.75 4.75 1.41-1.41-4.75-4.75A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z" fill="currentColor"/>
-      </svg>
-      <input type="search" id="searchInput" placeholder="제목·기관·내용 검색 (예: 아기, 접종)" autocomplete="off" enterkeyhint="search" aria-controls="noticeList">
-      <button type="button" id="clearSearch" class="clear-btn" aria-label="검색어 지우기" hidden>✕</button>
-    </div>
+      <ul id="noticeList" class="cards" aria-label="공지 목록"></ul>
 
-    <div class="quick-tags" aria-label="빠른 검색어">
-      <span class="quick-label">빠른 검색</span>
-      <button type="button" class="quick-tag" data-q="아기">아기</button>
-      <button type="button" class="quick-tag" data-q="접종">접종</button>
-      <button type="button" class="quick-tag" data-q="지원">지원</button>
-      <button type="button" class="quick-tag" data-q="축제">축제</button>
-      <button type="button" class="quick-tag" data-q="무료">무료</button>
-      <button type="button" class="quick-tag" data-q="공연">공연</button>
-    </div>
-  </section>
+      <div id="emptyState" class="state-box" hidden>
+        <p class="state-emoji" aria-hidden="true">🔍</p>
+        <p class="state-title">조건에 맞는 공지가 없어요.</p>
+        <p class="state-desc">검색어를 줄이거나 기관·분류 필터를 ‘전체’로 바꿔 보세요.</p>
+        <button type="button" class="btn" id="emptyReset">전체 공지 보기</button>
+      </div>
 
-  <div class="result-bar" aria-live="polite">
-    <span id="resultSummary">공지를 불러오는 중…</span>
-    <button type="button" id="resetFilters" class="reset-btn" hidden>필터 초기화</button>
-  </div>
+      <div id="errorState" class="state-box" hidden>
+        <p class="state-emoji" aria-hidden="true">⚠️</p>
+        <p class="state-title">공지 데이터를 불러오지 못했어요.</p>
+        <p class="state-desc">잠시 후 다시 시도해 주세요.</p>
+        <button type="button" class="btn" id="retryLoad">다시 불러오기</button>
+      </div>
 
-  <ul id="noticeList" class="cards" aria-label="공지 목록"></ul>
-
-  <div id="emptyState" class="state-box" hidden>
-    <p class="state-emoji" aria-hidden="true">🔍</p>
-    <p class="state-title">조건에 맞는 공지가 없어요.</p>
-    <p class="state-desc">검색어를 줄이거나 기관·분류 필터를 ‘전체’로 바꿔 보세요.</p>
-    <button type="button" class="btn" id="emptyReset">전체 공지 보기</button>
-  </div>
-
-  <div id="errorState" class="state-box" hidden>
-    <p class="state-emoji" aria-hidden="true">⚠️</p>
-    <p class="state-title">공지 데이터를 불러오지 못했어요.</p>
-    <p class="state-desc">잠시 후 다시 시도해 주세요.</p>
-    <button type="button" class="btn" id="retryLoad">다시 불러오기</button>
-  </div>
-
-  <div class="load-more-wrap">
-    <button type="button" class="btn ghost" id="loadMore" hidden>더 보기</button>
+      <div class="load-more-wrap">
+        <button type="button" class="btn ghost" id="loadMore" hidden>더 보기</button>
+      </div>
+    </section>
   </div>
 </main>
 
@@ -129,6 +174,7 @@
       이 페이지는 각 기관이 공개한 공식 게시판의 제목·요약을 자동으로 모아 보여주는 <strong>프로토타입</strong>입니다.
       내용의 최종 확인과 신청은 카드의 <strong>원문 보기 ↗</strong> 공식 페이지에서 해 주세요.
       최근 180일 안에 게시된 글만 싣고, 같은 글이 강남구청과 보건소에 함께 올라온 경우 보건소 1건으로 표시합니다.
+      지도 배경 © OpenStreetMap contributors, 관공서 위치·주소는 Kakao Map 기준입니다.
     </p>
   </div>
 </footer>
@@ -137,6 +183,7 @@
   <div class="wrap"><p class="state-desc">이 페이지는 자바스크립트로 공지 데이터를 불러옵니다. 브라우저에서 자바스크립트를 허용해 주세요.</p></div>
 </noscript>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="app.js"></script>
 </body>
 </html>

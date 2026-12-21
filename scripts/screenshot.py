@@ -44,6 +44,14 @@ async def overflow_info(page) -> dict:
             if (r.width > 0 && (r.right > vw + 1 || r.left < -1)) {
               const cs = getComputedStyle(el);
               if (cs.position === 'absolute' && cs.overflow === 'hidden') return;
+              // 가로 스크롤 컨테이너(관공서 칩 줄 등) 안쪽 요소는 페이지 넘침으로 보지 않는다.
+              let p = el.parentElement, scrollable = false;
+              while (p && p !== document.body) {
+                const pcs = getComputedStyle(p);
+                if ((pcs.overflowX === 'auto' || pcs.overflowX === 'scroll') && p.scrollWidth > p.clientWidth + 1) { scrollable = true; break; }
+                p = p.parentElement;
+              }
+              if (scrollable) return;
               bad.push({tag: el.tagName, cls: el.className && String(el.className).slice(0,40), right: Math.round(r.right), left: Math.round(r.left)});
             }
           });
@@ -83,7 +91,13 @@ async def run(url: str | None) -> None:
         page.on("pageerror", lambda e: errors.append(str(e)))
         await page.goto(url, wait_until="networkidle", timeout=60000)
         await page.wait_for_selector(".notice-card", timeout=20000)
+        await page.wait_for_selector(".agency-pin", state="attached", timeout=20000)
+        await page.wait_for_timeout(1500)
         await common_checks(page, "PC", errors)
+
+        pin_count = await page.evaluate("() => document.querySelectorAll('.agency-pin').length")
+        print("[PC] 지도 핀 개수:", pin_count)
+        assert pin_count == 7, f"관공서 핀 7개가 떠야 함(현재 {pin_count})"
 
         meta = await page.evaluate(
             """() => ({
@@ -164,6 +178,25 @@ async def run(url: str | None) -> None:
         after = await page.evaluate("() => document.querySelectorAll('.notice-card').length")
         print(f"[PC] 더 보기: {before} → {after}")
         assert after > before
+
+        # 지도 핀 클릭 → 해당 관공서 소식만 필터링
+        await page.click('.agency-pin[data-id="gaepo2-dong"] .pin-label')
+        await page.wait_for_timeout(500)
+        mapres = await page.evaluate(
+            """() => ({
+              summary: document.getElementById('resultSummary').textContent,
+              bannerHidden: document.getElementById('agencyBanner').hidden,
+              bannerName: document.getElementById('bannerName').textContent,
+              cards: document.querySelectorAll('.notice-card').length,
+              allGePo2: [...document.querySelectorAll('.card-bottom .subsource')].every(s => s.textContent === '개포2동')
+            })"""
+        )
+        print("[PC] 개포2동 핀 클릭:", mapres)
+        assert mapres["bannerHidden"] is False and mapres["bannerName"] == "개포2동 주민센터"
+        assert mapres["cards"] > 0 and mapres["allGePo2"]
+        await page.screenshot(path=str(OUT / "live-pc-1280-map-agency.png"))
+        await page.click("#bannerClear")
+        await page.wait_for_timeout(300)
         await common_checks(page, "PC-after-interactions", errors)
         await ctx.close()
 
@@ -178,6 +211,8 @@ async def run(url: str | None) -> None:
         pm.on("pageerror", lambda e: errors_m.append(str(e)))
         await pm.goto(url, wait_until="networkidle", timeout=60000)
         await pm.wait_for_selector(".notice-card", timeout=20000)
+        await pm.wait_for_selector(".agency-pin", state="attached", timeout=20000)
+        await pm.wait_for_timeout(1500)
         await common_checks(pm, "Mobile336", errors_m)
         await pm.screenshot(path=str(OUT / "live-mobile-336-top.png"))
 
