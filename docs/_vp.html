@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>viewport preview (임시)</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  #vp { display: block; border: 0; margin: 0; background: #ffffff; }
+</style>
+</head>
+<body>
+<iframe id="vp" src="index.html" width="336" height="740" title="viewport preview"></iframe>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var w = Math.max(240, Math.min(1600, parseInt(q.get("w") || "336", 10)));
+    var h = Math.max(240, Math.min(2000, parseInt(q.get("h") || "740", 10)));
+    var f = document.getElementById("vp");
+    f.width = String(w);
+    f.height = String(h);
+  })();
+</script>
+</body>
+</html>
