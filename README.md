@@ -3,7 +3,7 @@
 강남구청 · 강남구 보건소 · 개포1~4동 주민센터 · 서울시의 공식 게시판을 한 곳에서 모아 보는 정적 웹사이트 프로토타입입니다.
 공지, 행사·이벤트, 혜택·지원, 육아·보건을 기관·분류 칩과 검색어로 거를 수 있습니다.
 
-- 라이브 주소(배포 후): https://ljinseob-collab.github.io/local-notice-hub/
+- 라이브 주소: https://ljinseob-collab.github.io/local-notice-hub/ (GitHub Pages, `main` / `docs`)
 - 화면: `docs/index.html` · `docs/style.css` · `docs/app.js`
 - 데이터: `docs/data/notices.json` (공식 사이트에서 실제 수집)
 - 수집 스크립트: `scripts/collect.py`
@@ -27,7 +27,7 @@
 
 ```json
 {
-  "generatedAt": "2026-12-21T12:20:51+09:00",
+  "generatedAt": "2026-12-21T12:29:58+09:00",
   "total": 172,
   "sources": ["강남구청", "강남구 보건소", "개포동 주민센터", "서울시"],
   "categories": ["공지", "행사·이벤트", "혜택·지원", "육아·보건"],
