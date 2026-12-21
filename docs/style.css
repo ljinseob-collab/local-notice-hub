@@ -534,10 +534,14 @@ main { padding-bottom: 28px; }
   display: flex; gap: 5px;
   margin-top: 9px;
   overflow-x: auto; overflow-y: hidden;
-  padding-bottom: 2px;
+  padding-bottom: 3px;
   scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
   -webkit-overflow-scrolling: touch;
 }
+.agency-strip::-webkit-scrollbar { height: 5px; }
+.agency-strip::-webkit-scrollbar-track { background: transparent; }
+.agency-strip::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
 .agency-chip {
   --pin: #1f6feb;
   --pin-soft: #eaf2ff;
