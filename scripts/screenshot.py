@@ -136,6 +136,7 @@ async def run(url: str | None) -> None:
         )
         print("[PC] 검색 '접종':", search)
         assert search["marks"] > 0
+        assert await page.is_hidden("#loadMore"), "결과가 30건 이하일 때는 더 보기 버튼이 숨겨져야 함"
         await page.screenshot(path=str(OUT / "live-pc-1280-search.png"))
 
         # 빠른 태그 '아기' (기존 검색어 대체, 동의어 확장으로 육아·보건 글이 나와야 함)
