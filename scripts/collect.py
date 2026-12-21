@@ -80,6 +80,8 @@ def make_summary(text: str | None, limit: int = 150) -> str:
         return ""
     # 본문 앞에 붙는 흔한 안내 문구 제거
     t = re.sub(r"^(본문\s*바로가기|이 누리집은 대한민국 공식 전자정부 누리집입니다\.?)\s*", "", t).strip()
+    # 원문 HTML에서 마침표 뒤 공백 없이 이어 붙은 경우(예: “게시합니다.의료용”) 읽기 좋게 띄운다.
+    t = re.sub(r"([.!?])(?=[가-힣])", r"\1 ", t)
     if len(t) <= limit:
         return t
     cut = t[:limit]
