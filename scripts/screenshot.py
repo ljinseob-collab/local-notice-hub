@@ -1,0 +1,218 @@
+#!/usr/bin/env python3
+"""
+공지·혜택 모음 화면 검증·캡처 스크립트 (Playwright)
+
+  python3 scripts/screenshot.py                       # 로컬 docs/ 를 띄워서 검증·캡처
+  python3 scripts/screenshot.py --url https://...     # 배포된 라이브 URL 검증·캡처
+"""
+from __future__ import annotations
+
+import argparse
+import asyncio
+import functools
+import http.server
+import threading
+from pathlib import Path
+
+from playwright.async_api import async_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+DOCS = ROOT / "docs"
+OUT = ROOT / "screenshots"
+
+
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *args):  # noqa: D401
+        pass
+
+
+def start_local_server() -> tuple[http.server.ThreadingHTTPServer, str]:
+    handler = functools.partial(QuietHandler, directory=str(DOCS))
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    port = srv.server_address[1]
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return srv, f"http://127.0.0.1:{port}/"
+
+
+async def overflow_info(page) -> dict:
+    return await page.evaluate(
+        """() => {
+          const vw = window.innerWidth;
+          const bad = [];
+          document.querySelectorAll('body *').forEach(el => {
+            const r = el.getBoundingClientRect();
+            if (r.width > 0 && (r.right > vw + 1 || r.left < -1)) {
+              const cs = getComputedStyle(el);
+              if (cs.position === 'absolute' && cs.overflow === 'hidden') return;
+              bad.push({tag: el.tagName, cls: el.className && String(el.className).slice(0,40), right: Math.round(r.right), left: Math.round(r.left)});
+            }
+          });
+          return {
+            innerWidth: vw,
+            scrollWidth: document.documentElement.scrollWidth,
+            bodyScrollWidth: document.body.scrollWidth,
+            overflow: document.documentElement.scrollWidth > vw + 1,
+            offending: bad.slice(0, 8)
+          };
+        }"""
+    )
+
+
+async def common_checks(page, label: str, errors: list) -> None:
+    info = await overflow_info(page)
+    print(f"[{label}] overflow={info['overflow']} scrollWidth={info['scrollWidth']} innerWidth={info['innerWidth']} offending={info['offending']}")
+    assert not info["overflow"], f"{label}: 가로 넘침 발생 {info}"
+    assert not errors, f"{label}: 콘솔 에러 {errors}"
+
+
+async def run(url: str | None) -> None:
+    OUT.mkdir(parents=True, exist_ok=True)
+    srv = None
+    if not url:
+        srv, url = start_local_server()
+    print("대상 URL:", url)
+
+    async with async_playwright() as p:
+        browser = await p.chromium.launch()
+
+        # ---------- PC 1280px ----------
+        ctx = await browser.new_context(viewport={"width": 1280, "height": 900}, locale="ko-KR")
+        page = await ctx.new_page()
+        errors: list[str] = []
+        page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
+        page.on("pageerror", lambda e: errors.append(str(e)))
+        await page.goto(url, wait_until="networkidle", timeout=60000)
+        await page.wait_for_selector(".notice-card", timeout=20000)
+        await common_checks(page, "PC", errors)
+
+        meta = await page.evaluate(
+            """() => ({
+              updated: document.getElementById('updatedAt').textContent,
+              total: document.getElementById('totalCount').textContent,
+              summary: document.getElementById('resultSummary').textContent,
+              cards: document.querySelectorAll('.notice-card').length,
+              first: document.querySelector('.notice-card').innerText.replace(/\\n+/g, ' | ').slice(0, 200)
+            })"""
+        )
+        print("[PC] meta:", meta)
+        await page.screenshot(path=str(OUT / "live-pc-1280-top.png"))
+
+        # 기관 필터: 보건소
+        await page.click('#sourceChips .chip[data-source="보건소"]')
+        await page.wait_for_timeout(200)
+        health = await page.evaluate(
+            """() => ({
+              summary: document.getElementById('resultSummary').textContent,
+              allHealth: [...document.querySelectorAll('.notice-card .badge:first-child')].every(b => b.textContent === '강남구 보건소'),
+              cards: document.querySelectorAll('.notice-card').length
+            })"""
+        )
+        print("[PC] 보건소 필터:", health)
+        assert health["allHealth"] and health["cards"] > 0
+
+        # 기관 전체 + 분류 '육아·보건'
+        await page.click('#sourceChips .chip[data-source="전체"]')
+        await page.click('#categoryChips .chip[data-category="육아·보건"]')
+        await page.wait_for_timeout(200)
+        care = await page.evaluate(
+            """() => ({
+              summary: document.getElementById('resultSummary').textContent,
+              allCare: [...document.querySelectorAll('.notice-card .badge:nth-child(2)')].every(b => b.textContent === '육아·보건')
+            })"""
+        )
+        print("[PC] 육아·보건 필터:", care)
+        assert care["allCare"]
+
+        # 분류 전체 + 검색 '접종'
+        await page.click('#categoryChips .chip[data-category="전체"]')
+        await page.fill("#searchInput", "접종")
+        await page.wait_for_timeout(300)
+        search = await page.evaluate(
+            """() => ({
+              summary: document.getElementById('resultSummary').textContent,
+              titles: [...document.querySelectorAll('.notice-title')].slice(0,5).map(t => t.textContent),
+              marks: document.querySelectorAll('mark').length
+            })"""
+        )
+        print("[PC] 검색 '접종':", search)
+        assert search["marks"] > 0
+        await page.screenshot(path=str(OUT / "live-pc-1280-search.png"))
+
+        # 빠른 태그 '아기' (기존 검색어 대체, 동의어 확장으로 육아·보건 글이 나와야 함)
+        await page.click('.quick-tag[data-q="아기"]')
+        await page.wait_for_timeout(300)
+        baby = await page.evaluate("() => ({summary: document.getElementById('resultSummary').textContent, cards: document.querySelectorAll('.notice-card').length})")
+        print("[PC] 빠른 태그 '아기':", baby)
+        assert baby["cards"] > 0
+        await page.click("#clearSearch")
+        await page.wait_for_timeout(200)
+
+        # 검색 결과 없음 → 빈 상태
+        await page.fill("#searchInput", "존재하지않는검색어xyz")
+        await page.wait_for_timeout(300)
+        empty_visible = await page.is_visible("#emptyState")
+        print("[PC] 빈 상태 표시:", empty_visible)
+        assert empty_visible
+        await page.click("#emptyReset")
+        await page.wait_for_timeout(200)
+
+        # 더 보기
+        before = await page.evaluate("() => document.querySelectorAll('.notice-card').length")
+        await page.click("#loadMore")
+        await page.wait_for_timeout(300)
+        after = await page.evaluate("() => document.querySelectorAll('.notice-card').length")
+        print(f"[PC] 더 보기: {before} → {after}")
+        assert after > before
+        await common_checks(page, "PC-after-interactions", errors)
+        await ctx.close()
+
+        # ---------- 모바일 336px (폴드8 커버 화면) ----------
+        ctx_m = await browser.new_context(
+            viewport={"width": 336, "height": 740}, device_scale_factor=2,
+            is_mobile=True, has_touch=True, locale="ko-KR"
+        )
+        pm = await ctx_m.new_page()
+        errors_m: list[str] = []
+        pm.on("console", lambda m: errors_m.append(m.text) if m.type == "error" else None)
+        pm.on("pageerror", lambda e: errors_m.append(str(e)))
+        await pm.goto(url, wait_until="networkidle", timeout=60000)
+        await pm.wait_for_selector(".notice-card", timeout=20000)
+        await common_checks(pm, "Mobile336", errors_m)
+        await pm.screenshot(path=str(OUT / "live-mobile-336-top.png"))
+
+        # 스크롤 내려 카드 목록 부분 캡처
+        await pm.evaluate("() => document.querySelector('.result-bar').scrollIntoView({block:'start'})")
+        await pm.wait_for_timeout(300)
+        await pm.screenshot(path=str(OUT / "live-mobile-336-list.png"))
+
+        # 모바일 검색 + 필터 동작
+        await pm.click('#sourceChips .chip[data-source="개포동"]')
+        await pm.wait_for_timeout(200)
+        await pm.click('.quick-tag[data-q="지원"]')
+        await pm.wait_for_timeout(300)
+        mres = await pm.evaluate(
+            """() => ({
+              summary: document.getElementById('resultSummary').textContent,
+              cards: document.querySelectorAll('.notice-card').length,
+              first: document.querySelector('.notice-card').innerText.replace(/\\n+/g, ' | ').slice(0, 160)
+            })"""
+        )
+        print("[Mobile336] 개포동+지원:", mres)
+        await common_checks(pm, "Mobile336-after-filter", errors_m)
+        await pm.evaluate("() => window.scrollTo(0, 0)")
+        await pm.wait_for_timeout(200)
+        await pm.screenshot(path=str(OUT / "live-mobile-336-search.png"))
+        await ctx_m.close()
+
+        await browser.close()
+
+    if srv:
+        srv.shutdown()
+    print("완료 — 스크린샷:", OUT)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--url", default=None, help="검증할 라이브 URL (생략 시 로컬 docs/ 서빙)")
+    args = ap.parse_args()
+    asyncio.run(run(args.url))

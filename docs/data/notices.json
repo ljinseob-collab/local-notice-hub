@@ -1,0 +1,1758 @@
+{
+ "generatedAt": "2026-12-21T12:22:20+09:00",
+ "total": 172,
+ "sources": [
+  "강남구청",
+  "강남구 보건소",
+  "개포동 주민센터",
+  "서울시"
+ ],
+ "categories": [
+  "공지",
+  "행사·이벤트",
+  "혜택·지원",
+  "육아·보건"
+ ],
+ "counts": {
+  "강남구청": 32,
+  "강남구 보건소": 20,
+  "개포동 주민센터": 80,
+  "서울시": 40
+ },
+ "latest": {
+  "강남구청": "2026-12-21",
+  "강남구 보건소": "2026-12-21",
+  "개포동 주민센터": "2026-12-18",
+  "서울시": "2026-12-21"
+ },
+ "categoryCounts": {
+  "공지": 67,
+  "행사·이벤트": 39,
+  "혜택·지원": 46,
+  "육아·보건": 20
+ },
+ "windowDays": 180,
+ "dataGoKrKeyConfigured": false,
+ "notices": [
+  {
+   "id": "seoul-33205",
+   "title": "안전성 검사 결과 한눈에 모아보기",
+   "source": "서울시",
+   "subSource": "경제",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "http://news.seoul.go.kr/economy/archives/574442",
+   "summary": "안전성 검사 결과(24.4.~26.12.)"
+  },
+  {
+   "id": "seoul-33204",
+   "title": "해외 온라인 플랫폼 안전성 검사 부적합 제품 결과(26년 12월)",
+   "source": "서울시",
+   "subSource": "경제",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "http://news.seoul.go.kr/economy/archives/575573",
+   "summary": "해외 온라인 플랫폼 안전성 검사 부적합 제품 결과(26년 12월)"
+  },
+  {
+   "id": "hc-1076766",
+   "title": "의료용 마약류 종류별 안전사용 기준 안내(프로포폴, 메틸페니데이트, 졸피뎀, 펜터민 등)",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-21",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076766/view.do?pgno=1",
+   "summary": "식품의약품안전처에서 마련한 의료용 마약류 안전사용 기준 가운데 문의가 많은 8종의 기준을 게시합니다. 의료용 마약류를 처방·투약하실 때 참고하여 주시기 바랍니다. ※ 유의사항: 이 기준은 법적 효력이 있는 규정이 아닌 식품의약품안전처의 안내 자료입니다. 연번 제목…"
+  },
+  {
+   "id": "gnn-1076764",
+   "title": "2026년 성범죄 경력자 취업 점검․확인결과 공개(대중문화예술기획업소, 영화상영관, 청소년노래연습장, 게임제공업소)",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076764/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "『아동․청소년의 성보호에 관한 법률』제57조 제6항 및 같은 법 시행령 제27조에 따라 아동 ․ 청소년 관련 기관 중 대중문화예술기획업소, 영화상영관, 청소년노래연습장, 게임제공업소에 대하여 실시한 성범죄 경력자 취업 점검․확인 결과를 붙임과 같이 공개합니다."
+  },
+  {
+   "id": "seoul-33203",
+   "title": "12월23일 점심! 엄동설시(詩)-점심시간, 시(詩) 한 점(點)",
+   "source": "서울시",
+   "subSource": "문화",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-20",
+   "url": "https://news.seoul.go.kr/culture/archives/535813",
+   "summary": "12월 23일 낮 12시, 한국프레스센터 앞 시를 파는 카페 '엄동설시(詩)’가 열려요. 박송 성우, 세이마이네임 도희, 베이온 마노가 들려주는 시 낭독도 함께 즐겨보세요."
+  },
+  {
+   "id": "seoul-33202",
+   "title": "우리동네 민방위대피소 찾기",
+   "source": "서울시",
+   "subSource": "안전",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://news.seoul.go.kr/safe/archives/518916",
+   "summary": "'국민안전 24' 바로가기 ☞ https://www.safekorea.go.kr/safekorea-kor/main/main.do '민방위 대피시설 찾기' 1. (행정안전부) 안전디딤돌 : 설치 후 하단의 '안전지도' → '민방위대피소' 2. 민간 지도어플(네이버지도…"
+  },
+  {
+   "id": "seoul-33201",
+   "title": "2027년 겨울 서울시 청년 시정 서포터즈 선발자 발표",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://news.seoul.go.kr/gov/archives/582533",
+   "summary": "2027년 겨울 서울시 청년 시정 서포터즈 각 근무분야별 신청자를 대상으로 전산추첨하여 대상자를 선발하였습니다."
+  },
+  {
+   "id": "seoul-33200",
+   "title": "서울온에서 만나는 엠보팅~! 서비스 시행 기념 이벤트",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-18",
+   "url": "https://news.seoul.go.kr/gov/archives/582600",
+   "summary": "서울온 앱에서 엠보팅을 이용하실 수 있습니다. 서비스 시행을 기념해 만족도 조사와 회원가입 이벤트를 진행하며, 각 500명에게 커피 쿠폰을 드립니다. 이벤트 기간은 2026년 12월 16일부터 2027년 1월 5일까지이며, 중복 참여가 가능합니다."
+  },
+  {
+   "id": "seoul-33199",
+   "title": "시민이 직접 뽑는 우수 창의행정 실행 정책 – 온라인 시민투표 진행 중!",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-18",
+   "url": "https://news.seoul.go.kr/gov/archives/582596",
+   "summary": "서울시민을 대상으로 창의행정 우수사례 12건 중 최대 3건을 선택하는 투표입니다. 기간은 2026년 12월 18일 14시부터 24일 12시까지입니다. 서울시 엠보팅에서 ‘창의실행’을 검색해 참여하며, 추첨을 통해 100명에게 모바일 커피쿠폰을 지급할…"
+  },
+  {
+   "id": "seoul-33198",
+   "title": "월드컵공원, 제9회 억새 자연미술 전시 개최('26. 12. 18.~'27. 3. 31.)",
+   "source": "서울시",
+   "subSource": "환경",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-18",
+   "url": "https://news.seoul.go.kr/env/archives/571837",
+   "summary": "제9회 억새 자연미술 전시는 2026년 12월 18일부터 2027년 3월 31일까지입니다. 장소는 월드컵공원 평화의 공원 유니세프 광장입니다. 억새 부산물을 재활용한 양 가족과 억새 포토존을 관람하실 수 있는 전시입니다. 문의는 서부공원여가센터…"
+  },
+  {
+   "id": "gp1-1110779",
+   "title": "고양창릉 S-2블록 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110779/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110778",
+   "title": "시흥거모 A10-BL 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110778/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076765",
+   "title": "공무원 사칭 사례 알림",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076765/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "최근 우리구 공무원을 사칭한 사기시도 행위가 확인되어 아래와 같이 안내드리오니대기오염배출시설 사업장 관리인께서는 의심스러운 연락을 받을 경우 반드시 발신부서 및 담당자를 확인하여 주시고,필요 시 경찰(☎112)로 즉시 신고 바랍니다. ○ 사칭 내용 : 강남구 환경과…"
+  },
+  {
+   "id": "gnn-1076763",
+   "title": "2026년 제5회 강남구 도시·건축공동위원회 개최 결과",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076763/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "○ 개최일시: 2026. 12. 16.(수) 14:00 ~ 15:00○ 개최방법: 강남구청 본관 3층 큰회의실○ 안 건: 심의 1건, 자문 2건○ 개최결과: 붙임 참조"
+  },
+  {
+   "id": "seoul-33197",
+   "title": "(새소식2026-139)(#의정부)'의정부역 센트럴 아이파크 2단지' 서울시 장애인 특별공급 기관추천 안내",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-17",
+   "url": "https://news.seoul.go.kr/welfare/archives/585301",
+   "summary": "(새소식2026-139)(#의정부)'의정부역 센트럴 아이파크 2단지' 서울시 장애인 특별공급 기관추천 안내"
+  },
+  {
+   "id": "seoul-33196",
+   "title": "(새소식2026-138)(#구리)'구리갈매역세권 우미 린 더 시그니처' 서울시 장애인 특별공급 기관추천 안내",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-17",
+   "url": "https://news.seoul.go.kr/welfare/archives/585295",
+   "summary": "(새소식2026-138)(#구리)'구리갈매역세권 우미 린 더 시그니처' 서울시 장애인 특별공급 기관추천 안내"
+  },
+  {
+   "id": "seoul-33195",
+   "title": "(새소식2026-137)(#고양)'고양창릉 S-2블록' 서울시 장애인 특별공급 기관추천 안내",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-17",
+   "url": "https://news.seoul.go.kr/welfare/archives/585288",
+   "summary": "(새소식2026-137)(#고양)'고양창릉 S-2블록' 서울시 장애인 특별공급 기관추천 안내"
+  },
+  {
+   "id": "seoul-33194",
+   "title": "(중요)(알리미)'장애인 주택 특별공급 알리미' 2026년 서비스 종료 및 2027년 연장신청 재안내(~ 12월 31일)",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-17",
+   "url": "https://news.seoul.go.kr/welfare/archives/585278",
+   "summary": "(중요)(알리미)'장애인 주택 특별공급 알리미' 2026년 서비스 종료 및 2027년 연장신청 재안내(~ 12월 31일)"
+  },
+  {
+   "id": "seoul-33193",
+   "title": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A35BL' 서울시 장애인 특별공급 기관추천 명단",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-17",
+   "url": "https://news.seoul.go.kr/welfare/archives/585273",
+   "summary": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A35BL' 서울시 장애인 특별공급 기관추천 명단"
+  },
+  {
+   "id": "seoul-33192",
+   "title": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A34BL' 서울시 장애인 특별공급 기관추천 명단",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-17",
+   "url": "https://news.seoul.go.kr/welfare/archives/585268",
+   "summary": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A34BL' 서울시 장애인 특별공급 기관추천 명단"
+  },
+  {
+   "id": "seoul-33191",
+   "title": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A31BL' 서울시 장애인 특별공급 기관추천 명단",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-17",
+   "url": "https://news.seoul.go.kr/welfare/archives/585263",
+   "summary": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A31BL' 서울시 장애인 특별공급 기관추천 명단"
+  },
+  {
+   "id": "seoul-33190",
+   "title": "청와대 인근 영구 비행금지(P-73) 설정 안내",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "공지",
+   "publishedAt": "2026-12-17",
+   "url": "https://news.seoul.go.kr/gov/archives/582561",
+   "summary": "청와대 인근 영구 비행금지구역 설정에 따른 내용 안내"
+  },
+  {
+   "id": "seoul-33189",
+   "title": "서울시 산악문화체험센터 2027 겨울방학 클라이밍 특강 참가자 모집!",
+   "source": "서울시",
+   "subSource": "문화",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-17",
+   "url": "https://news.seoul.go.kr/culture/archives/535767",
+   "summary": "서울시 산악문화체험센터에서 초·중학생 초보자 대상 겨울방학 클라이밍 특강을 운영합니다. 기간은 2027년 1월 3일부터 2월 28일까지이며, 14m 리드 체험이 포함됩니다. 수업별 16명 선착순 모집이며, 접수는 센터 홈페이지에서 1차 12월 15일, 2차…"
+  },
+  {
+   "id": "hc-1076762",
+   "title": "의료용 마약류 ADHD치료제 및 프로포폴 안전사용기준 개정 알림",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-17",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076762/view.do?pgno=1",
+   "summary": "식품의약품안전처(마약관리과)에서는 ADHD치료제와 프로포폴의 오남용 방지를 위해 「의료용 마약류 ADHD치료제 안전사용기준」 및 「의료용 마약류 프로포폴 안전사용기준」을 개정하였습니다(2026. 12. 15.). 관내 의료용 마약류 취급자께서는 개정된 안전사용기준을…"
+  },
+  {
+   "id": "gp3-1110771",
+   "title": "2026년 정부 양곡 신청 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110771/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "seoul-33188",
+   "title": "(일정변경)(#성북구)'해링턴 플레이스 장위포레' 서울시 장애인 특별공급 기관추천 일정 2차 변경 안내",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-16",
+   "url": "https://news.seoul.go.kr/welfare/archives/585256",
+   "summary": "(일정변경)(#성북구)'해링턴 플레이스 장위포레' 서울시 장애인 특별공급 기관추천 일정 2차 변경 안내"
+  },
+  {
+   "id": "seoul-33187",
+   "title": "(일정변경)(#동대문구)'장안 솔렌시아 아파트' 서울시 장애인 특별공급 기관추천 일정 2차 변경 안내",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-16",
+   "url": "https://news.seoul.go.kr/welfare/archives/585250",
+   "summary": "(일정변경)(#동대문구)'장안 솔렌시아 아파트' 서울시 장애인 특별공급 기관추천 일정 2차 변경 안내"
+  },
+  {
+   "id": "seoul-33186",
+   "title": "(일정변경)(#서초구)'디에이치 반포124' 서울시 장애인 특별공급 기관추천 일정 2차 변경 안내",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-16",
+   "url": "https://news.seoul.go.kr/welfare/archives/585241",
+   "summary": "(일정변경)(#서초구)'디에이치 반포124' 서울시 장애인 특별공급 기관추천 일정 2차 변경 안내"
+  },
+  {
+   "id": "seoul-33185",
+   "title": "(새소식2026-136)(#시흥)'시흥거모 A10-BL' 서울시 장애인 특별공급 기관추천 안내",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-16",
+   "url": "https://news.seoul.go.kr/welfare/archives/585235",
+   "summary": "(새소식2026-136)(#시흥)'시흥거모 A10-BL' 서울시 장애인 특별공급 기관추천 안내"
+  },
+  {
+   "id": "seoul-33184",
+   "title": "서울시립미술관 서소문본관 송수련컬렉션 기증기획전 《관조―추상》전시 안내",
+   "source": "서울시",
+   "subSource": "문화",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-16",
+   "url": "https://news.seoul.go.kr/culture/archives/535761",
+   "summary": "《관조―추상》은 송수련이 한지와 먹, 반복과 중첩으로 구축한 추상 세계를 살펴보는 전시입니다. 자연과 삶에 대한 관조를 바탕으로 50여 년간 이어온 조형 실험을 조망합니다. 전시 기간은 2026년 12월 17일부터 2027년 3월 21일까지이며, 장소는…"
+  },
+  {
+   "id": "seoul-33183",
+   "title": "시민이 직접 뽑는 SEOUL AI 활용 우수 PPT – 온라인 시민투표 진행 중!",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-16",
+   "url": "https://news.seoul.go.kr/gov/archives/582508",
+   "summary": "AI 활용 우수 PPT를 시민 투표로 선정하는 행사입니다. 9개 작품 중 마음에 드는 최대 3개를 선택할 수 있습니다. 투표 기간은 12월 16일 9시부터 20일 24시까지이며, 엠보팅 사이트나 QR코드로 참여 가능합니다. 참여자 중 100분께 모바일 커피쿠폰을 추첨…"
+  },
+  {
+   "id": "seoul-33182",
+   "title": "한강플플 크리스마스 캔디케인 행사 및 프로그램 안내(12. 18.~27.)",
+   "source": "서울시",
+   "subSource": "환경",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-16",
+   "url": "https://news.seoul.go.kr/env/archives/571822",
+   "summary": "12월 18일부터 27일까지 한강플플에서 달콤한 크리스마스 축제가 펼쳐집니다. 크리스마스 포토존부터 소품 만들기, 캐럴 공연, 산타와의 만남까지 다양한 즐길 거리를 만나보세요. 숨은 캔디케인 찾기와 인스타그램 팔로우 이벤트에 참여하고 달콤한 사탕도 받아…"
+  },
+  {
+   "id": "seoul-33181",
+   "title": "2026년 종합청렴도 평가결과 공개",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "https://news.seoul.go.kr/gov/archives/582518",
+   "summary": "청렴도"
+  },
+  {
+   "id": "seoul-33180",
+   "title": "서울시 및 자치구 도시계획 관련 주요 열람공고 및 결정고시(12월 2주)",
+   "source": "서울시",
+   "subSource": "주택",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "https://news.seoul.go.kr/citybuild/archives/544624",
+   "summary": "서울시 및 자치구 도시계획 관련 주요 열람공고 및 결정고시(12월 2주)"
+  },
+  {
+   "id": "seoul-33179",
+   "title": "남서울미술관 《적응의 역학》전시 안내",
+   "source": "서울시",
+   "subSource": "문화",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-15",
+   "url": "https://news.seoul.go.kr/culture/archives/535743",
+   "summary": "《적응의 역학》은 급변하는 기술과 환경 속에서 인간이 스스로를 변화시키고 새로운 삶의 조건을 만들어가며 공진화하는 ‘가소성(plasticity)’을 조명하는 전시입니다. 현대 사회는 인공지능, 로봇, 유전자 편집 등 급속한 기술 발전에 당면한 문제의 해법을 미루는…"
+  },
+  {
+   "id": "hc-1076760",
+   "title": "C형 간염 예방 수칙 및 진단.치료 연계 의료기관 현황 안내",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-15",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076760/view.do?pgno=1",
+   "summary": "* C형 간염 진단_치료 연계의료기관은 첨부파일을 참고하시기 바랍니다.(시군구의 필터를 해제하면 더 많은 의료기관현황을 확인할 수 있습니다) 내원 전 유선 문의하시기 바랍니다."
+  },
+  {
+   "id": "gp4-1110749",
+   "title": "2026년 주거안전 취약계층 장비지원 신청 기한 연장 안내 및 홍보",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110749/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "seoul-33178",
+   "title": "서울시 안심택배함 일부 지점 운영 종료 안내",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-14",
+   "url": "https://news.seoul.go.kr/welfare/archives/585220",
+   "summary": "서울시 안심택배함 일부 지점 운영 종료 안내"
+  },
+  {
+   "id": "seoul-33177",
+   "title": "2026년 랜선나눔캠퍼스 우수사례 공모전 심사 결과 안내",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://news.seoul.go.kr/gov/archives/582501",
+   "summary": "2026년 랜선나눔캠퍼스 우수사례 공모전 심사 결과 안내"
+  },
+  {
+   "id": "seoul-33176",
+   "title": "2027년 1월 누구나 클래식 with 경기필하모닉오케스트라 행복동행석 신청안내",
+   "source": "서울시",
+   "subSource": "문화",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-14",
+   "url": "https://news.seoul.go.kr/culture/archives/535733",
+   "summary": "세종문화회관은 2027년 1월 7일 19:30 대극장에서 ‘누구나 클래식’ 공연을 진행합니다. 다자녀·보훈대상자·군복무 청년·북한이탈주민을 위한 행복동행석을 마련했습니다. 신청은 12월 15일부터 20일까지입니다. 선착순 온라인 접수 후 증빙서류를 지참하시면 공연…"
+  },
+  {
+   "id": "seoul-33175",
+   "title": "연도별 시유지 현황 [2025년]",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://news.seoul.go.kr/gov/archives/582492",
+   "summary": "공유재산 시유재산 시유지"
+  },
+  {
+   "id": "seoul-33174",
+   "title": "물재생센터 채수확대지점 수질검사 결과(2026년11월)",
+   "source": "서울시",
+   "subSource": "환경",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://news.seoul.go.kr/env/archives/571815",
+   "summary": "물재생센터 채수확대지점 수질검사 결과(2026년11월)"
+  },
+  {
+   "id": "seoul-33173",
+   "title": "서울시 물재생센터 악취측정 결과(2026년 4분기)",
+   "source": "서울시",
+   "subSource": "환경",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://news.seoul.go.kr/env/archives/571811",
+   "summary": "서울시 물재생센터 악취측정 결과(2026년 4분기)"
+  },
+  {
+   "id": "seoul-33172",
+   "title": "일회용 물티슈 안전 비상… 서울시, 세균수 기준치 3,280배 초과 제품 적발",
+   "source": "서울시",
+   "subSource": "안전",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://news.seoul.go.kr/safe/archives/518908",
+   "summary": "서울시 민생사법경찰국은 서울 소재 위생용품 제조업소 40곳을 전수조사하고 21개 제품을 수거·검사한 결과, 자가품질검사 미실시 4건과 기준·규격 부적합 제품 제조·판매 1건 등 총 4개 업소에서 5건의 위반을 적발했다. 세척제 제조업체 3곳도 최장 약…"
+  },
+  {
+   "id": "seoul-33171",
+   "title": "서울 특사경 수사력 도약의 장… 서울시 최초 “특사경 역량강화의 날” 개최",
+   "source": "서울시",
+   "subSource": "안전",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://news.seoul.go.kr/safe/archives/518903",
+   "summary": "서울시 민생사법경찰국은 12월 3일(목) 오후 2시 서울시립미술관 세마홀에서 25개 자치구와 함께 시·구 특사경 150여 명이 참여한 「2026년 서울시 특사경 역량강화의 날」을 처음으로 개최했다. 지난 10월 2일 개정 형사소송법 시행으로 검사의…"
+  },
+  {
+   "id": "seoul-33170",
+   "title": "서울시, 연말 청소년 유해업소 단속... 홀덤펍·룸카페부터 거리 불법 전단까지",
+   "source": "서울시",
+   "subSource": "안전",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://news.seoul.go.kr/safe/archives/518898",
+   "summary": "서울시 민생사법경찰국은 12월 14일(월)부터 31일(목)까지 서울시교육청·경찰과 합동으로 청소년유해업소와 불법 전단 민원 지역을 집중단속한다. 학기 말과 연말연시에 청소년이 유해환경에 노출되는 것을 예방하기 위한 것이다. 홀덤펍·룸카페는 상호나 신고…"
+  },
+  {
+   "id": "seoul-33169",
+   "title": "시민이 직접 뽑는 SEOUL 2026년 최고의 콘텐츠 – 온라인 시민투표 진행 중!",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-14",
+   "url": "http://news.seoul.go.kr/gov/archives/582448",
+   "summary": "서울시는 2026년 한 해 최고의 ‘이달의 콘텐츠’를 시민 투표로 선정하는 행사입니다. AI 활용 숏폼·웹툰 등 10개 작품 중 마음에 드는 최대 3개를 선택할 수 있습니다. 투표 기간은 12월 14일 09시부터 18일 12시까지이며, 엠보팅 사이트나 QR코드로 참여…"
+  },
+  {
+   "id": "gp1-1110747",
+   "title": "사회적 배려대상자 도시가스요금 경감제도 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110747/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "seoul-33168",
+   "title": "2026년 11월 업무내역서 심사결과 공개",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "공지",
+   "publishedAt": "2026-12-11",
+   "url": "https://news.seoul.go.kr/gov/archives/582472",
+   "summary": "제317회 서울시 공직자윤리위원회 업무내역서 심사 결과"
+  },
+  {
+   "id": "seoul-33167",
+   "title": "연말 택배 폭탄! 포장재 분리배출법 총정리",
+   "source": "서울시",
+   "subSource": "환경",
+   "category": "공지",
+   "publishedAt": "2026-12-11",
+   "url": "https://news.seoul.go.kr/env/archives/571773",
+   "summary": "설렘을 전하는 연말 택배, 환경에 부담을 남기지 않도록! 올바른 분리배출과 포장재 줄이기로 서울시와 함께 자원순환을 실천해 주세요!"
+  },
+  {
+   "id": "gp1-1110738",
+   "title": "검단 서해그랑블 라비에 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110738/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "seoul-33166",
+   "title": "(새소식2026-135)(#인천)'검단 서해그랑블 라비에' 서울시 장애인 특별공급 기관추천 안내",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-10",
+   "url": "https://news.seoul.go.kr/welfare/archives/585204",
+   "summary": "(새소식2026-135)(#인천)'검단 서해그랑블 라비에' 서울시 장애인 특별공급 기관추천 안내"
+  },
+  {
+   "id": "gp4-1110735",
+   "title": "2026년 12월 강남 월간 AI 러닝맵 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110735/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp4-1110734",
+   "title": "강남인강 「성적우수 장학생 선발」 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110734/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp4-1110724",
+   "title": "2027년 도약ON 학습지원사업 신청 안내 홍보",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110724/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110743",
+   "title": "2027년 희망온돌 따뜻한 겨울나기 미성라이온스클럽 전달식",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110743/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076757",
+   "title": "◆2026년 자동심장충격기(AED) 설치기관 서면점검 안내◆",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "공지",
+   "publishedAt": "2026-12-09",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076757/view.do?pgno=1",
+   "summary": "「응급의료에 관한 법률」제50조에 따라 관내 자동심장충격기(AED) 설치 및 관리실태 점검을 실시하오니, 각 설치기관에서는 첨부된 서식을 내려받아 자체점검을 실시하고, 점검 결과를 제출하여 주시기 바랍니다. 1. 점검대상 : 강남구 관내 자동심장충격기(AED)…"
+  },
+  {
+   "id": "gp3-1110712",
+   "title": "미술 서비스업 신고",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110712/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076759",
+   "title": "「문신사법 하위법령(안) 및 표준지침 설명회」 개최 안내",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076759/view.do",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076758",
+   "title": "2027년 서울시 마을기업 모집 안내",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076758/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "서울특별지 공고 제2026-3400호에 따른 2027년 서울시 마을기업 모집 안내입니다.[사업개요]1. 사업명 : 2027년 마을기업 육성사업2. 사업내용 : 마을자원 등을 기반으로 한 마을기업모집3. 지원내용 : 사업비 지원4. 사업접수 :…"
+  },
+  {
+   "id": "hc-1076755",
+   "title": "[마약류 밀수입 예방 홍보 리플렛] 마약, 처음엔 딱한번 호기심! 결국엔 중독과 후회만!",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-07",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076755/view.do?pgno=1",
+   "summary": "[관세청 서울본부세관] 불법마약 예방 홍보 리플렛 안내 – \" 마약, 처음부터 NO! \" 호기심에 한 번 해 본 마약이 반복 사용으로 이어지고, 끝내 중독과 후회로 남을 수 있습니다. 지인 권유, 인터넷 구매, 파티 등 일상 곳곳에서 마약에 노출될 수 있으니 가장…"
+  },
+  {
+   "id": "gp2-1110679",
+   "title": "「2026. 미리크리스마스 강남」행사",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110679/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110678",
+   "title": "시내버스 막차 한시적 연장 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110678/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110684",
+   "title": "서대문 포레스트 힐 중앙하이츠 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110684/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076756",
+   "title": "2026년 강남구 청소대행업체 평가결과",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076756/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "2026년 청소대행업체 평가 결과를 「폐기물관리법」제14조제8항제3호에 따라 공개합니다.(세부 평가결과 : 첨부파일 참고)"
+  },
+  {
+   "id": "gnn-1076754",
+   "title": "「2026년 강남구 미취업 청년 어학·자격시험 응시료 지원사업」 신청 마감 안내",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076754/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "「2026년 강남구 미취업 청년 어학·자격시험 응시료 지원사업」의 예산이 소진됨에 따라, 2026. 12. 7. 자로 신청·접수가 마감되었음을 알려드립니다.12월 신청 건은 접수순에 따라 예산 범위 내에서 지원금을 지급할 예정이며, 예산 소진 시 지원이 불가할 수…"
+  },
+  {
+   "id": "hc-1076753",
+   "title": "2027년 세곡보건지소 【건강수명플러스아카데미】 1기 참여자 모집",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-04",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076753/view.do?pgno=1",
+   "summary": "2027년 세곡보건지소 [건강수명플러스 아카데미] 참여자를 모집합니다. 신청기간 2027. 1. 11.(월) ~ 1. 15.(금) 18:00까지 ※선착순 모집 신청방법 모집기간 내 전화 혹은 방문 신청 (02-3423-7007) 수업장소 세곡보건지소 교육실 참여대상…"
+  },
+  {
+   "id": "gp4-1110667",
+   "title": "「강남구 착한가격업소」 신규 지정 알림 및 홍보",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110667/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110670",
+   "title": "2026년 연말 시내버스 한시적 막차 연장 운행 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "공지",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110670/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076752",
+   "title": "호흡기세포융합바이러스(RSV) 감염증 예방 수칙 안내",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-03",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076752/view.do?pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110668",
+   "title": "서울시 탄천물재생센터 주민협의회 위원 후보자 모집 공고",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110668/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076750",
+   "title": "건강할 때 더 건강하게! 인플루엔자(독감) 예방접종 하세요!",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-02",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076750/view.do?pgno=1",
+   "summary": "독감 유행이 지속되고 있습니다. 강남구는 건강한 겨울나기를 위해 어린이, 임신부, 65세 이상 어르신 및 강남구 거주 취약계층을 대상으로 인플루엔자(독감) 무료 예방접종을 실시하고 있습니다. 접종 대상자께서는 아래 내용을 참고하시어 예방접종에 적극 참여해 주시기…"
+  },
+  {
+   "id": "hc-1076749",
+   "title": "비만치료제는 다이어트 보조제가 아닙니다! GLP-1 계열 비만치료제 안전사용법",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-02",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076749/view.do?pgno=1",
+   "summary": "[비만치료제, 전문의약품입니다] GLP-1 계열 비만치료제는 다이어트 보조제가 아닌 전문의약품으로, 반드시 의사의 처방을 받아 사용해야 합니다. [비만치료제, 누가 사용할 수 있나요?] - 성인: 초기 체질량지수(BMI)가 30 kg/㎡ 이상이거나, BMI 27…"
+  },
+  {
+   "id": "gp4-1110651",
+   "title": "「현대미가 골목형상점가 특화사업」 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110651/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110647",
+   "title": "영종에테르자이르네 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110647/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110646",
+   "title": "힐스테이트 고덕엘리스트 A31BL 서울시 장애인 특별공급 기관추천 재안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110646/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110645",
+   "title": "힐스테이트 고덕엘리스트 A35BL 서울시 장애인 특별공급 기관추천 재안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110645/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110644",
+   "title": "지웰 엘리움 양주 덕계역 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110644/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110643",
+   "title": "수원당수 B-3블록 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110643/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076748",
+   "title": "잠복결핵감염 관리 의료기관 지정·운영 및 모집 안내",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-01",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076748/view.do?pgno=1",
+   "summary": "질병관리청 결핵정책과 -2188 호 (2025. 6. 11.) 와 관련입니다 . 결핵환자 가족접촉자의 신속한 검진과 잠복결핵감염자의 안전한 치료를 위해 「 가족접촉자 검진 · 치료 의료기관 」 및 「 잠복결핵감염 치료 의료기관 」 을 지정 · 운영하고 있습니다…"
+  },
+  {
+   "id": "gp4-1110606",
+   "title": "어려울 땐, 우리에게 도움을 요청하세요",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110606/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110744",
+   "title": "2027 희망온돌 따뜻한 겨울나기 사업안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110744/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110615",
+   "title": "본인서명사실확인서 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110615/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110600",
+   "title": "서울개포초·서울양전초 공동통학구역 설정 결정 공고",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110600/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076747",
+   "title": "동절기 자전거 이동수리센터 미운영알림(2026. 12. ~ 2027. 2.)",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076747/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "자전거 이동수리센터는 동절기(2026년 12월 ~ 2027년 2월) 기간동안 미운영합니다.※양재천 이동수리센터도 미운영해당 기간 내 자전거 수리가 필요하신 경우 수서자전거종합서비스센터에서 수리가 가능하오니 참고하시기 바랍니다.(분야별정보 > 생활/교통 >…"
+  },
+  {
+   "id": "gp4-1110592",
+   "title": "개포우성4차아파트 재건축정비사업 환경영향평가서(초안) 공람 및 주민설명회 개최 공고",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-11-28",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110592/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076745",
+   "title": "11월부터 본격 유행하는 노로바이러스 완벽 대비법",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-27",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076745/view.do?pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076746",
+   "title": "리콜제품 공지",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-27",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076746/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "2026년 정기 제4차 안전성조사에서 위해성이 확인된 리콜제품 목록입니다.기타 문의사항이 있는 경우 국가기술표준원 제품시장관리과(043-870-5421~9) 또는 한국제품안전관리원(1670-4920)으로 연락하여 주시기 바랍니다."
+  },
+  {
+   "id": "hc-1076743",
+   "title": "수두 발생 증가에 따른 예방 및 관리수칙 안내",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-26",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076743/view.do?pgno=2",
+   "summary": "수두 는 대상포진 바이러스에 처음 감염되어 생기는 전염성이 매우 강한 급성 발진성 감염질환으로, 2급 법정감염병 입니다. 보통 2주 내외의 잠복기가 있으며 미열, 두통, 피로감 등의 증상후 1~2일 이내 가려움을 동반한 피부발진이 생깁니다. 붉은반점이 수포로 변했다가…"
+  },
+  {
+   "id": "gp4-1110572",
+   "title": "본인서명사실확인제도 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-11-26",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110572/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110542",
+   "title": "「강남국악관현악단 창단공연」 홍보",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-25",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110542/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110544",
+   "title": "디에이치 반포124 서울시 장애인 특별공급 기관추천 일정 1차 변경 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-25",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110544/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076741",
+   "title": "공부 잘하는 약은 없습니다! ADHD치료제 안전사용법(의료용마약류 안전사용법)",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-24",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076741/view.do?pgno=2",
+   "summary": "[카드뉴스] 공부 잘하는 약은 없습니다! ADHD치료제(메틸페니데이트) 안전사용법 [ADHD치료제, 마약류 의약품입니다] ADHD 치료제(메틸페니데이트)는 질병을 치료하기 위해 사용하는 의료용 마약류로, 전문가인 의사의 정확한 진단에 따라 사용해야 합니다. *…"
+  },
+  {
+   "id": "gp4-1110492",
+   "title": "「강남국악관현악단 창단공연」안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110492/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp4-1110485",
+   "title": "2026년 제4회 정비사업 아카데미",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110485/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076742",
+   "title": "서울 지하철(1~8호선) 파업 예정 안내(노사협상 타결로 파업 철회, 지하철 정상 운행)",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076742/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "강남구 포털, 행정·정보, 공지사항, 공지사항, 담당부서 : 교통행정과"
+  },
+  {
+   "id": "hc-1076740",
+   "title": "2026년 성범죄 경력자 취업 점검․확인결과 공개(의료기관)",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-23",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076740/view.do?pgno=2",
+   "summary": "2026 년 성범죄 경력자 취업 점검 ․ 확인결과 공개 ( 서울특별시 강남구) 『 아동 ․ 청소년의 성보호에 관한 법률 』 제 57 조 제 6 항 및 같은 법 시 행령 제 27 조에 따라 아동 ․ 청소년 관련 기관 등에 대하여 실시한 성범죄 경력자 취업 점검 ․ 확인…"
+  },
+  {
+   "id": "gp2-1110466",
+   "title": "강남구 청년 중개보수 이사비 지원",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110466/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110478",
+   "title": "친환경자동차법 위반행위 주민신고제 운영 변경 행정예고",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "공지",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110478/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp4-1110444",
+   "title": "2026년 영구임대주택 예비입주자 모집 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110444/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076738",
+   "title": "폐배터리 수거함 관리방법 안내",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076738/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "강남구 포털, 행정·정보, 공지사항, 공지사항, 담당부서 : 자원순환과"
+  },
+  {
+   "id": "gnn-1076737",
+   "title": "2차전지는 폐배터리 수거함에 안전하게 버려요!!",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076737/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "강남구 포털, 행정·정보, 공지사항, 공지사항, 담당부서 : 자원순환과"
+  },
+  {
+   "id": "gp2-1110418",
+   "title": "2026년 강남구 아동학대예방 기획전",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-19",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110418/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110407",
+   "title": "해치와 눈 치우기 함께해요 !",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-19",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110407/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110400",
+   "title": "2027년 희망온돌 따뜻한 겨울나기 캠페인 사업 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-19",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110400/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110390",
+   "title": "종이팩 별도 분리배출제 시행 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-11-18",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110390/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110396",
+   "title": "2026년 강남구 청년작가초대전",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-18",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110396/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076734",
+   "title": "강남구 시간선택제임기제공무원 나급(도시계획분야) 1차 서류심사 합격자 발표 및 2차 면접심사 안내 공고",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-18",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076734/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "강남구 시간선택제임기제공무원 나급(도시계획분야) 채용 1차 서류심사 합격자 발표 및 2차 면접심사 안내를 다음과 같이 공고합니다.○ 면접대상자: (붙임)공고문 참조○ 면접일시: 2026. 11. 25.(수) 09:30○ 면접장소: 강남구청 본관 3층 큰회의실○…"
+  },
+  {
+   "id": "gp2-1110408",
+   "title": "서울개포초·서울양전초 통학구역 공동통학구역 설정 행정예고 알림",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110408/view.do?office=3220058&mid=MC021301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110386",
+   "title": "2026 강남구 청년 부동산 중개보수비 및 이사비 지원사업",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110386/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110385",
+   "title": "강남 월간 AI 러닝맵",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110385/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110384",
+   "title": "서울 달빛 야장(신사세로수길 낭만의 밤)",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110384/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110383",
+   "title": "장애인 스포츠 강좌이용권 홍보",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110383/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110382",
+   "title": "스포츠 강좌 이용권 홍보",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110382/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110379",
+   "title": "물절약전문업(WASCO) 알고 계시나요?",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110379/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110378",
+   "title": "2026. 탄소중립 구민 실천운동 캠페인 참여 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110378/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110377",
+   "title": "폐기물 다이어트 함께 실천합시다!",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110377/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110376",
+   "title": "건강한 자원순환, 웰쓰! 동참해주세요!",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110376/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp2-1110371",
+   "title": "에코마일리지 가입하면 인센티브가 쌓여요!",
+   "source": "개포동 주민센터",
+   "subSource": "개포2동",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110371/view.do?office=3220058&mid=MC021301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076733",
+   "title": "마음상담소(비대면 온라인상담) 안내[당신의 고민을 들어드립니다.]",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076733/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "강남구 마음건강 플랫폼 마음상담소 입니다.오늘, 당신의 마음은 안녕하신가요?심리적, 정서적 어려움을 겪고 있다면, 심리상담 전문가와 1:1 비대면 온라인 상담을 통해 마음을 치유해 보세요.▷ 접속경로강남힐링센터…"
+  },
+  {
+   "id": "gnn-1076732",
+   "title": "2026. 4분기 휴직자 복무점검 관련 서식",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076732/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "2026. 4분기 휴직자 복무점검 관련 휴직자 복무상황 보고서 서식과 휴직자 유의사항(교육자료)입니다. ※ 복무상황 보고서 및 출입국사실증명원 발급하여 2026. 11.27.(금)까지 제출하여 주시기 바랍니다."
+  },
+  {
+   "id": "gp4-1110363",
+   "title": "민간개방화장실 개보수 및 비상벨 설치 등 지원 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110363/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp4-1110357",
+   "title": "2027년 장애인일자리(전일제·시간제) 사업 참여자 모집공고",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110357/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110353",
+   "title": "강남구 김장쓰레기 한시적 배출 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110353/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110352",
+   "title": "강남재건축신화TF 대민상담서비스 사전예약제 시행",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110352/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gnn-1076731",
+   "title": "2027 희망온돌 따뜻한 겨울나기 캠페인 안내",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076731/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "따뜻한 겨울나기 홍보영상, 함께 보실래요? ▼💌올겨울, 당신의 작은 나눔이 누군가의 겨울을 바꿉니다❤️｜2027 희망온돌 따뜻한 겨울나기 💌강남구 이웃을 위한 나눔, 여기서 함께해 주세요 ▼사랑의 열매 [강남구] 특별모금 페이지"
+  },
+  {
+   "id": "gp1-1110313",
+   "title": "병점복합 주복1블록 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110313/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110304",
+   "title": "26-27절기 인플루엔자(독감) 예방접종 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110304/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076726",
+   "title": "털진드기 발생밀도 폭증! 야외활동시 진드기 물림에 주의하세요~!!",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-11",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076726/view.do?pgno=2",
+   "summary": "쯔쯔가무시증 을 옮기는 털진드기의 발생이 최근 꾸준히 증가하고 있습니다. 털진드기는 10 월 중순 이후 평균기온이 약 20 ℃ 아래로 내려가는 시기부터 증가하여 10~20 ℃에서 높은 수준을 보인 뒤 , 10 ℃ 미만으로 기온으로 떨어지며 점차 감소합니다. 따라서…"
+  },
+  {
+   "id": "gp3-1110272",
+   "title": "「2026 강남 그린 토크&뮤직」에 여러분을 초대합니다.",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-11",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110272/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110296",
+   "title": "의정부법조타운 S3블록 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-11",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110296/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110295",
+   "title": "의정부법조타운 S1블록 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-11",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110295/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076724",
+   "title": "에볼라바이러스병 예방 강화 안내",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-10",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076724/view.do?pgno=2",
+   "summary": "최근 콩고민주공화국 (DR 콩고 ) 에서 에볼라바이러스병 유행이 지속되는 가운데 , 케냐에 이어 나이지리아에서도 해외 유입 사례가 확인되었습니다 . 이에 질병관리청은 11 월 9 일부터 나이지리아를 중점검역관리지역으로 추가 지정하고 검역을 강화했습니다…"
+  },
+  {
+   "id": "gp4-1110258",
+   "title": "소나무재선충병 방제명령 및 긴급 방제사업 시행 공고",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-11-10",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110258/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp4-1110431",
+   "title": "(강남구) 「2027년 상반기 동행일자리사업」 참여자 모집 신청안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110431/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp4-1110228",
+   "title": "「강남 우리사장님 기회 ON」 플랫폼 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110228/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp4-1110207",
+   "title": "디에이치 반포124 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110207/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp4-1110201",
+   "title": "도로법 위반 수거 적치물 보관 및 처리 공고",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110201/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110210",
+   "title": "용인 반도체클러스터 라온프라이빗 파크원 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110210/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110206",
+   "title": "장안 솔렌시아 아파트 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110206/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp1-1110204",
+   "title": "해링턴 플레이스 장위포레 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110204/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076720",
+   "title": "의료기관 내 C형 간염 예방 수칙 안내",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-06",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076720/view.do?pgno=2",
+   "summary": "최근 의료기관 내 C형간염 집단발생 사례가 발생함에 따라, 혈액매개 감염 예방을 위한 철저한 감염관리가 요구됩니다. 의료기관 관계자께서는 의료기구 및 환경 소독, 안전한 주사 실천 등 교차오염 예방에 각별히 유의하여 주시기 바라며, C형간염 정보 및 예방수칙을…"
+  },
+  {
+   "id": "gp4-1110432",
+   "title": "(서울시) 「2027년 상반기 동행일자리사업」 참여자 모집 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "공지",
+   "publishedAt": "2026-11-06",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110432/view.do?office=3220060&mid=MC031301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110585",
+   "title": "「2027년 상반기 서울시 동행일자리사업」 참여자 모집",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-05",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110585/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110584",
+   "title": "「2027년 상반기 강남구 동행일자리사업」 참여자 모집 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-11-05",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110584/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "hc-1076708",
+   "title": "서울체력장 강남센터 무료 체력측정 및 맞춤형 운동처방 안내",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-02",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076708/view.do?pgno=2",
+   "summary": "서울체력장 강남센터 운영 안내 내 체력은 어느 정도일까요? 서울체력장 강남센터에서 체력을 측정하고 나에게 맞는 운동 방법을 알아보세요! 과학적인 체력측정과 개인별 맞춤형 운동 상담을 제공하는 서울체력장 강남센터 를 운영하오니 많은 관심과 참여 바랍니다. ■ 이용 대상…"
+  },
+  {
+   "id": "hc-1076706",
+   "title": "2026년 의원급 의료기관(의원,치과의원,한의원) 감염관리 실태조사 실시 안내",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-27",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076706/view.do?pgno=2",
+   "summary": "* 질병관리청에서 '2026 년 의원급 의료기관 ( 의원 , 치과의원 , 한의원 ) 감염관리 실태조사 ' 를 다음과 같이 실시할 예정이오니 참고하시기 바랍니다 . □ 목적 ○ 의원급 의료기관의 감염관리 현황 및 장애요인을 파악하여 의료관련감염 예방 · 관리와 감염관리…"
+  },
+  {
+   "id": "hc-1076702",
+   "title": "AI활용 불법 마약류 근절·예방 홍보 콘텐츠 공모전 수상작: 카드뉴스 (2)",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-22",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076702/view.do?pgno=2",
+   "summary": "🥈 우수상 「 한 알의 호기심 , 평생의 후회 」 ( 김 ○ 영 ) \" 시험 기간인데 딱 한 번만 … ?\" 그 한 알이 어디까지 이어질지 따라가 봅니다 . ADHD 치료제와 다이어트약 오남용 , 온라인 불법 거래까지 가벼운 호기심이 중독과 건강 악화로 번지는 과정을…"
+  },
+  {
+   "id": "gne-1070966",
+   "title": "2026년 하반기 테헤란밸리 고용노동대학(제24기) 참여자 모집",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-22",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070966/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 일자리정책과"
+  },
+  {
+   "id": "gp3-1109950",
+   "title": "11월 자전거 이동수리센터 순회일정 알림",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-10-20",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1109950/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gne-1070965",
+   "title": "2026 압구정로데오 페스타 「세계음식문화 팝업스토어」 행사 안내",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-16",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070965/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 압구정동"
+  },
+  {
+   "id": "gp3-1109859",
+   "title": "강남구 청년 중개보수 이사비 지원",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-10-13",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1109859/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1109813",
+   "title": "인플루엔자(독감) 예방접종 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-12",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1109813/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gne-1070964",
+   "title": "제46회 강남구 장애인의 날 기념행사 강남 장애인 축제 한마당 개최",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-12",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070964/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 장애인복지과"
+  },
+  {
+   "id": "gp3-1109746",
+   "title": "11월 주민 자전거 교실 수강생 모집",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-08",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1109746/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1109581",
+   "title": "「동행안심벨」 지원 사업 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-09-29",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1109581/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gne-1070963",
+   "title": "제3회 강남구청장배 체스대회 개최",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-09-28",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070963/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "제3회 강남구청장배 체스대회의 참가 신청 방법을 다음과 같이 안내드리오니, 많은 관심과 참여 부탁드립니다.○ 접수방법 : QR코드를 통해 신청○ 접수문의 : 강남구체스연맹(010-6712-0518)"
+  },
+  {
+   "id": "gne-1070962",
+   "title": "2026년 강남구 사회적경제 마켓 개최",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-09-23",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070962/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "* 행 사 명 : 2026년 강남구 사회적경제 마켓* 일 시 : 2026. 10. 2.(금) 14:00 ~ 20:00* 장 소 : 코엑스 동문 로비 1층(일부)* 주요내용 : 사회적경제기업 제품, 체험 및 홍보"
+  },
+  {
+   "id": "gp3-1109448",
+   "title": "추석명절 재활용품 분리배출 생활실천 이벤트 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-09-21",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1109448/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1110682",
+   "title": "10월 자전거 이동수리센터 순회일정 알림",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-09-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110682/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gp3-1109976",
+   "title": "자율방재단 정례 예찰활동(2026년 9월)",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-09-17",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1109976/view.do?office=3220272&mid=MC211301&pgno=2",
+   "summary": ""
+  },
+  {
+   "id": "gne-1070961",
+   "title": "제6회 일원본동 한마당 축제 개최",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-09-11",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070961/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 일원본동"
+  },
+  {
+   "id": "gne-1070960",
+   "title": "2026 강남청년축제-웰니스 소셜링(Wellness Socialing) 개최",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-09-10",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070960/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "청년의 날을 맞아 2026 강남청년축제 웰니스 소셜링을 개최하오니, 청년들의 많은 관심과 참여 부탁드립니다.▷ 행 사 명 : 2026 강남청년축제 – 웰니스 소셜링▷ 일 시 : 2026. 9. 19.(토) 15:00 ~ 20:00▷ 장 소 : 강남스퀘어 광장(강남역…"
+  },
+  {
+   "id": "gne-1070959",
+   "title": "2026년 강남 디지털 DNA(Dream New Area) 페스티벌 개최",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-09-04",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070959/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "강남구 학생들을 위한 2026년 강남 디지털 DNA(Dream New Area) 페스티벌을 개최하오니, 많은 참여 부탁드립니다.□ 행 사 명: 2026 강남 디지털 DNA(Dream New Area) 페스티벌 - 부 제: POP UP YOUR DREAM(너의 꿈을…"
+  },
+  {
+   "id": "gne-1070958",
+   "title": "2026년 서울 양성평등주간 기념행사 개최",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-31",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070958/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "□ 행 사 명: 2026 양성평등주간 기념행사 「AI 시대의 양성평등, 서울의 미래가 되다」□ 행사일정: 2026년 8월 26일(수) ~ 9월 29일(화)□ 추진장소: 서울여성플라자□ 신청링크: 온라인 신청폼 접수…"
+  },
+  {
+   "id": "gne-1070957",
+   "title": "2026 강남 로봇플러스 페스티벌 개최 안내",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-24",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070957/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 혁신전략과"
+  },
+  {
+   "id": "gne-1070956",
+   "title": "「압구정 AI 사진 학당」 수강생 모집",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-19",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070956/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "“AI기술과 전통 민화의 만남”9월2일부터 9월23일까지 매주 수요일14시~16시「압구정 AI 사진 학당」 수강생 모집"
+  },
+  {
+   "id": "gne-1070955",
+   "title": "제26기 강남 외식산업최고경영자과정 학습자 모집",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-10",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070955/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 교육지원과"
+  },
+  {
+   "id": "gne-1070954",
+   "title": "「제23회 강남국제평화마라톤」 개최",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-07",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070954/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "제23회 강남국제평화마라톤 대회의 참가 신청 방법을 다음과 같이 안내드리오니, 많은 관심과 참여 부탁드립니다. ○ 접수기간 : 2026. 8. 10.(월) ~ [10,000명 선착순 마감]○ 접수방법 : 제23회 국제평화마라톤대회 홈페이지…"
+  },
+  {
+   "id": "gne-1070953",
+   "title": "★ 강남인강 6개월 수강권 특별 판매 기간 ★",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-07-20",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070953/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "1년에 딱 한번 강남인강 6개월 수강권 특별 판매 기간입니다. 단 3만원으로 6개월간전과목 1,200여 강좌 무제한 수강 가능 2026.7.16.(목) ~ 7.31.(금)"
+  },
+  {
+   "id": "gne-1070952",
+   "title": "2026 강남심포니오케스트라 파크콘서트",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-07-08",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070952/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "□ 공연 개요 ◯ 행 사 명 : 2026 강남심포니오케스트라 파크콘서트 ◯ 행사일시 : 2026. 7. 11.(토) 19:00 ◯ 행사장소 : 일원동 마루공원 ◯ 좌 석 수 : 3,000석 내외(전석 무료) ○ 출 연 진 - 지 휘 : 데이비드 이(現…"
+  },
+  {
+   "id": "gne-1070951",
+   "title": "2026 강남아트 스탬프 투어 참여 갤러리 모집",
+   "source": "강남구청",
+   "subSource": "행사안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-06-30",
+   "url": "https://www.gangnam.go.kr/board/B_000045/1070951/view.do?mid=ID05_040103&pgno=1&lists=30",
+   "summary": "○ 2026 강남아트 스탬프 투어 참여 갤러리, 미술관, 박물관 등 모집 - 일 시 : 2026. 8. 27.(목) ~ 9. 2.(수) - 장 소 : 강남구 전시 기관 - 대 상 : 강남구 소재 갤러리, 미술관, 박물관 등 (해당 기간 전시 운영 필수, 스탬프 투어…"
+  }
+ ]
+}
