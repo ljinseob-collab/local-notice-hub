@@ -662,3 +662,123 @@ main { padding-bottom: 28px; }
 }
 
 .banner-dist.is-hint { font-weight: 500; color: var(--muted); }
+
+/* ============================================================
+   2026-12-23: 추가 기관 배지·톤 + 카드 신청 정보(담당·신청·대상·기간)
+   ============================================================ */
+.badge.src-childcare { background: #fde8f1; color: #b0235a; }
+.badge.src-family { background: #e1f5f2; color: #0b6b61; }
+.badge.src-library { background: #eef6de; color: #4b6b14; }
+.badge.src-umppa { background: #e8edf5; color: #334155; }
+
+.agency-pin[data-tone="child"] { --pin: #c0266b; --pin-soft: #fde8f1; --pin-dark: #9c1c55; }
+.agency-pin[data-tone="family"] { --pin: #0e8a7d; --pin-soft: #e2f5f2; --pin-dark: #0b6b61; }
+.agency-pin[data-tone="library"] { --pin: #5c7c1f; --pin-soft: #eef6de; --pin-dark: #476114; }
+.agency-pin[data-tone="online"] { --pin: #475569; --pin-soft: #e8edf5; --pin-dark: #334155; }
+
+.agency-chip[data-tone="child"] { --pin: #c0266b; --pin-soft: #fde8f1; --pin-dark: #9c1c55; }
+.agency-chip[data-tone="family"] { --pin: #0e8a7d; --pin-soft: #e2f5f2; --pin-dark: #0b6b61; }
+.agency-chip[data-tone="library"] { --pin: #5c7c1f; --pin-soft: #eef6de; --pin-dark: #476114; }
+.agency-chip[data-tone="online"] { --pin: #475569; --pin-soft: #e8edf5; --pin-dark: #334155; }
+
+.agency-banner[data-tone="child"] { --pin: #c0266b; --pin-soft: #fde8f1; --pin-dark: #9c1c55; border-color: #f4c6d8; border-left-color: var(--pin); }
+.agency-banner[data-tone="family"] { --pin: #0e8a7d; --pin-soft: #e2f5f2; --pin-dark: #0b6b61; border-color: #b9e2dc; border-left-color: var(--pin); }
+.agency-banner[data-tone="library"] { --pin: #5c7c1f; --pin-soft: #eef6de; --pin-dark: #476114; border-color: #d3e3ae; border-left-color: var(--pin); }
+.agency-banner[data-tone="online"] { --pin: #475569; --pin-soft: #e8edf5; --pin-dark: #334155; border-color: #cbd5e1; border-left-color: var(--pin); }
+
+.banner-note {
+  margin: 7px 0 0;
+  padding: 6px 8px;
+  background: #fff8e6;
+  border-radius: 8px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #7a5200;
+}
+
+.card-info {
+  margin: 9px 0 0;
+  padding: 8px 10px;
+  background: #f8fafc;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.card-info .info-row {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 6px;
+  align-items: start;
+  margin: 0;
+}
+.card-info .info-k {
+  margin: 0;
+  padding-top: 1px;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.card-info .info-v {
+  margin: 0;
+  min-width: 0;
+  color: var(--sub);
+  overflow-wrap: anywhere;
+}
+.card-info .info-method {
+  display: inline;
+  margin-right: 3px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.card-info .info-link { font-weight: 700; color: var(--accent-dark); }
+.card-info mark {
+  background: #fff0a8;
+  color: inherit;
+  padding: 0 1px;
+  border-radius: 2px;
+}
+
+.card-bottom { flex-wrap: wrap; }
+.card-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin-left: auto;
+}
+.map-link-btn {
+  border: 1px solid #c9d8f2;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  border-radius: 8px;
+  padding: 3px 7px;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+  transition: background 0.12s, border-color 0.12s;
+}
+.map-link-btn:hover { background: #dce9ff; border-color: #a9c4ee; }
+.map-link-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@media (min-width: 760px) {
+  .card-info { font-size: 12.5px; }
+  .card-info .info-row { grid-template-columns: 32px minmax(0, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-link-btn { transition: none !important; }
+}

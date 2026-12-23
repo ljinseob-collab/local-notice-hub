@@ -7,6 +7,14 @@
   2. 강남구 보건소 공지사항     — health.gangnam.go.kr 게시판 목록
   3. 개포1~4동 주민센터 새소식  — gangnam.go.kr 주민센터 게시판 목록
   4. 서울시 분야별새소식        — seoul.go.kr/realmnews/ex/exlist.do
+  5. 강남구 가족센터            — gangnam.go.kr/office/gngfamily 공지사항·프로그램 안내
+  6. 개포도서관                 — gplib.sen.go.kr 공지사항
+  7. 강남구육아종합지원센터      — 탄생육아 몽땅정보통의 '육아종합지원센터 문화행사' 통합 게시판(강남구 글)
+                                  (센터 자체 사이트 gncare.go.kr은 해외 IP 요청을 연결 리셋으로 차단해 이 게시판에서 수집)
+  8. 탄생육아 몽땅정보통        — umppa.seoul.go.kr 공지사항 + 지원사업(임신·출산·육아 혜택)
+
+카드에는 원문/게시판 메타데이터에서 확인되는 항목만 선택 필드로 싣는다.
+  office(담당 기관·부서), apply_place(신청처), apply_url, apply_method, target(대상), period(기간)
 
 실행:
   python3 scripts/collect.py                # 수집 → docs/data/notices.json
@@ -43,8 +51,21 @@ UA = (
 GANGNAM_BASE = "https://www.gangnam.go.kr"
 HEALTH_BASE = "https://health.gangnam.go.kr"
 SEOUL_BASE = "https://www.seoul.go.kr"
+FAMILY_BOARD_BASE = f"{GANGNAM_BASE}/office/gngfamily/board"
+LIBRARY_BASE = "https://gplib.sen.go.kr/gplib"
+UMPPA_ORIGIN = "https://umppa.seoul.go.kr"
+UMPPA_BASE = f"{UMPPA_ORIGIN}/hmpg"
 
-SOURCES = ["강남구청", "강남구 보건소", "개포동 주민센터", "서울시"]
+SOURCES = [
+    "강남구청",
+    "강남구 보건소",
+    "개포동 주민센터",
+    "서울시",
+    "강남구육아종합지원센터",
+    "강남구 가족센터",
+    "개포도서관",
+    "탄생육아 몽땅정보통",
+]
 CATEGORIES = ["공지", "행사·이벤트", "혜택·지원", "육아·보건"]
 
 REQUEST_DELAY = 0.15  # 서버 부담을 줄이기 위한 요청 간격(초)
@@ -104,6 +125,179 @@ def fetch(url: str, params: dict | None = None, tries: int = 3) -> requests.Resp
             if attempt < tries - 1:
                 time.sleep(1.2 * (attempt + 1))
     raise RuntimeError(f"요청 실패: {url} ({last_err})")
+
+
+def fetch_post(url: str, data: dict, tries: int = 3) -> requests.Response:
+    """탄생육아 몽땅정보통 게시판의 AJAX 목록 조회(POST)."""
+    last_err: Exception | None = None
+    for attempt in range(tries):
+        try:
+            r = SESSION.post(url, data=data, timeout=30, headers={
+                "X-Requested-With": "XMLHttpRequest",
+                "Referer": f"{UMPPA_ORIGIN}/",
+            })
+            r.raise_for_status()
+            time.sleep(REQUEST_DELAY)
+            return r
+        except Exception as e:  # noqa: BLE001
+            last_err = e
+            if attempt < tries - 1:
+                time.sleep(1.2 * (attempt + 1))
+    raise RuntimeError(f"요청 실패(POST): {url} ({last_err})")
+
+
+def window_cutoff() -> str:
+    return (datetime.now(KST) - timedelta(days=WINDOW_DAYS)).strftime("%Y-%m-%d")
+
+
+def squash(text: str | None, limit: int = 120) -> str:
+    t = clean(text)
+    # '매월1 일' → '매월1일' 처럼 숫자와 단위 사이에 끊긴 공백을 다듬는다.
+    t = re.sub(r"(\d)\s+(일|명)\b", r"\1\2", t)
+    if len(t) <= limit:
+        return t
+    cut = t[:limit]
+    sp = cut.rfind(" ")
+    if sp > limit * 0.55:
+        cut = cut[:sp]
+    return cut.rstrip(" ,.;·…") + "…"
+
+
+URL_RE = re.compile(r"https?://[^\s<>\"'\)\]]+")
+BULLET_CHARS = "○❍◯□■◇◆•·ㅇ-*▶▷>"
+ALL_FIELD_LABELS = [
+    "신청기간", "접수기간", "모집기간", "신청·접수기간", "신청기한", "접수기한", "모집기한",
+    "행사기간", "운영기간", "지원기간", "조사기간", "참여기간", "접수일시", "접수 일시",
+    "지원대상", "지원 대상", "모집대상", "모집 대상", "참여대상", "참여 대상",
+    "신청자격", "신청 자격", "지원자격", "지원 자격", "이용대상", "이용 대상",
+    "응답대상", "응답 대상", "대상", "신청방법", "신청 방법", "접수방법", "접수 방법",
+    "참여방법", "참여 방법", "신청·접수방법", "신청처", "접수처", "신청장소", "접수장소",
+    "신청기관", "접수기관", "신청·접수처", "접수처 및 방법", "접수처 및 장소",
+]
+
+
+def _looks_like_field_start(line: str) -> bool:
+    cand = line.lstrip(BULLET_CHARS + " ").strip()
+    for lab in ALL_FIELD_LABELS:
+        if cand.startswith(lab):
+            rest = cand[len(lab):]
+            if not rest or rest[0] in ":： )]":
+                return True
+    return False
+
+
+def _unbalanced(s: str) -> bool:
+    return s.count("(") > s.count(")") or s.count("[") > s.count("]")
+
+
+def extract_labeled_field(text: str, labels: list[str], limit: int = 110) -> str:
+    """원문 본문에 '라벨 : 값' 형태로 명시된 항목만 뽑는다(없으면 빈 문자열)."""
+    if not text:
+        return ""
+    lines = [clean(line) for line in text.splitlines()]
+    for i, line in enumerate(lines):
+        cand = line.lstrip(BULLET_CHARS + " ").strip()
+        for lab in labels:
+            if not cand.startswith(lab):
+                continue
+            rest = cand[len(lab):]
+            if rest[:1] and rest[:1] not in ":： )]" and not rest[:1].isspace():
+                continue  # 라벨 뒤에 구분자·공백 없이 다른 글자가 이어지면 다른 단어
+            rest = rest.lstrip(" :：)]-").strip()
+            idx = i
+            if not rest:
+                if idx + 1 >= len(lines):
+                    continue
+                nxt = lines[idx + 1].lstrip(BULLET_CHARS + " ").strip()
+                if not nxt or _looks_like_field_start(nxt):
+                    continue
+                # '기존 투입일' 같은 표 머리글은 값으로 보지 않는다
+                if not (re.search(r"[0-9]", nxt) or len(nxt) >= 8 or any(ch in nxt for ch in "~,·")):
+                    continue
+                rest = nxt
+                idx += 1
+            rest = rest.split("※")[0]
+            rest = re.split(r"\s+[○❍◯□■◇◆▶▷]\s*", rest)[0]
+            rest = re.sub(r"\s+", " ", rest).strip(" -·:：")
+            if rest.startswith(("및 ", "및", "또는 ", "/")):
+                continue  # '지원자격 및 담당업무' 같은 제목은 값이 아니다
+            # 줄 끝에서 태그가 끊긴 값은 다음 줄을 이어 붙인다(예: "(화" → "~11.11.(수)", "(링크:" → URL)
+            step = 0
+            while idx + 1 < len(lines) and step < 2 and rest and (
+                _unbalanced(rest) or rest[-1] in "~-:,·"
+            ):
+                nxt = lines[idx + 1].strip()
+                if not nxt or nxt[0] in BULLET_CHARS or _looks_like_field_start(nxt):
+                    break
+                rest = re.sub(r"\s+", " ", rest + " " + clean(nxt)).strip()
+                idx += 1
+                step += 1
+            if not re.search(r"[0-9A-Za-z가-힣]", rest):
+                continue
+            if re.fullmatch(r"(?:19|20)\d{2}년?", rest):
+                continue  # 문장 속 '2027년부터는…' 같은 조각은 기간으로 보지 않는다
+            return squash(rest, limit)
+    return ""
+
+
+def _split_url(text: str) -> tuple[str, str]:
+    urls = URL_RE.findall(text or "")
+    if not urls:
+        return clean(text), ""
+    cleaned = URL_RE.sub("", text or "")
+    cleaned = re.sub(r"\(\s*(?:링크|바로가기|URL)?\s*[:：]?\s*\)", "", cleaned, flags=re.I)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip(" -·,;")
+    return cleaned, urls[0].rstrip(".,;")
+
+
+def metadata_from_body(body: str) -> dict:
+    """상세 본문에 명시된 대상·기간·신청 방법/처만 정규식으로 뽑는다. 추측하지 않는다."""
+    meta: dict[str, str] = {}
+    period = extract_labeled_field(body, [
+        "신청기간", "접수기간", "모집기간", "신청·접수기간", "신청기한", "접수기한", "모집기한",
+        "행사기간", "운영기간", "지원기간", "조사기간", "참여기간", "접수일시", "접수 일시",
+    ])
+    target = extract_labeled_field(body, [
+        "지원대상", "지원 대상", "모집대상", "모집 대상", "참여대상", "참여 대상",
+        "신청자격", "신청 자격", "지원자격", "지원 자격", "이용대상", "이용 대상",
+        "응답대상", "응답 대상", "대상",
+    ])
+    method = extract_labeled_field(body, [
+        "신청방법", "신청 방법", "접수방법", "접수 방법", "참여방법", "참여 방법", "신청·접수방법",
+    ])
+    place = extract_labeled_field(body, [
+        "신청처", "접수처", "신청장소", "접수장소", "신청기관", "접수기관",
+        "신청·접수처", "접수처 및 방법", "접수처 및 장소",
+    ])
+    if period:
+        meta["period"] = period
+    if target:
+        meta["target"] = target
+    method_text, m_url = _split_url(method)
+    place_text, p_url = _split_url(place)
+    if method_text:
+        meta["apply_method"] = method_text
+    if place_text:
+        meta["apply_place"] = place_text
+    url = p_url or m_url
+    if not url and body:
+        m = re.search(
+            r"(?:신청\s*바로가기|신청\s*링크|접수\s*링크|참여\s*링크|신청\s*URL|바로가기)\s*[:：]?\s*(https?://[^\s<>\"'\)\]]+)",
+            body,
+        )
+        if m:
+            url = m.group(1).rstrip(".,;")
+    if url:
+        meta["apply_url"] = url
+        if not place_text and method_text and "온라인" in method_text:
+            meta["apply_place"] = "온라인"
+    return meta
+
+
+def add_meta(item: dict, meta: dict) -> None:
+    for k, v in (meta or {}).items():
+        if v and not item.get(k):
+            item[k] = v
 
 
 def soup_of(r: requests.Response) -> BeautifulSoup:
@@ -173,6 +367,16 @@ def classify(title: str, source: str, sub_source: str, summary: str = "", seoul_
     elif seoul_cat == "주택":
         scores["혜택·지원"] += 0.8
 
+    # 새로 추가한 기관의 성격에 맞는 약한 가산점
+    if source == "강남구육아종합지원센터":
+        scores["육아·보건"] += 1.2
+    elif source == "강남구 가족센터":
+        scores["육아·보건"] += 0.6
+    elif source == "개포도서관":
+        scores["행사·이벤트"] += 0.3
+    elif source == "탄생육아 몽땅정보통":
+        scores["혜택·지원"] += 1.5
+
     for w in NOTICE_WORDS:
         if w in title:
             scores["공지"] += 1.2
@@ -182,6 +386,10 @@ def classify(title: str, source: str, sub_source: str, summary: str = "", seoul_
     if best < 0.75:
         if source == "강남구 보건소":
             return "육아·보건"
+        if source in ("강남구육아종합지원센터", "강남구 가족센터"):
+            return "육아·보건"
+        if source == "탄생육아 몽땅정보통":
+            return "혜택·지원"
         if sub_source in ("행사", "행사안내"):
             return "행사·이벤트"
         if seoul_cat == "복지":
@@ -199,19 +407,25 @@ def classify(title: str, source: str, sub_source: str, summary: str = "", seoul_
 # --------------------------------------------------------------------------
 # 1. 강남구청 (공지사항 B_000001 / 행사 B_000045) — 공식 RSS + 게시판
 # --------------------------------------------------------------------------
-def _gangnam_detail_summary(url: str) -> str:
+def _gangnam_detail(url: str) -> tuple[str, str, str]:
+    """강남구청/가족센터 CMS 상세 페이지 → (요약, 본문, 담당부서)."""
     try:
         r = fetch(url)
         soup = soup_of(r)
-        meta = soup.find("meta", property="og:description")
-        desc = meta.get("content", "") if meta else ""
-        if not desc:
-            box = soup.select_one(".board_detail, .board-view, .bd_view, #contents")
-            desc = box.get_text(" ", strip=True) if box else ""
-        return make_summary(desc)
+        if "정상적인 접근이 아닙니다" in soup.get_text(" ", strip=True):
+            return "", "", ""
+        body_el = soup.select_one("div.post-content")
+        if body_el is None:
+            body_el = soup.select_one(".board_detail, .board-view, .bd_view, #contents")
+        body = body_el.get_text("\n", strip=True) if body_el else ""
+        info_el = soup.select_one(".bbs-view")
+        info_txt = clean(info_el.get_text(" ", strip=True)) if info_el else ""
+        m = re.search(r"담당부서\s*:?\s*(\S+)", info_txt)
+        dept = clean(m.group(1)) if m else ""
+        return make_summary(body), body, dept
     except Exception as e:  # noqa: BLE001
         print(f"    [warn] 본문 요약 실패: {url} ({e})")
-        return ""
+        return "", "", ""
 
 
 def collect_gangnam_board(board: str, mid: str, sub_source: str, pages: int = 1,
@@ -275,23 +489,33 @@ def collect_gangnam_board(board: str, mid: str, sub_source: str, pages: int = 1,
                 }
 
     out: list[dict] = []
+    cutoff = window_cutoff()
     for raw_id, it in rows.items():
         if not it["title"] or not it["url"] or not it["publishedAt"]:
             continue
-        summary = ""
-        if not skip_detail:
-            summary = _gangnam_detail_summary(it["url"])
+        url = it["url"]
+        # RSS 링크에는 mid가 없어 상세 페이지가 '정상적인 접근이 아닙니다'로 막힌다 → mid 보강
+        if "mid=" not in url:
+            url += ("&" if "?" in url else "?") + f"mid={mid}"
+        summary, body, detail_dept = "", "", ""
+        if not skip_detail and it["publishedAt"] >= cutoff:
+            summary, body, detail_dept = _gangnam_detail(url)
+        dept = it.get("dept") or detail_dept
         prefix = "gnn" if board == "B_000001" else "gne"
-        out.append({
+        item = {
             "id": f"{prefix}-{raw_id}",
             "title": it["title"],
             "source": "강남구청",
             "subSource": sub_source,
             "category": classify(it["title"], "강남구청", sub_source, summary),
             "publishedAt": it["publishedAt"],
-            "url": it["url"],
+            "url": url,
             "summary": summary,
-        })
+            "office": f"강남구청 {dept}" if dept else "강남구청",
+        }
+        if not skip_detail:
+            add_meta(item, metadata_from_body(body))
+        out.append(item)
     return out
 
 
@@ -335,21 +559,24 @@ def collect_health_center(pages: int = 2, skip_detail: bool = False) -> list[dic
                 "_raw_id": raw_id,
             })
 
+    cutoff = window_cutoff()
     for it in out:
-        if skip_detail:
-            break
-        try:
-            r = fetch(it["url"])
-            soup = soup_of(r)
-            box = soup.select_one("div.com-post-content-01")
-            if box:
-                it["summary"] = make_summary(box.get_text(" ", strip=True))
-        except Exception as e:  # noqa: BLE001
-            print(f"    [warn] 보건소 본문 요약 실패: {it['url']} ({e})")
+        it.pop("_raw_id", None)
+        it["office"] = "강남구 보건소"
+        body = ""
+        if not skip_detail and it["publishedAt"] >= cutoff:
+            try:
+                r = fetch(it["url"])
+                soup = soup_of(r)
+                box = soup.select_one("div.com-post-content-01")
+                if box:
+                    body = box.get_text("\n", strip=True)
+                    it["summary"] = make_summary(body)
+            except Exception as e:  # noqa: BLE001
+                print(f"    [warn] 보건소 본문 요약 실패: {it['url']} ({e})")
+            if body:
+                add_meta(it, metadata_from_body(body))
         it["category"] = classify(it["title"], it["source"], it["subSource"], it["summary"])
-        it.pop("_raw_id", None)
-    for it in out:
-        it.pop("_raw_id", None)
         if it["category"] == "":
             it["category"] = "육아·보건"
     return out
@@ -402,6 +629,7 @@ def collect_center(dong: str, office: str, mid: str, pages: int = 2) -> list[dic
                 "publishedAt": date,
                 "url": href,
                 "summary": "",
+                "office": f"{dong} 주민센터",
             })
     return out
 
@@ -409,7 +637,7 @@ def collect_center(dong: str, office: str, mid: str, pages: int = 2) -> list[dic
 # --------------------------------------------------------------------------
 # 4. 서울시 분야별새소식 (realmnews)
 # --------------------------------------------------------------------------
-def collect_seoul(max_pages: int = 4) -> list[dict]:
+def collect_seoul(max_pages: int = 4, skip_detail: bool = False) -> list[dict]:
     url = f"{SEOUL_BASE}/realmnews/ex/exlist.do"
     r = fetch(url)
     out: list[dict] = []
@@ -424,9 +652,14 @@ def collect_seoul(max_pages: int = 4) -> list[dict]:
             if not a or not subj_el or not date_el:
                 continue
             href = urljoin(SEOUL_BASE, a["href"])
+            # 예전 게시글 링크가 http://news.seoul.go.kr 로 적혀 있어 https로 맞춘다
+            if href.startswith("http://news.seoul.go.kr"):
+                href = "https://" + href[len("http://"):]
             raw_subject = clean(subj_el.get_text(" ", strip=True))
             m = re.match(r"^\[(\d+)\]\s*(.*)$", raw_subject)
-            raw_id = m.group(1) if m else hashlib.sha1(href.encode()).hexdigest()[:10]
+            # id는 목록 머리말의 일련번호([33226])가 아니라 상세 URL의 archive 번호로 고정(state)
+            arch = re.search(r"/archives/(\d+)", href)
+            raw_id = arch.group(1) if arch else (m.group(1) if m else hashlib.sha1(href.encode()).hexdigest()[:10])
             title = clean(m.group(2)) if m else raw_subject
             if raw_id in seen or not title:
                 continue
@@ -448,18 +681,23 @@ def collect_seoul(max_pages: int = 4) -> list[dict]:
                 "publishedAt": date,
                 "url": href,
                 "summary": summary,
+                "office": "서울시",
             })
 
         if page >= max_pages:
             break
-        # 다음 페이지: 페이지의 hidden 폼 값(ptSignature 등)을 그대로 넘긴다.
+        # 다음 페이지: 페이지의 hidden 폼 값(siteId·검색조건·ptSignature 등)을 그대로 넘기고
+        # fetchStart만 다음 쪽 번호로 바꾼다. (2026-12-23 확인: 폼에서 ptSignature가 빠져
+        # 페이지가 1장에서 멈추던 문제를 fetchStart가 폼에 있으면 진행하도록 수정)
         params: dict[str, str] = {}
         for form in soup.find_all("form"):
             for inp in form.find_all("input"):
+                if inp.get("type") in ("checkbox", "radio"):
+                    continue
                 name = inp.get("name")
                 if name and name not in params:
                     params[name] = inp.get("value", "")
-        if not params.get("ptSignature"):
+        if "fetchStart" not in params:
             break
         params["fetchStart"] = str(page + 1)
         try:
@@ -467,6 +705,471 @@ def collect_seoul(max_pages: int = 4) -> list[dict]:
         except Exception as e:  # noqa: BLE001
             print(f"    [warn] 서울시 {page + 1}페이지 실패: {e}")
             break
+
+    # 상세 페이지에서 담당부서(dd.dept)와 본문에 명시된 신청 정보를 확인한다(최근 180일 글만).
+    cutoff = window_cutoff()
+    for it in out:
+        if skip_detail or it["publishedAt"] < cutoff:
+            continue
+        try:
+            rd = fetch(it["url"])
+            sd = soup_of(rd)
+            dd = sd.select_one("dl.top-row dd.dept") or sd.select_one("dd.dept")
+            dept = clean(dd.get_text(" ", strip=True)) if dd else ""
+            if dept:
+                it["office"] = f"서울시 {dept}"
+            body_el = sd.select_one("div.post-content")
+            body = body_el.get_text("\n", strip=True) if body_el else ""
+            if body:
+                add_meta(it, metadata_from_body(body))
+                if not it.get("summary"):
+                    it["summary"] = make_summary(body)
+        except Exception as e:  # noqa: BLE001
+            print(f"    [warn] 서울시 상세 실패: {it['url']} ({e})")
+    return out
+
+
+# --------------------------------------------------------------------------
+# 5. 강남구 가족센터 (공지사항·프로그램 안내 — gangnam.go.kr 공식 게시판)
+# --------------------------------------------------------------------------
+FAMILY_BOARDS = [
+    ("gngfamily_notice", "공지사항", "fam-n", 3),
+    ("gngfamily_program", "프로그램 안내", "fam-p", 3),
+]
+
+
+def collect_family_center(skip_detail: bool = False) -> list[dict]:
+    cutoff = window_cutoff()
+    out: list[dict] = []
+    seen: set[str] = set()
+    for board, sub_source, prefix, max_pages in FAMILY_BOARDS:
+        list_url = f"{FAMILY_BOARD_BASE}/{board}/list.do"
+        board_seen: set[str] = set()
+        for pg in range(1, max_pages + 1):
+            r = fetch(list_url, params={"mid": board, "pgno": str(pg)})
+            soup = soup_of(r)
+            page_rows: list[dict] = []
+            for tr in soup.select("table tbody tr"):
+                a = tr.find("a", href=lambda h: h and "/view.do" in h)
+                if not a:
+                    continue
+                href = urljoin(GANGNAM_BASE, a["href"])
+                m = re.search(r"/(\d+)/view\.do", href)
+                if not m:
+                    continue
+                raw_id = m.group(1)
+                if raw_id in board_seen:
+                    continue
+                board_seen.add(raw_id)
+                title = clean(a.get_text(" ", strip=True))
+                date = find_date(tr.get_text(" ", strip=True))
+                if not title or not date:
+                    continue
+                writer_el = tr.select_one(".name span") or tr.select_one(".name")
+                writer = clean(writer_el.get_text(" ", strip=True)) if writer_el else ""
+                page_rows.append({
+                    "id": f"{prefix}-{raw_id}", "raw_id": raw_id, "title": title,
+                    "date": date, "writer": writer, "url": href,
+                })
+            fresh = [it for it in page_rows if it["id"] not in seen]
+            if not fresh:
+                break
+            # 고정 공지(오래된 날짜)가 매 페이지 반복되므로 새 글만 보고 기준일보다 오래되면 멈춘다.
+            if max(it["date"] for it in fresh) < cutoff:
+                break
+            for it in fresh:
+                if it["date"] < cutoff:
+                    continue
+                seen.add(it["id"])
+                writer = it["writer"]
+                body, summary = "", ""
+                if not skip_detail:
+                    try:
+                        rd = fetch(it["url"])
+                        sd = soup_of(rd)
+                        if not writer:
+                            info_el = sd.select_one(".bbs-view")
+                            if info_el:
+                                hm = re.search(r"작성자\s*:?\s*(\S+)", clean(info_el.get_text(" ", strip=True)))
+                                if hm:
+                                    writer = clean(hm.group(1))
+                        b = sd.select_one("div.post-content")
+                        if b:
+                            body = b.get_text("\n", strip=True)
+                            if body.startswith(it["title"]):
+                                body = body[len(it["title"]):].strip()
+                            summary = make_summary(body)
+                    except Exception as e:  # noqa: BLE001
+                        print(f"    [warn] 가족센터 상세 실패: {it['url']} ({e})")
+                item = {
+                    "id": it["id"],
+                    "title": it["title"],
+                    "source": "강남구 가족센터",
+                    "subSource": sub_source,
+                    "category": classify(it["title"], "강남구 가족센터", sub_source, summary),
+                    "publishedAt": it["date"],
+                    "url": it["url"],
+                    "summary": summary,
+                    "office": f"강남구 가족센터 {writer}" if writer else "강남구 가족센터",
+                }
+                if not skip_detail and body:
+                    add_meta(item, metadata_from_body(body))
+                out.append(item)
+    return out
+
+
+# --------------------------------------------------------------------------
+# 6. 서울특별시교육청 개포도서관 공지사항 (gplib.sen.go.kr)
+# --------------------------------------------------------------------------
+def _library_office_unit(writer: str) -> str:
+    w = clean(writer)
+    if not w:
+        return ""
+    for tok in w.split():
+        if re.search(r"(과|팀|실|담당관|센터)$", tok) and tok not in ("도서관",):
+            return tok
+    return ""
+
+
+def collect_gaepo_library(skip_detail: bool = False) -> list[dict]:
+    cutoff = window_cutoff()
+    r = fetch(f"{LIBRARY_BASE}/board/index.do", params={"manage_idx": "145", "menu_idx": "25"})
+    soup = soup_of(r)
+    out: list[dict] = []
+    seen: set[str] = set()
+    for tr in soup.select("#board_tbody tr"):
+        a = tr.find("a", attrs={"keyvalue": True})
+        if not a:
+            continue
+        idx = clean(a.get("keyvalue"))
+        if not idx or idx in seen:
+            continue
+        seen.add(idx)
+        title = clean(a.get_text(" ", strip=True))
+        date = find_date(tr.get_text(" ", strip=True))
+        if not title or not date or date < cutoff:
+            continue
+        url = f"{LIBRARY_BASE}/board/view.do?board_idx={idx}&manage_idx=145&menu_idx=25"
+        body, summary, writer = "", "", ""
+        if not skip_detail:
+            try:
+                rd = fetch(url)
+                sd = soup_of(rd)
+                hdr = sd.select_one(".bbs-view-header .panel-left")
+                if hdr:
+                    hm = re.search(r"작성자\s*(\S+)", clean(hdr.get_text(" ", strip=True)))
+                    if hm:
+                        writer = clean(hm.group(1))
+                b = sd.select_one(".bbs-view-body")
+                if b:
+                    body = b.get_text("\n", strip=True)
+                    summary = make_summary(body)
+            except Exception as e:  # noqa: BLE001
+                print(f"    [warn] 개포도서관 상세 실패: {url} ({e})")
+        unit = _library_office_unit(writer)
+        item = {
+            "id": f"gaepo-lib-{idx}",
+            "title": title,
+            "source": "개포도서관",
+            "subSource": "공지사항",
+            "category": classify(title, "개포도서관", "공지사항", summary),
+            "publishedAt": date,
+            "url": url,
+            "summary": summary,
+            "office": f"개포도서관 {unit}" if unit else "개포도서관",
+        }
+        if not skip_detail and body:
+            add_meta(item, metadata_from_body(body))
+        out.append(item)
+    return out
+
+
+# --------------------------------------------------------------------------
+# 7·8. 탄생육아 몽땅정보통(옛 몽땅정보 만능키) — 공지사항·지원사업·강남구육아종합지원센터
+# --------------------------------------------------------------------------
+def _umppa_post_list(path: str, bbs_no: str, page: int, page_size: int = 30) -> list[dict]:
+    url = f"{UMPPA_BASE}/{path}/bordContListPgng.do"
+    r = fetch_post(url, {
+        "miv_pageNo": str(page),
+        "miv_pageSize": str(page_size),
+        "bbs_no": bbs_no,
+        "mode": "W",
+        "sidx": "NTC_DT_YN DESC, REF_NO DESC, REF_STEP_NO",
+        "sord": "ASC",
+    })
+    soup = soup_of(r)
+    recs: list[dict] = []
+    for tr in soup.select("table tbody tr"):
+        tds = tr.find_all("td")
+        if len(tds) < 3:
+            continue
+        a = tr.find("a", href=lambda h: h and "contDetail" in h)
+        if a is None:
+            continue
+        m = re.search(r"contDetail\('([^']+)'\)", a.get("href", ""))
+        if not m:
+            continue
+        cells = [clean(td.get_text(" ", strip=True)) for td in tds]
+        date = ""
+        for c in cells:
+            date = find_date(c)
+            if date:
+                break
+        recs.append({
+            "pst": m.group(1),
+            "title": clean(a.get_text(" ", strip=True)),
+            "date": date,
+            "cells": cells,
+        })
+    return recs
+
+
+def _umppa_detail_body(soup: BeautifulSoup) -> str:
+    txt = soup.get_text("\n", strip=True)
+    m = re.search(r"조회수\s*:\s*[\d,]+\s*\n?(.*?)\n?이전\s*글", txt, re.S)
+    body = m.group(1) if m else ""
+    lines: list[str] = []
+    for ln in body.splitlines():
+        s = clean(ln)
+        if not s or s in ("바로보기", "바로듣기"):
+            continue
+        if re.match(r"^(★|·)?\s*\S+\.(pdf|hwp|hwpx|doc|docx|xls|xlsx|ppt|pptx|jpg|jpeg|png|zip)$", s, re.I):
+            continue
+        lines.append(s)
+    return "\n".join(lines)
+
+
+def _strip_urls(text: str) -> str:
+    return clean(URL_RE.sub(" ", text or ""))
+
+
+def _umppa_summary_field(dl: BeautifulSoup | None, key: str) -> str:
+    if not dl:
+        return ""
+    for div in dl.select("div.list"):
+        dt = div.find("dt")
+        dd = div.find("dd")
+        if dt and dd and clean(dt.get_text(" ", strip=True)) == key:
+            return clean(dd.get_text(" ", strip=True))
+    return ""
+
+
+def _umppa_detail_sections(soup: BeautifulSoup) -> dict[str, str]:
+    secs: dict[str, str] = {}
+    for d in soup.select("div.detail"):
+        t = d.select_one("h4.title, h3.title, .title")
+        txt = d.select_one("div.text")
+        if t and txt:
+            secs[clean(t.get_text(" ", strip=True))] = txt.get_text("\n", strip=True)
+    return secs
+
+
+def _first_lines(text: str, max_len: int = 100, max_parts: int = 2) -> str:
+    parts: list[str] = []
+    for ln in (text or "").splitlines():
+        s = clean(ln).lstrip(BULLET_CHARS + " ").strip()
+        if not s or s.startswith("※"):
+            continue
+        for pre in ("지원대상", "이용대상", "신청자격", "지원자격", "참여대상", "모집대상", "대상"):
+            if s.startswith(pre):
+                rest = s[len(pre):]
+                if rest == "" or rest[:1] in (" ", ":", "："):
+                    s = rest.lstrip(" :：").strip()
+                break
+        if not s or not re.search(r"[0-9A-Za-z가-힣]", s):
+            continue
+        parts.append(s)
+        if len(" ".join(parts)) >= 40 or len(parts) >= max_parts:
+            break
+    return squash(" ".join(parts), max_len)
+
+
+def _format_apply_method(s: str) -> str:
+    t = clean(s).replace("&", "·").replace("방문신청", "방문").replace("온라인신청", "온라인")
+    t = re.sub(r"\s+", " ", t).strip(" ·")
+    if t and not t.endswith("신청"):
+        t += " 신청"
+    return t
+
+
+def collect_gangnam_childcare(skip_detail: bool = False) -> list[dict]:
+    """강남구육아종합지원센터가 서울시 '육아종합지원센터 문화행사' 통합 게시판에 올린 공식 글."""
+    cutoff = window_cutoff()
+    out: list[dict] = []
+    seen: set[str] = set()
+    for page in range(1, 12):
+        recs = _umppa_post_list("kium/cult", "13", page)
+        if not recs:
+            break
+        fresh = [rec for rec in recs if rec["pst"] not in seen]
+        for rec in recs:
+            seen.add(rec["pst"])
+        if not fresh:
+            break
+        if max(rec["date"] for rec in fresh if rec["date"]) < cutoff:
+            break
+        for rec in fresh:
+            if not rec["date"] or rec["date"] < cutoff:
+                continue
+            district = rec["cells"][1] if len(rec["cells"]) > 1 else ""
+            if "강남구" not in district and "강남구육아종합지원센터" not in rec["title"]:
+                continue
+            url = f"{UMPPA_BASE}/kium/cult/bordContDetail.do?bbs_no=13&pst_no={rec['pst']}"
+            body, summary, apply_url = "", "", ""
+            if not skip_detail:
+                try:
+                    rd = fetch(url)
+                    sd = soup_of(rd)
+                    body = _umppa_detail_body(sd)
+                    summary = make_summary(_strip_urls(body)) if body else ""
+                    murl = re.search(r"https?://(?:www\.)?gncare\.go\.kr/[^\s<>\"']+", body or "")
+                    if murl:
+                        apply_url = murl.group(0).rstrip(".,;")
+                except Exception as e:  # noqa: BLE001
+                    print(f"    [warn] 육아종합지원센터 상세 실패: {url} ({e})")
+            item = {
+                "id": f"gncare-{rec['pst']}",
+                "title": rec["title"],
+                "source": "강남구육아종합지원센터",
+                "subSource": "프로그램·행사",
+                "category": classify(rec["title"], "강남구육아종합지원센터", "프로그램·행사", summary),
+                "publishedAt": rec["date"],
+                "url": url,
+                "summary": summary,
+                "office": "강남구육아종합지원센터",
+            }
+            if apply_url:
+                item["apply_url"] = apply_url
+                item["apply_place"] = "강남구육아종합지원센터 온라인 신청"
+                item["apply_method"] = "온라인 신청"
+            if not skip_detail and body:
+                add_meta(item, metadata_from_body(body))
+            out.append(item)
+    return out
+
+
+def collect_umppa_notices(skip_detail: bool = False) -> list[dict]:
+    cutoff = window_cutoff()
+    out: list[dict] = []
+    for page in range(1, 8):
+        recs = _umppa_post_list("info/noti", "1", page)
+        if not recs:
+            break
+        if max(rec["date"] for rec in recs if rec["date"]) < cutoff:
+            break
+        for rec in recs:
+            if not rec["date"] or rec["date"] < cutoff:
+                continue
+            url = f"{UMPPA_BASE}/info/noti/bordContDetail.do?bbs_no=1&pst_no={rec['pst']}"
+            body, summary = "", ""
+            if not skip_detail:
+                try:
+                    rd = fetch(url)
+                    sd = soup_of(rd)
+                    body = _umppa_detail_body(sd)
+                    summary = make_summary(_strip_urls(body)) if body else ""
+                except Exception as e:  # noqa: BLE001
+                    print(f"    [warn] 몽땅정보통 공지 상세 실패: {url} ({e})")
+            item = {
+                "id": f"umppa-{rec['pst']}",
+                "title": rec["title"],
+                "source": "탄생육아 몽땅정보통",
+                "subSource": "공지사항",
+                "category": classify(rec["title"], "탄생육아 몽땅정보통", "공지사항", summary),
+                "publishedAt": rec["date"],
+                "url": url,
+                "summary": summary,
+                "office": "서울시 탄생육아 몽땅정보통",
+            }
+            if not skip_detail and body:
+                add_meta(item, metadata_from_body(body))
+            out.append(item)
+    return out
+
+
+def collect_umppa_programs(skip_detail: bool = False) -> list[dict]:
+    """탄생육아 몽땅정보통 지원사업(임신·출산·육아 혜택) — 구조화된 신청기간/대상/방법."""
+    today = datetime.now(KST).strftime("%Y-%m-%d")
+    r = fetch(f"{UMPPA_BASE}/sprt/bzin/bzmgComtList.do")
+    soup = soup_of(r)
+    out: list[dict] = []
+    for wrap in soup.select("div.info-wrap"):
+        h = wrap.select_one("h4.title, h3.title, .title")
+        if not h:
+            continue
+        title = clean(h.get_text(" ", strip=True))
+        if not title:
+            continue
+        badge = wrap.select_one(".badge")
+        cat_label = clean(badge.get_text(" ", strip=True)) if badge else "지원사업"
+        p = wrap.select_one("p.description")
+        ref = p.select_one(".text-reference") if p else None
+        ref_txt = clean(ref.get_text(" ", strip=True)) if ref else ""
+        desc = clean(p.get_text(" ", strip=True).replace(ref_txt, "")) if p else ""
+        links = {clean(a.get_text(" ", strip=True)): a for a in wrap.select("a.btn")}
+        intro_a = links.get("사업소개")
+        apply_a = links.get("신청하기")
+        intro_href = urljoin(UMPPA_ORIGIN, intro_a.get("href", "")) if intro_a else ""
+        apply_href = apply_a.get("href", "") if apply_a else ""
+        is_internal = "bzmgComtDetail.do" in intro_href and "biz_mng_no=" in intro_href
+        item: dict = {
+            "title": title,
+            "source": "탄생육아 몽땅정보통",
+            "subSource": cat_label,
+            "category": "혜택·지원",
+            "publishedAt": today,
+            "hideDate": True,
+            "office": "서울시 탄생육아 몽땅정보통",
+            "summary": desc,
+        }
+        if is_internal:
+            biz = intro_href.split("biz_mng_no=")[-1].split("&")[0]
+            detail_url = intro_href
+            item["id"] = f"umppa-biz-{biz}"
+            item["url"] = detail_url
+            item["apply_place"] = "탄생육아 몽땅정보통 온라인 신청"
+            item["apply_url"] = detail_url
+            if not skip_detail:
+                try:
+                    rd = fetch(detail_url)
+                    sd = soup_of(rd)
+                    dl = sd.select_one("dl.summary")
+                    secs = _umppa_detail_sections(sd)
+                    sum_period = _umppa_summary_field(dl, "신청기간")
+                    sum_method = _umppa_summary_field(dl, "신청방법")
+                    deadline = _first_lines(secs.get("신청기한", ""), 70, max_parts=2)
+                    if sum_period and deadline and (sum_period == "상시" or not re.search(r"\d", sum_period)):
+                        period = squash(f"{sum_period} · {deadline}", 100)
+                    else:
+                        period = sum_period or deadline
+                    if period:
+                        item["period"] = period
+                    target = _first_lines(secs.get("이용대상", ""), 100)
+                    if target:
+                        item["target"] = target
+                    method = _format_apply_method(sum_method) if sum_method else ""
+                    if method:
+                        item["apply_method"] = method
+                    body_desc = _first_lines(secs.get("사업내용", ""), 150)
+                    if body_desc:
+                        item["summary"] = make_summary(body_desc) or desc
+                    if method and "온라인" not in method:
+                        # 온라인 신청이 없는 사업은 문의처(방문처)를 신청처로 보여준다.
+                        contact = _first_lines(secs.get("문의처", ""), 80)
+                        item["apply_place"] = contact or "방문 신청"
+                        item.pop("apply_url", None)
+                except Exception as e:  # noqa: BLE001
+                    print(f"    [warn] 몽땅정보통 사업 상세 실패: {detail_url} ({e})")
+        else:
+            external_url = intro_href if intro_href.startswith("http") else ""
+            apply_url = apply_href if apply_href.startswith("http") else ""
+            item["id"] = f"umppa-biz-{hashlib.sha1((external_url or title).encode()).hexdigest()[:10]}"
+            item["url"] = external_url or apply_url or f"{UMPPA_BASE}/sprt/bzin/bzmgComtList.do"
+            item["apply_place"] = "서울시 임신·출산 정보센터 온라인 신청"
+            item["apply_method"] = "온라인 신청"
+            if apply_url:
+                item["apply_url"] = apply_url
+        out.append(item)
     return out
 
 
@@ -531,9 +1234,34 @@ def main() -> int:
 
     print("  · 서울시 분야별새소식")
     try:
-        items += collect_seoul(max_pages=4)
+        items += collect_seoul(max_pages=4, skip_detail=args.skip_detail)
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 서울시: {e}")
+
+    print("  · 강남구 가족센터 (공지사항·프로그램 안내)")
+    try:
+        items += collect_family_center(skip_detail=args.skip_detail)
+    except Exception as e:  # noqa: BLE001
+        print(f"    [error] 강남구 가족센터: {e}")
+
+    print("  · 개포도서관 공지사항")
+    try:
+        items += collect_gaepo_library(skip_detail=args.skip_detail)
+    except Exception as e:  # noqa: BLE001
+        print(f"    [error] 개포도서관: {e}")
+
+    print("  · 강남구육아종합지원센터 (서울시 육아종합지원센터 문화행사 통합 게시판)")
+    try:
+        items += collect_gangnam_childcare(skip_detail=args.skip_detail)
+    except Exception as e:  # noqa: BLE001
+        print(f"    [error] 강남구육아종합지원센터: {e}")
+
+    print("  · 탄생육아 몽땅정보통 (공지사항·지원사업)")
+    try:
+        items += collect_umppa_notices(skip_detail=args.skip_detail)
+        items += collect_umppa_programs(skip_detail=args.skip_detail)
+    except Exception as e:  # noqa: BLE001
+        print(f"    [error] 탄생육아 몽땅정보통: {e}")
 
     print("  · 보조금24 API 연동 지점")
     try:
@@ -576,7 +1304,8 @@ def main() -> int:
         unique[it["id"]] = it
 
     notices = list(unique.values())
-    notices.sort(key=lambda x: (x["publishedAt"], x["id"]), reverse=True)
+    # 날짜 없는 상시 혜택(hideDate)은 날짜가 있는 공지 뒤로 보낸다.
+    notices.sort(key=lambda x: (0 if x.get("hideDate") else 1, x["publishedAt"], x["id"]), reverse=True)
 
     counts = {s: sum(1 for n in notices if n["source"] == s) for s in SOURCES}
     latest: dict[str, str] = {}

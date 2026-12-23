@@ -97,7 +97,7 @@ async def run(url: str | None) -> None:
 
         pin_count = await page.evaluate("() => document.querySelectorAll('.agency-pin').length")
         print("[PC] 지도 핀 개수:", pin_count)
-        assert pin_count == 7, f"관공서 핀 7개가 떠야 함(현재 {pin_count})"
+        assert pin_count == 10, f"지도 핀 10곳(기존 7 + 육아지원센터·가족센터·개포도서관)이 떠야 함(현재 {pin_count})"
 
         meta = await page.evaluate(
             """() => ({
@@ -123,6 +123,55 @@ async def run(url: str | None) -> None:
         )
         print("[PC] 보건소 필터:", health)
         assert health["allHealth"] and health["cards"] > 0
+
+        # 기관 필터: 가족센터(신규)
+        await page.click('#sourceChips .chip[data-source="가족센터"]')
+        await page.wait_for_timeout(200)
+        fam = await page.evaluate(
+            """() => ({
+              summary: document.getElementById('resultSummary').textContent,
+              allFamily: [...document.querySelectorAll('.notice-card .badge:first-child')].every(b => b.textContent === '강남구 가족센터'),
+              banner: document.getElementById('bannerName').textContent,
+              cards: document.querySelectorAll('.notice-card').length
+            })"""
+        )
+        print("[PC] 가족센터 필터:", fam)
+        assert fam["allFamily"] and fam["cards"] > 0 and fam["banner"] == "강남구 가족센터"
+
+        # 온라인 포털 기관(몽땅정보통): 지도 핀 없이 배지·목록으로만 선택
+        await page.click('#sourceChips .chip[data-source="몽땅정보통"]')
+        await page.wait_for_timeout(200)
+        portal = await page.evaluate(
+            """() => ({
+              banner: document.getElementById('bannerName').textContent,
+              mapHidden: document.getElementById('bannerMap').hidden,
+              distHidden: document.getElementById('bannerDist').hidden,
+              cards: document.querySelectorAll('.notice-card').length,
+              info: document.querySelectorAll('.card-info .info-row').length,
+              noTime: [...document.querySelectorAll('.notice-card')].filter(c => !c.querySelector('time.date')).length
+            })"""
+        )
+        print("[PC] 몽땅정보통(온라인) 선택:", portal)
+        assert portal["banner"] == "탄생육아 몽땅정보통" and portal["mapHidden"] and portal["distHidden"]
+        assert portal["cards"] > 0 and portal["info"] > 0
+        await page.click("#bannerClear")
+        await page.wait_for_timeout(200)
+
+        # 카드의 '📍 지도에서 보기' → 해당 관공서 선택·핀 강조
+        await page.wait_for_selector(".map-link-btn", timeout=5000)
+        await page.click(".map-link-btn")
+        await page.wait_for_timeout(400)
+        maplink = await page.evaluate(
+            """() => ({
+              bannerHidden: document.getElementById('agencyBanner').hidden,
+              bannerName: document.getElementById('bannerName').textContent,
+              selectedPin: document.querySelectorAll('.agency-pin.selected').length
+            })"""
+        )
+        print("[PC] 지도에서 보기 버튼:", maplink)
+        assert maplink["bannerHidden"] is False and maplink["selectedPin"] == 1
+        await page.click("#bannerClear")
+        await page.wait_for_timeout(200)
 
         # 기관 전체 + 분류 '육아·보건'
         await page.click('#sourceChips .chip[data-source="전체"]')

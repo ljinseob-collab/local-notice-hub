@@ -44,6 +44,7 @@
     bannerDist: document.getElementById("bannerDist"),
     bannerSite: document.getElementById("bannerSite"),
     bannerMap: document.getElementById("bannerMap"),
+    bannerNote: document.getElementById("bannerNote"),
     bannerClear: document.getElementById("bannerClear"),
     bannerCount: document.getElementById("bannerCount"),
     resultSummary: document.getElementById("resultSummary"),
@@ -60,7 +61,23 @@
     "강남구청": "src-gangnam",
     "강남구 보건소": "src-health",
     "개포동 주민센터": "src-gepo",
-    "서울시": "src-seoul"
+    "서울시": "src-seoul",
+    "강남구육아종합지원센터": "src-childcare",
+    "강남구 가족센터": "src-family",
+    "개포도서관": "src-library",
+    "탄생육아 몽땅정보통": "src-umppa"
+  };
+
+  // 기관 필터 칩(data-source) → notices.json의 source 값
+  var SOURCE_NAME = {
+    "강남구청": "강남구청",
+    "보건소": "강남구 보건소",
+    "개포동": "개포동 주민센터",
+    "서울시": "서울시",
+    "육아지원센터": "강남구육아종합지원센터",
+    "가족센터": "강남구 가족센터",
+    "도서관": "개포도서관",
+    "몽땅정보통": "탄생육아 몽땅정보통"
   };
 
   var CAT_CLASS = {
@@ -186,7 +203,7 @@
   }
 
   function distanceToAgency(ag) {
-    if (!state.user || !ag) return null;
+    if (!state.user || !ag || ag.online || ag.lat == null || ag.lng == null) return null;
     return distanceKm(state.user.lat, state.user.lng, ag.lat, ag.lng);
   }
 
@@ -210,6 +227,17 @@
     return state.agencies.filter(function (ag) { return ag.group === source; });
   }
 
+  function agencyForNotice(n) {
+    if (n.agencyId) {
+      var byId = agencyById(n.agencyId);
+      if (byId) return byId;
+    }
+    for (var i = 0; i < state.agencies.length; i++) {
+      if (agencyMatchesNotice(state.agencies[i], n)) return state.agencies[i];
+    }
+    return null;
+  }
+
   function isMobileLayout() {
     return mobileMq ? mobileMq.matches : window.innerWidth <= 999;
   }
@@ -217,11 +245,8 @@
   // ---------- 필터 ----------
   function matchesSource(n, filter) {
     if (filter === "전체") return true;
-    if (filter === "강남구청") return n.source === "강남구청";
-    if (filter === "보건소") return n.source === "강남구 보건소";
-    if (filter === "개포동") return n.source === "개포동 주민센터";
-    if (filter === "서울시") return n.source === "서울시";
-    return true;
+    var name = SOURCE_NAME[filter];
+    return name ? n.source === name : n.source === filter;
   }
 
   function filteredNotices(opts) {
@@ -239,7 +264,8 @@
       }
       if (state.category !== "전체" && n.category !== state.category) return false;
       if (tokens.length) {
-        var hay = [n.title, n.source, n.subSource, n.category, n.summary || ""]
+        var hay = [n.title, n.source, n.subSource, n.category, n.summary || "",
+          n.office || "", n.apply_place || "", n.apply_method || "", n.target || "", n.period || ""]
           .join(" ").toLowerCase();
         for (var i = 0; i < tokens.length; i++) {
           if (!tokenMatches(hay, tokens[i])) return false;
@@ -267,12 +293,48 @@
   }
 
   // ---------- 카드 ----------
+  function infoRow(label, valueHtml) {
+    return '<div class="info-row"><dt class="info-k">' + label + '</dt>' +
+      '<dd class="info-v">' + valueHtml + '</dd></div>';
+  }
+
+  function cardInfoHtml(n, tokens) {
+    var rows = [];
+    if (n.office) rows.push(infoRow("담당", highlight(n.office, tokens)));
+    if (n.apply_place || n.apply_method || n.apply_url) {
+      var parts = [];
+      if (n.apply_method) parts.push('<span class="info-method">' + highlight(n.apply_method, tokens) + '</span>');
+      if (n.apply_place) {
+        var placeTxt = highlight(n.apply_place, tokens);
+        if (n.apply_url && /^https?:\/\//i.test(n.apply_url)) {
+          parts.push('<a class="info-link" href="' + escapeHtml(n.apply_url) + '" target="_blank" rel="noopener">' + placeTxt + ' ↗</a>');
+        } else {
+          parts.push('<span class="info-place">' + placeTxt + '</span>');
+        }
+      } else if (n.apply_url && /^https?:\/\//i.test(n.apply_url)) {
+        parts.push('<a class="info-link" href="' + escapeHtml(n.apply_url) + '" target="_blank" rel="noopener">신청 페이지 ↗</a>');
+      }
+      if (parts.length) rows.push(infoRow("신청", parts.join(" ")));
+    }
+    if (n.target) rows.push(infoRow("대상", highlight(n.target, tokens)));
+    if (n.period) rows.push(infoRow("기간", highlight(n.period, tokens)));
+    if (!rows.length) return "";
+    return '<dl class="card-info">' + rows.join("") + '</dl>';
+  }
+
   function cardHtml(n, tokens) {
     var srcCls = SRC_CLASS[n.source] || "src-gangnam";
     var catCls = CAT_CLASS[n.category] || "cat-공지";
     var title = highlight(n.title, tokens);
     var summary = n.summary ? highlight(n.summary, tokens) : "";
     var url = escapeHtml(n.url);
+    var ag = agencyForNotice(n);
+    var mapBtn = (ag && !ag.online && ag.lat != null)
+      ? '<button type="button" class="map-link-btn" data-map-agency="' + escapeHtml(ag.id) + '" aria-label="' + escapeHtml(ag.name) + ' 지도에서 보기"><span aria-hidden="true">📍</span> 지도에서 보기</button>'
+      : "";
+    var dateHtml = n.hideDate
+      ? ""
+      : '<time class="date" datetime="' + escapeHtml(n.publishedAt) + '">' + escapeHtml(formatDate(n.publishedAt)) + '</time>';
 
     return (
       '<li class="card-item">' +
@@ -280,13 +342,16 @@
           '<div class="card-top">' +
             '<span class="badge ' + srcCls + '">' + escapeHtml(n.source) + '</span>' +
             '<span class="badge ' + catCls + '">' + escapeHtml(n.category) + '</span>' +
-            '<time class="date" datetime="' + escapeHtml(n.publishedAt) + '">' + escapeHtml(formatDate(n.publishedAt)) + '</time>' +
+            dateHtml +
           '</div>' +
           '<h2 class="notice-title"><a href="' + url + '" target="_blank" rel="noopener">' + title + '</a></h2>' +
           (summary ? '<p class="notice-summary">' + summary + '</p>' : '') +
+          cardInfoHtml(n, tokens) +
           '<div class="card-bottom">' +
             '<span class="subsource">' + escapeHtml(n.subSource) + '</span>' +
-            '<a class="origin-link" href="' + url + '" target="_blank" rel="noopener" aria-label="' + escapeHtml(n.title) + ' 원문 보기">원문 보기 ↗</a>' +
+            '<span class="card-actions">' + mapBtn +
+              '<a class="origin-link" href="' + url + '" target="_blank" rel="noopener" aria-label="' + escapeHtml(n.title) + ' 원문 보기">원문 보기 ↗</a>' +
+            '</span>' +
           '</div>' +
         '</article>' +
       '</li>'
@@ -307,7 +372,10 @@
     els.bannerCount.textContent = String(count);
 
     var dist = distanceToAgency(ag);
-    if (dist != null) {
+    if (ag.online) {
+      els.bannerDist.hidden = true;
+      els.bannerDist.removeAttribute("data-dist");
+    } else if (dist != null) {
       els.bannerDist.hidden = false;
       els.bannerDist.classList.remove("is-hint");
       els.bannerDist.textContent = "내 위치에서 " + formatDistance(dist);
@@ -320,8 +388,22 @@
     }
 
     els.bannerSite.href = ag.website;
-    els.bannerMap.href = ag.mapUrl || ag.googleMapsUrl ||
-      ("https://www.openstreetmap.org/?mlat=" + ag.lat + "&mlon=" + ag.lng + "#map=17/" + ag.lat + "/" + ag.lng);
+    if (els.bannerSite) els.bannerSite.textContent = ag.online ? "온라인 포털 열기 ↗" : "기관 홈페이지 ↗";
+    if (els.bannerNote) {
+      if (ag.note) {
+        els.bannerNote.hidden = false;
+        els.bannerNote.textContent = ag.note;
+      } else {
+        els.bannerNote.hidden = true;
+        els.bannerNote.textContent = "";
+      }
+    }
+    if (ag.online || ag.lat == null || !(ag.mapUrl || ag.googleMapsUrl)) {
+      els.bannerMap.hidden = true;
+    } else {
+      els.bannerMap.hidden = false;
+      els.bannerMap.href = ag.mapUrl || ag.googleMapsUrl;
+    }
   }
 
   // ---------- 관공서 바로 선택 칩 ----------
@@ -397,6 +479,7 @@
   }
 
   function addAgencyMarker(ag) {
+    if (ag.online || ag.lat == null || ag.lng == null) return;
     var marker = L.marker([ag.lat, ag.lng], {
       icon: makePinIcon(ag),
       keyboard: true,
@@ -541,10 +624,12 @@
 
   function applyDefaultView() {
     if (!state.mapReady || !state.agencies.length) return;
+    var placed = state.agencies.filter(function (a) { return !a.online && a.lat != null && a.lng != null; });
+    if (!placed.length) return;
 
     if (state.user) {
       var user = state.user;
-      var sorted = state.agencies.slice().sort(function (a, b) {
+      var sorted = placed.slice().sort(function (a, b) {
         return distanceKm(user.lat, user.lng, a.lat, a.lng) - distanceKm(user.lat, user.lng, b.lat, b.lng);
       });
       var nearest = distanceKm(user.lat, user.lng, sorted[0].lat, sorted[0].lng);
@@ -562,12 +647,12 @@
       return;
     }
 
-    // 모바일(폴드8 336px)은 개포·강남 6곳에 맞추고, 서울시청은 칩으로 이동해 본다.
-    // PC는 7곳을 모두 한 화면에 담는다.
+    // 모바일(폴드8 336px)은 개포·강남 쪽에 맞추고 서울시청은 칩으로 이동해 본다.
+    // PC는 지도 핀이 있는 곳을 모두 한 화면에 담는다.
     var list = isMobileLayout()
-      ? state.agencies.filter(function (a) { return a.group !== "서울시"; })
-      : state.agencies;
-    if (!list.length) list = state.agencies;
+      ? placed.filter(function (a) { return a.group !== "서울시"; })
+      : placed;
+    if (!list.length) list = placed;
     var bounds = L.latLngBounds(list.map(function (a) { return [a.lat, a.lng]; }));
     var pad = isMobileLayout() ? 14 : 24;
     map.fitBounds(bounds, {
@@ -620,7 +705,7 @@
     updateMarkerStates(state.counts);
     scrollChipIntoView(ag.id);
 
-    if (state.mapReady && opts.focusMap !== false) {
+    if (state.mapReady && opts.focusMap !== false && !ag.online && ag.lat != null) {
       var inView = map.getBounds().contains([ag.lat, ag.lng]);
       if (!inView) {
         map.flyTo([ag.lat, ag.lng], Math.max(map.getZoom(), 14), { duration: 0.45 });
@@ -860,7 +945,7 @@
       updateAgencyStrip(state.counts);
       updateMarkerStates(state.counts);
       scrollChipIntoView(group[0].id);
-      if (state.mapReady && !map.getBounds().contains([group[0].lat, group[0].lng])) {
+      if (state.mapReady && group[0].lat != null && !map.getBounds().contains([group[0].lat, group[0].lng])) {
         map.flyTo([group[0].lat, group[0].lng], Math.max(map.getZoom(), 14), { duration: 0.45 });
       }
       return;
@@ -948,6 +1033,24 @@
   els.loadMore.addEventListener("click", function () {
     state.shown += PAGE_SIZE;
     render(false);
+  });
+
+  // 카드의 '📍 지도에서 보기' → 해당 관공서 선택 + 핀으로 이동(모바일은 지도로 스크롤)
+  els.list.addEventListener("click", function (e) {
+    var btn = e.target.closest("button[data-map-agency]");
+    if (!btn) return;
+    var id = btn.getAttribute("data-map-agency");
+    var ag = agencyById(id);
+    if (!ag) return;
+    selectAgency(id, { scroll: false, focusMap: false });
+    if (state.mapReady && ag.lat != null) {
+      map.flyTo([ag.lat, ag.lng], Math.max(map.getZoom(), 15), { duration: 0.6 });
+    }
+    if (isMobileLayout()) {
+      window.setTimeout(function () {
+        if (els.mapPanel) els.mapPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 60);
+    }
   });
 
   els.retryLoad.addEventListener("click", load);

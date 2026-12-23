@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21",
-  "note": "좌표·주소·전화·지도 링크는 maps CLI(maps places --country KR)로 조회한 Kakao Map 값을 기본으로 사용했습니다. 개포1동 주민센터는 공식 주소(서울특별시 강남구 선릉로 35)를 지오코딩한 Kakao 좌표를 사용했습니다(Google Maps 좌표 37.5200, 127.0439는 실제 위치와 달라 제외).",
+  "updatedAt": "2026-12-23",
+  "note": "좌표·주소·전화·지도 링크는 maps CLI(maps places --country KR)로 조회한 Kakao Map 값을 기본으로 사용했습니다. 개포1동 주민센터는 공식 주소(서울특별시 강남구 선릉로 35)를 지오코딩한 Kakao 좌표를 사용했습니다(Google Maps 좌표 37.5200, 127.0439는 실제 위치와 달라 제외). 2026-12-23 추가: 강남구육아종합지원센터(삼성로72길 7)·강남구 가족센터(개포로 617-8)·개포도서관(선릉로4길 30, 개축 공사로 휴관 ~2028.6)은 Kakao Map 장소 검색 좌표를 사용했고, 탄생육아 몽땅정보통(옛 몽땅정보 만능키)은 온라인 포털이라 지도 핀 없이 online: true로 둡니다.",
   "sources": [
     "Kakao Map (maps CLI)",
     "Google Maps (maps CLI)",
@@ -124,6 +124,70 @@
       "labelPos": "right",
       "labelPosMobile": "right",
       "tone": "seoul"
+    },
+    {
+      "id": "gangnam-childcare-center",
+      "name": "강남구육아종합지원센터",
+      "shortName": "육아지원센터",
+      "group": "육아지원센터",
+      "match": { "source": "강남구육아종합지원센터" },
+      "address": "서울특별시 강남구 삼성로72길 7",
+      "lat": 37.5026255239312,
+      "lng": 127.059754121793,
+      "phone": "02-546-1736",
+      "website": "https://www.gncare.go.kr/",
+      "mapUrl": "http://place.map.kakao.com/25449432",
+      "googleMapsUrl": "https://maps.google.com/?cid=6984795628504733624",
+      "labelPos": "top",
+      "labelPosMobile": "right",
+      "tone": "child"
+    },
+    {
+      "id": "gangnam-family-center",
+      "name": "강남구 가족센터",
+      "shortName": "가족센터",
+      "group": "가족센터",
+      "match": { "source": "강남구 가족센터" },
+      "address": "서울특별시 강남구 개포로 617-8",
+      "lat": 37.49404467683226,
+      "lng": 127.07775424267719,
+      "phone": "02-3412-2222",
+      "website": "https://www.gangnam.go.kr/office/gngfamily/main.do",
+      "mapUrl": "http://place.map.kakao.com/11043584",
+      "googleMapsUrl": "https://maps.google.com/?cid=783829423487915122",
+      "labelPos": "bottom",
+      "labelPosMobile": "bottom",
+      "tone": "family"
+    },
+    {
+      "id": "gaepo-library",
+      "name": "개포도서관",
+      "shortName": "개포도서관",
+      "group": "도서관",
+      "match": { "source": "개포도서관" },
+      "address": "서울특별시 강남구 선릉로4길 30",
+      "lat": 37.48309672672426,
+      "lng": 127.06390384819512,
+      "phone": "02-3460-8200",
+      "website": "https://gplib.sen.go.kr/gplib/index.do",
+      "mapUrl": "http://place.map.kakao.com/12442912",
+      "googleMapsUrl": "https://maps.google.com/?cid=3156609005810556569",
+      "note": "개축 공사로 휴관(~2028.6) · 임시운영: 서울 서초구 남부순환로 347길 69 (서울시교육연수원 연수지원센터 402~404호)",
+      "labelPos": "bottom",
+      "labelPosMobile": "left",
+      "tone": "library"
+    },
+    {
+      "id": "umppa-portal",
+      "name": "탄생육아 몽땅정보통",
+      "shortName": "몽땅정보통",
+      "group": "몽땅정보통",
+      "online": true,
+      "match": { "source": "탄생육아 몽땅정보통" },
+      "address": "서울시 결혼·임신·출산·육아 지원 온라인 포털",
+      "website": "https://umppa.seoul.go.kr/hmpg/main.do",
+      "note": "옛 이름 '몽땅정보 만능키' · 지도 핀 대신 온라인 포털로 제공",
+      "tone": "online"
     }
   ]
 }

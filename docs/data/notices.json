@@ -1,11 +1,15 @@
 {
- "generatedAt": "2026-12-23T18:43:44+09:00",
- "total": 173,
+ "generatedAt": "2026-12-23T19:12:53+09:00",
+ "total": 316,
  "sources": [
   "강남구청",
   "강남구 보건소",
   "개포동 주민센터",
-  "서울시"
+  "서울시",
+  "강남구육아종합지원센터",
+  "강남구 가족센터",
+  "개포도서관",
+  "탄생육아 몽땅정보통"
  ],
  "categories": [
   "공지",
@@ -17,92 +21,107 @@
   "강남구청": 33,
   "강남구 보건소": 20,
   "개포동 주민센터": 80,
-  "서울시": 40
+  "서울시": 40,
+  "강남구육아종합지원센터": 14,
+  "강남구 가족센터": 66,
+  "개포도서관": 10,
+  "탄생육아 몽땅정보통": 53
  },
  "latest": {
   "강남구청": "2026-12-23",
   "강남구 보건소": "2026-12-21",
   "개포동 주민센터": "2026-12-23",
-  "서울시": "2026-12-23"
+  "서울시": "2026-12-23",
+  "강남구육아종합지원센터": "2026-10-22",
+  "강남구 가족센터": "2026-12-22",
+  "개포도서관": "2026-12-15",
+  "탄생육아 몽땅정보통": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 63,
-  "행사·이벤트": 33,
-  "혜택·지원": 57,
-  "육아·보건": 20
+  "공지": 75,
+  "행사·이벤트": 61,
+  "혜택·지원": 117,
+  "육아·보건": 63
  },
  "windowDays": 180,
- "dataGoKrKeyConfigured": false,
+ "dataGoKrKeyConfigured": true,
  "notices": [
   {
-   "id": "seoul-33226",
-   "title": "한국전력 관악동작지사 위탁개발사업 건축물 미술작품 제작·설치 공모 공고",
+   "id": "seoul-585379",
+   "title": "(추천명단)(#양주)'지웰 엘리움 양주 덕계역' 서울시 장애인 특별공급 기관추천 명단",
    "source": "서울시",
-   "subSource": "문화",
-   "category": "공지",
+   "subSource": "복지",
+   "category": "혜택·지원",
    "publishedAt": "2026-12-23",
-   "url": "https://news.seoul.go.kr/culture/archives/535832",
-   "summary": "한국전력 관악동작지사 신축건물에 설치할 조형 1점과 회화 5점을 공모하며, 총 설치비는 2억 9,555만 원입니다. 응모 자격은 만 19세 이상 대한민국 국민이며, 최대 3인 공동응모가 가능합니다. 접수는 2027년 1월 25일 17시까지…"
+   "url": "https://news.seoul.go.kr/welfare/archives/585379",
+   "summary": "(추천명단)(#양주)'지웰 엘리움 양주 덕계역' 서울시 장애인 특별공급 기관추천 명단",
+   "office": "서울시 복지기획관 장애인복지과"
   },
   {
-   "id": "seoul-33225",
+   "id": "seoul-585375",
+   "title": "(추천명단)(#수원)'수원당수 B-3블록' 서울시 장애인 특별공급 기관추천 명단",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "url": "https://news.seoul.go.kr/welfare/archives/585375",
+   "summary": "(추천명단)(#수원)'수원당수 B-3블록' 서울시 장애인 특별공급 기관추천 명단",
+   "office": "서울시 복지기획관 장애인복지과"
+  },
+  {
+   "id": "seoul-585371",
+   "title": "(추천명단)(#인천)'영종에테르자이르네' 서울시 장애인 특별공급 기관추천 명단",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "url": "https://news.seoul.go.kr/welfare/archives/585371",
+   "summary": "(추천명단)(#인천)'영종에테르자이르네' 서울시 장애인 특별공급 기관추천 명단",
+   "office": "서울시 복지기획관 장애인복지과"
+  },
+  {
+   "id": "seoul-585368",
+   "title": "(추천명단)(#인천)'검단 서해그랑블 라비에' 서울시 장애인 특별공급 기관추천 명단",
+   "source": "서울시",
+   "subSource": "복지",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "url": "https://news.seoul.go.kr/welfare/archives/585368",
+   "summary": "(추천명단)(#인천)'검단 서해그랑블 라비에' 서울시 장애인 특별공급 기관추천 명단",
+   "office": "서울시 복지기획관 장애인복지과"
+  },
+  {
+   "id": "seoul-575612",
    "title": "<월간 마을기업> 12월호: \"함께여서 따뜻한, 정읍의 겨울\"",
    "source": "서울시",
    "subSource": "경제",
    "category": "공지",
    "publishedAt": "2026-12-23",
    "url": "https://news.seoul.go.kr/economy/archives/575612",
-   "summary": "전북 정읍의 마을기업 디자인칸, 콩사랑, 자연가는 지역 자원과 이야기를 담은 상품을 선보입니다. 세 기업은 디자인과 판로를 나누며 일자리를 만들고 지역사회와 함께 성장하는 중입니다."
+   "summary": "전북 정읍의 마을기업 디자인칸, 콩사랑, 자연가는 지역 자원과 이야기를 담은 상품을 선보입니다. 세 기업은 디자인과 판로를 나누며 일자리를 만들고 지역사회와 함께 성장하는 중입니다.",
+   "office": "서울시 민생노동국 공정경제과"
   },
   {
-   "id": "seoul-33224",
-   "title": "(추천명단)(#양주)'지웰 엘리움 양주 덕계역' 서울시 장애인 특별공급 기관추천 명단",
+   "id": "seoul-535832",
+   "title": "한국전력 관악동작지사 위탁개발사업 건축물 미술작품 제작·설치 공모 공고",
    "source": "서울시",
-   "subSource": "복지",
-   "category": "혜택·지원",
+   "subSource": "문화",
+   "category": "공지",
    "publishedAt": "2026-12-23",
-   "url": "http://news.seoul.go.kr/welfare/archives/585379",
-   "summary": "(추천명단)(#양주)'지웰 엘리움 양주 덕계역' 서울시 장애인 특별공급 기관추천 명단"
+   "url": "https://news.seoul.go.kr/culture/archives/535832",
+   "summary": "한국전력 관악동작지사 신축건물에 설치할 조형 1점과 회화 5점을 공모하며, 총 설치비는 2억 9,555만 원입니다. 응모 자격은 만 19세 이상 대한민국 국민이며, 최대 3인 공동응모가 가능합니다. 접수는 2027년 1월 25일 17시까지…",
+   "office": "서울시 디자인정책관 디자인산업담당관"
   },
   {
-   "id": "seoul-33223",
-   "title": "(추천명단)(#인천)'영종에테르자이르네' 서울시 장애인 특별공급 기관추천 명단",
-   "source": "서울시",
-   "subSource": "복지",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-23",
-   "url": "http://news.seoul.go.kr/welfare/archives/585371",
-   "summary": "(추천명단)(#인천)'영종에테르자이르네' 서울시 장애인 특별공급 기관추천 명단"
-  },
-  {
-   "id": "seoul-33222",
-   "title": "(추천명단)(#수원)'수원당수 B-3블록' 서울시 장애인 특별공급 기관추천 명단",
-   "source": "서울시",
-   "subSource": "복지",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-23",
-   "url": "http://news.seoul.go.kr/welfare/archives/585375",
-   "summary": "(추천명단)(#수원)'수원당수 B-3블록' 서울시 장애인 특별공급 기관추천 명단"
-  },
-  {
-   "id": "seoul-33221",
-   "title": "(추천명단)(#인천)'검단 서해그랑블 라비에' 서울시 장애인 특별공급 기관추천 명단",
-   "source": "서울시",
-   "subSource": "복지",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-23",
-   "url": "http://news.seoul.go.kr/welfare/archives/585368",
-   "summary": "(추천명단)(#인천)'검단 서해그랑블 라비에' 서울시 장애인 특별공급 기관추천 명단"
-  },
-  {
-   "id": "seoul-33220",
+   "id": "seoul-518934",
    "title": "지진안전, 미리 대비하고 알아두세요 : 상황별·장소별·대상별 행동요령 안내",
    "source": "서울시",
    "subSource": "안전",
    "category": "공지",
    "publishedAt": "2026-12-23",
    "url": "https://news.seoul.go.kr/safe/archives/518934",
-   "summary": "[지진 발생 시 핵심 행동요령 요약] 1. 지진 발생 시 책상 아래에서 몸을 보호합니다. 2. 흔들림이 멈추면 전기·가스를 차단하고 계단으로 넓은 곳에 대피합니다. 3. 내 주변 대피소를 확인하고 비상용품을 미리 준비합니다."
+   "summary": "[지진 발생 시 핵심 행동요령 요약] 1. 지진 발생 시 책상 아래에서 몸을 보호합니다. 2. 흔들림이 멈추면 전기·가스를 차단하고 계단으로 넓은 곳에 대피합니다. 3. 내 주변 대피소를 확인하고 비상용품을 미리 준비합니다.",
+   "office": "서울시 재난안전기획관 재난안전예방과"
   },
   {
    "id": "gp2-1110798",
@@ -112,7 +131,8 @@
    "category": "공지",
    "publishedAt": "2026-12-23",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110798/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gnn-1076771",
@@ -121,108 +141,125 @@
    "subSource": "공지사항",
    "category": "행사·이벤트",
    "publishedAt": "2026-12-23",
-   "url": "https://www.gangnam.go.kr/board/B_000001/1076771/view.do",
-   "summary": ""
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076771/view.do?mid=ID05_040101",
+   "summary": "",
+   "office": "강남구청 교육지원과"
   },
   {
-   "id": "seoul-33219",
+   "id": "seoul-585356",
    "title": "(일정변경)(#서초구)'디에이치 반포124' 서울시 장애인 특별공급 기관추천 일정 3차 변경 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-22",
    "url": "https://news.seoul.go.kr/welfare/archives/585356",
-   "summary": "(일정변경)(#서초구)'디에이치 반포124' 서울시 장애인 특별공급 기관추천 일정 3차 변경 안내"
+   "summary": "(일정변경)(#서초구)'디에이치 반포124' 서울시 장애인 특별공급 기관추천 일정 3차 변경 안내",
+   "office": "서울시 복지기획관 장애인복지과"
   },
   {
-   "id": "seoul-33218",
+   "id": "seoul-585352",
    "title": "(공지)(알리미)'장애인 주택 특별공급 알리미' 2026년 서비스 종료 및 2027년 연장신청 재안내(~ 12월 31일)",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-22",
    "url": "https://news.seoul.go.kr/welfare/archives/585352",
-   "summary": "(공지)(알리미)'장애인 주택 특별공급 알리미' 2026년 서비스 종료 및 2027년 연장신청 재안내(~ 12월 31일)"
+   "summary": "(공지)(알리미)'장애인 주택 특별공급 알리미' 2026년 서비스 종료 및 2027년 연장신청 재안내(~ 12월 31일)",
+   "office": "서울시 복지기획관 장애인복지과"
   },
   {
-   "id": "seoul-33217",
+   "id": "seoul-585346",
    "title": "(새소식2026-145)(#강북구)'북서울 하늘채 시그니프 5BL' 서울시 장애인 특별공급 기관추천 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-22",
    "url": "https://news.seoul.go.kr/welfare/archives/585346",
-   "summary": "(새소식2026-145)(#강북구)'북서울 하늘채 시그니프 5BL' 서울시 장애인 특별공급 기관추천 안내"
+   "summary": "(새소식2026-145)(#강북구)'북서울 하늘채 시그니프 5BL' 서울시 장애인 특별공급 기관추천 안내",
+   "office": "서울시 복지기획관 장애인복지과",
+   "target": "서울시 등록 만 19세 이상 장애인으로 입주자모집공고일 현재 무주택 세대구성원이며, 서울시에 3개월 이상 계속 거주하고 있는 자"
   },
   {
-   "id": "seoul-33216",
+   "id": "seoul-585341",
    "title": "(새소식2026-144)(#강북구)'북서울 하늘채 시그니프 4BL' 서울시 장애인 특별공급 기관추천 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-22",
    "url": "https://news.seoul.go.kr/welfare/archives/585341",
-   "summary": "(새소식2026-144)(#강북구)'북서울 하늘채 시그니프 4BL' 서울시 장애인 특별공급 기관추천 안내"
+   "summary": "(새소식2026-144)(#강북구)'북서울 하늘채 시그니프 4BL' 서울시 장애인 특별공급 기관추천 안내",
+   "office": "서울시 복지기획관 장애인복지과",
+   "target": "서울시 등록 만 19세 이상 장애인으로 입주자모집공고일 현재 무주택 세대구성원이며, 서울시에 3개월 이상 계속 거주하고 있는 자"
   },
   {
-   "id": "seoul-33215",
+   "id": "seoul-585336",
    "title": "(새소식2026-143)(#강북구)'북서울 하늘채 시그니프 3BL' 서울시 장애인 특별공급 기관추천 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-22",
    "url": "https://news.seoul.go.kr/welfare/archives/585336",
-   "summary": "(새소식2026-143)(#강북구)'북서울 하늘채 시그니프 3BL' 서울시 장애인 특별공급 기관추천 안내"
+   "summary": "(새소식2026-143)(#강북구)'북서울 하늘채 시그니프 3BL' 서울시 장애인 특별공급 기관추천 안내",
+   "office": "서울시 복지기획관 장애인복지과",
+   "target": "서울시 등록 만 19세 이상 장애인으로 입주자모집공고일 현재 무주택 세대구성원이며, 서울시에 3개월 이상 계속 거주하고 있는 자"
   },
   {
-   "id": "seoul-33214",
+   "id": "seoul-585329",
    "title": "(새소식2026-142)(#강북구)'북서울 하늘채 시그니프 2BL' 서울시 장애인 특별공급 기관추천 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-22",
    "url": "https://news.seoul.go.kr/welfare/archives/585329",
-   "summary": "(새소식2026-142)(#강북구)'북서울 하늘채 시그니프 2BL' 서울시 장애인 특별공급 기관추천 안내"
+   "summary": "(새소식2026-142)(#강북구)'북서울 하늘채 시그니프 2BL' 서울시 장애인 특별공급 기관추천 안내",
+   "office": "서울시 복지기획관 장애인복지과",
+   "target": "서울시 등록 만 19세 이상 장애인으로 입주자모집공고일 현재 무주택 세대구성원이며, 서울시에 3개월 이상 계속 거주하고 있는 자"
   },
   {
-   "id": "seoul-33213",
+   "id": "seoul-585324",
    "title": "(새소식2026-141)(#강북구)'북서울 하늘채 시그니프 1BL' 서울시 장애인 특별공급 기관추천 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-22",
    "url": "https://news.seoul.go.kr/welfare/archives/585324",
-   "summary": "(새소식2026-141)(#강북)'북서울 하늘채 시그니프 1BL' 서울시 장애인 특별공급 기관추천 안내"
+   "summary": "(새소식2026-141)(#강북)'북서울 하늘채 시그니프 1BL' 서울시 장애인 특별공급 기관추천 안내",
+   "office": "서울시 복지기획관 장애인복지과",
+   "target": "서울시 등록 만 19세 이상 장애인으로 입주자모집공고일 현재 무주택 세대구성원이며, 서울시에 3개월 이상 계속 거주하고 있는 자"
   },
   {
-   "id": "seoul-33212",
-   "title": "서울특별시 후원기관 명칭 사용승인 업무지침",
-   "source": "서울시",
-   "subSource": "행정",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-22",
-   "url": "https://news.seoul.go.kr/gov/archives/582623",
-   "summary": "서울특별시 후원기관 명칭 사용승인 업무지침"
-  },
-  {
-   "id": "seoul-33211",
+   "id": "seoul-585316",
    "title": "(새소식2026-140)(#인천)'중흥S-클래스 검단센트럴원' 서울시 장애인 특별공급 기관추천 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-22",
    "url": "https://news.seoul.go.kr/welfare/archives/585316",
-   "summary": "(새소식2026-140)(#인천)'중흥S-클래스 검단센트럴원' 서울시 장애인 특별공급 기관추천 안내"
+   "summary": "(새소식2026-140)(#인천)'중흥S-클래스 검단센트럴원' 서울시 장애인 특별공급 기관추천 안내",
+   "office": "서울시 복지기획관 장애인복지과",
+   "target": "서울시 등록 만 19세 이상 장애인으로 입주자모집공고일 현재 무주택 세대구성원이며, 서울시에 3개월 이상 계속 거주하고 있는 자"
   },
   {
-   "id": "seoul-33210",
+   "id": "seoul-582623",
+   "title": "서울특별시 후원기관 명칭 사용승인 업무지침",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-22",
+   "url": "https://news.seoul.go.kr/gov/archives/582623",
+   "summary": "서울특별시 후원기관 명칭 사용승인 업무지침",
+   "office": "서울시 행정국 시민협력과"
+  },
+  {
+   "id": "seoul-544804",
    "title": "서울시 및 자치구 도시계획 관련 주요 열람공고 및 결정고시(12월 3주)",
    "source": "서울시",
    "subSource": "주택",
    "category": "공지",
    "publishedAt": "2026-12-22",
    "url": "https://news.seoul.go.kr/citybuild/archives/544804",
-   "summary": "서울시 및 자치구 도시계획 관련 주요 열람공고 및 결정고시(12월 3주)"
+   "summary": "서울시 및 자치구 도시계획 관련 주요 열람공고 및 결정고시(12월 3주)",
+   "office": "서울시 도시공간본부 도시계획상임기획과"
   },
   {
    "id": "gp3-1110796",
@@ -232,7 +269,8 @@
    "category": "공지",
    "publishedAt": "2026-12-22",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110796/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gnn-1076770",
@@ -242,7 +280,8 @@
    "category": "공지",
    "publishedAt": "2026-12-22",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076770/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "「화학물질관리법」제23조의4 및 같은 법 시행규칙 제20 - 화학사고 발생 시 행동요령 안내서 홍보"
+   "summary": "「화학물질관리법」제23조의4 및 같은 법 시행규칙 제20 - 화학사고 발생 시 행동요령 안내서 홍보",
+   "office": "강남구청 환경과"
   },
   {
    "id": "gnn-1076769",
@@ -252,77 +291,98 @@
    "category": "공지",
    "publishedAt": "2026-12-22",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076769/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "「화학물질관리법」제6조 - 2026년 강남구 화학안전관리 보고서 공개"
+   "summary": "「화학물질관리법」제6조 - 2026년 강남구 화학안전관리 보고서 공개",
+   "office": "강남구청 환경과"
   },
   {
-   "id": "seoul-33209",
-   "title": "서울오르락 3단계 대상지 시민 공모(우리동네 급경사 계단을 찾아주세요!)",
-   "source": "서울시",
-   "subSource": "주택",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-21",
-   "url": "https://news.seoul.go.kr/citybuild/archives/544776",
-   "summary": "서울시는 고지대 급경사 계단과 보행로로 인한 시민들의 이동 불편을 해소하기 위해 「서울오르락 3단계 대상지 시민공모」를 실시합니다."
+   "id": "fam-n-3318",
+   "title": "[누리돌봄교실]2026년 하반기 이용만족도 및 의견조사 선물이벤트 당첨자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3318/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "",
+   "office": "강남구 가족센터"
   },
   {
-   "id": "seoul-33208",
-   "title": "휴먼타운 2.0 특별건축구역(강서구 화곡2동) 관련 서류",
-   "source": "서울시",
-   "subSource": "주택",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-21",
-   "url": "https://news.seoul.go.kr/citybuild/archives/544756",
-   "summary": "강서구 화곡2동 167-10번지 일대는 개별 필지 정비를 위한 휴먼타운 2.0 특별건축구역입니다. 조경·건폐율·용적률·대지 안의 공지는 조건부 완화 대상입니다. 특례 적용을 위해서는 계획서와 디자인 가이드라인을 참고한 건축위원회 심의 신청이 필요합니다."
-  },
-  {
-   "id": "seoul-33207",
-   "title": "휴먼타운 2.0 특별건축구역(강서구 화곡1동) 관련 서류",
-   "source": "서울시",
-   "subSource": "주택",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-21",
-   "url": "https://news.seoul.go.kr/citybuild/archives/544746",
-   "summary": "화곡1동 370-38번지 일대는 주거환경과 마을경관 개선을 위한 특별건축구역입니다. 조경·건폐율·용적률·대지 안의 공지는 조건부 완화 대상입니다. 특례 적용을 위해서는 계획서와 가이드라인을 참고한 건축위원회 심의가 필요합니다."
-  },
-  {
-   "id": "seoul-33206",
-   "title": "2026년 서울시 화학물질 안전관리 보고서",
-   "source": "서울시",
-   "subSource": "환경",
-   "category": "공지",
-   "publishedAt": "2026-12-21",
-   "url": "https://news.seoul.go.kr/env/archives/571858",
-   "summary": "2026년 서울시 화학물질 안전관리 보고서"
-  },
-  {
-   "id": "seoul-33205",
+   "id": "seoul-582611",
    "title": "2026년 제6차 재정계획심의위원회 개최결과",
    "source": "서울시",
    "subSource": "행정",
    "category": "공지",
    "publishedAt": "2026-12-21",
    "url": "https://news.seoul.go.kr/gov/archives/582611",
-   "summary": "2026년 12월 18일 제6차 재정계획심의위원회가 서면으로 개최된 결과입니다. 서울교통공사와 서울주택도시개발공사의 공사채 발행 안건 4건은 모두 원안 가결입니다."
+   "summary": "2026년 12월 18일 제6차 재정계획심의위원회가 서면으로 개최된 결과입니다. 서울교통공사와 서울주택도시개발공사의 공사채 발행 안건 4건은 모두 원안 가결입니다.",
+   "office": "서울시 재정기획관 재정담당관"
   },
   {
-   "id": "seoul-33204",
-   "title": "안전성 검사 결과 한눈에 모아보기",
-   "source": "서울시",
-   "subSource": "경제",
-   "category": "공지",
-   "publishedAt": "2026-12-21",
-   "url": "http://news.seoul.go.kr/economy/archives/574442",
-   "summary": "안전성 검사 결과(24.4.~26.12.)"
-  },
-  {
-   "id": "seoul-33203",
+   "id": "seoul-575573",
    "title": "해외 온라인 플랫폼 안전성 검사 부적합 제품 결과(26년 12월)",
    "source": "서울시",
    "subSource": "경제",
    "category": "공지",
    "publishedAt": "2026-12-21",
-   "url": "http://news.seoul.go.kr/economy/archives/575573",
-   "summary": "해외 온라인 플랫폼 안전성 검사 부적합 제품 결과(26년 12월)"
+   "url": "https://news.seoul.go.kr/economy/archives/575573",
+   "summary": "해외 온라인 플랫폼 안전성 검사 부적합 제품 결과(26년 12월)",
+   "office": "서울시 민생노동국 공정경제과"
+  },
+  {
+   "id": "seoul-574442",
+   "title": "안전성 검사 결과 한눈에 모아보기",
+   "source": "서울시",
+   "subSource": "경제",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "https://news.seoul.go.kr/economy/archives/574442",
+   "summary": "안전성 검사 결과(24.4.~26.12.)",
+   "office": "서울시 민생노동국 공정경제과"
+  },
+  {
+   "id": "seoul-571858",
+   "title": "2026년 서울시 화학물질 안전관리 보고서",
+   "source": "서울시",
+   "subSource": "환경",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "https://news.seoul.go.kr/env/archives/571858",
+   "summary": "2026년 서울시 화학물질 안전관리 보고서",
+   "office": "서울시 자원회수시설추진단 생활환경과"
+  },
+  {
+   "id": "seoul-544776",
+   "title": "서울오르락 3단계 대상지 시민 공모(우리동네 급경사 계단을 찾아주세요!)",
+   "source": "서울시",
+   "subSource": "주택",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-21",
+   "url": "https://news.seoul.go.kr/citybuild/archives/544776",
+   "summary": "서울시는 고지대 급경사 계단과 보행로로 인한 시민들의 이동 불편을 해소하기 위해 「서울오르락 3단계 대상지 시민공모」를 실시합니다.",
+   "office": "서울시 균형발전기획관 균형발전정책과",
+   "target": "서울시 거주자 및 생활권자 누구나",
+   "apply_method": "「내 손안에 서울」 공모전 이벤트 페이지에서 QR신청"
+  },
+  {
+   "id": "seoul-544756",
+   "title": "휴먼타운 2.0 특별건축구역(강서구 화곡2동) 관련 서류",
+   "source": "서울시",
+   "subSource": "주택",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-21",
+   "url": "https://news.seoul.go.kr/citybuild/archives/544756",
+   "summary": "강서구 화곡2동 167-10번지 일대는 개별 필지 정비를 위한 휴먼타운 2.0 특별건축구역입니다. 조경·건폐율·용적률·대지 안의 공지는 조건부 완화 대상입니다. 특례 적용을 위해서는 계획서와 디자인 가이드라인을 참고한 건축위원회 심의 신청이 필요합니다.",
+   "office": "서울시 건축기획관 모아주택과"
+  },
+  {
+   "id": "seoul-544746",
+   "title": "휴먼타운 2.0 특별건축구역(강서구 화곡1동) 관련 서류",
+   "source": "서울시",
+   "subSource": "주택",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-21",
+   "url": "https://news.seoul.go.kr/citybuild/archives/544746",
+   "summary": "화곡1동 370-38번지 일대는 주거환경과 마을경관 개선을 위한 특별건축구역입니다. 조경·건폐율·용적률·대지 안의 공지는 조건부 완화 대상입니다. 특례 적용을 위해서는 계획서와 가이드라인을 참고한 건축위원회 심의가 필요합니다.",
+   "office": "서울시 건축기획관 모아주택과"
   },
   {
    "id": "hc-1076766",
@@ -332,7 +392,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-21",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076766/view.do?pgno=1",
-   "summary": "식품의약품안전처에서 마련한 의료용 마약류 안전사용 기준 가운데 문의가 많은 8종의 기준을 게시합니다. 의료용 마약류를 처방·투약하실 때 참고하여 주시기 바랍니다. ※ 유의사항: 이 기준은 법적 효력이 있는 규정이 아닌 식품의약품안전처의 안내 자료입니다. 연번 제목…"
+   "summary": "식품의약품안전처에서 마련한 의료용 마약류 안전사용 기준 가운데 문의가 많은 8종의 기준을 게시합니다. 의료용 마약류를 처방·투약하실 때 참고하여 주시기 바랍니다. ※ 유의사항: 이 기준은 법적 효력이 있는 규정이 아닌 식품의약품안전처의 안내 자료입니다. 연번 제목…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp2-1110789",
@@ -342,7 +403,8 @@
    "category": "공지",
    "publishedAt": "2026-12-21",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110789/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp1-1110788",
@@ -352,7 +414,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-21",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110788/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gnn-1076768",
@@ -362,7 +425,8 @@
    "category": "공지",
    "publishedAt": "2026-12-21",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076768/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "2026년 정기 제5차 안전성조사에서 위해성이 확인된 리콜제품 목록입니다. 기타 문의사항이 있는 경우 국가기술표준원 제품시장관리과(043-870-5421~9) 또는 한국제품안전관리원(1670-4920)으로 연락하여 주시기 바랍니다."
+   "summary": "2026년 정기 제5차 안전성조사에서 위해성이 확인된 리콜제품 목록입니다. 기타 문의사항이 있는 경우 국가기술표준원 제품시장관리과(043-870-5421~9) 또는 한국제품안전관리원(1670-4920)으로 연락하여 주시기 바랍니다.",
+   "office": "강남구청 지역경제과"
   },
   {
    "id": "gnn-1076767",
@@ -372,7 +436,8 @@
    "category": "공지",
    "publishedAt": "2026-12-21",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076767/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "「화학물질관리법」제23조의4 및 같은 법 시행규칙 제20조 - 강남구 화학사고 대피장소 지정˙공개"
+   "summary": "「화학물질관리법」제23조의4 및 같은 법 시행규칙 제20조 - 강남구 화학사고 대피장소 지정˙공개",
+   "office": "강남구청 환경과"
   },
   {
    "id": "gnn-1076764",
@@ -382,67 +447,86 @@
    "category": "공지",
    "publishedAt": "2026-12-21",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076764/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "『아동․청소년의 성보호에 관한 법률』제57조 제6항 및 같은 법 시행령 제27조에 따라 아동 ․ 청소년 관련 기관 중 대중문화예술기획업소, 영화상영관, 청소년노래연습장, 게임제공업소에 대하여 실시한 성범죄 경력자 취업 점검․확인 결과를 붙임과 같이 공개합니다."
+   "summary": "『아동․청소년의 성보호에 관한 법률』제57조 제6항 및 같은 법 시행령 제27조에 따라 아동 ․ 청소년 관련 기관 중 대중문화예술기획업소, 영화상영관, 청소년노래연습장, 게임제공업소에 대하여 실시한 성범죄 경력자 취업 점검․확인 결과를 붙임과 같이 공개합니다.",
+   "office": "강남구청 문화도시과"
   },
   {
-   "id": "seoul-33202",
+   "id": "fam-n-3317",
+   "title": "[강남구가족센터]2026년 12월 및 2027년 신정 휴관일정 안내",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3317/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "seoul-535813",
    "title": "12월23일 점심! 엄동설시(詩)-점심시간, 시(詩) 한 점(點)",
    "source": "서울시",
    "subSource": "문화",
    "category": "행사·이벤트",
    "publishedAt": "2026-12-20",
    "url": "https://news.seoul.go.kr/culture/archives/535813",
-   "summary": "12월 23일 낮 12시, 한국프레스센터 앞 시를 파는 카페 '엄동설시(詩)’가 열려요. 박송 성우, 세이마이네임 도희, 베이온 마노가 들려주는 시 낭독도 함께 즐겨보세요."
+   "summary": "12월 23일 낮 12시, 한국프레스센터 앞 시를 파는 카페 '엄동설시(詩)’가 열려요. 박송 성우, 세이마이네임 도희, 베이온 마노가 들려주는 시 낭독도 함께 즐겨보세요.",
+   "office": "서울시 문화본부 문화예술과"
   },
   {
-   "id": "seoul-33201",
-   "title": "우리동네 민방위대피소 찾기",
-   "source": "서울시",
-   "subSource": "안전",
-   "category": "공지",
-   "publishedAt": "2026-12-18",
-   "url": "https://news.seoul.go.kr/safe/archives/518916",
-   "summary": "'국민안전 24' 바로가기 ☞ https://www.safekorea.go.kr/safekorea-kor/main/main.do '민방위 대피시설 찾기' 1. (행정안전부) 안전디딤돌 : 설치 후 하단의 '안전지도' → '민방위대피소' 2. 민간 지도어플(네이버지도…"
-  },
-  {
-   "id": "seoul-33200",
-   "title": "2027년 겨울 서울시 청년 시정 서포터즈 선발자 발표",
-   "source": "서울시",
-   "subSource": "행정",
-   "category": "공지",
-   "publishedAt": "2026-12-18",
-   "url": "https://news.seoul.go.kr/gov/archives/582533",
-   "summary": "2027년 겨울 서울시 청년 시정 서포터즈 각 근무분야별 신청자를 대상으로 전산추첨하여 대상자를 선발하였습니다."
-  },
-  {
-   "id": "seoul-33199",
+   "id": "seoul-582600",
    "title": "서울온에서 만나는 엠보팅~! 서비스 시행 기념 이벤트",
    "source": "서울시",
    "subSource": "행정",
    "category": "행사·이벤트",
    "publishedAt": "2026-12-18",
    "url": "https://news.seoul.go.kr/gov/archives/582600",
-   "summary": "서울온 앱에서 엠보팅을 이용하실 수 있습니다. 서비스 시행을 기념해 만족도 조사와 회원가입 이벤트를 진행하며, 각 500명에게 커피 쿠폰을 드립니다. 이벤트 기간은 2026년 12월 16일부터 2027년 1월 5일까지이며, 중복 참여가 가능합니다."
+   "summary": "서울온 앱에서 엠보팅을 이용하실 수 있습니다. 서비스 시행을 기념해 만족도 조사와 회원가입 이벤트를 진행하며, 각 500명에게 커피 쿠폰을 드립니다. 이벤트 기간은 2026년 12월 16일부터 2027년 1월 5일까지이며, 중복 참여가 가능합니다.",
+   "office": "서울시 디지털도시국 디지털정책과"
   },
   {
-   "id": "seoul-33198",
+   "id": "seoul-582596",
    "title": "시민이 직접 뽑는 우수 창의행정 실행 정책 – 온라인 시민투표 진행 중!",
    "source": "서울시",
    "subSource": "행정",
    "category": "행사·이벤트",
    "publishedAt": "2026-12-18",
    "url": "https://news.seoul.go.kr/gov/archives/582596",
-   "summary": "서울시민을 대상으로 창의행정 우수사례 12건 중 최대 3건을 선택하는 투표입니다. 기간은 2026년 12월 18일 14시부터 24일 12시까지입니다. 서울시 엠보팅에서 ‘창의실행’을 검색해 참여하며, 추첨을 통해 100명에게 모바일 커피쿠폰을 지급할…"
+   "summary": "서울시민을 대상으로 창의행정 우수사례 12건 중 최대 3건을 선택하는 투표입니다. 기간은 2026년 12월 18일 14시부터 24일 12시까지입니다. 서울시 엠보팅에서 ‘창의실행’을 검색해 참여하며, 추첨을 통해 100명에게 모바일 커피쿠폰을 지급할…",
+   "office": "서울시 규제혁신기획관 창의규제담당관",
+   "target": "서울시 정책에 관심 있으신 서울시민 누구나"
   },
   {
-   "id": "seoul-33197",
+   "id": "seoul-582533",
+   "title": "2027년 겨울 서울시 청년 시정 서포터즈 선발자 발표",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://news.seoul.go.kr/gov/archives/582533",
+   "summary": "2027년 겨울 서울시 청년 시정 서포터즈 각 근무분야별 신청자를 대상으로 전산추첨하여 대상자를 선발하였습니다.",
+   "office": "서울시 미래청년기획관 청년성장지원반"
+  },
+  {
+   "id": "seoul-571837",
    "title": "월드컵공원, 제9회 억새 자연미술 전시 개최('26. 12. 18.~'27. 3. 31.)",
    "source": "서울시",
    "subSource": "환경",
    "category": "행사·이벤트",
    "publishedAt": "2026-12-18",
    "url": "https://news.seoul.go.kr/env/archives/571837",
-   "summary": "제9회 억새 자연미술 전시는 2026년 12월 18일부터 2027년 3월 31일까지입니다. 장소는 월드컵공원 평화의 공원 유니세프 광장입니다. 억새 부산물을 재활용한 양 가족과 억새 포토존을 관람하실 수 있는 전시입니다. 문의는 서부공원여가센터…"
+   "summary": "제9회 억새 자연미술 전시는 2026년 12월 18일부터 2027년 3월 31일까지입니다. 장소는 월드컵공원 평화의 공원 유니세프 광장입니다. 억새 부산물을 재활용한 양 가족과 억새 포토존을 관람하실 수 있는 전시입니다. 문의는 서부공원여가센터…",
+   "office": "서울시 서부공원여가센터 공원여가과"
+  },
+  {
+   "id": "seoul-518916",
+   "title": "우리동네 민방위대피소 찾기",
+   "source": "서울시",
+   "subSource": "안전",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://news.seoul.go.kr/safe/archives/518916",
+   "summary": "'국민안전 24' 바로가기 ☞ https://www.safekorea.go.kr/safekorea-kor/main/main.do '민방위 대피시설 찾기' 1. (행정안전부) 안전디딤돌 : 설치 후 하단의 '안전지도' → '민방위대피소' 2. 민간 지도어플(네이버지도…",
+   "office": "서울시 비상기획관 민방위담당관"
   },
   {
    "id": "gp1-1110779",
@@ -452,7 +536,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-18",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110779/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gp1-1110778",
@@ -462,7 +547,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-18",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110778/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gnn-1076765",
@@ -472,7 +558,8 @@
    "category": "공지",
    "publishedAt": "2026-12-18",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076765/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "최근 우리구 공무원을 사칭한 사기시도 행위가 확인되어 아래와 같이 안내드리오니대기오염배출시설 사업장 관리인께서는 의심스러운 연락을 받을 경우 반드시 발신부서 및 담당자를 확인하여 주시고,필요 시 경찰(☎112)로 즉시 신고 바랍니다. ○ 사칭 내용 : 강남구 환경과…"
+   "summary": "최근 우리구 공무원을 사칭한 사기시도 행위가 확인되어 아래와 같이 안내드리오니 대기오염배출시설 사업장 관리인께서는 의심스러운 연락을 받을 경우 반드시 발신부서 및 담당자를 확인하여 주시고, 필요 시 경찰(☎112)로 즉시 신고 바랍니다. ○ 사칭 내용 : 강남구…",
+   "office": "강남구청 환경과"
   },
   {
    "id": "gnn-1076763",
@@ -482,97 +569,111 @@
    "category": "공지",
    "publishedAt": "2026-12-18",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076763/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "○ 개최일시: 2026. 12. 16.(수) 14:00 ~ 15:00○ 개최방법: 강남구청 본관 3층 큰회의실○ 안 건: 심의 1건, 자문 2건○ 개최결과: 붙임 참조"
+   "summary": "○ 개최일시: 2026. 12. 16.(수) 14:00 ~ 15:00 ○ 개최방법: 강남구청 본관 3층 큰회의실 ○ 안 건: 심의 1건, 자문 2건 ○ 개최결과: 붙임 참조",
+   "office": "강남구청 도시계획과"
   },
   {
-   "id": "seoul-33196",
+   "id": "seoul-585301",
    "title": "(새소식2026-139)(#의정부)'의정부역 센트럴 아이파크 2단지' 서울시 장애인 특별공급 기관추천 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-17",
    "url": "https://news.seoul.go.kr/welfare/archives/585301",
-   "summary": "(새소식2026-139)(#의정부)'의정부역 센트럴 아이파크 2단지' 서울시 장애인 특별공급 기관추천 안내"
+   "summary": "(새소식2026-139)(#의정부)'의정부역 센트럴 아이파크 2단지' 서울시 장애인 특별공급 기관추천 안내",
+   "office": "서울시 복지기획관 장애인복지과",
+   "target": "서울시 등록 만 19세 이상 장애인으로 입주자모집공고일 현재 무주택 세대구성원이며, 서울시에 3개월 이상 계속 거주하고 있는 자"
   },
   {
-   "id": "seoul-33195",
+   "id": "seoul-585295",
    "title": "(새소식2026-138)(#구리)'구리갈매역세권 우미 린 더 시그니처' 서울시 장애인 특별공급 기관추천 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-17",
    "url": "https://news.seoul.go.kr/welfare/archives/585295",
-   "summary": "(새소식2026-138)(#구리)'구리갈매역세권 우미 린 더 시그니처' 서울시 장애인 특별공급 기관추천 안내"
+   "summary": "(새소식2026-138)(#구리)'구리갈매역세권 우미 린 더 시그니처' 서울시 장애인 특별공급 기관추천 안내",
+   "office": "서울시 복지기획관 장애인복지과",
+   "target": "서울시 등록 만 19세 이상 장애인으로 입주자모집공고일 현재 무주택 세대구성원이며, 서울시에 3개월 이상 계속 거주하고 있는 자"
   },
   {
-   "id": "seoul-33194",
+   "id": "seoul-585288",
    "title": "(새소식2026-137)(#고양)'고양창릉 S-2블록' 서울시 장애인 특별공급 기관추천 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-17",
    "url": "https://news.seoul.go.kr/welfare/archives/585288",
-   "summary": "(새소식2026-137)(#고양)'고양창릉 S-2블록' 서울시 장애인 특별공급 기관추천 안내"
+   "summary": "(새소식2026-137)(#고양)'고양창릉 S-2블록' 서울시 장애인 특별공급 기관추천 안내",
+   "office": "서울시 복지기획관 장애인복지과",
+   "target": "서울시 등록 만 19세 이상 장애인으로 입주자모집공고일 현재 무주택 세대구성원이며, 서울시에 3개월 이상 계속 거주하고 있는 자"
   },
   {
-   "id": "seoul-33193",
+   "id": "seoul-585278",
    "title": "(공지)(알리미)'장애인 주택 특별공급 알리미' 2026년 서비스 종료 및 2027년 연장신청 안내(~ 12월 31일)",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-17",
    "url": "https://news.seoul.go.kr/welfare/archives/585278",
-   "summary": "(중요)(알리미)'장애인 주택 특별공급 알리미' 2026년 서비스 종료 및 2027년 연장신청 재안내(~ 12월 31일)"
+   "summary": "(중요)(알리미)'장애인 주택 특별공급 알리미' 2026년 서비스 종료 및 2027년 연장신청 재안내(~ 12월 31일)",
+   "office": "서울시 복지기획관 장애인복지과"
   },
   {
-   "id": "seoul-33192",
+   "id": "seoul-585273",
    "title": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A35BL' 서울시 장애인 특별공급 기관추천 명단",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-17",
    "url": "https://news.seoul.go.kr/welfare/archives/585273",
-   "summary": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A35BL' 서울시 장애인 특별공급 기관추천 명단"
+   "summary": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A35BL' 서울시 장애인 특별공급 기관추천 명단",
+   "office": "서울시 복지기획관 장애인복지과"
   },
   {
-   "id": "seoul-33191",
+   "id": "seoul-585268",
    "title": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A34BL' 서울시 장애인 특별공급 기관추천 명단",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-17",
    "url": "https://news.seoul.go.kr/welfare/archives/585268",
-   "summary": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A34BL' 서울시 장애인 특별공급 기관추천 명단"
+   "summary": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A34BL' 서울시 장애인 특별공급 기관추천 명단",
+   "office": "서울시 복지기획관 장애인복지과"
   },
   {
-   "id": "seoul-33190",
+   "id": "seoul-585263",
    "title": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A31BL' 서울시 장애인 특별공급 기관추천 명단",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-17",
    "url": "https://news.seoul.go.kr/welfare/archives/585263",
-   "summary": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A31BL' 서울시 장애인 특별공급 기관추천 명단"
+   "summary": "(추천명단)(#평택)'힐스테이트 고덕엘리스트 A31BL' 서울시 장애인 특별공급 기관추천 명단",
+   "office": "서울시 복지기획관 장애인복지과"
   },
   {
-   "id": "seoul-33189",
+   "id": "seoul-582561",
    "title": "청와대 인근 영구 비행금지(P-73) 설정 안내",
    "source": "서울시",
    "subSource": "행정",
    "category": "공지",
    "publishedAt": "2026-12-17",
    "url": "https://news.seoul.go.kr/gov/archives/582561",
-   "summary": "청와대 인근 영구 비행금지구역 설정에 따른 내용 안내"
+   "summary": "청와대 인근 영구 비행금지구역 설정에 따른 내용 안내",
+   "office": "서울시 디지털도시국 공간정보과"
   },
   {
-   "id": "seoul-33188",
+   "id": "seoul-535767",
    "title": "서울시 산악문화체험센터 2027 겨울방학 클라이밍 특강 참가자 모집!",
    "source": "서울시",
    "subSource": "문화",
    "category": "행사·이벤트",
    "publishedAt": "2026-12-17",
    "url": "https://news.seoul.go.kr/culture/archives/535767",
-   "summary": "서울시 산악문화체험센터에서 초·중학생 초보자 대상 겨울방학 클라이밍 특강을 운영합니다. 기간은 2027년 1월 3일부터 2월 28일까지이며, 14m 리드 체험이 포함됩니다. 수업별 16명 선착순 모집이며, 접수는 센터 홈페이지에서 1차 12월 15일, 2차…"
+   "summary": "서울시 산악문화체험센터에서 초·중학생 초보자 대상 겨울방학 클라이밍 특강을 운영합니다. 기간은 2027년 1월 3일부터 2월 28일까지이며, 14m 리드 체험이 포함됩니다. 수업별 16명 선착순 모집이며, 접수는 센터 홈페이지에서 1차 12월 15일, 2차…",
+   "office": "서울시 관광체육국 체육진흥과",
+   "period": "’27. 1. 3.(월) ~ 2. 28.(일) / 8주 운영"
   },
   {
    "id": "hc-1076762",
@@ -582,7 +683,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-17",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076762/view.do?pgno=1",
-   "summary": "식품의약품안전처(마약관리과)에서는 ADHD치료제와 프로포폴의 오남용 방지를 위해 「의료용 마약류 ADHD치료제 안전사용기준」 및 「의료용 마약류 프로포폴 안전사용기준」을 개정하였습니다(2026. 12. 15.). 관내 의료용 마약류 취급자께서는 개정된 안전사용기준을…"
+   "summary": "식품의약품안전처(마약관리과)에서는 ADHD치료제와 프로포폴의 오남용 방지를 위해 「의료용 마약류 ADHD치료제 안전사용기준」 및 「의료용 마약류 프로포폴 안전사용기준」을 개정하였습니다(2026. 12. 15.). 관내 의료용 마약류 취급자께서는 개정된 안전사용기준을…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp3-1110771",
@@ -592,17 +694,41 @@
    "category": "공지",
    "publishedAt": "2026-12-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110771/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
-   "id": "seoul-33187",
+   "id": "fam-n-3310",
+   "title": "[누리돌봄교실]2027년 교실별 참여연령 안내(※수정 공지)",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3310/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "※'잼잼체육교실'의 2027년 참여 연령이 변경되었습니다. 강남구가족센터 아동 방과후 프로그램 <누리돌봄교실>의 2027년 교실별 참여연령 기준을 안내드립니다. 1~2월 겨울방학 기간까지 일시적으로 연령 기준이 확대 되었다가, 3월 새학기 시작에 맞춰 바뀐 연령…",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "seoul-585256",
    "title": "(일정변경)(#성북구)'해링턴 플레이스 장위포레' 서울시 장애인 특별공급 기관추천 일정 2차 변경 안내",
    "source": "서울시",
    "subSource": "복지",
    "category": "혜택·지원",
    "publishedAt": "2026-12-16",
    "url": "https://news.seoul.go.kr/welfare/archives/585256",
-   "summary": "(일정변경)(#성북구)'해링턴 플레이스 장위포레' 서울시 장애인 특별공급 기관추천 일정 2차 변경 안내"
+   "summary": "(일정변경)(#성북구)'해링턴 플레이스 장위포레' 서울시 장애인 특별공급 기관추천 일정 2차 변경 안내",
+   "office": "서울시 복지기획관 장애인복지과"
+  },
+  {
+   "id": "fam-p-1499",
+   "title": "[누리돌봄교실]2026년 창의미술교실 수업 작품 전시회",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1499/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "강남구가족센터 자녀 방과후 프로그램 '누리돌봄교실' 입니다. 2026년 창의미술교실(유치부, 초등부) 수업 작품 전시회를 진행합니다. 우리 아이들의 멋지고 개성넘치는 작품들을 보시고 격려의 메시지도 남겨주세요! ♥창의미술교실 소개 매주 다양한 재료와 기법을 활용해…",
+   "office": "강남구 가족센터 가족교육팀"
   },
   {
    "id": "hc-1076760",
@@ -612,7 +738,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-15",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076760/view.do?pgno=1",
-   "summary": "* C형 간염 진단_치료 연계의료기관은 첨부파일을 참고하시기 바랍니다.(시군구의 필터를 해제하면 더 많은 의료기관현황을 확인할 수 있습니다) 내원 전 유선 문의하시기 바랍니다."
+   "summary": "* C형 간염 진단_치료 연계의료기관은 첨부파일을 참고하시기 바랍니다.(시군구의 필터를 해제하면 더 많은 의료기관현황을 확인할 수 있습니다) 내원 전 유선 문의하시기 바랍니다.",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp4-1110749",
@@ -622,7 +749,30 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-15",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110749/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
+  },
+  {
+   "id": "gaepo-lib-1762483",
+   "title": "2026년 연말 공휴일 예약대출도서 투입일 변경 안내",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1762483&manage_idx=145&menu_idx=25",
+   "summary": "안녕하세요, 2026 년 연말 공휴일 ( 성탄절 , 신정 ) 로 인하여 무인예약대출도서 투입일이 다음과 같이 변경되오니 이용에 참고하여 주시기 바랍니다. 감사합니다. 구분 신청기간 기존 투입일 변경 투입일 무인예약대출도서 2026. 12. 22.( 화 )~12…",
+   "office": "개포도서관 정보자료과"
+  },
+  {
+   "id": "fam-n-3316",
+   "title": "[당첨자발표]2026년 다문화가족대상 열린마루 설문조사",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3316/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "안녕하세요. 강남구가족센터입니다. 12월 14일(월) 오전 10시까지 진행된 2026년 열린마루 「다문화가족대상 설문조사」에 참여해 주신 지역주민 여러분께 감사드립니다. 참여자 중 추첨으로 선정된 20분께 **12월 15일(화) 오후에 다이소 모바일 상품권(1만…",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gp1-1110747",
@@ -632,7 +782,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-14",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110747/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gp1-1110738",
@@ -642,7 +793,46 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-11",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110738/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "fam-p-1498",
+   "title": "[누리돌봄교실]2026년 하반기 이용만족도 및 의견조사(★선물 이벤트)",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1498/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "[누리돌봄교실]2026년 하반기 이용만족도 및 의견조사 자녀 방과후 프로그램 '누리돌봄교실' 의 발전을 위한 소중한 의견을 구합니다! ■응답대상 : 2026년 7월~12월 누리돌봄교실 이용 가정 : 이용 경험은 없으나 프로그램에 관심이 있는 양육자(성인) ■조사내용…",
+   "office": "강남구 가족센터 가족교육팀",
+   "period": "12. 11.(금)~12. 21.(월)",
+   "target": "2026년 7월~12월 누리돌봄교실 이용 가정",
+   "apply_method": "온라인 설문조사 참여",
+   "apply_url": "https://forms.gle/bi1MCgzitnF5hPREA",
+   "apply_place": "온라인"
+  },
+  {
+   "id": "fam-n-3315",
+   "title": "[선정안내]2026년 강남구가족센터 미션 N행시 공모",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3315/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "2026년 강남구가족센터 미션 N행시 공모 선정 결과 안내드립니다. 정성껏 참여해주신 모든 분들께 감사드립니다. 2027년에도 [사람을 잇는 일상의 행복 발견]의 미션을 가지고 찾아뵙겠습니다💕 ※ 상품은 개별 문자로 발송 되었음을 안내드립니다 ※",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3314",
+   "title": "[선정안내]2026년 강남구가족센터 이용 후기 공모",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3314/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "2026년 강남구가족센터 이용 후기 공모 선정 결과 안내드립니다. 이용 후기 공모에 정성껏 참여해주신 모든 분들께 감사드립니다💕 ※ 상품은 개별 문자로 발송 되었음을 안내드립니다 ※",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gp4-1110735",
@@ -652,7 +842,8 @@
    "category": "공지",
    "publishedAt": "2026-12-10",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110735/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp4-1110734",
@@ -662,7 +853,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-10",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110734/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp4-1110724",
@@ -672,7 +864,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-10",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110724/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp3-1110743",
@@ -682,7 +875,8 @@
    "category": "공지",
    "publishedAt": "2026-12-10",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110743/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "hc-1076757",
@@ -692,7 +886,8 @@
    "category": "공지",
    "publishedAt": "2026-12-09",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076757/view.do?pgno=1",
-   "summary": "「응급의료에 관한 법률」제50조에 따라 관내 자동심장충격기(AED) 설치 및 관리실태 점검을 실시하오니, 각 설치기관에서는 첨부된 서식을 내려받아 자체점검을 실시하고, 점검 결과를 제출하여 주시기 바랍니다. 1. 점검대상 : 강남구 관내 자동심장충격기(AED)…"
+   "summary": "「응급의료에 관한 법률」제50조에 따라 관내 자동심장충격기(AED) 설치 및 관리실태 점검을 실시하오니, 각 설치기관에서는 첨부된 서식을 내려받아 자체점검을 실시하고, 점검 결과를 제출하여 주시기 바랍니다. 1. 점검대상 : 강남구 관내 자동심장충격기(AED)…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp3-1110712",
@@ -702,7 +897,8 @@
    "category": "공지",
    "publishedAt": "2026-12-09",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110712/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gnn-1076758",
@@ -712,7 +908,52 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-09",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076758/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "서울특별지 공고 제2026-3400호에 따른 2027년 서울시 마을기업 모집 안내입니다.[사업개요]1. 사업명 : 2027년 마을기업 육성사업2. 사업내용 : 마을자원 등을 기반으로 한 마을기업모집3. 지원내용 : 사업비 지원4. 사업접수 :…"
+   "summary": "서울특별지 공고 제2026-3400호에 따른 2027년 서울시 마을기업 모집 안내입니다. [사업개요] 1. 사업명 : 2027년 마을기업 육성사업 2. 사업내용 : 마을자원 등을 기반으로 한 '마을기업'모집 3. 지원내용 : 사업비 지원 4. 사업접수 :…",
+   "office": "강남구청 일자리정책과"
+  },
+  {
+   "id": "umppa-6215F4F97C8723F0E063A60221627762",
+   "title": "서울특별시 x 우리카드 우리WON 프로배구단 ‘다자녀 가족 100가구 무료 초청’",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-08",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=6215F4F97C8723F0E063A60221627762",
+   "summary": "우리카드 우리 WON 프로배구단 홈경기에 서울시 거주 , 다자녀 가족 100 가구를 초청합니다 . 1. 경기일시 : 2026. 12. 23.( 수 ) 19:00~ / 우리카드 vs 한국전력 2. 경기장소 : 서울장충체육관 ( 지하철 3 호선 동대입구역 ) 3…",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "umppa-6214BF5065B454FBE063A60221628E67",
+   "title": "서울특별시 x 서울 삼성 썬더스 프로농구단 ‘다자녀 가족 50가구 무료 초청’",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-08",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=6214BF5065B454FBE063A60221628E67",
+   "summary": "",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "fam-n-3291",
+   "title": "강남구가족센터 놀이치료사(비상근) 채용공고(상시모집)",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3291/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "강남구가족센터 놀이치료사(비상근) 채용공고(2027년 1월부터 근무 시작) 1) 모집인원 : 1명 (2027년 1월부터 근무시작/화, 수, 목, 금요일 중 주 1일 이상 활동 가능자) 2) 응시자격 : 놀이치료 관련 자격증 소지자, 관련학과 대학교 졸업 혹은 대학원…",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "umppa-6204F1933E0FCDCFE063A6022162FB04",
+   "title": "2026 서울시 10대 뉴스 투표 참여 안내(투표기간 : 12/7(월)~ 12/18(금))",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-07",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=6204F1933E0FCDCFE063A6022162FB04",
+   "summary": "",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "hc-1076755",
@@ -722,7 +963,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-07",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076755/view.do?pgno=1",
-   "summary": "[관세청 서울본부세관] 불법마약 예방 홍보 리플렛 안내 – \" 마약, 처음부터 NO! \" 호기심에 한 번 해 본 마약이 반복 사용으로 이어지고, 끝내 중독과 후회로 남을 수 있습니다. 지인 권유, 인터넷 구매, 파티 등 일상 곳곳에서 마약에 노출될 수 있으니 가장…"
+   "summary": "[관세청 서울본부세관] 불법마약 예방 홍보 리플렛 안내 – \" 마약, 처음부터 NO! \" 호기심에 한 번 해 본 마약이 반복 사용으로 이어지고, 끝내 중독과 후회로 남을 수 있습니다. 지인 권유, 인터넷 구매, 파티 등 일상 곳곳에서 마약에 노출될 수 있으니 가장…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp2-1110679",
@@ -732,7 +974,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-12-07",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110679/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110678",
@@ -742,7 +985,8 @@
    "category": "공지",
    "publishedAt": "2026-12-07",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110678/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp1-1110684",
@@ -752,7 +996,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-07",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110684/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gnn-1076756",
@@ -762,7 +1007,8 @@
    "category": "공지",
    "publishedAt": "2026-12-07",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076756/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "2026년 청소대행업체 평가 결과를 「폐기물관리법」제14조제8항제3호에 따라 공개합니다.(세부 평가결과 : 첨부파일 참고)"
+   "summary": "2026년 청소대행업체 평가 결과를 「폐기물관리법」제 14 조제 8 항제 3 호에 따라 공개합니다. (세부 평가결과 : 첨부파일 참고)",
+   "office": "강남구청 자원순환과"
   },
   {
    "id": "gnn-1076754",
@@ -772,7 +1018,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-07",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076754/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "「2026년 강남구 미취업 청년 어학·자격시험 응시료 지원사업」의 예산이 소진됨에 따라, 2026. 12. 7. 자로 신청·접수가 마감되었음을 알려드립니다.12월 신청 건은 접수순에 따라 예산 범위 내에서 지원금을 지급할 예정이며, 예산 소진 시 지원이 불가할 수…"
+   "summary": "「 2026 년 강남구 미취업 청년 어학 · 자격시험 응시료 지원사업 」 의 예산이 소진됨에 따라 , 2026. 12. 7. 자로 신청 · 접수가 마감되었음을 알려드립니다 . 12 월 신청 건은 접수순에 따라 예산 범위 내에서 지원금을 지급할 예정이며 , 예산 소진…",
+   "office": "강남구청 일자리정책과"
   },
   {
    "id": "hc-1076753",
@@ -782,7 +1029,11 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-04",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076753/view.do?pgno=1",
-   "summary": "2027년 세곡보건지소 [건강수명플러스 아카데미] 참여자를 모집합니다. 신청기간 2027. 1. 11.(월) ~ 1. 15.(금) 18:00까지 ※선착순 모집 신청방법 모집기간 내 전화 혹은 방문 신청 (02-3423-7007) 수업장소 세곡보건지소 교육실 참여대상…"
+   "summary": "2027년 세곡보건지소 [건강수명플러스 아카데미] 참여자를 모집합니다. 신청기간 2027. 1. 11.(월) ~ 1. 15.(금) 18:00까지 ※선착순 모집 신청방법 모집기간 내 전화 혹은 방문 신청 (02-3423-7007) 수업장소 세곡보건지소 교육실 참여대상…",
+   "office": "강남구 보건소",
+   "period": "2027. 1. 11.(월) ~ 1. 15.(금) 18:00까지",
+   "target": "강남구민",
+   "apply_method": "모집기간 내 전화 혹은 방문 신청 (02-3423-7007)"
   },
   {
    "id": "gp4-1110667",
@@ -792,7 +1043,8 @@
    "category": "공지",
    "publishedAt": "2026-12-04",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110667/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp1-1110670",
@@ -802,7 +1054,19 @@
    "category": "공지",
    "publishedAt": "2026-12-04",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110670/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "fam-n-3313",
+   "title": "2026년 강남구가족센터 11월 업무추진비 사용내역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3313/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "강남구가족센터 업무추진비 사용내역 (2026.11.1.~2026.11.30.) 계정명 적요 일자 금액 기관운영비 팀장 전략회의 운영비 2026.11.3 80,100 원 합계 80,100 원",
+   "office": "강남구 가족센터"
   },
   {
    "id": "hc-1076752",
@@ -812,7 +1076,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-03",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076752/view.do?pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp3-1110668",
@@ -822,7 +1087,8 @@
    "category": "공지",
    "publishedAt": "2026-12-03",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110668/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "hc-1076750",
@@ -832,7 +1098,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-02",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076750/view.do?pgno=1",
-   "summary": "독감 유행이 지속되고 있습니다. 강남구는 건강한 겨울나기를 위해 어린이, 임신부, 65세 이상 어르신 및 강남구 거주 취약계층을 대상으로 인플루엔자(독감) 무료 예방접종을 실시하고 있습니다. 접종 대상자께서는 아래 내용을 참고하시어 예방접종에 적극 참여해 주시기…"
+   "summary": "독감 유행이 지속되고 있습니다. 강남구는 건강한 겨울나기를 위해 어린이, 임신부, 65세 이상 어르신 및 강남구 거주 취약계층을 대상으로 인플루엔자(독감) 무료 예방접종을 실시하고 있습니다. 접종 대상자께서는 아래 내용을 참고하시어 예방접종에 적극 참여해 주시기…",
+   "office": "강남구 보건소"
   },
   {
    "id": "hc-1076749",
@@ -842,7 +1109,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-02",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076749/view.do?pgno=1",
-   "summary": "[비만치료제, 전문의약품입니다] GLP-1 계열 비만치료제는 다이어트 보조제가 아닌 전문의약품으로, 반드시 의사의 처방을 받아 사용해야 합니다. [비만치료제, 누가 사용할 수 있나요?] - 성인: 초기 체질량지수(BMI)가 30 kg/㎡ 이상이거나, BMI 27…"
+   "summary": "[비만치료제, 전문의약품입니다] GLP-1 계열 비만치료제는 다이어트 보조제가 아닌 전문의약품으로, 반드시 의사의 처방을 받아 사용해야 합니다. [비만치료제, 누가 사용할 수 있나요?] - 성인: 초기 체질량지수(BMI)가 30 kg/㎡ 이상이거나, BMI 27…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp4-1110651",
@@ -852,7 +1120,8 @@
    "category": "공지",
    "publishedAt": "2026-12-02",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110651/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp1-1110647",
@@ -862,7 +1131,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-02",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110647/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gp1-1110646",
@@ -872,7 +1142,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-02",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110646/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gp1-1110645",
@@ -882,7 +1153,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-02",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110645/view.do?office=3220057&mid=MC011301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gp1-1110644",
@@ -892,7 +1164,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-02",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110644/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gp1-1110643",
@@ -902,7 +1175,41 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-02",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110643/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "fam-n-3312",
+   "title": "[당첨자발표]2026년 열린마루 설문조사",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3312/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "안녕하세요. 강남구가족센터입니다. 지난 10/19(월)~11/30(월) 오전10시까지 진행된 2026년 열린마루 <센터 만족도 및 욕구조사>참여해 주신 지역주민 여러분께 감사드립니다. 참여자 중 추첨을 통해 선정된 20분께 다이소 모바일 상품권(1만 원권)을 발송해…",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "umppa-6189C44FBB729735E063A60221627141",
+   "title": "「서울시 자녀출산 무주택가구 주거비 지원사업」 25년 선정가구 3회차 지급 증빙서류 제출 안내",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-01",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=6189C44FBB729735E063A60221627141",
+   "summary": "「서울시 자녀출산 무주택가구 주거비 지원사업」 25년 선정가구 3회차 지급 증빙서류 제출 안내문 및 붙임서식(한글, PDF).zip 「서울시 자녀출산 무주택가구 주거비 지원사업 」 - 2025년 선정가구 3회차 지급 증빙서류 제출 안내 - 「서울시 자녀출산 무주택가구…",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "umppa-61883A3C32D2BA33E063A6022162EC93",
+   "title": "2027년 소상공인 민간아이돌봄서비스 이용가구 1차 모집 공고",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-01",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=61883A3C32D2BA33E063A6022162EC93",
+   "summary": "★ 2027년 소상공인 민간아이돌봄서비스 이용가구 1차 모집 공고.pdf 서울시에서는 출산·육아에 어려움을 겪고 있는 소상공인, 워라밸 포인트제 참여기업 및 야간근로자를 대상으로 「민간 아이돌봄서비스 지원사업」 참여자를 모집하고 있습니다. 지원대상, 신청방법…",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "hc-1076748",
@@ -912,7 +1219,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-01",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076748/view.do?pgno=1",
-   "summary": "질병관리청 결핵정책과 -2188 호 (2025. 6. 11.) 와 관련입니다 . 결핵환자 가족접촉자의 신속한 검진과 잠복결핵감염자의 안전한 치료를 위해 「 가족접촉자 검진 · 치료 의료기관 」 및 「 잠복결핵감염 치료 의료기관 」 을 지정 · 운영하고 있습니다…"
+   "summary": "질병관리청 결핵정책과 -2188 호 (2025. 6. 11.) 와 관련입니다 . 결핵환자 가족접촉자의 신속한 검진과 잠복결핵감염자의 안전한 치료를 위해 「 가족접촉자 검진 · 치료 의료기관 」 및 「 잠복결핵감염 치료 의료기관 」 을 지정 · 운영하고 있습니다…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp4-1110606",
@@ -922,7 +1230,8 @@
    "category": "공지",
    "publishedAt": "2026-12-01",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110606/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp3-1110744",
@@ -932,7 +1241,8 @@
    "category": "공지",
    "publishedAt": "2026-12-01",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110744/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gp3-1110615",
@@ -942,7 +1252,8 @@
    "category": "공지",
    "publishedAt": "2026-12-01",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110615/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gp2-1110600",
@@ -952,7 +1263,19 @@
    "category": "공지",
    "publishedAt": "2026-12-01",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110600/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
+  },
+  {
+   "id": "fam-p-1497",
+   "title": "[가족사랑의날 12월] 우리가족 크리스마스 케이크 만들기 참여자 모집",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1497/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "▼신청링크▼ 홍보물 클릭시 신청 링크로 넘어갑니다!",
+   "office": "강남구 가족센터 가족교육팀"
   },
   {
    "id": "gnn-1076747",
@@ -962,7 +1285,19 @@
    "category": "공지",
    "publishedAt": "2026-11-30",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076747/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "자전거 이동수리센터는 동절기(2026년 12월 ~ 2027년 2월) 기간동안 미운영합니다.※양재천 이동수리센터도 미운영해당 기간 내 자전거 수리가 필요하신 경우 수서자전거종합서비스센터에서 수리가 가능하오니 참고하시기 바랍니다.(분야별정보 > 생활/교통 >…"
+   "summary": "자전거 이동수리센터는 동절기(2026년 12월 ~ 2027년 2월) 기간동안 미운영합니다. ※양재천 이동수리센터도 미운영 해당 기간 내 자전거 수리가 필요하신 경우 수서자전거종합서비스센터에서 수리가 가능하오니 참고하시기 바랍니다. (분야별정보 > 생활/교통 >…",
+   "office": "강남구청 교통행정과"
+  },
+  {
+   "id": "fam-n-3311",
+   "title": "[당첨자발표]2026 가족사랑의날 캠페인 11월_사회영역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3311/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "11월 가족사랑의날 당첨자 안내드립니다! 당선작은 소통공간 - 앨범에 게시되었습니다! 26년에 진행되는 가족사랑의날 캠페인은 마무리되었습니다. 27년에도 많은 관심과 참여부탁드립니다!",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gp4-1110592",
@@ -972,7 +1307,19 @@
    "category": "공지",
    "publishedAt": "2026-11-28",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110592/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
+  },
+  {
+   "id": "umppa-6139D19439D48840E063A6022162DE9D",
+   "title": "서울특별시 x GS칼텍스 서울Kixx 프로배구단 ‘다자녀 가족 100가구 무료 초청’",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-27",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=6139D19439D48840E063A6022162DE9D",
+   "summary": "GS 칼텍스 서울 Kixx 프로배구단 홈경기에 서울시 거주 , 다자녀 가족 100 가구를 초청합니다 . 1. 경기일시 : 2026. 12. 10.( 목 ) 19:00 GS 칼텍스 vs 현대건설 힐스테이트 2. 경기장소 : 서울장충체육관 ( 지하철 3 호선 동대입구역…",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "hc-1076745",
@@ -982,7 +1329,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-11-27",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076745/view.do?pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "강남구 보건소"
   },
   {
    "id": "gnn-1076746",
@@ -992,7 +1340,8 @@
    "category": "공지",
    "publishedAt": "2026-11-27",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076746/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "2026년 정기 제4차 안전성조사에서 위해성이 확인된 리콜제품 목록입니다. 기타 문의사항이 있는 경우 국가기술표준원 제품시장관리과(043-870-5421~9) 또는 한국제품안전관리원(1670-4920)으로 연락하여 주시기 바랍니다."
+   "summary": "2026년 정기 제4차 안전성조사에서 위해성이 확인된 리콜제품 목록입니다. 기타 문의사항이 있는 경우 국가기술표준원 제품시장관리과(043-870-5421~9) 또는 한국제품안전관리원(1670-4920)으로 연락하여 주시기 바랍니다.",
+   "office": "강남구청 지역경제과"
   },
   {
    "id": "hc-1076743",
@@ -1002,7 +1351,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-11-26",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076743/view.do?pgno=2",
-   "summary": "수두 는 대상포진 바이러스에 처음 감염되어 생기는 전염성이 매우 강한 급성 발진성 감염질환으로, 2급 법정감염병 입니다. 보통 2주 내외의 잠복기가 있으며 미열, 두통, 피로감 등의 증상후 1~2일 이내 가려움을 동반한 피부발진이 생깁니다. 붉은반점이 수포로 변했다가…"
+   "summary": "수두 는 대상포진 바이러스에 처음 감염되어 생기는 전염성이 매우 강한 급성 발진성 감염질환으로, 2급 법정감염병 입니다. 보통 2주 내외의 잠복기가 있으며 미열, 두통, 피로감 등의 증상후 1~2일 이내 가려움을 동반한 피부발진이 생깁니다. 붉은반점이 수포로 변했다가…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp4-1110572",
@@ -1012,7 +1362,8 @@
    "category": "공지",
    "publishedAt": "2026-11-26",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110572/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp2-1110542",
@@ -1022,7 +1373,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-25",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110542/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp1-1110544",
@@ -1032,7 +1384,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-25",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110544/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "hc-1076741",
@@ -1042,7 +1395,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-11-24",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076741/view.do?pgno=2",
-   "summary": "[카드뉴스] 공부 잘하는 약은 없습니다! ADHD치료제(메틸페니데이트) 안전사용법 [ADHD치료제, 마약류 의약품입니다] ADHD 치료제(메틸페니데이트)는 질병을 치료하기 위해 사용하는 의료용 마약류로, 전문가인 의사의 정확한 진단에 따라 사용해야 합니다. *…"
+   "summary": "[카드뉴스] 공부 잘하는 약은 없습니다! ADHD치료제(메틸페니데이트) 안전사용법 [ADHD치료제, 마약류 의약품입니다] ADHD 치료제(메틸페니데이트)는 질병을 치료하기 위해 사용하는 의료용 마약류로, 전문가인 의사의 정확한 진단에 따라 사용해야 합니다. *…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp4-1110492",
@@ -1052,7 +1406,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-24",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110492/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp4-1110485",
@@ -1062,7 +1417,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-24",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110485/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gnn-1076742",
@@ -1072,7 +1428,8 @@
    "category": "공지",
    "publishedAt": "2026-11-24",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076742/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "강남구 포털, 행정·정보, 공지사항, 공지사항, 담당부서 : 교통행정과"
+   "summary": "",
+   "office": "강남구청 교통행정과"
   },
   {
    "id": "hc-1076740",
@@ -1082,7 +1439,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-11-23",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076740/view.do?pgno=2",
-   "summary": "2026 년 성범죄 경력자 취업 점검 ․ 확인결과 공개 ( 서울특별시 강남구) 『 아동 ․ 청소년의 성보호에 관한 법률 』 제 57 조 제 6 항 및 같은 법 시 행령 제 27 조에 따라 아동 ․ 청소년 관련 기관 등에 대하여 실시한 성범죄 경력자 취업 점검 ․ 확인…"
+   "summary": "2026 년 성범죄 경력자 취업 점검 ․ 확인결과 공개 ( 서울특별시 강남구) 『 아동 ․ 청소년의 성보호에 관한 법률 』 제 57 조 제 6 항 및 같은 법 시 행령 제 27 조에 따라 아동 ․ 청소년 관련 기관 등에 대하여 실시한 성범죄 경력자 취업 점검 ․ 확인…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp2-1110466",
@@ -1092,7 +1450,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-23",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110466/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp1-1110478",
@@ -1102,7 +1461,19 @@
    "category": "공지",
    "publishedAt": "2026-11-23",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110478/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "fam-p-1496",
+   "title": "[초등 느린학습자]가족소통-우주탐험대 참여 가족 모집",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1496/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "2026년 강남구가족센터에서는 12월 5일(토요일) 강남구미래교육센터와 함께하는 <우주탐험대: 별과 행성을 찾아서> 참여 가족을 모집합니다. 아래 안내문 내용을 꼭 숙지한 후! 신청 부탁드립니다. [모집 일시] 11/23(월) 오후 14시~ 선착순 마감시까지 [모집…",
+   "office": "강남구 가족센터 가족상담팀"
   },
   {
    "id": "gp4-1110444",
@@ -1112,7 +1483,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-20",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110444/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gnn-1076738",
@@ -1122,7 +1494,8 @@
    "category": "공지",
    "publishedAt": "2026-11-20",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076738/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "강남구 포털, 행정·정보, 공지사항, 공지사항, 담당부서 : 자원순환과"
+   "summary": "",
+   "office": "강남구청 자원순환과"
   },
   {
    "id": "gnn-1076737",
@@ -1132,7 +1505,19 @@
    "category": "공지",
    "publishedAt": "2026-11-20",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076737/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "강남구 포털, 행정·정보, 공지사항, 공지사항, 담당부서 : 자원순환과"
+   "summary": "",
+   "office": "강남구청 자원순환과"
+  },
+  {
+   "id": "fam-p-1495",
+   "title": "[공동육아나눔터 개포점] 12월 상시프로그램 모모요리-크리스마스 머핀만들기",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1495/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "https://forms.gle/5u53vDHoL43oaGJL8",
+   "office": "강남구 가족센터 공동육아나눔터 개포점"
   },
   {
    "id": "gp2-1110418",
@@ -1142,7 +1527,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-19",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110418/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110407",
@@ -1152,7 +1538,8 @@
    "category": "공지",
    "publishedAt": "2026-11-19",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110407/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110400",
@@ -1162,7 +1549,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-19",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110400/view.do?office=3220058&mid=MC021301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp3-1110390",
@@ -1172,7 +1560,8 @@
    "category": "공지",
    "publishedAt": "2026-11-18",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110390/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gp2-1110396",
@@ -1182,7 +1571,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-18",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110396/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gnn-1076734",
@@ -1192,7 +1582,19 @@
    "category": "공지",
    "publishedAt": "2026-11-18",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076734/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "강남구 시간선택제임기제공무원 나급(도시계획분야) 채용 1차 서류심사 합격자 발표 및 2차 면접심사 안내를 다음과 같이 공고합니다.○ 면접대상자: (붙임)공고문 참조○ 면접일시: 2026. 11. 25.(수) 09:30○ 면접장소: 강남구청 본관 3층 큰회의실○…"
+   "summary": "강남구 시간선택제임기제공무원 나급 ( 도시계획분야 ) 채용 1 차 서류심사 합격자 발표 및 2 차 면접심사 안내를 다음과 같이 공고합니다 . ○ 면접대상자 : ( 붙임 ) 공고문 참조 ○ 면접일시 : 2026. 11. 25.( 수 ) 09:30 ○ 면접장소 :…",
+   "office": "강남구청 도시계획과"
+  },
+  {
+   "id": "umppa-60721A0A5D6C8367E063A6022162BECB",
+   "title": "[엄마 북돋움] 2026년 하반기 수령후기 이벤트 (11.16.~11.27.)",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-17",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=60721A0A5D6C8367E063A6022162BECB",
+   "summary": "수령후기 제출 링크 : 수령후기 제출 링크 :",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "gp2-1110408",
@@ -1202,7 +1604,8 @@
    "category": "공지",
    "publishedAt": "2026-11-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110408/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110386",
@@ -1212,7 +1615,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110386/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110385",
@@ -1222,7 +1626,8 @@
    "category": "공지",
    "publishedAt": "2026-11-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110385/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110384",
@@ -1232,7 +1637,8 @@
    "category": "공지",
    "publishedAt": "2026-11-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110384/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110383",
@@ -1242,7 +1648,8 @@
    "category": "공지",
    "publishedAt": "2026-11-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110383/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110382",
@@ -1252,7 +1659,8 @@
    "category": "공지",
    "publishedAt": "2026-11-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110382/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110379",
@@ -1262,7 +1670,8 @@
    "category": "공지",
    "publishedAt": "2026-11-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110379/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110378",
@@ -1272,7 +1681,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110378/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp2-1110377",
@@ -1282,7 +1692,8 @@
    "category": "공지",
    "publishedAt": "2026-11-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110377/view.do?office=3220058&mid=MC021301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포2동 주민센터"
   },
   {
    "id": "gp4-1110363",
@@ -1292,7 +1703,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-16",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110363/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp4-1110357",
@@ -1302,7 +1714,8 @@
    "category": "공지",
    "publishedAt": "2026-11-16",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110357/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp3-1110353",
@@ -1312,7 +1725,8 @@
    "category": "공지",
    "publishedAt": "2026-11-16",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110353/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gp3-1110352",
@@ -1322,7 +1736,30 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-16",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110352/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
+   "id": "fam-p-1493",
+   "title": "[원픽]AI시대에 더 중요한 질문력과 문해력 -NIE로 공부하는 힘 키우기-",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1493/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "2026년 강남구가족센터에서 강남구 주민을 위한 가족생활 특강 <원픽>을 운영합니다. 우리아이의 읽기 습관과 생각하는 힘을 키워주고 싶다면?? 11월 28일(토요일) '신문 한 장으로 키우는 질문력과 문해력' 양육자 특강을 통해 알아보세요~! 아래 교육과 관련한…",
+   "office": "강남구 가족센터 가족상담팀"
+  },
+  {
+   "id": "fam-p-1492",
+   "title": "★참여자 모집★[공감터치_미니풀밧데리/다요인지능검사 포함]초등5,6학년 검사와 탐색을 통한 맞춤형 부모자녀 관계컨설팅 프로그램",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1492/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "2026년 초등 5,6학년 자녀를 둔 부모자녀 '공감터치'(미니풀밧데리 검사 진행) 안녕하세요? 강남구가족센터입니다. 2026년 공감터치 프로그램은 11월 18일부터 매주 수요일 오전 10시(학부모만 참석_11/18, 11/25, 12/2, 12/9) 비대면…",
+   "office": "강남구 가족센터 가족상담팀"
   },
   {
    "id": "gp1-1110313",
@@ -1332,7 +1769,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-12",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110313/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gp1-1110304",
@@ -1342,7 +1780,58 @@
    "category": "육아·보건",
    "publishedAt": "2026-11-12",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110304/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "fam-p-1491",
+   "title": "[열린마루] 다문화가족 여러분의 의견을 들려주세요!",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1491/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "안녕하세요. 강남구가족센터입니다.^^ 다문화가족 여러분의 이야기를 듣고자 2026년 프로그램 이용 만족도 및 2027년 프로그램 의견조사 를 진행합니다. 센터 프로그램에 참여하며 좋았던 점과 아쉬웠던 점, 앞으로 필요한 서비스와 참여하고 싶은 프로그램에 대해…",
+   "office": "강남구 가족센터 가족교육팀",
+   "period": "2026년 12월 14일(월) 오전 10시까지",
+   "target": "강남구에 거주하는 다문화가족",
+   "apply_method": "홍보지의 QR코드를 통해 온라인 설문 참여"
+  },
+  {
+   "id": "fam-p-1490",
+   "title": "[행복한 거북이네] 경계선 지능 및 발달장애 자녀 가족 대상 문화체험 활동_우리가족 크리스마스 이야기",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1490/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "[행복한 거북이네] 경계선 지능 및 발달장애 자녀 가족 대상 프로그램 강남구가족센터에서는 경계선 지능 및 발달장애 자녀가족 대상의 체험프로그램 및 욕구설문조사를 실시합니다. ■참여대상: 강남구 내 경계선 지능 및 발달장애자녀 가족(체험별 40가족) ■신청기간:…",
+   "office": "강남구 가족센터 가족상담팀",
+   "period": "2026.11.9(월)~11.18(수)",
+   "target": "강남구 내 경계선 지능 및 발달장애자녀 가족(체험별 40가족)",
+   "apply_method": "온라인 구글 신청서 제출"
+  },
+  {
+   "id": "fam-n-3309",
+   "title": "[아이돌봄] 2026년 3차 강남구 신규 아이돌봄사 면접전형 합격자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3309/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "2026년 3차 강남구 신규 아이돌봄사 면접전형 합격자 발표 강남구가족센터 아이돌봄사 채용에 참여해주신 많은 분께 진심으로 감사드리며 아래와 같이 면접전형 합격자를 발표합니다. <아이돌봄사 면접전형 결과> - 면접전형 합격자(H.P 뒤4자리) 김*5187…",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "umppa-5FFC89A6B42847B0E063A6022162CA1B",
+   "title": "[12월 서울팅 모집] 서울시 미혼남녀를 '야장'에 초대합니다.",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-11",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5FFC89A6B42847B0E063A6022162CA1B",
+   "summary": "♡ 12월 서울팅에 초대합니다. ♡ 신청 바로가기",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "hc-1076726",
@@ -1352,7 +1841,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-11-11",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076726/view.do?pgno=2",
-   "summary": "쯔쯔가무시증 을 옮기는 털진드기의 발생이 최근 꾸준히 증가하고 있습니다. 털진드기는 10 월 중순 이후 평균기온이 약 20 ℃ 아래로 내려가는 시기부터 증가하여 10~20 ℃에서 높은 수준을 보인 뒤 , 10 ℃ 미만으로 기온으로 떨어지며 점차 감소합니다. 따라서…"
+   "summary": "쯔쯔가무시증 을 옮기는 털진드기의 발생이 최근 꾸준히 증가하고 있습니다. 털진드기는 10 월 중순 이후 평균기온이 약 20 ℃ 아래로 내려가는 시기부터 증가하여 10~20 ℃에서 높은 수준을 보인 뒤 , 10 ℃ 미만으로 기온으로 떨어지며 점차 감소합니다. 따라서…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp3-1110272",
@@ -1362,7 +1852,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-11",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110272/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gp1-1110296",
@@ -1372,7 +1863,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-11",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110296/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gp1-1110295",
@@ -1382,7 +1874,33 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-11",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110295/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "fam-p-1489",
+   "title": "[온가족보듬] 강남세브란스병원과 함께하는 한부모가족 건강검진 지원사업 건강동행 프로젝트 참여자 모집",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-11",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1489/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "강남구가족센터에서는 강남세브란스병원과 연계하여 한부모가족의 건강관리와 질병 예방을 위한 무료 건강검진 지원사업 을 진행합니다. 평소 건강검진을 받기 어려웠던 한부모가족의 많은 관심과 신청 바랍니다. 1. 신청 안내 신청기간: 2026. 11. 9.(월) ~ 11…",
+   "office": "강남구 가족센터 가족상담팀",
+   "period": "2026. 11. 9.(월) ~ 11. 20.(금)",
+   "apply_method": "구글 폼 설문지 작성 →클릭!!",
+   "apply_url": "https://forms.gle/mpwFjy4StnP4xSpi9"
+  },
+  {
+   "id": "fam-n-3308",
+   "title": "2026년 강남구가족센터 10월 업무추진비 사용내역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-11",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3308/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "강남구가족센터 업무추진비 사용내역 (2026.10.1.~2026.10.31.) 계정명 적요 일자 금액 기관운영비 유관기관 개청 축하 화분 발송 2026.10.7. 50,000 원 기관운영비 서울시가족센터 직원교육 운영강사 , 담당직원 간식 구입 2026.10.27…",
+   "office": "강남구 가족센터"
   },
   {
    "id": "hc-1076724",
@@ -1392,7 +1910,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-11-10",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076724/view.do?pgno=2",
-   "summary": "최근 콩고민주공화국 (DR 콩고 ) 에서 에볼라바이러스병 유행이 지속되는 가운데 , 케냐에 이어 나이지리아에서도 해외 유입 사례가 확인되었습니다 . 이에 질병관리청은 11 월 9 일부터 나이지리아를 중점검역관리지역으로 추가 지정하고 검역을 강화했습니다…"
+   "summary": "최근 콩고민주공화국 (DR 콩고 ) 에서 에볼라바이러스병 유행이 지속되는 가운데 , 케냐에 이어 나이지리아에서도 해외 유입 사례가 확인되었습니다 . 이에 질병관리청은 11 월 9 일부터 나이지리아를 중점검역관리지역으로 추가 지정하고 검역을 강화했습니다…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp4-1110258",
@@ -1402,7 +1921,20 @@
    "category": "공지",
    "publishedAt": "2026-11-10",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110258/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
+  },
+  {
+   "id": "umppa-5FD5DDCD284486ACE063A60221624089",
+   "title": "자녀출산 무주택가구 주거비 지원 설문조사 시행 안내 (※'26년 상반기 선정가구 대상)",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5FD5DDCD284486ACE063A60221624089",
+   "summary": " 조사목적 - 사업 참여가구의 이용 경험, 의견 등을 조사하여 성과분석, 운영 개선 및 시민 소통, 홍보 등에 활용  조사근거 - 서울시 시민소통 활성화에 관한 조례 제7조  조사대상 - 자녀출산 무주택가구 주거비 지원을 받은 가구(※2026년 상반기 선정가구)…",
+   "office": "서울시 탄생육아 몽땅정보통",
+   "period": "26.11.10.(화 )~26.11.20.(금 )."
   },
   {
    "id": "gp4-1110431",
@@ -1412,7 +1944,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-09",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110431/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp4-1110228",
@@ -1422,7 +1955,8 @@
    "category": "공지",
    "publishedAt": "2026-11-09",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110228/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp4-1110207",
@@ -1432,7 +1966,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-09",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110207/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp4-1110201",
@@ -1442,7 +1977,8 @@
    "category": "공지",
    "publishedAt": "2026-11-09",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110201/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
   },
   {
    "id": "gp1-1110210",
@@ -1452,7 +1988,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-09",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110210/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
   },
   {
    "id": "gp1-1110206",
@@ -1462,7 +1999,67 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-09",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110206/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "fam-p-1494",
+   "title": "[공동육아나눔터 개포점]11월 모모놀이터_크리스마스 액세서리 만들기",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1494/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "https://forms.gle/KhpF8oDQXw8i1Z9p9",
+   "office": "강남구 가족센터 공동육아나눔터 개포점"
+  },
+  {
+   "id": "fam-p-1488",
+   "title": "[GnG가족성장학교]엄마와 딸, 마음 한 송이 꽃 한 바구니 참여자 모집",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1488/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "엄마와 딸이 함께하는 특별한 데이트, 어떠세요? 다가오는 12월, GNG가족성장학교에서 엄마와 딸을 위한 특별한 시간을 마련했습니다. 서로의 마음을 나누고 꽃바구니를 함께 만들며 소중한 추억을 쌓아보세요. 강남구가족센터 「엄마와 딸, 마음 한 송이 꽃 한 바구니」에…",
+   "office": "강남구 가족센터 가족교육팀",
+   "period": "2026년 11월 9일(월) 14:00부터 선착순 마감",
+   "target": "강남구 거주·생활권 엄마와 30세 이상 딸 5팀",
+   "apply_method": "온라인 신청서 제출 후→ 참가비를 납부(개별안내예정)"
+  },
+  {
+   "id": "fam-p-1486",
+   "title": "★강남구가족센터 제2회 우수 후기 공모 ★",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1486/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "★강남구가족센터 제2회 우수 후기 공모★ 2026년 강남구가족센터와 함께하였다면 누구나 참여 가능합니다! ■ 참가형식 : A4 2장 이내(필수) + 사진(선택) ■ 참가방법 : 이메일 제출(yelee@gngfamily.net) ■ 시상내역 - 최고예요 2명 / 이마트…",
+   "office": "강남구 가족센터 경영기획팀"
+  },
+  {
+   "id": "fam-p-1485",
+   "title": "★강남구가족센터 미션 N행시 공모★",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1485/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "강남구가족센터 미션은 [사람을 잇는 일상의 행복 발견] 입니다! **원하는 제시어를 골라 작성 후 구글폼을 통해 제출해주세요:) ■ 제시어 : 일상 / 행복 / 발견 ■ N행시 내용 : 2026년을 마무리하며 가족센터에 남기는 한마디 ■ 참여기간 : 11/9(월) ~…",
+   "office": "강남구 가족센터 경영기획팀",
+   "period": "11/9(월) ~ 12/9(수)"
+  },
+  {
+   "id": "fam-n-3307",
+   "title": "[아이돌봄] 2026년 3차 강남구 신규 아이돌봄사 서류전형 합격자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3307/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "2026년 3차 강남구 신규 아이돌보미 서류 합격자 발표 강남구가족센터 소속 아이돌봄사 채용에 참여해주신 많은 분들께 진심으로 감사드리며 아래와 같이 서류심사 합격자를 발표합니다. <아이돌보미 서류심사 결과> ★서류전형 합격자(이름/HP뒷번호4자리) 김* 5187…",
+   "office": "강남구 가족센터"
   },
   {
    "id": "hc-1076720",
@@ -1472,7 +2069,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-11-06",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076720/view.do?pgno=2",
-   "summary": "최근 의료기관 내 C형간염 집단발생 사례가 발생함에 따라, 혈액매개 감염 예방을 위한 철저한 감염관리가 요구됩니다. 의료기관 관계자께서는 의료기구 및 환경 소독, 안전한 주사 실천 등 교차오염 예방에 각별히 유의하여 주시기 바라며, C형간염 정보 및 예방수칙을…"
+   "summary": "최근 의료기관 내 C형간염 집단발생 사례가 발생함에 따라, 혈액매개 감염 예방을 위한 철저한 감염관리가 요구됩니다. 의료기관 관계자께서는 의료기구 및 환경 소독, 안전한 주사 실천 등 교차오염 예방에 각별히 유의하여 주시기 바라며, C형간염 정보 및 예방수칙을…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gp4-1110432",
@@ -1482,7 +2080,19 @@
    "category": "공지",
    "publishedAt": "2026-11-06",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110432/view.do?office=3220060&mid=MC031301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포4동 주민센터"
+  },
+  {
+   "id": "fam-n-3306",
+   "title": "강남구가족센터 우수 후기 공모 양식",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-06",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3306/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "<강남구가족센터 제2회 우수 후기 공모> 2026년 강남구가족센터와 함께였다면 누구나 가능합니다! 강남구가족센터와 함께한 추억을 나눠주세요:)",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gp3-1110585",
@@ -1492,7 +2102,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-05",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110585/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gp3-1110584",
@@ -1502,7 +2113,41 @@
    "category": "공지",
    "publishedAt": "2026-11-05",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110584/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
+   "id": "gaepo-lib-1759954",
+   "title": "[개축 진행 상황 공유] 골조공사 진행 중",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-05",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1759954&manage_idx=145&menu_idx=25",
+   "summary": "개포도서관은 2026년 11월 현재, 땅 파기를 마치고 골조공사를 진행하고 있습니다. 뼈대를 차곡차곡. 2028년, 더 좋은 모습으로 돌아올 개포도서관을 기대해주시기 바랍니다.",
+   "office": "개포도서관 정보자료과"
+  },
+  {
+   "id": "fam-p-1487",
+   "title": "2026 언어발달 부모교육 [다문화가정의 영·유아 자녀 언어촉진]",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-04",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1487/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "2026 언어발달 부모교육 [ 다문화가정의 영 · 유아 자녀 언어촉진] • 일시 : 11 월 14 일 ( 토 ) 10 시 - 12 시 • 대상 : 부 · 모 중 한명이 외국인인 가정 ( 한국계 외국인 포함 ) ( 부 · 모 모두 참여 가능 ) • 내용 : ① 연령별…",
+   "office": "강남구 가족센터 다문화팀"
+  },
+  {
+   "id": "umppa-5F5800CB15B6AAB4E063A602216289E7",
+   "title": "서울 아이동행 UP 행사 안내 및 참여자 모집",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-03",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5F5800CB15B6AAB4E063A602216289E7",
+   "summary": "아이 키우기 좋은 도시, 아이와 함께 행복한 서울, \" 서울 아이동행 UP \" 저출생 대응정책 성과 공유회 및 민선 9기 비전 발표회에 양육자 여러분을 초대합니다. 서울시의 저출생 대응 정책과 함께 만들어온 변화를 시민 여러분과 나누고, 아이와 양육자가 함께 행복한…",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "hc-1076708",
@@ -1512,7 +2157,44 @@
    "category": "혜택·지원",
    "publishedAt": "2026-11-02",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076708/view.do?pgno=2",
-   "summary": "서울체력장 강남센터 운영 안내 내 체력은 어느 정도일까요? 서울체력장 강남센터에서 체력을 측정하고 나에게 맞는 운동 방법을 알아보세요! 과학적인 체력측정과 개인별 맞춤형 운동 상담을 제공하는 서울체력장 강남센터 를 운영하오니 많은 관심과 참여 바랍니다. ■ 이용 대상…"
+   "summary": "서울체력장 강남센터 운영 안내 내 체력은 어느 정도일까요? 서울체력장 강남센터에서 체력을 측정하고 나에게 맞는 운동 방법을 알아보세요! 과학적인 체력측정과 개인별 맞춤형 운동 상담을 제공하는 서울체력장 강남센터 를 운영하오니 많은 관심과 참여 바랍니다. ■ 이용 대상…",
+   "office": "강남구 보건소",
+   "target": "만 19세 이상 서울시민"
+  },
+  {
+   "id": "fam-p-1484",
+   "title": "★강남구가족센터 온라인 홍보 캠페인★",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-02",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1484/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "<강남구가족센터 홍보 캠페인> 강남구가족센터 미션은 \" 사람을 잇는, 일상의 행복 발견 \"입니다. 센터 프로그램으로 발견한 일상의 행복을 나눠주세요! 추첨을 통해 편의점 쿠폰을 드립니다! 센터 프로그램 참여를 놓쳤다면 우리 가족 일상의 행복을 나눠주세요^^ ■…",
+   "office": "강남구 가족센터 경영기획팀",
+   "period": "11/2(월) ~ 11/30(월)까지"
+  },
+  {
+   "id": "fam-n-3305",
+   "title": "[당첨자발표]2026 가족사랑의날 캠페인 10월_국어영역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-02",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3305/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "10월 가족사랑의날 캠페인 당첨자 발표합니다^^ 기프티콘은 개별 문자로 발송되었습니다. 감사합니다.",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-p-1483",
+   "title": "[가족사랑의날] 11월 가족사랑의날 : 간식 배달-우리가족이 만드는 피자설기",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-28",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1483/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "추운 겨울 바람이 드는 11월, 가족과 함께 맛있는 간식을 만들면서 가족사랑을 실천할 강남구 거주 및 생활권 가족들을 모집합니다! ★ 신청링크 : https://forms.gle/fqWn2ahLtEo47be9A ★ 문의. 070-7458-2243 가족교육팀",
+   "office": "강남구 가족센터 가족교육팀",
+   "apply_url": "https://forms.gle/fqWn2ahLtEo47be9A"
   },
   {
    "id": "hc-1076706",
@@ -1522,7 +2204,56 @@
    "category": "육아·보건",
    "publishedAt": "2026-10-27",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076706/view.do?pgno=2",
-   "summary": "* 질병관리청에서 '2026 년 의원급 의료기관 ( 의원 , 치과의원 , 한의원 ) 감염관리 실태조사 ' 를 다음과 같이 실시할 예정이오니 참고하시기 바랍니다 . □ 목적 ○ 의원급 의료기관의 감염관리 현황 및 장애요인을 파악하여 의료관련감염 예방 · 관리와 감염관리…"
+   "summary": "* 질병관리청에서 '2026 년 의원급 의료기관 ( 의원 , 치과의원 , 한의원 ) 감염관리 실태조사 ' 를 다음과 같이 실시할 예정이오니 참고하시기 바랍니다 . □ 목적 ○ 의원급 의료기관의 감염관리 현황 및 장애요인을 파악하여 의료관련감염 예방 · 관리와 감염관리…",
+   "office": "강남구 보건소"
+  },
+  {
+   "id": "fam-p-1482",
+   "title": "[에코플러스]가족활동-커피박으로 만나는 신라 유물-",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-27",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1482/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "2026년 에코플러스 가족활동 <커피박으로 만나는 신라 유물> 프로그램을 아래와 같이 진행합니다. 아래 내용 및 홍보지(이미지 등)를 모두 꼭 확인하고 기한 내 참여 가능하신 가족분들은 신청해주세요. [프로그램 안내] - 모집기간: 11/5(목) 오전 10시…",
+   "office": "강남구 가족센터 가족상담팀",
+   "period": "11/5(목) 오전 10시",
+   "target": "강남구 거주 2인이상 가족",
+   "apply_method": "키트수령 / 가정 내 활동참여&문자로 안내드리는 영상시청 / 온라인 후기제출"
+  },
+  {
+   "id": "fam-p-1481",
+   "title": "[원픽]11월 28일(토) 양육자특강 -신문한장으로 키우는 질문력,문해력: NIE로 공부하는 힘 키우기-",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-27",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1481/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "2026년 강남구가족센터에서 강남구 주민을 위한 가족생활 특강 <원픽>을 운영합니다. 11월 28일(토요일) '신문 한 장으로 키우는 질문력과 문해력' 양육자 특강을 진행합니다. 교육과 관련한 안내문 내용을 꼭 숙지한 후! 신청 부탁드립니다.^^ [신청접수 기간]…",
+   "office": "강남구 가족센터 가족상담팀"
+  },
+  {
+   "id": "umppa-5EBD40E8DD357C1AE063A60221625B54",
+   "title": "서울시 데이터센터 장비 교체에 따른 서비스 중단 안내('26.11.2.(월) 19:00 ~ 20:00)",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-10-26",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5EBD40E8DD357C1AE063A60221625B54",
+   "summary": "안녕하세요. 탄생육아 몽땅정보통 운영자입니다. 서울시 데이터센터 장비 교체 작업으로 인해 탄생육아 몽땅정보통의 모든 서비스가 일시 중단 되오니, 이용에 참고하시기 바랍니다. ○ 중단일시 : 2026.11.2.(월) 19:00 ~ 20:00 ○ 중단 서비스 : 탄생육아…",
+   "office": "서울시 탄생육아 몽땅정보통",
+   "apply_method": "마이페이지 → 1"
+  },
+  {
+   "id": "fam-p-1480",
+   "title": "[공동육아나눔터 개포점]11월 모모요리_바질크림빠네파스타 만들기",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-23",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1480/view.do?mid=gngfamily_program&pgno=2",
+   "summary": "https://forms.gle/qsZLaaxEiBHzfg1a6",
+   "office": "강남구 가족센터 공동육아나눔터 개포점"
   },
   {
    "id": "hc-1076702",
@@ -1532,7 +2263,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-10-22",
    "url": "https://health.gangnam.go.kr/web/community/notice/1076702/view.do?pgno=2",
-   "summary": "🥈 우수상 「 한 알의 호기심 , 평생의 후회 」 ( 김 ○ 영 ) \" 시험 기간인데 딱 한 번만 … ?\" 그 한 알이 어디까지 이어질지 따라가 봅니다 . ADHD 치료제와 다이어트약 오남용 , 온라인 불법 거래까지 가벼운 호기심이 중독과 건강 악화로 번지는 과정을…"
+   "summary": "🥈 우수상 「 한 알의 호기심 , 평생의 후회 」 ( 김 ○ 영 ) \" 시험 기간인데 딱 한 번만 … ?\" 그 한 알이 어디까지 이어질지 따라가 봅니다 . ADHD 치료제와 다이어트약 오남용 , 온라인 불법 거래까지 가벼운 호기심이 중독과 건강 악화로 번지는 과정을…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gne-1070966",
@@ -1542,7 +2274,86 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-10-22",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070966/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 일자리정책과"
+   "summary": "",
+   "office": "강남구청 일자리정책과"
+  },
+  {
+   "id": "gncare-5E63238D890972D6E063A602216289ED",
+   "title": "[강남구육아종합지원센터] 양육자 교육 및 프로그램 '초등학교 입학 함께 준비하기'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-22",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5E63238D890972D6E063A602216289ED",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 우리 아이 초등학교 입학에 대해 현직 초등학교 선생님이자 '두근두근 초등학교 입학'의 저자 하유정 선생님과 함께 알아보아요. 아래 링크를 통해 신청 바랍니다. 신청바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1762",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5E61D447105493FBE063A6022162DF9A",
+   "title": "[강남구육아종합지원센터] 양육자 교육 및 프로그램 'PAT를 활용한 나의 양육 세우기'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-22",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5E61D447105493FBE063A6022162DF9A",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 우리 아이 잘 키우고 있는지 'PAT(부모양육태도검사지)'를 통해 체크하고 바람직한 양육법을 알아보아요. 아래 링크를 통해 신청 바랍니다. 신청 바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1764",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5E60227DBA5033C1E063A60221627004",
+   "title": "[강남구육아종합지원센터] 양육자 및 교육 프로그램 '편식 예방 식습관 지도법'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-22",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5E60227DBA5033C1E063A60221627004",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 우리 아이 편식지도법, 감각통합 박사님인 안선정 교수님과 함께 알아보아요. 아래 링크를 통해 신청 바랍니다. 신청 바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1765",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "fam-p-1479",
+   "title": "[다문화자녀 성장지원사업]영어동화미술_어울림 영어 공작",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "혜택·지원",
+   "publishedAt": "2026-10-22",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1479/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "그림책 속 흥미진진한 이야기가 나만의 멋진 예술 작품으로 변신합니다! 강남구가족센터가 다문화가정 초등학교 1~2학년 친구들을 위한 창의 융합 프로그램 <어울림 영어 공작소>를 엽니다. 원서 스토리텔링을 통해 쉽고 자연스럽게 영어를 접하고, 오감을 자극하는 창의 미술…",
+   "office": "강남구 가족센터 다문화가족팀",
+   "apply_url": "https://forms.gle/29EoLzB9YBBjL9kD8"
+  },
+  {
+   "id": "fam-p-1476",
+   "title": "[공동육아나눔터 수서점] 11월 공육요리_달콤한 미리 크리스마스! 가족과 함께 만드는 크리스마스 과자집",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-22",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1476/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "신청Url: https://docs.google.com/forms/d/e/1FAIpQLSd3rnmryKaYYFip7NOMmi-MsmZO-rpe5fKNAvdJ9abZr6hjgg/viewform?usp=dialog",
+   "office": "강남구 가족센터 공동육아나눔터 수서점"
+  },
+  {
+   "id": "fam-p-1475",
+   "title": "[동화구연] 독서의 계절 가을, 재미있는 이야기와 책놀이 〈가을 동화놀이터〉",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-21",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1475/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "독서의 계절 가을, 도란도란 모여 앉아 재밌는 동화구연과 책놀이 함께해요! *센터 동화구연 강사 과정을 수료한 이야기 선생님들의 열정 가득 재능기부로 진행됩니다. *동화구연 재능기부 동아리 \"도란도란 이야기샘\" ■참여대상: 4세~7세('23년생~'20년생) 아동…",
+   "office": "강남구 가족센터 가족교육팀",
+   "target": "4세~7세('23년생~'20년생) 아동 *보호자 동참 가능",
+   "apply_method": "온라인 신청서 제출(10/28 수요일까지, 선착순 마감)"
   },
   {
    "id": "gp3-1109950",
@@ -1552,7 +2363,97 @@
    "category": "공지",
    "publishedAt": "2026-10-20",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1109950/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
+   "id": "fam-p-1478",
+   "title": "[공동육아나눔터 개포점]11월 상시프로그램_트니트니",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-19",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1478/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "https://forms.gle/NvWKrNsC7acqgR7G9",
+   "office": "강남구 가족센터 공동육아나눔터 개포점"
+  },
+  {
+   "id": "fam-p-1477",
+   "title": "[공동육아나눔터 개포점]11월 상시프로그램_모모 오감놀이",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-19",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1477/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "https://forms.gle/N4dnoYA5EneUXXwQ9",
+   "office": "강남구 가족센터 공동육아나눔터 개포점"
+  },
+  {
+   "id": "fam-p-1474",
+   "title": "[예비 고등학생 부모교육] AI와 함께하는 고등학교 준비노트",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-19",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1474/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "안녕하세요. 강남구가족센터입니다.^^ 자녀의 고등학교 진학, 어떻게 준비하면 좋을까요? 달라지는 학습부터 진로·진학 설계까지, AI 활용법과 함께 알아보는 시간에 보호자 여러분을 초대합니다! ■ 대상: 중학교 2~3학년 자녀를 둔 보호자 15명 ■ 모집:…",
+   "office": "강남구 가족센터 가족교육팀",
+   "target": "중학교 2~3학년 자녀를 둔 보호자 15명"
+  },
+  {
+   "id": "fam-p-1473",
+   "title": "[GNG가족성장학교/참여대상자 확대] 둘이 하면 쉬운 살림, 맞살림 레시피 (★유튜버 장끼남 강의)",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "혜택·지원",
+   "publishedAt": "2026-10-19",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1473/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "함께 배우고, 함께 만들어가는 우리 집 살림 루틴! ‘정끼남’ 김진선 강사와 함께하는 맞살림 교육과 도자기 컵 페인팅 데이트에 신혼부부 여러분을 초대합니다.^^ ■ 대상: 예비신혼부부 및 결혼 5년 차 이내 신혼부부 10쌍 ■ 모집: 10/19(월) 14:00부터…",
+   "office": "강남구 가족센터 가족교육팀",
+   "target": "예비신혼부부 및 결혼 5년 차 이내 신혼부부 10쌍"
+  },
+  {
+   "id": "fam-p-1472",
+   "title": "[열린마루] 2026년 만족도 및 2027년 욕구조사에 참여해 주세요!",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-19",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1472/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "안녕하세요. 강남구가족센터입니다.^^ 지역주민 여러분의 의견을 듣는 「열린마루」를 진행합니다. 강남구가족센터를 이용하며 느끼셨던 점과 앞으로 함께하고 싶은 상담·교육·문화활동에 대한 의견을 들려주세요. 보내주신 의견은 향후 센터 운영과 프로그램 기획을 위한 소중한…",
+   "office": "강남구 가족센터 가족교육팀",
+   "period": "2026.10.19(월)~ 2026년 11월 30일(월) 오전 10시까지",
+   "target": "강남구 지역주민 누구나",
+   "apply_method": "홍보지 내 QR코드를 통해 온라인 설문 참여"
+  },
+  {
+   "id": "fam-p-1471",
+   "title": "[온보듬자조모임] 아동 집단놀이치료 - 리듬톡톡 마음톡톡 참여자 모집",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-19",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1471/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "우리 아이의 사회성과 집중력 향상을 위한 집단놀이치료 프로그램 <리듬톡톡, 마음톡톡> 참여자 모집 아이들은 악기와 음악, 다양한 단체놀이를 통해 친구들과 소통하고 협력하는 방법을 배워요! 부모님들도 자녀 양육에 대한 경험과 고민을 나누며 서로 공감하고 소통할 수…",
+   "office": "강남구 가족센터 가족상담팀",
+   "target": "강남구에 거주하거나 생활권을 둔 초등학교 1~3학년 위기가족 자녀",
+   "apply_method": "구글폼 설문지 작성 → 참여 확정 안내",
+   "apply_url": "https://forms.gle/xaAJ7mXTfq6fo1HX6"
+  },
+  {
+   "id": "fam-p-1470",
+   "title": "[강남구가족센터] 2026 예비부부교실 〈둘이, 하나: 한 걸음 더〉 참여자를 모집합니다.",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-19",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1470/view.do?mid=gngfamily_program&pgno=3",
+   "summary": "강남구가족센터 2026년 예비부부교실 <둘이, 하나: 한 걸음 더> 참여 커플을 모집합니다. 예비부부교실 그 후, 우리는 어떻게 달라졌을까요? <둘이, 하나: 한 걸음 더>는 강남구가족센터 예비부부교실 수료한 커플에게만 제공되는 특별 상담 프로그램 으로, 전문 상담사…",
+   "office": "강남구 가족센터 가족교육팀",
+   "period": "10/19(월)~, 선착순 접수",
+   "target": "강남구가족센터 예비부부교실을 수료한 예비/신혼부부 5쌍(10명)",
+   "apply_method": "구글폼 접수 > 패밀리넷 등록 > 최종 선정",
+   "apply_url": "https://forms.gle/QTDK1fPedqFbxdud7"
   },
   {
    "id": "gne-1070965",
@@ -1562,7 +2463,19 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-10-16",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070965/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 압구정동"
+   "summary": "",
+   "office": "강남구청 압구정동"
+  },
+  {
+   "id": "fam-n-3304",
+   "title": "[아이돌봄] 2026년 3차 강남구 신규 아이돌보미 채용 공고",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-10-14",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3304/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gp3-1109859",
@@ -1572,7 +2485,19 @@
    "category": "혜택·지원",
    "publishedAt": "2026-10-13",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1109859/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
+   "id": "fam-n-3303",
+   "title": "2026년 강남구가족센터 9월 업무추진비 사용내역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-13",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3303/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "강남구가족센터 업무추진비 사용내역 (2026.9.1.~2026.9.30.) 계정명 적요 일자 금액 기관운영비 2026 년 3 분기 운영위원회 다과비 2026.9.22. 68,500 원 합계 68,500 원",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gp3-1109813",
@@ -1582,7 +2507,8 @@
    "category": "육아·보건",
    "publishedAt": "2026-10-12",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1109813/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gne-1070964",
@@ -1592,7 +2518,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-10-12",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070964/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 장애인복지과"
+   "summary": "",
+   "office": "강남구청 장애인복지과"
   },
   {
    "id": "gp3-1109746",
@@ -1602,7 +2529,95 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-10-08",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1109746/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
+   "id": "gncare-5D5006DD2869032BE063A6022162F3B5",
+   "title": "[강남구육아종합지원센터] 11월 공통 부모교육 '영유아 기질 이해'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-08",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5D5006DD2869032BE063A6022162F3B5",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 우리 아이의 기질적 특성을 파악하고, 우리 아이의 강점을 키우는 양육방법을 알아보는 프로그램입니다. 많은 관심과 신청 부탁드립니다. 신청 바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1768",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5D476E4D57FD5818E063A60221620C74",
+   "title": "[강남구육아종합지원센터] 11월 공통 부모교육 '안전하고 건강한 우리 집'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-08",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5D476E4D57FD5818E063A60221620C74",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 건강하고 안전한 육아를 위해 우리 집 환경을 점검해보고, 발달에 적합한 가정환경 및 지속가능한 양육을 위한 육아 환경을 계획해 보는 프로그램입니다. 많은 관심과 신청 부탁드립니다. 신청 바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1767",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gaepo-lib-1757488",
+   "title": "🌊 2026 북웨이브 캠페인 참여자 만족도조사 안내",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-07",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1757488&manage_idx=145&menu_idx=25",
+   "summary": "🌊 2026 북웨이브 캠페인 참여자 만족도조사 안내 「2026 북웨이브 캠페인」 참여자의 의견을 듣고 2027년 북웨이브 정책과 프로그램 개선에 반영하고자 참여자 만족도조사를 실시하오니, 많은 참여 부탁드립니다. ➡️ 만족도조사 바로가기!(클릭)",
+   "office": "개포도서관 정보자료과"
+  },
+  {
+   "id": "gaepo-lib-1757461",
+   "title": "[희망도서] 2026년 희망도서 신청 마감 안내 (10.20. 화)",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-10-07",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1757461&manage_idx=145&menu_idx=25",
+   "summary": "개포도서관 희망도서 서비스를 이용해주셔서 감사합니다. 2026년 희망도서 구입예산이 소진됨에 따라 희망도서 신청을 마감합니다. ★신청 마감일: ~2026. 10. 20.(화) ※ 마감 이후 신청도서는 자동 취소 ※ 2027년 희망도서신청은 예산 배정 후 안내 예정",
+   "office": "개포도서관 정보자료과"
+  },
+  {
+   "id": "gncare-5CBD37AEE1DF2296E063A60221625F17",
+   "title": "[강남구육아종합지원센터] 맞춤형 영유아 발달지원 사업",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-01",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5CBD37AEE1DF2296E063A60221625F17",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 영유아 발달 및 양육에 대한 전반적인 상담이 진행됩니다. 아래 링크를 통해 신청 바랍니다. ★ 신청바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=05&menuid=02&groupid=02",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "fam-n-3302",
+   "title": "[당첨자발표]2026 가족사랑의날 캠페인 9월_역사 영역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-01",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3302/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "9월 가족사랑의날 캠페인 <역사영역> 당첨자 발표합니다! 10월도 많은 관심과 참여부탁드립니다^^",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "umppa-5C9A6FA3E684CC2AE063A602216210C0",
+   "title": "서울커리업 인턴십 참여자 5차 모집",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-09-29",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5C9A6FA3E684CC2AE063A602216210C0",
+   "summary": "[별첨] 사업자등록증 관련 사실 확인서0.hwp 2026년 서울커리업 인턴십 참여자 5차 모집 공고.pdf ▶ 모집 기간 : 2026. 9. 29.(화) ~ 10. 12.(월) ▶ 지원 대상 - 서울시 거주, 1년 이상 경력 보유, 미취업·미창업 여성 ▶ 지원 내용…",
+   "office": "서울시 탄생육아 몽땅정보통",
+   "target": "서울시 거주, 1년 이상 경력 보유, 미취업·미창업 여성"
   },
   {
    "id": "gp3-1109581",
@@ -1612,7 +2627,8 @@
    "category": "혜택·지원",
    "publishedAt": "2026-09-29",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1109581/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
   },
   {
    "id": "gne-1070963",
@@ -1622,7 +2638,9 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-09-28",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070963/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "제3회 강남구청장배 체스대회의 참가 신청 방법을 다음과 같이 안내드리오니, 많은 관심과 참여 부탁드립니다.○ 접수방법 : QR코드를 통해 신청○ 접수문의 : 강남구체스연맹(010-6712-0518)"
+   "summary": "제3회 강남구청장배 체스대회의 참가 신청 방법을 다음과 같이 안내드리오니, 많은 관심과 참여 부탁드립니다. ○ 접수방법 : QR코드를 통해 신청 ○ 접수문의 : 강남구체스연맹(010-6712-0518)",
+   "office": "강남구청 생활체육과",
+   "apply_method": "QR코드를 통해 신청"
   },
   {
    "id": "gne-1070962",
@@ -1632,7 +2650,19 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-09-23",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070962/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "* 행 사 명 : 2026년 강남구 사회적경제 마켓* 일 시 : 2026. 10. 2.(금) 14:00 ~ 20:00* 장 소 : 코엑스 동문 로비 1층(일부)* 주요내용 : 사회적경제기업 제품, 체험 및 홍보"
+   "summary": "* 행 사 명 : 2026년 강남구 사회적경제 마켓 * 일 시 : 2026. 10. 2.(금) 14:00 ~ 20:00 * 장 소 : 코엑스 동문 로비 1층(일부) * 주요내용 : 사회적경제기업 제품, 체험 및 홍보",
+   "office": "강남구청 일자리정책과"
+  },
+  {
+   "id": "gaepo-lib-1749650",
+   "title": "2026년 개포도서관 온라인 소식지 가을호(Vol.58) 발간 안내",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-09-22",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1749650&manage_idx=145&menu_idx=25",
+   "summary": "2026년 개포도서관 온라인 소식지 가을호(Vol.58)가 발간되어 안내드립니다. 지난 소식지는 개포도서관 SNS 계정과 홈페이지 발간자료 메뉴에서 확인 가능합니다. 개포도서관의 주요 근황, 프로그램 모집 일정, 추천 도서 등 다양한 정보를 소식지를 통해 한 눈에…",
+   "office": "개포도서관 정보자료과"
   },
   {
    "id": "gp3-1109448",
@@ -1642,7 +2672,30 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-09-21",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1109448/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
+   "id": "fam-n-3301",
+   "title": "강남구가족센터 놀이치료사(비상근) 채용공고 최종합격자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-09-21",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3301/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "강남구가족센터 놀이치료사(비상근) 채용 최종 합격자 발표 강남구가족센터 놀이치료사(비상근) 채용에 관심을 가져주시고, 참여해 주신 모든 분들께 진심으로 감사드리며 아래와 같이 최종합격자를 발표합니다. [채용결과] 최종합격자명 (휴대전화 뒷번호) 유*서 (4109)",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3300",
+   "title": "[공동육아나눔터] 2026년 공동육아나눔터 보조인력 긴급 채용 최종 합격자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-18",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3300/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "강남구가족센터 공동육아나눔터 보조인력 긴급 채용 최종 합격자 발표 강남구가족센터 공동육아나눔터 보조직원 채용에 관심을 가져주시고 , 참여해 주신 모든 분들께 진심으로 감사드리며 아래와 같이 최종합격자를 발표합니다 . [ 채용결과 ] 최종합격자명 ( 휴대전화 뒷번호 )…",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gp3-1110682",
@@ -1652,7 +2705,131 @@
    "category": "공지",
    "publishedAt": "2026-09-17",
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110682/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": ""
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
+   "id": "gncare-5BA78E3411BF2015E063A6022162F568",
+   "title": "[강남구육아종합지원센터] 양육자 교육 및 프로그램 '상상 표현 놀이 프로그램'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-17",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5BA78E3411BF2015E063A6022162F568",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 만 3세 아이의 감각통합 발달을 지원하는 가정 내 적용 가능한 놀이 프로그램을 진행합니다. 아래 링크를 통해 신청 바랍니다. ★ 신청바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1749",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5BA788CBF5B61408E063A6022162F12E",
+   "title": "[강남구육아종합지원센터] 양육자 교육 및 프로그램 '오감 탐색 놀이 프로그램'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-17",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5BA788CBF5B61408E063A6022162F12E",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 만 2세 아이의 발달을 지원하는 가정 내 적용 가능한 놀이 프로그램을 진행합니다. 아래 링크를 통해 신청 바랍니다. ★ 신청바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1748",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5BA77D0E618F1432E063A60221626899",
+   "title": "[강남구육아종합지원센터] 양육자 교육 및 프로그램 '화내지 않고 양육하기'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-17",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5BA77D0E618F1432E063A60221626899",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 양육자님들을 대상으로 양육 및 훈육 관련 교육을 개설하였으니 많은 관심과 참여바랍니다. 아래 링크를 통해 신청 바랍니다. ★ 신청바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1746",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5BA3D5C9582EA578E063A6022162B9ED",
+   "title": "[강남구육아종합지원센터] 아동참여행사 대면공연 '브레멘음악대' 신청 안내",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-09-17",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5BA3D5C9582EA578E063A6022162B9ED",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 많은 관심과 신청 부탁드립니다. ※ 신청 바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=06&menuid=01&groupid=00&board=view&no=24007",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5BA3ABC7F6E9770DE063A60221623BA8",
+   "title": "[강남구육아종합지원센터] 양육자 교육 및 프로그램 '부부에서 부모로'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-17",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5BA3ABC7F6E9770DE063A60221623BA8",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 예비 양육자님들을 대상으로 부모가 되기 위한 마음과 환경 준비를 위한 교육을 진행합니다. 아래 링크를 통해 신청 바랍니다. ★ 신청바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1751",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5BA3ABC7F6DD770DE063A60221623BA8",
+   "title": "[강남구육아종합지원센터] 양육자 교육 및 프로그램 '일상생활 속 긍정양육'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-17",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5BA3ABC7F6DD770DE063A60221623BA8",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 양육자님들을 대상으로 일상생활 속 우리 아이 기질과 특성에 맞춘 생활습관 기르기 교육을 진행합니다. 아래 링크를 통해 신청 바랍니다. ★ 신청바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1747",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5BA14A2A9058F1D3E063A602216218A1",
+   "title": "[강남구육아종합지원센터] 10월 공통 부모교육 '양육 스트레스 관리 모듈 3'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-17",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5BA14A2A9058F1D3E063A602216218A1",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 부모의 양육 스트레스 요인을 점검해보고, 적절한 스트레스 관리를 통해 긍정적인 양육을 지원하는 프로그램입니다. 많은 관심과 신청 부탁드립니다. ※ 신청 바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1739",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "gncare-5BA0D7276DDC2892E063A6022162A5DF",
+   "title": "[강남구육아종합지원센터] 10월 공통 부모교육 '양육태도 바로보기'",
+   "source": "강남구육아종합지원센터",
+   "subSource": "프로그램·행사",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-17",
+   "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5BA0D7276DDC2892E063A6022162A5DF",
+   "summary": "안녕하세요. 강남구육아종합지원센터입니다. 양육태도 유형을 이해하고, 영유아를 존중하는 양육태도에 대해 알아보는 프로그램입니다. 많은 관심과 신청 부탁드립니다. ※ 신청 바로가기:",
+   "office": "강남구육아종합지원센터",
+   "apply_url": "https://www.gncare.go.kr/main/main.php?categoryid=04&menuid=05&groupid=00&board=view&no=1738",
+   "apply_place": "강남구육아종합지원센터 온라인 신청",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "id": "fam-n-3299",
+   "title": "[공동육아나눔터] 2026년 보조인력 채용 긴급 공고 서류전형 결과 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-17",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3299/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "2026년 보조인력 채용 긴급 공고 서류전형 결과 발표 강남구가족센터 공동육아나눔터 보조인력 채용에 참여해주신 많은 분께 진심으로 감사드리며 아래와 같이 서류전형 합격자를 발표합니다. <서류전형결과> -서류전형 합격자 (HP 뒷번호) 손*정(2330)…",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gne-1070961",
@@ -1662,7 +2839,19 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-09-11",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070961/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 일원본동"
+   "summary": "",
+   "office": "강남구청 일원본동"
+  },
+  {
+   "id": "umppa-5B1FDFB387ABB7E1E063A6022162586D",
+   "title": "서울시 어린이집 OPEN DAY 안내",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-10",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5B1FDFB387ABB7E1E063A6022162586D",
+   "summary": "",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "gne-1070960",
@@ -1672,7 +2861,31 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-09-10",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070960/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "청년의 날을 맞아 2026 강남청년축제 웰니스 소셜링을 개최하오니, 청년들의 많은 관심과 참여 부탁드립니다.▷ 행 사 명 : 2026 강남청년축제 – 웰니스 소셜링▷ 일 시 : 2026. 9. 19.(토) 15:00 ~ 20:00▷ 장 소 : 강남스퀘어 광장(강남역…"
+   "summary": "청년의 날을 맞아 2026 강남청년축제 '웰니스 소셜링'을 개최하오니, 청년들의 많은 관심과 참여 부탁드립니다. ▷ 행 사 명 : 2026 강남청년축제 – 웰니스 소셜링 ▷ 일 시 : 2026. 9. 19.(토) 15:00 ~ 20:00 ▷ 장 소 : 강남스퀘어…",
+   "office": "강남구청 일자리정책과",
+   "apply_method": "청년이면 누구나 참여 가능"
+  },
+  {
+   "id": "fam-n-3298",
+   "title": "[공동육아나눔터] 2026년 공동육아나눔터 보조인력 긴급 채용 공고",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-10",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3298/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3297",
+   "title": "2026년 강남구가족센터 8월 업무추진비 사용내역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-09",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3297/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "강남구가족센터 업무추진비 사용내역 (2026.8.1.~2026.8.31.) 계정명 적요 일자 금액 기관운영비 직원 외조모상 조의금 2026.8.12. 50,000 원 기관운영비 2026 년 경영기획팀 상반기 평가회의 진행비 2026.8.19. 81,000 원…",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gne-1070959",
@@ -1682,7 +2895,42 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-09-04",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070959/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "강남구 학생들을 위한 2026년 강남 디지털 DNA(Dream New Area) 페스티벌을 개최하오니, 많은 참여 부탁드립니다.□ 행 사 명: 2026 강남 디지털 DNA(Dream New Area) 페스티벌 - 부 제: POP UP YOUR DREAM(너의 꿈을…"
+   "summary": "강남구 학생들을 위한 2026년 강남 디지털 DNA(Dream New Area) 페스티벌을 개최하오니, 많은 참여 부탁드립니다. □ 행 사 명 : 2026 강남 디지털 DNA (Dream New Area) 페스티벌 - 부 제 : POP UP YOUR DREAM (…",
+   "office": "강남구청 교육지원과"
+  },
+  {
+   "id": "umppa-5A89D8001DD0B05BE063A6022162F387",
+   "title": "2026년 제4차 소상공인 민간아이돌봄서비스 신청』 관련 야간근로자 인정기준 및 제출서류 안내",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-09-03",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5A89D8001DD0B05BE063A6022162F387",
+   "summary": "야간근로자 지원범위 및 구비서류 등.pdf 『2026년 제4차 소상공인 민간아이돌봄서비스 신청』 관련 야간근로자 인정기준 및 제출서류 안내를 드리오니 신청에 참고하여 주시기 바랍니다.",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "gaepo-lib-1747568",
+   "title": "2026년 추석연휴 및 공휴일 희망도서·예약대출도서 투입일 변경 안내",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-09-03",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1747568&manage_idx=145&menu_idx=25",
+   "summary": "2026 년 추석 및 공휴일 ( 개천절 , 한글날 ) 로 인한 도서 납품 지연 등으로 희망도서 및 무인예약대출도서 투입일이 일부 변경됩니다. 신청 기간 별 투입일을 확인하여 주시기 바랍니다. 구분 신청기간 기존 투입일 변경 투입일 무인예약대출도서 2026. 9…",
+   "office": "개포도서관 정보자료과"
+  },
+  {
+   "id": "umppa-5A60F9C4A68E2BA9E063A6022162DA31",
+   "title": "서울커리업 구직지원금 참여자 5차 모집(★신청기간 2026.9.1~9.17)",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-09-01",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5A60F9C4A68E2BA9E063A6022162DA31",
+   "summary": "서울커리업 구직지원금 5차 신청 서울시 경력보유여성에 구직활동비 최대90만원…50대까지 지원 확대 ○ 신청 기간 : 2026. 9.1(화) ~ 9.17.(목) ○ 선정 인원 : 800명(예정) ○ 지원 대상 - 서울시 거주 30~59세 미취·창업 여성 ※…",
+   "office": "서울시 탄생육아 몽땅정보통",
+   "target": "서울시 거주 30~59세 미취·창업 여성"
   },
   {
    "id": "gne-1070958",
@@ -1692,7 +2940,74 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-08-31",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070958/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "□ 행 사 명: 2026 양성평등주간 기념행사 「AI 시대의 양성평등, 서울의 미래가 되다」□ 행사일정: 2026년 8월 26일(수) ~ 9월 29일(화)□ 추진장소: 서울여성플라자□ 신청링크: 온라인 신청폼 접수…"
+   "summary": "□ 행 사 명: 2026 양성평등주간 기념행사 「AI 시대의 양성평등, 서울의 미래가 되다」 □ 행사일정: 2026년 8월 26일(수) ~ 9월 29일(화) □ 추진장소: 서울여성플라자 □ 신청링크: 온라인 신청폼 접수…",
+   "office": "강남구청 가족정책과"
+  },
+  {
+   "id": "fam-n-3296",
+   "title": "[가족사랑 캠페인 당첨자 발표] 8월 가족모의고사 - 기술가정 영역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-31",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3296/view.do?mid=gngfamily_notice&pgno=2",
+   "summary": "8월가족사랑의날 캠페인 당첨자 안내드립니다. 상품은 9월 1일(화) 개별 문자발송됩니다^^ ~~9월 가족사랑의날 캠페인도 많관부~~",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3295",
+   "title": "[ 8월 온라인 홍보 캠페인 ] 당첨자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-31",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3295/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "8월 온라인 홍보 캠페인 당첨자 발표입니다. 개별 문자로 기프티콘 전달되었습니다:)",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3294",
+   "title": "목련데이케어센터 요양보호사(야간) 채용공고.",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-08-28",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3294/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "1. 채용 인원 : 요양보호사 1 명 2. 채용 방법 : 1 차 서류전형 /2 차 면접 (1 차 서류전형 합격자에 한함 ) 3. 채용 기간 : 2026.8.28( 금 ) ~ 2026.9.13.( 일 ) 4. 자격 조건 : 요양보호사 자격증 5. 급 여 :…",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3293",
+   "title": "[아이돌봄] 2026년 2차 강남구 신규 아이돌봄사 면접전형 합격자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-08-27",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3293/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "2026년 2차 강남구 신규 아이돌봄사 면접전형 합격자 발표 강남구가족센터 아이돌봄사 채용에 참여해주신 많은 분께 진심으로 감사드리며 아래와 같이 면접전형 합격자를 발표합니다. <아이돌봄사 면접전형 결과> - 면접전형 합격자(H.P 뒤4자리) 김*희1581…",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "gaepo-lib-1746559",
+   "title": "[정기구독] 2026년 개포도서관 정기구독서비스 2기 선정자 안내",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-08-26",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1746559&manage_idx=145&menu_idx=25",
+   "summary": "2026년도 개포도서관 정기구독서비스 선정자 명단을 안내드립니다. 1. 운영기간: 2026년 9월 ~ 11월 (매월 1회, 총 3회 택배 발송) 2. 제공 도서: 이용자 맞춤 추천 도서 2권 3. 대출 기간: 4주 (배송 기간 포함, 연장 불가) 4. 반납 방법:…",
+   "office": "개포도서관"
+  },
+  {
+   "id": "fam-n-3292",
+   "title": "[아이돌봄] 2026년 2차 강남구 신규 아이돌봄사 서류전형 합격자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-08-25",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3292/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "2026년 2차 강남구 신규 아이돌보미 서류 합격자 발표 강남구가족센터 소속 아이돌봄사 채용에 참여해주신 많은 분들께 진심으로 감사드리며 아래와 같이 서류심사 합격자를 발표합니다. <아이돌보미 서류심사 결과> ★서류전형 합격자(이름/HP뒷번호4자리) 김*희1581…",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gne-1070957",
@@ -1702,7 +3017,42 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-08-24",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070957/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 혁신전략과"
+   "summary": "",
+   "office": "강남구청 혁신전략과"
+  },
+  {
+   "id": "umppa-5984894C722B204CE063A6022162672A",
+   "title": "[월간 북돋움 강연] 아빠가 읽어주면 좋은 그림책(9.9.수)",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-21",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5984894C722B204CE063A6022162672A",
+   "summary": "\"그림책으로 아기와 마음을 나누는 시간 💛 \" 아빠가 읽어주면 좋은 그림책과 아기 발달단계 에 맞는 그림책 을 소개합니다. - 일시 : 2026. 9. 9. (수) 19:00~20:30 - 장소 : 온라인(Zoom) 진행 - 강연자 : 장선환 작가 아기와 교감하는…",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "umppa-597944F85BF5AEADE063A602216285A1",
+   "title": "서울커리업 인턴십 참여자 4차 모집",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-08-21",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=597944F85BF5AEADE063A602216285A1",
+   "summary": "[별첨] 사업자등록증 관련 사실 확인서 (2).hwp 최종(공고문)2026년 서울커리업 인턴십 참여자 4차 모집 공고.pdf - 모집기간 : 2026.8.20(목)~9.4.(금) 18:00까지 - 지원대상 · 서울시 거주, 1 년 이상 경력보유, 미취 · 창업 여성…",
+   "office": "서울시 탄생육아 몽땅정보통",
+   "period": "2026.8.20(목)~9.4.(금)"
+  },
+  {
+   "id": "fam-n-3290",
+   "title": "2026년 강남구가족센터 7월 업무추진비 사용내역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-20",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3290/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "강남구가족센터 업무추진비 사용내역 (2026.7.1.~2026.7.31.) 계정명 적요 일자 금액 기관운영비 2026 년도 현장평가 준비 직원 격려 식사비 (24 명 ) 2026.7.14. 279,500 원 기관운영비 센터 평가 준비 직원 격려 식사비 (23 명 )…",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gne-1070956",
@@ -1712,7 +3062,75 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-08-19",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070956/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "“AI기술과 전통 민화의 만남”9월2일부터 9월23일까지 매주 수요일14시~16시「압구정 AI 사진 학당」 수강생 모집"
+   "summary": "“AI 기술과 전통 민화의 만남 ” 9 월 2 일부터 9 월 23 일까지 매주 수요일 14 시 ~16 시 「 압구정 AI 사진 학당 」 수강생 모집",
+   "office": "강남구청 압구정동"
+  },
+  {
+   "id": "umppa-58F8F3108DCF0C83E063A60221625A2B",
+   "title": "(설렘 in 서울) 서울시 미혼남녀를 초대합니다",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-08-14",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=58F8F3108DCF0C83E063A60221625A2B",
+   "summary": "",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "fam-n-2871",
+   "title": "목련데이케어센터 사회복지사 구인공고",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-08-13",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/2871/view.do?mid=gngfamily_notice&pgno=1",
+   "summary": "목련데이케어센터에서 다음과 같이 사회복지사를 채용하고자 합니다 . 1. 채용직무 · 인원 및 형태 : 사회복지사 / 1 명 / 계약직 2. 지원자격 및 담당업무 - 데이케어센터 사회복지사 업무 전반 - 사회복지사 자격증(2급 이상), 자동차 운전면허(1종 보통 이상)…",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3289",
+   "title": "[공동육아나눔터] 2026년 공동육아나눔터 보조인력 최종 합격자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-12",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3289/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "강남구가족센터 공동육아나눔터 보조인력 최종 합격자 발표 강남구가족센터 공동육아나눔터 보조직원 채용에 관심을 가져주시고 , 참여해 주신 모든 분들께 진심으로 감사드리며 아래와 같이 최종합격자를 발표합니다 . [ 채용결과 ] 최종합격자명 ( 휴대전화 뒷번호 ) 김 * 서…",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "umppa-58BAC8623F24C529E063A602216247C1",
+   "title": "자녀출산 무주택가구 주거비 지원 설문조사 시행 안내 (※'25년 선정가구 대상)",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-08-11",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=58BAC8623F24C529E063A602216247C1",
+   "summary": " 조사목적 - 사업 참여가구의 이용 경험, 의견 등을 조사하여 향후 사업 운영 개선 및 시민 소통, 홍보 등에 활용  조사근거 - 서울시 시민소통 활성화에 관한 조례 제7조  조사대상 - 자녀출산 무주택가구 주거비 지원을 받은 가구(2025년 선정가구)…",
+   "office": "서울시 탄생육아 몽땅정보통",
+   "period": "26.8.12.(수 )~26.8.31.(월 )."
+  },
+  {
+   "id": "fam-n-3288",
+   "title": "[누리돌봄교실]2026년 상반기 이용만족도 및 의견조사 선물이벤트 당첨자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-11",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3288/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3287",
+   "title": "[GNG가족성장학교] 수능 D-100일 응원캠페인 (치킨쿠폰) 당첨자 발표",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-11",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3287/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "2026년 수능 D-100일 응원캠페인에 많은 관심과 참여 감사합니다. 참여해주신 모든 분들의 마음을 담은 메시지 카드는 수능 D-100일 '8월 11일(화)' 오후 5시 30분' 즘 발송드릴예정이니 이점 참고 부탁드립니다. 당첨되신 분들 너무 축하드리며, 다음에 더…",
+   "office": "강남구 가족센터"
   },
   {
    "id": "gne-1070955",
@@ -1722,7 +3140,8 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-08-10",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070955/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "강남구 포털, 행정·정보, 공지사항, 행사, 담당부서 : 교육지원과"
+   "summary": "",
+   "office": "강남구청 교육지원과"
   },
   {
    "id": "gne-1070954",
@@ -1732,7 +3151,102 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-08-07",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070954/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "제23회 강남국제평화마라톤 대회의 참가 신청 방법을 다음과 같이 안내드리오니, 많은 관심과 참여 부탁드립니다. ○ 접수기간 : 2026. 8. 10.(월) ~ [10,000명 선착순 마감]○ 접수방법 : 제23회 국제평화마라톤대회 홈페이지…"
+   "summary": "제23회 강남국제평화마라톤 대회의 참가 신청 방법을 다음과 같이 안내드리오니, 많은 관심과 참여 부탁드립니다. ○ 접수기간 : 2026. 8. 10.(월) ~ [10,000명 선착순 마감 ] ○ 접수방법 : 제23회 국제평화마라톤대회 홈페이지 (…",
+   "office": "강남구청 생활체육과",
+   "period": "2026. 8. 10.(월) ~ [10,000명 선착순 마감 ]",
+   "apply_method": "제23회 국제평화마라톤대회 홈페이지 ( peacemarathon.co.kr ) 접속 ▶ 참가신청/확인 메뉴 클릭 ▶ 참가신청 클릭"
+  },
+  {
+   "id": "gaepo-lib-1745358",
+   "title": "[모집마감] 2026년 도서 정기구독 서비스 「세렌디피티(serendipity)」 2기 신...",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-08-07",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1745358&manage_idx=145&menu_idx=25",
+   "summary": "모집기간: 2026. 8. 11.(화) ~선착순 마감(강남· 서초구 거주 회원 우선선정) 모집인원: 서울특별시교육청도서관 대출회원 20명 신청방법: 신청QR코드로 접속, 간단한 설문 응답후 신청 ( https://naver.me/5bC23eT4 ) 운영기간:…",
+   "office": "개포도서관",
+   "period": "2026. 8. 11.(화)",
+   "apply_method": "신청QR코드로 접속, 간단한 설문 응답후 신청"
+  },
+  {
+   "id": "fam-n-3286",
+   "title": "[가족사랑 캠페인 당첨자 발표] 7월 가족모의고사 - 음악영역",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-06",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3286/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "7월 가족사랑의날 음악영역 당첨 발표합니다. 개별 문자로 기프티콘 전달되었습니다.",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3285",
+   "title": "[한국건강가정진흥원]2026년 가족서비스 이용자 만족도 사전·사후 조사",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-05",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3285/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "한국건강가정진흥원에서 [2026년 가족서비스 이용자 만족도 사전·사후 조사]를 위한 설문조사를 진행하오니, 많은 참여 부탁드립니다! ○조사대상: 2026년 센터 이용자 중, 조사기간 내(~2026년 9월)종결되는 프로그램에 참여하는 19세 이상 성인…",
+   "office": "강남구 가족센터"
+  },
+  {
+   "id": "fam-n-3284",
+   "title": "[한국건강가정진흥원]2026 가족서비스 이용자 만족도 조사",
+   "source": "강남구 가족센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-05",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3284/view.do?mid=gngfamily_notice&pgno=3",
+   "summary": "한국건강가정진흥원에서 [2026 가족서비스 이용자 만족도조사]를 위한 설문조사를 진행하오니, 많은 참여 부탁드립니다! ○조사대상: 2025년 8월부터 2026년 7월까지 가족센터를 이용한 만18세 이상 성인 ○조사기간: 2026. 7. 30. (목) ~ 8. 31…",
+   "office": "강남구 가족센터",
+   "period": "2026. 7. 30. (목) ~ 8. 31. (월)"
+  },
+  {
+   "id": "umppa-57E195CFAEEB09E9E063A6022162176E",
+   "title": "2026년 상반기 「자녀출산 무주택가구 주거비 지원사업」 선정결과 및 향후일정 안내",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-07-31",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=57E195CFAEEB09E9E063A6022162176E",
+   "summary": "2026년 상반기 선정자 안내문 및 붙임서식(한글, PDF파일).zip 2026년 상반기 「자녀출산 무주택가구 주거비 지원사업 」 선정결과 및 향후일정 안내 ﻿ 서울시 자녀출산 무주택가구 주거비 지원사업 신청에 참여해 주셔서 감사합니다 . 우리 시에서는 ’26 년…",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "umppa-57A537F0B8CE9EE0E063A6022162C74E",
+   "title": "서울커리업 인턴십 참여자 3차 모집",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-07-28",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=57A537F0B8CE9EE0E063A6022162C74E",
+   "summary": "[별첨] 사업자등록증 관련 사실 확인서 (1).hwp 2026년 서울커리업 인턴십 참여자 3차 모집 공고.pdf - 모집기간 : 2026.7.28(화)~8.18.(화) 18:00까지 - 지원대상 · 서울시 거주, 1 년 이상 경력보유, 미취 · 창업 여성 - 지원내용…",
+   "office": "서울시 탄생육아 몽땅정보통",
+   "period": "2026.7.28(화)~8.18.(화) 18:00까지"
+  },
+  {
+   "id": "umppa-5768ABA2FAA9800AE063A6022162209B",
+   "title": "서울형 손주돌봄 QR 오류에 따른 돌봄활동 인정",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-07-25",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=5768ABA2FAA9800AE063A6022162209B",
+   "summary": "안녕하세요. 7월 7일과 8일 발생한 QR 스캔 오류와 관련하여, 해당 시간에 대한 돌봄 활동 시간이 정상적으로 인정 처리 되었음을 알려드립니다. 마이페이지의 활동내역에 활동시간을 확인해 주시기 바라며, 이상이 있는 경우는 [1:1 문의] 게시판을 통해 남겨주시면…",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "umppa-57532A04F58D2888E063A60221628042",
+   "title": "[월간 북돋움 강연] 초보 부모를 위한 방탄 육아 (8.12. (수))",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-07-24",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=57532A04F58D2888E063A60221628042",
+   "summary": "하루 10분, 책 읽는 엄마 아빠 그 작은 시간이 가족의 하루와 아이의 미래를 바꿉니다 :) 신청하기 : 프로그램 신청 I 서울도서관 \"열이 나면 바로 병원에 가야될까?\" 아이가 아플 때 어떻게 해야할 지 몰라 발만 구르는 초보 부모들을 위한 강연! 질병 대처법 과…",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "gne-1070953",
@@ -1742,7 +3256,53 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-07-20",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070953/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "1년에 딱 한번 강남인강 6개월 수강권 특별 판매 기간입니다. 단 3만원으로 6개월간전과목 1,200여 강좌 무제한 수강 가능 2026.7.16.(목) ~ 7.31.(금)"
+   "summary": "1년에 딱 한번 강남인강 6개월 수강권 특별 판매 기간입니다. 단 3만원 으로 6개월간 전과목 1,200여 강좌 무제한 수강 가능 2026.7.16.(목) ~ 7.31.(금)",
+   "office": "강남구청 교육지원과"
+  },
+  {
+   "id": "umppa-568D103578071C9EE063A60221627C76",
+   "title": "(~8/18까지) 최대 90만원 서울커리업 구직지원금 올해 마지막 모집!",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-07-14",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=568D103578071C9EE063A60221627C76",
+   "summary": "서울커리업 구직지원금 3~4차 참여자 모집 안내 ◆ 구직지원금 90만원 + 맞춤형 구직활동 지원 ◆ 이어지는 경력, 채워지는 내일 서울커리업이 함께합니다 ▶ 신청 기간: 2026. 7. 7.(화) ~ 8. 18.(화) ▶ 지원 대상 - 서울시 거주 30~59세…",
+   "office": "서울시 탄생육아 몽땅정보통",
+   "target": "서울시 거주 30~59세 미취업·미창업 여성*"
+  },
+  {
+   "id": "umppa-565275557ED315D3E063A60221622A27",
+   "title": "행정정보공동이용시스템 작업에 따른 비대면 자격 서비스 중단 안내",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-07-11",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=565275557ED315D3E063A60221622A27",
+   "summary": "",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "gaepo-lib-1742666",
+   "title": "[개축 진행 상황 공유] 흙막이 가시설 및 토목공사 중",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-07-09",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1742666&manage_idx=145&menu_idx=25",
+   "summary": "개포도서관 현장에서는 공사가 차근 차근 진행되고 있습니다. 최근에는 흙막이 가시설로 안전한 현장을 만들고, 포크레인이 기초 공사를 바쁘게 진행 중입니다. 새롭게 지어질 개포도서관은 연면적 약 12,711.37㎡, 지하 3층~지상 4층의 규모로 시민의 소통·여가·문화의…",
+   "office": "개포도서관 정보자료과"
+  },
+  {
+   "id": "umppa-560F46E02F1D4A30E063A6022162AE3B",
+   "title": "서울형 손주돌봄 QR 생성 오류 안내(활동사진 업로드 방법 안내)",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-07-08",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=560F46E02F1D4A30E063A6022162AE3B",
+   "summary": "안녕하세요. '서울형 손주돌봄' QR 생성 및 스캔이 정상적으로 작동하지 않을 경우 아래의 방법을 참고하시어 돌봄 활동 사진 으로 인증해 주시기 바랍니다. 서비스 이용에 불편을 드려 대단히 죄송합니다. ① 마이페이지에서 서울형 손주돌봄 활동 클릭 → ② 돌봄활동현황…",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "gne-1070952",
@@ -1752,7 +3312,44 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-07-08",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070952/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "□ 공연 개요 ◯ 행 사 명 : 2026 강남심포니오케스트라 파크콘서트 ◯ 행사일시 : 2026. 7. 11.(토) 19:00 ◯ 행사장소 : 일원동 마루공원 ◯ 좌 석 수 : 3,000석 내외(전석 무료) ○ 출 연 진 - 지 휘 : 데이비드 이(現…"
+   "summary": "□ 공연 개요 ◯ 행 사 명 : 2026 강남심포니오케스트라 파크콘서트 ◯ 행사일시 : 2026. 7. 11.(토) 19:00 ◯ 행사장소 : 일원동 마루공원 ◯ 좌 석 수 : 3,000석 내외(전석 무료) ○ 출 연 진 - 지 휘 : 데이비드 이(現…",
+   "office": "강남구청 문화도시과"
+  },
+  {
+   "id": "umppa-55E7F06BB99211C1E063A6022162660E",
+   "title": "[엄마 북돋움] 2027 엄마아빠책 투표",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-07-06",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=55E7F06BB99211C1E063A6022162660E",
+   "summary": "2027 엄마 북(Book)돋움 엄마아빠책 투표 아기에게는 인생 첫 책을, 엄마아빠에게는 양육에 도움이 되는 책을 선물하는 서울시 엄마 북(Book)돋움 2027 서울시 엄마 북(Book)돋움 엄마아빠책을 투표 해 주세요! 여러분들이 투표해 주시는 책들은 2027년…",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "id": "umppa-55E4613CD31D64EAE063A60221629C42",
+   "title": "[엄마 북돋움] 책상자 수령후기 이벤트",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-07-06",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=55E4613CD31D64EAE063A60221629C42",
+   "summary": "엄마 북(Book)돋움 책상자 수령후기 이벤트 아기에게는 인생 첫 책을, 엄마아빠에게는 양육에 도움이 되는 책을 선물하는 서울시 엄마 북(Book)돋움 엄마 북(Book)돋움 책상자 잘 받아보셨나요? 더 나은 책상자 배송이 이뤄질 수 있도록, 소중한 책상자 수령 후기…",
+   "office": "서울시 탄생육아 몽땅정보통",
+   "period": "2026.7.2.(목)~2026.7.15.(수)",
+   "target": "2026년 상반기 엄마 북돋움 책상자 수령자",
+   "apply_method": "SNS에 책상자 수령후기 작성"
+  },
+  {
+   "id": "umppa-558350EDE851A145E063A60221620866",
+   "title": "2026년 「자녀출산 무주택가구 주거비 지원사업」 하반기 모집공고",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-07-01",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=558350EDE851A145E063A60221620866",
+   "summary": "서울특별시 공고 제2026-1974호(2026년 「자녀출산 무주택가구 주거비 지원사업」 하반기 모집공고문).zip ﻿서울특별시 공고 제2026-1974호 2026년 자녀출산 무주택가구 주거비 지원사업 하반기 모집공고 서울시에서는 출산 가구의 주거 부담 완화 및 양질의…",
+   "office": "서울시 탄생육아 몽땅정보통"
   },
   {
    "id": "gne-1070951",
@@ -1762,7 +3359,409 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-06-30",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070951/view.do?mid=ID05_040103&pgno=1&lists=30",
-   "summary": "○ 2026 강남아트 스탬프 투어 참여 갤러리, 미술관, 박물관 등 모집 - 일 시 : 2026. 8. 27.(목) ~ 9. 2.(수) - 장 소 : 강남구 전시 기관 - 대 상 : 강남구 소재 갤러리, 미술관, 박물관 등 (해당 기간 전시 운영 필수, 스탬프 투어…"
+   "summary": "○ 2026 강남아트 스탬프 투어 참여 갤러리, 미술관, 박물관 등 모집 - 일 시 : 2026. 8. 27.(목) ~ 9. 2.(수) - 장 소 : 강남구 전시 기관 - 대 상 : 강남구 소재 갤러리, 미술관, 박물관 등 (해당 기간 전시 운영 필수, 스탬프 투어…",
+   "office": "강남구청 관광진흥과",
+   "apply_method": "첨부한 신청서 작성 후 메일 kinggo98@gangnam.go.kr 접수"
+  },
+  {
+   "id": "gaepo-lib-1741520",
+   "title": "[청렴] 함께하는 청렴 표어 공모전 결과 발표",
+   "source": "개포도서관",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-06-30",
+   "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1741520&manage_idx=145&menu_idx=25",
+   "summary": "2026년 개포도서관 청렴 표어 공모전에 함께해주신 모든 분들께 감사드립니다",
+   "office": "개포도서관 행정지원과"
+  },
+  {
+   "id": "umppa-55354E5E3CCEFD87E063A6022162526A",
+   "title": "행정정보공동이용시스템 점검에 따른 비대면 자격 서비스 중단 안내",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-06-27",
+   "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=55354E5E3CCEFD87E063A6022162526A",
+   "summary": "안녕하세요 행정안전부에서 운영하는 행정정보 공동이용시스템의 비대면 서비스 점검으로 일부서비스가 중단됨을 알려드립니다. 점검 기간에 탄생육아 몽땅정보통 지원 사업 신청 시 비대면 서비스가 제한적일 수 있으니, 참고하시기 바랍니다.",
+   "office": "서울시 탄생육아 몽땅정보통"
+  },
+  {
+   "title": "서울시 한의약 난임치료 지원 사업",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "임신준비",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "만혼과 고령출산으로 증가하는 난임부부에게 한의약 난임치료 지원하여 경제적 부담을 경감하고 건강(잠재 임신능력)을 향상시켜 자연임신을 통한 출산율 증가에 기여하는 사업입니다.",
+   "id": "umppa-biz-a6e2248cd1",
+   "url": "https://seoul-agi.seoul.go.kr/infertility-treatment-support",
+   "apply_place": "서울시 임신·출산 정보센터 온라인 신청",
+   "apply_method": "온라인 신청",
+   "apply_url": "https://seoul-agi.seoul.go.kr/infertility-treatment-support-application"
+  },
+  {
+   "title": "(민간형) 서울형 손주돌봄수당",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "육아",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "영아를 키우는 가정에서 조부모(4촌 이내 친인척 포함)가 영아를 돌보는 경우 또는",
+   "id": "umppa-biz-FBBD14E6690A4A898D077E618324D3F6",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=FBBD14E6690A4A898D077E618324D3F6",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=FBBD14E6690A4A898D077E618324D3F6",
+   "period": "매월1 일 ~ 15일",
+   "target": "아래 조건 모두 충족시 지원 1. 부모 및 아동(24개월 ~ 36개월)이 주민등록상 서울시 거주",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "소상공인 민간 아이돌봄 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "육아",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "서울시 거주(신청인과 아동)하며 3개월 ~ 12세 이하 아동 양육가정(자녀 최대 2명) 중 아래 요건 중 하나에 해당하는 자",
+   "id": "umppa-biz-E9FF6E0FEFF74EBCA2E954130EAA7C74",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=E9FF6E0FEFF74EBCA2E954130EAA7C74",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=E9FF6E0FEFF74EBCA2E954130EAA7C74",
+   "period": "2026-12-01 ~ 2026-12-15",
+   "target": "서울시에 거주 및 영업장(근무지) 소재지가 서울시인 3개월 ~ 12세 이하 아동 양육가정(자녀 최대 2명) 중",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "서울 난자동결 시술 비용 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "임신준비",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "시술 비용의 50%, 최대 200만원(생애 1회 지원, 1회차 지원) 난자 채취를 위한 사전 검사비 및 시술비(보관료, 입원료, 동결 이후 진료비 등 난자채취와 상관 없는 비용 제외)",
+   "id": "umppa-biz-DEC40D648D8647CABC7A5D7279EFCFB6",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=DEC40D648D8647CABC7A5D7279EFCFB6",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=DEC40D648D8647CABC7A5D7279EFCFB6",
+   "period": "2026-02-02 ~ 2026-12-31",
+   "target": "난소기능수치(AMH) 1.5ng/ml 이하이면서 중위소득 180% 이하인 20~49세 여성",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "1인 자영업자 등 배우자 출산휴가급여 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "출산",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "1인 자영업자 등에 배우자(남편) 출산휴가급여 최대 120만원(15일분) 지원 (2026.1.1. 기준 출생아부터 적용)",
+   "id": "umppa-biz-CED87B1387034FF8B72CFF94402F9F87",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=CED87B1387034FF8B72CFF94402F9F87",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=CED87B1387034FF8B72CFF94402F9F87",
+   "period": "상시 · 배우자 출산휴가 휴가가 끝난 날 이후 12개월 이내",
+   "target": "신청일 기준 서울시 거주 배우자(출생한 자녀의 아빠) 출산휴가를 사용한 1인 자영업자ㆍ노무제공자ㆍ플랫폼종사자ㆍ예술인ㆍ프리랜서 등",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "다둥이 행복카드 신청",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "육아",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "서울시에 거주하는 다자녀 가정에 다둥이 행복카드를 발급하고, 서울시 공공시설 이용료 감면과 민간 협력업체의 할인 혜택 등을 제공하여 다자녀 가정의 경제적 부담을 완화 목적의 다자녀 가족 지원 사업",
+   "id": "umppa-biz-C692C02DCC084E7BA5A232101911372D",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=C692C02DCC084E7BA5A232101911372D",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=C692C02DCC084E7BA5A232101911372D",
+   "period": "매월1 일 ~ 20일",
+   "target": "신청일 현재 서울시에 주민등록이 되어있는 2자녀 이상 가정 중 막내자녀 나이가 만 18세 이하인 가정",
+   "apply_method": "방문·온라인 신청"
+  },
+  {
+   "title": "35세 이상 임산부 의료비 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "임신",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "지원내용 : 임신확인서에 기재된 임신확인일부터 출산 전까지의 산전 외래 진료·검사비 지원(임신 확인 후 불가피하게 유산한 경우, 지원 한도 내에서 유산 당일 처치비 신청 가능)",
+   "id": "umppa-biz-BB80BABF442E40D3BF59EBA63F4DF1D7",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=BB80BABF442E40D3BF59EBA63F4DF1D7",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=BB80BABF442E40D3BF59EBA63F4DF1D7",
+   "period": "상시 · 출산·유산일로부터 6개월 이내(출산·유산일로부터 6개월 초과 시 신청 불가)",
+   "target": "신청일 기준 서울시에 거주하는 35세 임산부(다문화가족 외국인 임산부 포함)",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "유축기 대여",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "육아",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "신생아의 원활한 수유를 돕기 위한 서비스의 일환으로 출산가정에 유축기를 대여하여 산모와 신생아의 건강관리를 도모하는 사업입니다.",
+   "id": "umppa-biz-9ad5368960",
+   "url": "https://seoul-agi.seoul.go.kr/compactor-rental-application",
+   "apply_place": "서울시 임신·출산 정보센터 온라인 신청",
+   "apply_method": "온라인 신청",
+   "apply_url": "https://seoul-agi.seoul.go.kr/compactor-rental-application"
+  },
+  {
+   "title": "서울형 가사서비스 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "육아",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "서울시 거주 중위소득 180% 이하 임산부, 다자녀, 맞벌이 가정 대상 70만원 상당 바우처 지원",
+   "id": "umppa-biz-9F04398B4B3648348729DB5796A4DC39",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=9F04398B4B3648348729DB5796A4DC39",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=9F04398B4B3648348729DB5796A4DC39",
+   "period": "신청마감 · 2026년도 마감",
+   "target": "서울시 거주 중위소득 180%이하 중 12세이하(2013.1.1.이후 출생) 자녀가 있는 임산부 맞벌이 다자녀 가정",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "서울키즈 오케이존",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "육아",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "아이와 양육자가 환영받고 편하게 외식할 수 있도록 음식점 및 카페 등을 대상으로‘서울키즈 오케이존’ 지정 (대상업소들의 자율적 동참)",
+   "id": "umppa-biz-99341E4FE02244FFA897EF1BF7678DD1",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=99341E4FE02244FFA897EF1BF7678DD1",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=99341E4FE02244FFA897EF1BF7678DD1",
+   "period": "신청마감 · 상시",
+   "target": "영유아 및 아이 동반 양육자",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "정ㆍ난관 복원 시술비 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "임신준비",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "정· 난관 복원 시술 관련 요양급여 비용 중 일부· 전액 본인부담금(검사비 및 시술비, 생애 1회)을 지원하는 사업입니다.",
+   "id": "umppa-biz-8d2caef694",
+   "url": "https://seoul-agi.seoul.go.kr/coffin-restore",
+   "apply_place": "서울시 임신·출산 정보센터 온라인 신청",
+   "apply_method": "온라인 신청",
+   "apply_url": "https://seoul-agi.seoul.go.kr/coffin-restore-applicant"
+  },
+  {
+   "title": "세쌍둥이 이상 출산가정 축하물품 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "출산",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "신청일 현재 서울시에 주민등록을 두고 있는 세쌍둥이(삼태아) 이상 출산가정에게 신생아 양육에 필요한 생활물품 직접 가정으로 택배 배송해 주는 사업입니다.",
+   "id": "umppa-biz-8abff9c92f",
+   "url": "https://seoul-agi.seoul.go.kr/triplets-gift",
+   "apply_place": "서울시 임신·출산 정보센터 온라인 신청",
+   "apply_method": "온라인 신청",
+   "apply_url": "https://seoul-agi.seoul.go.kr/triplets-gift-application"
+  },
+  {
+   "title": "산모·신생아 건강관리 본인부담금",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "출산",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "산모 또는 배우자가 생계·의료·주거·교육급여 수급자 또는 차상위계층에 해당하는 출산가정에 산모·신생아 건강관리 서비스 이용 시 본인부담금 90% 지원하는 사업입니다.",
+   "id": "umppa-biz-73c5f32157",
+   "url": "https://seoul-agi.seoul.go.kr/healthcare-co-payment",
+   "apply_place": "서울시 임신·출산 정보센터 온라인 신청",
+   "apply_method": "온라인 신청",
+   "apply_url": "https://seoul-agi.seoul.go.kr/healthcare-co-payment-application"
+  },
+  {
+   "title": "서울아기 건강 첫걸음",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "육아",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "임산부가 산전, 산후에 겪는 사회적, 심리적 어려움에 대처하고, 신생아 양육역량을 강화할 수 있도록 보편방문, 지속방문, 부모모임, 연계서비스 등을 제공하며, 다양한 교육을 제공합니다.",
+   "id": "umppa-biz-68da1afad3",
+   "url": "https://seoul-agi.seoul.go.kr/health-first-step",
+   "apply_place": "서울시 임신·출산 정보센터 온라인 신청",
+   "apply_method": "온라인 신청",
+   "apply_url": "https://seoul-agi.seoul.go.kr/health-first-step-application"
+  },
+  {
+   "title": "(친인척형) 서울형 손주돌봄수당",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "육아",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "영아를 키우는 가정에서 조부모(4촌 이내 친인척 포함)가 영아를 돌보는 경우 또는",
+   "id": "umppa-biz-59F45FE9BC024848AD07143C962E6869",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=59F45FE9BC024848AD07143C962E6869",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=59F45FE9BC024848AD07143C962E6869",
+   "period": "매월1 일 ~ 15일",
+   "target": "아래 조건 모두 충족시 지원 1. 부모 및 아동(24개월 ~ 36개월)이 주민등록상 서울시 거주",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "서울형 산후조리경비 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "출산",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "출산에 소요되는 경제적 부담을 경감하고, 출산 이후 산모의 건강권을 확보하기 위하여 산후조리경비 지원",
+   "id": "umppa-biz-58D83411277E40D1BFF6255A10CBCDD5",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=58D83411277E40D1BFF6255A10CBCDD5",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=58D83411277E40D1BFF6255A10CBCDD5",
+   "period": "상시 · 출산일로부터 180일",
+   "target": "1. 신청일 기준 90일(초입 산입) 이상 계속 서울 거주하는 출산모",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "더 아름다운 결혼식 비품비 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "결혼",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "사업목적 : 예비 신혼부부의 결혼비용 부담을 완화하여 저출생 위기극복에 기여할 수 있도록 결혼식 비품비 지원",
+   "id": "umppa-biz-5131BE613817CADFE063A60221622406",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=5131BE613817CADFE063A60221622406",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=5131BE613817CADFE063A60221622406",
+   "period": "2026-05-28 ~ 2026-11-28",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "서울시 엄마 북(Book)돋움 사업",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "임신",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "엄마 북(Book)돋움 책꾸러미 상자 배송 구성 :",
+   "id": "umppa-biz-4ECE63A5582C4749A34BF4867436AAB1",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=4ECE63A5582C4749A34BF4867436AAB1",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=4ECE63A5582C4749A34BF4867436AAB1",
+   "period": "상시 · 임신 확인 후 ~ 출산 후 6개월",
+   "target": "서울시 거주 임산부(임신 확인 후 ~ 출산 6개월)",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "서울엄마아빠택시",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "출산",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "사업내용 : 영아용 카시트가 구비된 택시 이용권(포인트) 연 10만원(영아 1인당) 지원",
+   "id": "umppa-biz-3EF7489ACF614F939FEF8514308797D2",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=3EF7489ACF614F939FEF8514308797D2",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=3EF7489ACF614F939FEF8514308797D2",
+   "period": "2026-01-01 ~ 2026-12-31",
+   "target": "서울시에 주소를 둔 24개월 이하 영아를 양육하는 실질적 양육자 실질적 양육자는 영아를 기준으로 부,모,(외)조부모,3촌 이내 친인척으로 영아와 함께 주민등록이 되어있는 경우",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "임산부 교통비 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "임신",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "지원내용 : 임산부 1인당 교통비 바우처 70~100만원",
+   "id": "umppa-biz-34B5EA8BEB354E2DB26136CFE52AEFF2",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=34B5EA8BEB354E2DB26136CFE52AEFF2",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=34B5EA8BEB354E2DB26136CFE52AEFF2",
+   "period": "상시 · 임신 확인 후 ~ 출산 후 6개월 이내 신청가능",
+   "target": "신청일 기준 서울시 3개월 이상 계속 거주",
+   "apply_method": "방문·온라인 신청"
+  },
+  {
+   "title": "자녀출산 무주택가구 주거비 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "출산",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "월 최대 30만원(2년간 최대 720만원) 주거비 지원",
+   "id": "umppa-biz-197DA8F773AAE8DCE063A6022162FF67",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=197DA8F773AAE8DCE063A6022162FF67",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=197DA8F773AAE8DCE063A6022162FF67",
+   "period": "2026-07-01 ~ 2026-12-31",
+   "target": "(탄생육아 몽땅정보통 상단 메뉴 중 '정보마당' - '공지사항' - 2026년 「자녀출산 무주택가구 주거비 지원사업」 하반기 모집공고)",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "1인 자영업자 등 임산부 출산급여 지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "출산",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "1인 자영업자 등 임산부 출산급여 90만원 지원 1인당 출산급여 240만원 보장 = [고용노동부]고용보험 미적용자 출산급여 150만원 지원 + [서울시] 90만원 지원(※ 다태아 170만원)",
+   "id": "umppa-biz-16A62AE6CE142993E063A6022162A5D2",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=16A62AE6CE142993E063A6022162A5D2",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=16A62AE6CE142993E063A6022162A5D2",
+   "period": "상시 · 출산일로부터 1년 이내 신청",
+   "target": "출산(유·사산)한 1인 자영업자 및 프리랜서 등 임산부 자격요건",
+   "apply_method": "온라인 신청"
+  },
+  {
+   "title": "둘째 출산시 첫째아이 돌봄지원",
+   "source": "탄생육아 몽땅정보통",
+   "subSource": "육아",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "office": "서울시 탄생육아 몽땅정보통",
+   "summary": "둘째 자녀 이상 출산으로 기존 자녀 돌봄에 공백이 발생한 가정에서 아이돌봄서비스",
+   "id": "umppa-biz-062A1CE5D5848B7EE063A602216299A4",
+   "url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=062A1CE5D5848B7EE063A602216299A4",
+   "apply_place": "탄생육아 몽땅정보통 온라인 신청",
+   "apply_url": "https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtDetail.do?biz_mng_no=062A1CE5D5848B7EE063A602216299A4",
+   "period": "상시 · 상시 신청 가능",
+   "target": "둘째 이상 출산으로 12세 이하 기존 자녀 돌봄에 공백이 발생한 가정 중 아이돌봄서비스 이용자(’24.1.1. 이후 출산가정)",
+   "apply_method": "온라인 신청"
   }
  ]
 }
