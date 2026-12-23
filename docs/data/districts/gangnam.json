@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:11:30+09:00",
+ "generatedAt": "2026-12-23T23:41:54+09:00",
  "scope": "gangnam",
  "name": "강남구",
  "code": "11680",
@@ -683,9 +683,9 @@
    "url": "https://www.gangnam.go.kr/board/B_000001/1076753/view.do?mid=ID05_040101&pgno=1&lists=30",
    "summary": "2027년 세곡보건지소 [건강수명플러스 아카데미] 참여자를 모집합니다. 신청기간 2027. 1. 11.(월) ~ 1. 15.(금) 18:00까지 ※선착순 모집 신청방법 모집기간 내 전화 혹은 방문 신청 (02-3423-7007) 수업장소 세곡보건지소 교육실 참여대상…",
    "office": "강남구청 세곡보건지소",
-   "period": "2027. 1. 11.(월) ~ 1. 15.(금) 18:00까지",
+   "apply_method": "모집기간 내 전화 혹은 방문 신청 (02-3423-7007)",
    "target": "강남구민",
-   "apply_method": "모집기간 내 전화 혹은 방문 신청 (02-3423-7007)"
+   "period": "2027. 1. 11.(월) ~ 1. 15.(금) 18:00까지"
   },
   {
    "id": "hc-1076757",
@@ -884,7 +884,6 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-03",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076752/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "",
    "office": "강남구청 질병관리과"
   },
   {
@@ -1147,7 +1146,6 @@
    "category": "육아·보건",
    "publishedAt": "2026-11-27",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076745/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "",
    "office": "강남구청 질병관리과"
   },
   {

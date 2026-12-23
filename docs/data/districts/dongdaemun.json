@@ -1,12 +1,10 @@
 {
- "generatedAt": "2026-12-23T22:11:30+09:00",
+ "generatedAt": "2026-12-23T23:41:54+09:00",
  "scope": "dongdaemun",
  "name": "동대문구",
  "code": "11230",
- "total": 130,
+ "total": 90,
  "sources": [
-  "동대문구청",
-  "동대문구 보건소",
   "동대문구육아종합지원센터",
   "보조금24"
  ],
@@ -17,22 +15,18 @@
   "육아·보건"
  ],
  "counts": {
-  "동대문구청": 20,
-  "동대문구 보건소": 20,
   "동대문구육아종합지원센터": 20,
   "보조금24": 70
  },
  "latest": {
-  "동대문구청": "2026-12-22",
-  "동대문구 보건소": "2026-12-22",
   "동대문구육아종합지원센터": "2026-12-22",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 12,
-  "행사·이벤트": 6,
-  "혜택·지원": 67,
-  "육아·보건": 45
+  "공지": 0,
+  "행사·이벤트": 0,
+  "혜택·지원": 64,
+  "육아·보건": 26
  },
  "windowDays": 180,
  "agencies": [
@@ -100,50 +94,6 @@
  ],
  "notices": [
   {
-   "id": "sl-dongdaemun-hc-198318",
-   "title": "2027년 1월 동대문구 영양톡톡 건강식단 안내(아동·청소년, 어르신 건강식단)",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=198318&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198328",
-   "title": "「2027년 동대문구 원어민 화상영어」 1기 수강생 모집 홍보",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198328&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "혜택·지원"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198327",
-   "title": "2026년 동대문구 생활폐기물 수집·운반 대행업체 평가 결과 공개",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198327&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198320",
-   "title": "2027년 1월 동대문구 영양톡톡 건강식단 안내(아동·청소년, 어르신 건강식단)",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198320&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
    "id": "care-dongdaemun-63315D44ACFED68DE063A60221625ED3",
    "title": "[서울동대문구육아종합지원센터] 서울형키즈카페 12월 원어민 프로그램 안내문",
    "source": "동대문구육아종합지원센터",
@@ -153,83 +103,6 @@
    "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=63315D44ACFED68DE063A60221625ED3",
    "office": "동대문구육아종합지원센터",
    "agencyId": "dongdaemun-childcare-center"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198297",
-   "title": "2026~2027 동대문구 눈썰매장 운영 안내",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198297&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198237",
-   "title": "장안1 수변공원 중랑천 징검다리 통제 해제 안내(2026. 12. 18.)",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198237&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198217",
-   "title": "동대문구 일자리센터 이전 안내",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198217&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198214",
-   "title": "2026년 동대문구 겨울방학 AI캠프 참가자 모집(초등 3학년~6학년)",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198214&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198184",
-   "title": "장안1 수변공원 중랑천 징검다리 통제 안내(2026.12.17)",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-17",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198184&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-hc-198178",
-   "title": "2027년 \"농식품 바우처 사업\" 신청하세요!",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=198178&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "혜택·지원"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198179",
-   "title": "2027년 \"농식품 바우처 사업\" 신청하세요!",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198179&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "혜택·지원"
   },
   {
    "id": "care-dongdaemun-62A78A841DEA14B8E063A60221623E1B",
@@ -243,127 +116,6 @@
    "agencyId": "dongdaemun-childcare-center"
   },
   {
-   "id": "sl-dongdaemun-gu-198123",
-   "title": "2026년 성범죄 경력자 취업 점검․확인결과 공개(청소년상담복지센터)",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-14",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198123&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198116",
-   "title": "장안1 수변공원 중랑천 징검다리 통제 해제 안내(2026. 12. 14.)",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-14",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198116&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198111",
-   "title": "제8차 미세먼지 계절관리제 난방에너지 절감 시민 실천 안내",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-12",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198111&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198110",
-   "title": "<DDM 청년창업센터 유니콘> 2026년 제12차 DDM 벤처스타트업 아카데미",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-12",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198110&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198098",
-   "title": "2027년 상반기 청년 행정체험단 선발 결과 및 등록 안내",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-11",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198098&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198090",
-   "title": "[교육지원센터] 탐구과목 학습법 특강 안내",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-11",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198090&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198078",
-   "title": "2027년 서울 임팩트 트랙 시스템 창업경진대회 안내",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-11",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198078&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198053",
-   "title": "'26/'27년 동대문구 한파쉼터 지정·운영 및 행동요령 안내",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198053&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198041",
-   "title": "2027년 서울시 마을기업 모집공고",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198041&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198018",
-   "title": "장안1 수변공원 중랑천 징검다리 통제 안내(2026.12.05)",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-09",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198018&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198017",
-   "title": "1:1 부모육아컨설팅 참여자 모집",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-09",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198017&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "육아·보건"
-  },
-  {
    "id": "care-dongdaemun-621C9A39A62C76A3E063A6022162F38F",
    "title": "[서울동대문구육아종합지원센터] 꿈자람공동육아방 12월 사계절 I-sense 프로그램 안내문",
    "source": "동대문구육아종합지원센터",
@@ -373,17 +125,6 @@
    "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=621C9A39A62C76A3E063A6022162F38F",
    "office": "동대문구육아종합지원센터",
    "agencyId": "dongdaemun-childcare-center"
-  },
-  {
-   "id": "sl-dongdaemun-hc-197951",
-   "title": "임산부 및 영유아 영양플러스사업 신규대상자 모집 안내",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-04",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=197951&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
   },
   {
    "id": "care-dongdaemun-61B08FB2F0598EB5E063A60221627438",
@@ -408,17 +149,6 @@
    "agencyId": "dongdaemun-childcare-center"
   },
   {
-   "id": "sl-dongdaemun-hc-197090",
-   "title": "2026년 12월 동대문구 영양톡톡 건강식단 안내(아동·청소년, 어르신 건강식단)",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-24",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=197090&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
    "id": "care-dongdaemun-610221753FF97611E063A60221622026",
    "title": "[서울동대문구육아종합지원센터] 12월 정규요리 프로그램 안내문",
    "source": "동대문구육아종합지원센터",
@@ -428,39 +158,6 @@
    "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=610221753FF97611E063A60221622026",
    "office": "동대문구육아종합지원센터",
    "agencyId": "dongdaemun-childcare-center"
-  },
-  {
-   "id": "sl-dongdaemun-hc-197047",
-   "title": "2026년 하반기 소비자식품위생감시원 직무교육 안내",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-20",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=197047&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-196731",
-   "title": "2027년 통합건강증진사업 주민 요구도 조사 안내",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-18",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=196731&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-196699",
-   "title": "11월 식품접객업소 위생점검 사전예고문",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-18",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=196699&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
   },
   {
    "id": "care-dongdaemun-6087D92E2AAA0482E063A60221620108",
@@ -496,28 +193,6 @@
    "agencyId": "dongdaemun-childcare-center"
   },
   {
-   "id": "sl-dongdaemun-hc-196461",
-   "title": "2026년 11월 14일 세계 뇌졸중의 날 기념 <2차 퀴즈 챌린지> ★모바일 편의점 상품권 지급",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-06",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=196461&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-196327",
-   "title": "11월\"가족 걷기\" 참여자 모집",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-03",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=196327&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
    "id": "care-dongdaemun-5F5C27618F946CE1E063A6022162B913",
    "title": "[서울동대문구육아종합지원센터] 11월 꿈자람공동육아방 사계절 I-sense 프로그램 안내",
    "source": "동대문구육아종합지원센터",
@@ -540,39 +215,6 @@
    "agencyId": "dongdaemun-childcare-center"
   },
   {
-   "id": "sl-dongdaemun-hc-196219",
-   "title": "(선착순 마감 되었습니다) 11월 찾아가는 건강 in 식생활 교육 참여자 모집 안내",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-02",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=196219&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195922",
-   "title": "2026년 11월 어르신 [더 건강한 밥상 식사체험] 교육 신청 안내",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-28",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195922&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195824",
-   "title": "2026년 11월 동대문구 영양톡톡 건강식단 안내(아동·청소년, 어르신 건강식단)",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-27",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195824&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
    "id": "care-dongdaemun-5ECB6AA5B19DE512E063A6022162C46F",
    "title": "[서울동대문구육아종합지원센터] 11월 가족요리 프로그램 안내",
    "source": "동대문구육아종합지원센터",
@@ -584,28 +226,6 @@
    "agencyId": "dongdaemun-childcare-center"
   },
   {
-   "id": "sl-dongdaemun-hc-195799",
-   "title": "1인가구 건강식생활 실천 캠페인",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-26",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195799&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195650",
-   "title": "신증후군출혈열 예방접종 실시기준 변경 안내",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-21",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195650&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
    "id": "care-dongdaemun-5E4C1ABFA22A60F0E063A6022162BC61",
    "title": "[서울동대문구육아종합지원센터] 10월 꿈자람공동육아방 사계절 I-sense 프로그램 안내",
    "source": "동대문구육아종합지원센터",
@@ -615,50 +235,6 @@
    "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5E4C1ABFA22A60F0E063A6022162BC61",
    "office": "동대문구육아종합지원센터",
    "agencyId": "dongdaemun-childcare-center"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195625",
-   "title": "2026년 한방건강증진사업 「약선요리 원데이 클래스」신청자 모집 안내",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-20",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195625&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195622",
-   "title": "2026년 세계 뇌졸중의 날 기념 <퀴즈 챌린지> 모바일상품권 지급★",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-20",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195622&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195609",
-   "title": "10월 유아 보호자 특강 안내",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-19",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195609&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195565",
-   "title": "2026-2027절기 취약계층 인플루엔자(독감) 무료 예방접종 안내(*기간연장)",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-15",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195565&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
   },
   {
    "id": "care-dongdaemun-5DAEEB78E7A208A7E063A60221621847",
@@ -692,28 +268,6 @@
    "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=5DAEA631166D17CFE063A6022162E15A",
    "office": "동대문구육아종합지원센터",
    "agencyId": "dongdaemun-childcare-center"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195492",
-   "title": "11월『동대문구 주민 건강도시 학교』교육 참여자 모집",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-12",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195492&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195414",
-   "title": "10월「동대문구 페스티벌 방문 걷기 챌린지」운영 안내",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-07",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195414&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "행사·이벤트"
   },
   {
    "id": "care-dongdaemun-5D26897B36726040E063A6022162191C",
