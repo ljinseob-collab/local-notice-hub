@@ -1,49 +1,6 @@
-# 강남·개포 동네 공지·혜택 모음 — 데이터 자동 갱신 워크플로 템플릿
-#
-# 이 파일은 템플릿입니다. GitHub App 연결 토큰에 workflows 권한이 없어
-# .github/workflows/ 에 바로 푸시하지 못했습니다.
-# 저장소 Settings → Actions 에서 워크플로를 허용한 뒤
-# 이 파일을 .github/workflows/update.yml 로 복사해 커밋하면 매일 자동 갱신됩니다.
-# 이때 보조금24 Open API도 쓰려면 저장소 Settings → Secrets and variables → Actions 에
-# DATA_GO_KR_KEY 를 추가하고, 아래 수집 단계 env에 DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }} 를 넣으세요.
-# (지금은 앱의 매일 07:40 로컬 scheduled-action이 $DATA_GO_KR_KEY env로 대신 실행합니다.)
-name: 공지·혜택 데이터 갱신
-
-on:
-  schedule:
-    # 07:17 KST (UTC 22:17) — 정각 크론 혼잡을 피한 분 단위
-    - cron: '17 22 * * *'
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  collect:
-    runs-on: ubuntu-latest
-    steps:
-      - name: 저장소 체크아웃
-        uses: actions/checkout@v4
-
-      - name: Python 설치
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: 패키지 설치
-        run: pip install -r requirements.txt
-
-      - name: 공식 사이트에서 수집
-        run: python3 scripts/collect.py
-
-      - name: 데이터 변경 시 커밋·푸시
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data docs/sitemap.xml
-          if git diff --cached --quiet; then
-            echo "변경 없음"
-          else
-            git commit -m "chore: 공지·혜택 데이터 자동 갱신 ($(date -u +%Y-%m-%d))"
-            git push
-          fi
+# 이 파일은 예전 템플릿 위치입니다.
+# 실제 GitHub Actions 워크플로 내용은 `.github/workflows/update.yml` 로 정비했습니다(2026-12-23).
+# 다만 GitHub App 연결 토큰에 workflows 권한이 없어 그 파일은 저장소로 푸시되지 못했습니다.
+# 저장소 GitHub 웹 화면에서 `.github/workflows/update.yml` 파일을 새로 만들어
+# 이 저장소 로컬 체크아웃의 `.github/workflows/update.yml` 내용을 그대로 붙여넣으면 매일 자동 갱신이 켜집니다.
+# Secrets: DATA_GO_KR_KEY(보조금24), SEOUL_DATA_KEY(서울 열린데이터광장 Open API).

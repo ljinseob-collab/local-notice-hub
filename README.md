@@ -35,6 +35,7 @@
 | 강남구육아종합지원센터 | 탄생육아 몽땅정보통의 **육아종합지원센터 문화행사** 통합 게시판(`bbs_no=13`) 중 강남구 글 | 게시판 전체(강남구 최근 180일 14건) + 상세 본문·신청 링크. 센터 자체 사이트 `gncare.go.kr`은 해외 IP 자동 요청을 연결 리셋으로 차단해 이 공식 통합 게시판에서 수집 |
 | 탄생육아 몽땅정보통 (옛 몽땅정보 만능키) | 공지사항(`bbs_no=1`, 최근 180일) + 지원사업신청 (`bzmgComtList.do`, 23개 사업) | 게시판 AJAX 목록 + 상세 페이지. 지원사업은 `신청기간/신청방법/이용대상/신청기한` 구조화 필드를 그대로 사용하고 날짜가 없어 `hideDate: true`(정렬 뒤로)·수집일자로 기록 |
 | 보조금24 | 행정안전부 보조금24 Open API `api.odcloud.kr/api/gov24/v3/serviceList` (전국 약 1만 8백 건, 인증키 `DATA_GO_KR_KEY`) | 전체 페이지(1,000건/쪽)를 받아 **강남구(18)·서울특별시 본청(45)·중앙부처(99) 핵심 생활 혜택 162건**만 선별. 카드 필드는 API 원문 필드를 그대로 매핑하고 `hideDate: true`로 상시 혜택 정렬 뒤에 둠 |
+| 서울 열린데이터광장 Open API (보완) | `openapi.seoul.go.kr:8088/{KEY}/json/{SERVICE}/1/30/` (인증키 `SEOUL_DATA_KEY`) · `scripts/seoul_openapi.json`에 전수 조사·등록한 100개 서비스 중 `collect=true` 8개 | 해외 IP 차단이나 게시판에 없는 기관을 보완 — **은평구청·은평구 보건소·영등포구청·영등포구 보건소**(차단 구) + **용산·양천·관악 육아종합지원센터 공지** + 노원구 보건소. 180일 필터·기존 수집분과 URL/제목 중복 제거 후 자치구 JSON·기관 핀에 병합 |
 
 - 보조금24 선별 기준(결정적 키워드 규칙, `scripts/collect.py`의 `GOV24_*` 상수):
   - `소관기관명`에 **강남구** → `agencyId: gangnam-gu-office` (보건소면 `gangnam-health-center`) → 지도 강남구청 핀에 연결
@@ -159,10 +160,22 @@ LD_LIBRARY_PATH=/workspace/pwlibs/usr/lib/x86_64-linux-gnu python3 scripts/verif
 - 선별 규칙(강남구 18 · 서울시 45 · 전국 99)은 위 "수집 출처" 표 아래 설명과 코드의 `GOV24_*` 상수를 참고하세요.
 - 항목 매핑: `title`=서비스명, `summary`=서비스목적요약, `office`=소관기관명+부서명, `apply_method`=신청방법(`||` 다중값을 `방문 신청 · 온라인 신청`처럼 정리), `apply_place`=접수기관(있는 경우), `apply_url`·`url`=상세조회URL, `target`=지원대상(110자 요약), `period`=신청기한(80자 요약), `hideDate: true`.
 
+## 서울 열린데이터광장 Open API 연동 (`SEOUL_DATA_KEY`)
+
+- `scripts/seoul_openapi.json` — 2026-12-23에 data.seoul.go.kr 공식 Open API 명세(`openApiView.do`)와 샘플 응답으로 **전수 조사한 100개 서비스**를 등록했습니다(구청 31 · 보건소 19 · 육아종합지원센터 11 · 동 주민센터 38 · 서울시 1). 모든 서비스의 `SERVICE`명·출력 필드는 공식 명세에서 직접 확인했습니다(추측 없음).
+- `collect_seoul_openapi()` — 환경변수 `SEOUL_DATA_KEY`가 있을 때만 호출하고 `collect=true`인 서비스만 돌립니다. 응답의 날짜를 `YYYY-MM-DD`로 정규화해 최근 180일만 싣고, 기존 게시판·몽땅정보통·보조금24 수집분과 URL 정규화 또는 (구, 제목, 날짜)로 겹치면 건너뜁니다. 인증키는 URL 경로에만 쓰고 코드·JSON·로그에 남기지 않습니다(오류 출력은 형식 이름만).
+- 기본 활성(`collect=true`, 샘플 응답으로 최신 글이 최근임을 확인) 8개: `EpBoardViewNT`(은평구청) · `EpBoardViewPbhlthNt`(은평구 보건소) · `YdpNewsNoticeList`(영등포구청) · `YdpNewsHealthList`(영등포구 보건소) · `YsChldcrNotice`(용산구육아종합지원센터) · `YcChldcrNotice`(양천구육아종합지원센터) · `GwanakEduNewsList`(관악구육아종합지원센터) · `NowonHealthNoticeList`(노원구 보건소).
+- 나머지 서비스는 `collect=false`로만 등록해 두었습니다(게시판 HTML로 이미 수집 중이거나, 샘플 최신 글이 2017~2022년이라 갱신이 멈춘 서비스 — `note` 필드 참고). `collect`를 `true`로 바꾸면 자동으로 병합됩니다.
+- 같은 `openapi.seoul.go.kr:8088`을 쓰는 서비스 중 **은평구청 고시공고**는 공공데이터포털 `15128306`(API 유형 **LINK**, 데이터 포털 인증키가 아니라 서울 열린데이터광장 키가 필요)이 가리키는 `EminwonPblanc`입니다. `collect_eunpyeong_datagokr()`가 `DATA_GO_KR_KEY`+`SEOUL_DATA_KEY` 둘 다 있을 때만 확인하도록 열어 두었고, 샘플 최신 글이 2022-08-11이라 기본은 `collect=false`입니다.
+- 현재 data.seoul.go.kr에 Open API가 **없는** 기관은 `missing`에 기록했습니다 — 구청: 용산·광진·성북·강북·서대문·마포 / 보건소: 종로·중구·용산·광진·강북·도봉·마포·구로·강남 / 육아종합지원센터: 18개 구(강남·관악·금천·서대문·서초·양천·용산만 있음).
+
 ## 자동 갱신
 
-- 매일 오전 7:40(KST) 앱의 로컬 `scheduled-action`(🏛️ 매일 관공서 공지 자동 수집)이 `$DATA_GO_KR_KEY` 환경변수와 함께 `scripts/collect.py`를 실행하고 `docs/data/`를 커밋·푸시합니다(보조금24 포함 9개 출처).
-- GitHub Actions용 템플릿은 `workflow/update.yml`에 있습니다. GitHub App 연결 토큰에 `workflows` 권한이 없으면 워크플로 파일이 포함된 푸시가 거부되므로, 저장소 Settings → Actions에서 워크플로를 허용한 뒤 템플릿을 `.github/workflows/update.yml`로 복사하고 저장소 Secret에 `DATA_GO_KR_KEY`를 넣으면 GitHub에서도 같은 수집이 돌 수 있습니다.
+- **GitHub Actions `.github/workflows/update.yml`** — 매일 07:17 KST(UTC 22:17) 자동(`schedule`) + 수동(`workflow_dispatch`)으로 `scripts/collect.py`를 돌려 `docs/data/`·`docs/sitemap.xml`이 바뀌면 커밋·푸시합니다. Secrets `DATA_GO_KR_KEY`·`SEOUL_DATA_KEY`가 비어 있어도 그 단계만 건너뛰고 실패하지 않습니다.
+  - ⚠️ GitHub App 연결 토큰에 `workflows` 권한이 없어 이 워크플로 파일은 `git push`가 거부되었습니다. 저장소 GitHub 웹 화면에서 `.github/workflows/update.yml` 새 파일을 만들고 로컬 체크아웃의 같은 경로 파일 내용을 붙여넣어야 합니다.
+  - 수동 테스트: `gh workflow run update.yml -R ljinseob-collab/local-notice-hub`
+- 매일 오전 7:40(KST) 앱의 로컬 `scheduled-action`(🏛️ 매일 관공서 공지 자동 수집)도 같은 스크립트를 실행합니다(로컬 샌드박스는 `openapi.seoul.go.kr:8088` 포트가 막혀 있어 서울 열린데이터광장 단계는 GitHub Actions에서만 돕니다).
+- `workflow/update.yml`은 예전 템플릿 자리이며 `.github/workflows/update.yml`을 가리키는 안내만 남겼습니다.
 
 ## 배포
 

@@ -1,0 +1,2062 @@
+{
+ "note": "서울 열린데이터광장(data.seoul.go.kr) 자치구 공지·보건·육아 Open API 전수 조사(2026-12-23). data.seoul.go.kr 공식 Open API 명세(openApiView.do)의 SERVICE 값과 출력 필드를 직접 확인해 등록했다(추측 서비스명 없음). 샘플 키(sample, 1~5건 제한)로 1~2건 응답을 받아 필드·최신 글 날짜를 확인했다.",
+ "checkedAt": "2026-12-23",
+ "endpoint": "http://openapi.seoul.go.kr:8088/{KEY}/json/{SERVICE}/{START}/{END}/",
+ "keyEnv": "SEOUL_DATA_KEY",
+ "keyNote": "서울 열린데이터광장 인증키. sample 키는 1~5건만 조회 가능해 동작·필드 확인용. 키는 환경변수에서만 읽고 코드·JSON·로그에 남기지 않는다.",
+ "pageSize": 30,
+ "maxPages": 3,
+ "collectNote": "collect=true인 서비스만 collect_seoul_openapi()가 호출한다. 180일 필터와 기존 수집분(게시판 HTML·몽땅정보통·보조금24)과의 URL/제목 중복 제거 후 자치구 JSON과 기관 핀에 병합된다.",
+ "counts": {
+  "services": 100,
+  "collect": 8,
+  "byTarget": {
+   "childcare": 11,
+   "health": 19,
+   "office": 31,
+   "dong": 38,
+   "city": 1
+  },
+  "office": 20,
+  "health": 16,
+  "childcare": 7
+ },
+ "missing": {
+  "office": [
+   "yongsan",
+   "gwangjin",
+   "seongbuk",
+   "gangbuk",
+   "seodaemun",
+   "mapo"
+  ],
+  "health": [
+   "jongno",
+   "jung",
+   "yongsan",
+   "gwangjin",
+   "gangbuk",
+   "dobong",
+   "mapo",
+   "guro",
+   "gangnam"
+  ],
+  "childcare": [
+   "jongno",
+   "jung",
+   "seongdong",
+   "gwangjin",
+   "dongdaemun",
+   "jungnang",
+   "seongbuk",
+   "gangbuk",
+   "dobong",
+   "nowon",
+   "eunpyeong",
+   "mapo",
+   "gangseo",
+   "guro",
+   "yeongdeungpo",
+   "dongjak",
+   "songpa",
+   "gangdong"
+  ]
+ },
+ "datagokr_links": {
+  "eunpyeong_gosi": {
+   "dataGoKrId": "15128306",
+   "name": "서울특별시 은평구_홈페이지 고시공고 게시판 목록 정보",
+   "apiType": "LINK",
+   "service": "EminwonPblanc",
+   "oaId": "OA-22373",
+   "keyEnv": "SEOUL_DATA_KEY",
+   "collect": false,
+   "applyNote": "공공데이터포털 활용신청은 자동승인(개발단계)·무료지만 API 유형이 LINK(외부 Open API 연결)라 실제 호출은 서울 열린데이터광장 openapi.seoul.go.kr:8088의 EminwonPblanc이고 인증키도 data.seoul.go.kr 키(SEOUL_DATA_KEY)다. data.go.kr 인증키(DATA_GO_KR_KEY)는 이 호출에 쓰이지 않는다.",
+   "note": "sample 1/1 최신 글이 2022-08-11(도시계획시설 실시계획인가 고시)이라 갱신 중단 가능성이 있어 기본 비활성(collect=false). 켜려면 collect=true + DATA_GO_KR_KEY·SEOUL_DATA_KEY 모두 설정."
+  }
+ },
+ "services": [
+  {
+   "service": "GnChldcrNotice",
+   "oaId": "OA-12772",
+   "dataset": "서울시 강남구 육아종합지원센터 공지사항 정보",
+   "district": "gangnam",
+   "target": "childcare",
+   "agencyId": "gangnam-childcare-center",
+   "source": "강남구육아종합지원센터",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "BOARD_IDX",
+    "title": "BOARD_SUBJECT",
+    "date": "BOARD_REGDATE",
+    "body": "BOARD_CONTENT",
+    "views": "BOARD_HIT"
+   },
+   "collect": false,
+   "note": "sample 1/1 최신 글이 2017-04-25 — API 갱신 중단 상태로 보여 기본 수집 제외(180일 필터에서도 제외됨).",
+   "sampleLatest": null
+  },
+  {
+   "service": "YcChldcrEdu",
+   "oaId": "OA-12783",
+   "dataset": "서울시 양천구 육아종합지원센터 교육강좌 정보",
+   "district": "yangcheon",
+   "target": "childcare",
+   "agencyId": "yangcheon-childcare-center",
+   "source": "양천구육아종합지원센터",
+   "subSource": "교육·행사",
+   "cycle": "일간",
+   "fields": {
+    "id": "KB_IDX",
+    "title": "KB_TITLE",
+    "date": "KB_REGDATE",
+    "body": "KB_CONTENT",
+    "views": "KB_COUNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "YcChldcrNotice",
+   "oaId": "OA-12782",
+   "dataset": "서울시 양천구 육아종합지원센터 공지사항 정보",
+   "district": "yangcheon",
+   "target": "childcare",
+   "agencyId": "yangcheon-childcare-center",
+   "source": "양천구육아종합지원센터",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "KB_IDX",
+    "title": "KB_TITLE",
+    "date": "KB_REGDATE",
+    "body": "KB_CONTENT",
+    "views": "KB_COUNT"
+   },
+   "collect": true,
+   "fallbackUrl": "http://www.ychccic.or.kr/",
+   "sampleLatest": "2026-12-18",
+   "verifyNote": "sample 키 1/1 응답 확인: 최신 글 2026-12-18. URL 필드가 없어 센터 홈페이지(양천구육아종합지원센터, 실제 접속 확인)로 연결.",
+   "note": "응답 KB_FILENAME에 http://www.ychccic.or.kr/site/bbs/download.php?bid=1&idx={KB_IDX} 형태의 첨부 URL이 있어 상세 게시글 경로(bid=1, idx=KB_IDX)를 확인할 수 있다."
+  },
+  {
+   "service": "YsChldcrNotice",
+   "oaId": "OA-12796",
+   "dataset": "서울 용산구육아종합지원센터 공지사항 정보",
+   "district": "yongsan",
+   "target": "childcare",
+   "agencyId": "yongsan-childcare-center",
+   "source": "용산구육아종합지원센터",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "KB_IDX",
+    "title": "KB_TITLE",
+    "date": "KB_REGDATE",
+    "body": "KB_CONTENT",
+    "views": "KB_COUNT"
+   },
+   "collect": true,
+   "fallbackUrl": "https://www.ysccic.or.kr/",
+   "sampleLatest": "2026-12-22",
+   "verifyNote": "sample 키 1/3 응답 확인: 최신 글 2026-12-22. URL 필드가 없어 센터 홈페이지(용산구 육아종합지원센터, 실제 접속 확인)로 연결."
+  },
+  {
+   "service": "YsChldcrEdu",
+   "oaId": "OA-12797",
+   "dataset": "서울 용산구육아종합지원센터 교육강좌 정보",
+   "district": "yongsan",
+   "target": "childcare",
+   "agencyId": "yongsan-childcare-center",
+   "source": "용산구육아종합지원센터",
+   "subSource": "교육·행사",
+   "cycle": "일간",
+   "fields": {
+    "id": "KB_IDX",
+    "title": "KB_TITLE",
+    "date": "KB_REGDATE",
+    "body": "KB_CONTENT",
+    "views": "KB_COUNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GcEduEvent",
+   "oaId": "OA-12770",
+   "dataset": "서울시 금천구 육아종합지원센터 교육 및 행사안내 정보",
+   "district": "geumcheon",
+   "target": "childcare",
+   "agencyId": "geumcheon-childcare-center",
+   "source": "금천구육아종합지원센터",
+   "subSource": "교육·행사",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "IDX",
+    "title": "TITLE",
+    "date": "REGDATE",
+    "body": "CONTENT",
+    "views": "HIT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GcHappycareNotice",
+   "oaId": "OA-12768",
+   "dataset": "서울시 금천구 육아종합지원센터 공지사항 정보",
+   "district": "geumcheon",
+   "target": "childcare",
+   "agencyId": "geumcheon-childcare-center",
+   "source": "금천구육아종합지원센터",
+   "subSource": "공지사항",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "BOARD_IDX",
+    "title": "BOARD_SUBJECT",
+    "date": "BOARD_REGDATE",
+    "body": "BOARD_CONTENT",
+    "views": "BOARD_HIT"
+   },
+   "collect": false,
+   "note": "sample 1/1 최신 글이 2022-02-17 — API 갱신 중단 상태로 보여 기본 수집 제외(갱신주기 표기도 주기없음).",
+   "sampleLatest": null
+  },
+  {
+   "service": "ScChldcrNotice",
+   "oaId": "OA-12779",
+   "dataset": "서울시 서초구 육아 종합지원센터 공지사항 정보",
+   "district": "seocho",
+   "target": "childcare",
+   "agencyId": "seocho-childcare-center",
+   "source": "서초구육아종합지원센터",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "BOARD_IDX",
+    "title": "BOARD_SUBJECT",
+    "date": "BOARD_REGDATE",
+    "body": "BOARD_CONTENT",
+    "views": "BOARD_HIT"
+   },
+   "collect": false,
+   "note": "sample 1/2 최신 글이 2018-07-30 — API 갱신 중단 상태로 보여 기본 수집 제외.",
+   "sampleLatest": null
+  },
+  {
+   "service": "SdmChldcrNotice",
+   "oaId": "OA-12776",
+   "dataset": "서울시 서대문구 육아종합지원센터 공지사항 정보",
+   "district": "seodaemun",
+   "target": "childcare",
+   "agencyId": "seodaemun-childcare-center",
+   "source": "서대문구육아종합지원센터",
+   "subSource": "공지사항",
+   "cycle": "비정기(자료변경시)",
+   "fields": {
+    "id": "BOARD_IDX",
+    "title": "BOARD_SUBJECT",
+    "date": "BOARD_REGDATE",
+    "body": "BOARD_CONTENT",
+    "views": "BOARD_HIT"
+   },
+   "collect": false,
+   "note": "sample 1/1 최신 글이 2017-03-20 — API 갱신 중단 상태로 보여 기본 수집 제외.",
+   "sampleLatest": null
+  },
+  {
+   "service": "GwanakEduNoticeList",
+   "oaId": "OA-12697",
+   "dataset": "서울시 관악구 육아종합지원센터 교육 및 행사 정보",
+   "district": "gwanak",
+   "target": "childcare",
+   "agencyId": "gwanak-childcare-center",
+   "source": "관악구육아종합지원센터",
+   "subSource": "교육·행사",
+   "cycle": "일간",
+   "fields": {
+    "id": "SEQ",
+    "title": "TITLE",
+    "date": "WRITEDAY",
+    "url": "EXPANDED_URL",
+    "body": "CONTENT",
+    "dept": "DEPT_NAME"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GwanakEduNewsList",
+   "oaId": "OA-12695",
+   "dataset": "서울시 관악구 육아종합지원센터 공지사항 정보",
+   "district": "gwanak",
+   "target": "childcare",
+   "agencyId": "gwanak-childcare-center",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "SEQ",
+    "title": "TITLE",
+    "date": "WRITEDAY",
+    "url": "EXPANDED_URL",
+    "body": "CONTENT",
+    "dept": "DEPT_NAME"
+   },
+   "collect": true,
+   "sampleLatest": "2026-12-23",
+   "verifyNote": "sample 키 1/1 응답 확인: 최신 글 2026-12-23, EXPANDED_URL 필드에 상세 URL 제공."
+  },
+  {
+   "service": "NowonHealthNoticeList",
+   "oaId": "OA-12729",
+   "dataset": "서울시 노원구 보건소 공지사항 정보",
+   "district": "nowon",
+   "target": "health",
+   "agencyId": "nowon-health-center",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "ID",
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION",
+    "dept": "DEPARTMENT"
+   },
+   "collect": true,
+   "sampleLatest": "2026-12-22",
+   "verifyNote": "sample 키 1/1 응답 확인: 최신 글 2026-12-22, LINK 필드에 상세 URL 제공."
+  },
+  {
+   "service": "GwanakHealthNewsList",
+   "oaId": "OA-12693",
+   "dataset": "서울시 관악구 보건소 공지사항 정보",
+   "district": "gwanak",
+   "target": "health",
+   "agencyId": "gwanak-health-center",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "SEQ",
+    "title": "TITLE",
+    "date": "WRITEDAY",
+    "body": "CONTENT",
+    "dept": "DEPT_NAME"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SbChcNotice",
+   "oaId": "OA-12789",
+   "dataset": "서울시 성북구 보건소 공지사항 정보",
+   "district": "seongbuk",
+   "target": "health",
+   "agencyId": "seongbuk-health-center",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_NO",
+    "title": "NTT_SJ",
+    "body": "NTT_CN",
+    "dept": "DEPT_NM",
+    "views": "RDCNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다. [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+  },
+  {
+   "service": "SdmhBoardNotice",
+   "oaId": "OA-12767",
+   "dataset": "서울시 서대문구 보건소 공지사항 정보",
+   "district": "seodaemun",
+   "target": "health",
+   "agencyId": "seodaemun-health-center",
+   "source": "서대문구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "BOARD_SEQ",
+    "title": "TITLE",
+    "date": "INSERT_DATE",
+    "body": "CONTENT",
+    "dept": "DEPT_NAME",
+    "views": "READ_COUNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SeongdongNewsHealthNoticeList",
+   "oaId": "OA-12677",
+   "dataset": "서울시 성동구 보건소 공지사항 정보",
+   "district": "seongdong",
+   "target": "health",
+   "agencyId": "seongdong-health-center",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "DdmHealthNoticeList",
+   "oaId": "OA-12748",
+   "dataset": "서울시 동대문구 보건소 공지사항 정보",
+   "district": "dongdaemun",
+   "target": "health",
+   "agencyId": "dongdaemun-health-center",
+   "source": "동대문구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GsPbhlthNotice",
+   "oaId": "OA-12788",
+   "dataset": "서울시 강서구 보건소 공지사항 정보",
+   "district": "gangseo",
+   "target": "health",
+   "agencyId": "gangseo-health-center",
+   "source": "강서구 보건소",
+   "subSource": "공지/새소식",
+   "cycle": "비정기(자료변경시)",
+   "fields": {
+    "id": "LIST_ID",
+    "title": "TITLE",
+    "date": "I_DATE",
+    "views": "CNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "JungnangHealthNewsList",
+   "oaId": "OA-12703",
+   "dataset": "서울시 중랑구 보건소 공지사항 정보",
+   "district": "jungnang",
+   "target": "health",
+   "agencyId": "jungnang-health-center",
+   "source": "중랑구 보건소",
+   "subSource": "보건소소식",
+   "cycle": "일간",
+   "fields": {
+    "title": "title",
+    "date": "pubdate",
+    "url": "link",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "EpBoardViewPbhlthNt",
+   "oaId": "OA-12634",
+   "dataset": "서울시 은평구 보건소 홈페이지 공지사항 정보",
+   "district": "eunpyeong",
+   "target": "health",
+   "agencyId": "eunpyeong-health-center",
+   "source": "은평구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_NO",
+    "title": "NTT_SJ",
+    "date": "FRST_REGISTER_PNTTM",
+    "body": "NTT_CN",
+    "dept": "DEPT_NM",
+    "views": "RDCNT"
+   },
+   "collect": true,
+   "urlTemplate": "https://www.ep.go.kr/health/selectBbsNttView.do?bbsNo=88&nttNo={id}&key=1667",
+   "sampleLatest": "2026-12-18",
+   "verifyNote": "sample 키 1/1 응답 확인: 최신 글 2026-12-18. 상세 URL 패턴은 원격 브라우저(KR)로 실제 열람 확인."
+  },
+  {
+   "service": "SeochoNewsHealthNoticeList",
+   "oaId": "OA-12657",
+   "dataset": "서울시 서초구 보건소 홈페이지 공지 정보",
+   "district": "seocho",
+   "target": "health",
+   "agencyId": "seocho-health-center",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "ID",
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION",
+    "dept": "DEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "YcPbhlthNews",
+   "oaId": "OA-12721",
+   "dataset": "서울시 양천구 보건소 새소식 정보",
+   "district": "yangcheon",
+   "target": "health",
+   "agencyId": "yangcheon-health-center",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "BBS_SEQ",
+    "date": "BBS_REG_DT",
+    "body": "BBS_CONTS",
+    "dept": "BBS_DEPT_NM",
+    "views": "BBS_READ_CNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다. [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+  },
+  {
+   "service": "DongjakHealthNoticeList",
+   "oaId": "OA-12717",
+   "dataset": "서울시 동작구 보건소 알려드립니다 정보",
+   "district": "dongjak",
+   "target": "health",
+   "agencyId": "dongjak-health-center",
+   "source": "동작구 보건소",
+   "subSource": "공지사항",
+   "cycle": "비정기(수시, 자료변경시)",
+   "fields": {
+    "title": "SUBJECT",
+    "date": "REGDATE",
+    "body": "NTTCN",
+    "dept": "DEPTNAME"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GcPbhlthNotice",
+   "oaId": "OA-12683",
+   "dataset": "서울시 금천구 보건소 홈페이지 새소식 정보",
+   "district": "geumcheon",
+   "target": "health",
+   "agencyId": "geumcheon-health-center",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "BOARDID",
+    "title": "BOARDTITLE",
+    "date": "CREATEDON",
+    "body": "BOARDDESC",
+    "dept": "BOARDMEMBERDEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SpEhealthNotice",
+   "oaId": "OA-12771",
+   "dataset": "서울시 송파구 송파보건소 소식 정보",
+   "district": "songpa",
+   "target": "health",
+   "agencyId": "songpa-health-center",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "PST_ID",
+    "date": "REG_DT",
+    "body": "PST_CN"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다. [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+  },
+  {
+   "service": "GdTnBbsHealth",
+   "oaId": "OA-12607",
+   "dataset": "서울시 강동구 보건소 홈페이지 새소식 정보",
+   "district": "gangdong",
+   "target": "health",
+   "agencyId": "gangdong-health-center",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SeongdongNewsNoticeList",
+   "oaId": "OA-12658",
+   "dataset": "서울시 성동구 홈페이지 새소식 정보",
+   "district": "seongdong",
+   "target": "office",
+   "agencyId": "seongdong-gu-office",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GwanakDongNewsList",
+   "oaId": "OA-12692",
+   "dataset": "서울시 관악구 동주민센터 소식 정보",
+   "district": "gwanak",
+   "target": "dong",
+   "source": "관악구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "SEQ",
+    "title": "TITLE",
+    "date": "WRITEDAY",
+    "url": "EXPANDED_URL",
+    "body": "CONTENT",
+    "dept": "DEPT_NAME"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "JongnoNewsNoticeList",
+   "oaId": "OA-12684",
+   "dataset": "서울시 종로구 공지 및 행사 목록 정보",
+   "district": "jongno",
+   "target": "office",
+   "agencyId": "jongno-gu-office",
+   "source": "종로구청",
+   "subSource": "공지·행사",
+   "cycle": "일간",
+   "fields": {
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "DobongNewsNoticeList",
+   "oaId": "OA-12773",
+   "dataset": "서울시 도봉구 공지사항 정보",
+   "district": "dobong",
+   "target": "office",
+   "agencyId": "dobong-gu-office",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "ID",
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION",
+    "dept": "DEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SpNotice",
+   "oaId": "OA-12685",
+   "dataset": "서울시 송파구 송파소식 정보",
+   "district": "songpa",
+   "target": "office",
+   "agencyId": "songpa-gu-office",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "SEQ",
+    "title": "TITLE",
+    "date": "REG_DATE",
+    "body": "CONTENT",
+    "dept": "BUSEO"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "DdmNewsGujungList",
+   "oaId": "OA-12744",
+   "dataset": "서울시 동대문구 구정소식 정보",
+   "district": "dongdaemun",
+   "target": "office",
+   "agencyId": "dongdaemun-gu-office",
+   "source": "동대문구청",
+   "subSource": "구정소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description",
+    "dept": "partName"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "DongjakNewsNoticeList",
+   "oaId": "OA-12714",
+   "dataset": "서울시 동작구 알려드립니다 정보",
+   "district": "dongjak",
+   "target": "office",
+   "agencyId": "dongjak-gu-office",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "cycle": "일간",
+   "fields": {
+    "title": "SUBJECT",
+    "date": "REGDATE",
+    "body": "NTTCN",
+    "dept": "DEPTNAME"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GcNotice",
+   "oaId": "OA-12682",
+   "dataset": "서울시 금천구 홈페이지 금천소식 정보",
+   "district": "geumcheon",
+   "target": "office",
+   "agencyId": "geumcheon-gu-office",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "BOARDID",
+    "title": "BOARDTITLE",
+    "date": "CREATEDON",
+    "body": "BOARDDESC",
+    "dept": "BOARDMEMBERDEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "YdpNewsNoticeList",
+   "oaId": "OA-12707",
+   "dataset": "서울시 영등포구 영등포소식 정보",
+   "district": "yeongdeungpo",
+   "target": "office",
+   "agencyId": "yeongdeungpo-gu-office",
+   "source": "영등포구청",
+   "subSource": "우리구소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "IDX_ID",
+    "title": "SUBJECT",
+    "date": "REG_SD",
+    "url": "LINK",
+    "body": "CONTENTS",
+    "dept": "DEPT_NM"
+   },
+   "collect": true,
+   "sampleLatest": "2026-12-22",
+   "verifyNote": "sample 키 응답 확인: 최신 글 2026-12-22, LINK 필드에 상세 URL 제공."
+  },
+  {
+   "service": "GdTnBbs",
+   "oaId": "OA-12606",
+   "dataset": "서울시 강동구 강동소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "EpBoardViewNT",
+   "oaId": "OA-12630",
+   "dataset": "서울시 은평구 홈페이지 공지사항 정보",
+   "district": "eunpyeong",
+   "target": "office",
+   "agencyId": "eunpyeong-gu-office",
+   "source": "은평구청",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_NO",
+    "title": "NTT_SJ",
+    "date": "FRST_REGISTER_PNTTM",
+    "body": "NTT_CN",
+    "dept": "DEPT_NM",
+    "views": "RDCNT"
+   },
+   "collect": true,
+   "urlTemplate": "https://www.ep.go.kr/iframe/selectBbsNttView.do?bbsNo=42&nttNo={id}&key=51",
+   "sampleLatest": "2026-12-22",
+   "verifyNote": "sample 키 1/1 응답 확인: 최신 글 2026-12-22(대형폐기물 배출 간편배출신청 안내). 상세 URL 패턴은 원격 브라우저(KR)로 실제 열람 확인."
+  },
+  {
+   "service": "JungnangNewsList",
+   "oaId": "OA-12700",
+   "dataset": "서울시 중랑구 공지사항 정보",
+   "district": "jungnang",
+   "target": "office",
+   "agencyId": "jungnang-gu-office",
+   "source": "중랑구청",
+   "subSource": "중랑소식",
+   "cycle": "일간",
+   "fields": {
+    "title": "title",
+    "date": "pubdate",
+    "url": "link",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SeochoNewsNoticeList",
+   "oaId": "OA-12651",
+   "dataset": "서울시 서초구 홈페이지 공지사항 정보",
+   "district": "seocho",
+   "target": "office",
+   "agencyId": "seocho-gu-office",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "ID",
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION",
+    "dept": "DEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "NowonNewsNoticeList",
+   "oaId": "OA-12724",
+   "dataset": "서울시 노원구 공지사항 정보",
+   "district": "nowon",
+   "target": "office",
+   "agencyId": "nowon-gu-office",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "ID",
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION",
+    "dept": "DEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GsNotice",
+   "oaId": "OA-12785",
+   "dataset": "서울시 강서구 공지사항 정보",
+   "district": "gangseo",
+   "target": "office",
+   "agencyId": "gangseo-gu-office",
+   "source": "강서구청",
+   "subSource": "공지·새소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "LIST_ID",
+    "title": "TITLE",
+    "date": "I_DATE",
+    "views": "CNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "EpBoardViewAutnNt",
+   "oaId": "OA-12635",
+   "dataset": "서울시 은평구 자치회관 홈페이지 공지사항 정보",
+   "district": "eunpyeong",
+   "target": "office",
+   "agencyId": "eunpyeong-gu-office",
+   "source": "은평구청",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_NO",
+    "title": "NTT_SJ",
+    "date": "FRST_REGISTER_PNTTM",
+    "body": "NTT_CN",
+    "dept": "DEPT_NM",
+    "views": "RDCNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SeongdongNewsList02",
+   "oaId": "OA-12661",
+   "dataset": "서울시 성동구 금호2.3가동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GnNotice",
+   "oaId": "OA-12688",
+   "dataset": "서울시 강남구 공지사항 및 행사 정보",
+   "district": "gangnam",
+   "target": "office",
+   "agencyId": "gangnam-gu-office",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "FRST_REGISTER_PNTTM",
+    "body": "NTT_CN",
+    "dept": "NTCR_NM",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SeongdongNewsList08",
+   "oaId": "OA-12667",
+   "dataset": "서울시 성동구 성수2가제1동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList07",
+   "oaId": "OA-12666",
+   "dataset": "서울시 성동구 성수1가제2동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "EminwonPblanc",
+   "oaId": "OA-22373",
+   "dataset": "서울시 은평구 홈페이지 고시공고 게시판",
+   "district": "eunpyeong",
+   "target": "office",
+   "agencyId": "eunpyeong-gu-office",
+   "source": "은평구청",
+   "subSource": "고시공고",
+   "cycle": "매일1회",
+   "fields": {
+    "id": "NOT_ANCMT_MGT_NO",
+    "date": "PBS_HOP_YMD",
+    "dept": "DEP_NM"
+   },
+   "collect": false,
+   "note": "sample 1/1 최신 글이 2022-08-11 — API 갱신 중단(또는 정렬이 최신순이 아닐) 가능성이 있어 기본 수집 제외. data.go.kr 15128306(LINK형)이 이 서비스를 가리킨다. [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합.",
+   "sampleLatest": null
+  },
+  {
+   "service": "EpBoardViewLctre",
+   "oaId": "OA-12633",
+   "dataset": "서울시 은평구 홈페이지 강좌교육 정보",
+   "district": "eunpyeong",
+   "target": "office",
+   "agencyId": "eunpyeong-gu-office",
+   "source": "은평구청",
+   "subSource": "행사·강좌",
+   "cycle": "일간",
+   "fields": {
+    "date": "FRST_REGISTER_PNTTM"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다. [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+  },
+  {
+   "service": "JungnangCultureList",
+   "oaId": "OA-12702",
+   "dataset": "서울시 중랑구 문화행사 정보",
+   "district": "jungnang",
+   "target": "office",
+   "agencyId": "jungnang-gu-office",
+   "source": "중랑구청",
+   "subSource": "행사·강좌",
+   "cycle": "일간",
+   "fields": {
+    "title": "title",
+    "date": "pubdate",
+    "url": "link",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SeochoNewsEventList",
+   "oaId": "OA-12652",
+   "dataset": "서울시 서초구 홈페이지 행사안내 정보",
+   "district": "seocho",
+   "target": "office",
+   "agencyId": "seocho-gu-office",
+   "source": "서초구청",
+   "subSource": "행사·강좌",
+   "cycle": "일간",
+   "fields": {
+    "id": "ID",
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION",
+    "dept": "DEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SeochoNewsEduList",
+   "oaId": "OA-12654",
+   "dataset": "서울시 서초구 홈페이지 강좌안내 정보",
+   "district": "seocho",
+   "target": "office",
+   "agencyId": "seocho-gu-office",
+   "source": "서초구청",
+   "subSource": "행사·강좌",
+   "cycle": "일간",
+   "fields": {
+    "id": "ID",
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION",
+    "dept": "DEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SeoulNewsList",
+   "oaId": "OA-12605",
+   "dataset": "서울시 8개 분야의 새소식 정보",
+   "district": "seoul",
+   "target": "city",
+   "agencyId": "seoul-city-hall",
+   "source": "서울시",
+   "subSource": "서울시 새소식",
+   "cycle": "비정기(자료변경시)",
+   "fields": {
+    "id": "POST_ID",
+    "title": "POST_TITLE",
+    "date": "PUBLISH_DATE",
+    "body": "POST_CONTENT"
+   },
+   "collect": false,
+   "note": "서울시 본청 서비스 — 사이트는 서울시 분야별새소식 HTML(realmnews)을 이미 수집한다. 기본 비활성."
+  },
+  {
+   "service": "GwanakNewsList",
+   "oaId": "OA-12690",
+   "dataset": "서울시 관악구 새소식 정보",
+   "district": "gwanak",
+   "target": "office",
+   "agencyId": "gwanak-gu-office",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "SEQ",
+    "title": "TITLE",
+    "date": "WRITEDAY",
+    "url": "EXPANDED_URL",
+    "body": "CONTENT",
+    "dept": "DEPT_NAME"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "YcDongNews",
+   "oaId": "OA-12720",
+   "dataset": "서울시 양천구 동 주민센터 새소식 정보",
+   "district": "yangcheon",
+   "target": "dong",
+   "source": "양천구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "BBS_SEQ",
+    "date": "BBS_REG_DT",
+    "body": "BBS_CONTS",
+    "dept": "BBS_DEPT_NM",
+    "views": "BBS_READ_CNT"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음) [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+  },
+  {
+   "service": "GrOpNtc",
+   "oaId": "OA-12791",
+   "dataset": "서울시 구로구 새소식 정보",
+   "district": "guro",
+   "target": "office",
+   "agencyId": "guro-gu-office",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTC_SEQ",
+    "title": "TITLE",
+    "date": "REG_DT",
+    "body": "CONTENTS",
+    "dept": "DEPT_NM",
+    "views": "READ_CNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GdTnBbsDunchon1dong",
+   "oaId": "OA-12612",
+   "dataset": "서울시 강동구 둔촌1동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsSeongnae3dong",
+   "oaId": "OA-12619",
+   "dataset": "서울시 강동구 성내3동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsSeongnae2dong",
+   "oaId": "OA-12618",
+   "dataset": "서울시 강동구 성내2동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsGangildong",
+   "oaId": "OA-12608",
+   "dataset": "서울시 강동구 강일동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsAmsa1dong",
+   "oaId": "OA-12620",
+   "dataset": "서울시 강동구 암사1동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsMyeongil1dong",
+   "oaId": "OA-12614",
+   "dataset": "서울시 강동구 명일1동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsGodeog1dong",
+   "oaId": "OA-12609",
+   "dataset": "서울시 강동구 고덕1동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsDunchon2dong",
+   "oaId": "OA-12613",
+   "dataset": "서울시 강동구 둔촌2동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsCheonho2dong",
+   "oaId": "OA-12624",
+   "dataset": "서울시 강동구 천호2동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "비정기(자료변경시)",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsSangildong",
+   "oaId": "OA-12616",
+   "dataset": "서울시 강동구 상일동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsAmsa3dong",
+   "oaId": "OA-12622",
+   "dataset": "서울시 강동구 암사3동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsSeongnae1dong",
+   "oaId": "OA-12617",
+   "dataset": "서울시 강동구 성내1동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsGodeog2dong",
+   "oaId": "OA-12610",
+   "dataset": "서울시 강동구 고덕2동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsCheonho3dong",
+   "oaId": "OA-12625",
+   "dataset": "서울시 강동구 천호3동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsMyeongil2dong",
+   "oaId": "OA-12615",
+   "dataset": "서울시 강동구 명일2동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsAmsa2dong",
+   "oaId": "OA-12621",
+   "dataset": "서울시 강동구 암사2동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GdTnBbsGildong",
+   "oaId": "OA-12611",
+   "dataset": "서울시 강동구 길동 주민센터 새소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList05",
+   "oaId": "OA-12664",
+   "dataset": "서울시 성동구 사근동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList04",
+   "oaId": "OA-12663",
+   "dataset": "서울시 성동구 마장동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList09",
+   "oaId": "OA-12668",
+   "dataset": "서울시 성동구 성수2가제3동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList16",
+   "oaId": "OA-12675",
+   "dataset": "서울시 성동구 행당제1동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList17",
+   "oaId": "OA-12676",
+   "dataset": "서울시 성동구 행당제2동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList01",
+   "oaId": "OA-12660",
+   "dataset": "서울시 성동구 금호1가동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList03",
+   "oaId": "OA-12662",
+   "dataset": "서울시 성동구 금호4가동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList13",
+   "oaId": "OA-12672",
+   "dataset": "서울시 성동구 왕십리제2동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList06",
+   "oaId": "OA-12665",
+   "dataset": "서울시 성동구 성수1가제1동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList12",
+   "oaId": "OA-12671",
+   "dataset": "서울시 성동구 왕십리도선동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList15",
+   "oaId": "OA-12674",
+   "dataset": "서울시 성동구 응봉동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "JgNews",
+   "oaId": "OA-12743",
+   "dataset": "서울시 중구 공지행사 정보",
+   "district": "jung",
+   "target": "office",
+   "agencyId": "jung-gu-office",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "cycle": "비정기(자료변경시)",
+   "fields": {
+    "title": "TITLE",
+    "url": "LINK",
+    "body": "DESCRIPTION"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다. [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+  },
+  {
+   "service": "SeongdongNewsList11",
+   "oaId": "OA-12670",
+   "dataset": "서울시 성동구 옥수동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList10",
+   "oaId": "OA-12669",
+   "dataset": "서울시 성동구 송정동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "SeongdongNewsList14",
+   "oaId": "OA-12673",
+   "dataset": "서울시 성동구 용답동 소식 정보",
+   "district": "seongdong",
+   "target": "dong",
+   "source": "성동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "주기없음",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl",
+    "body": "description"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "YcNotice",
+   "oaId": "OA-12718",
+   "dataset": "서울시 양천구 공지사항 정보",
+   "district": "yangcheon",
+   "target": "office",
+   "agencyId": "yangcheon-gu-office",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "BBS_SEQ",
+    "date": "BBS_REG_DT",
+    "body": "BBS_CONTS",
+    "dept": "BBS_DEPT_NM",
+    "views": "BBS_READ_CNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다. [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+  },
+  {
+   "service": "GdTnBbsCheonho1dong",
+   "oaId": "OA-12623",
+   "dataset": "서울시 강동구 천호동 주민센터 소식 정보",
+   "district": "gangdong",
+   "target": "dong",
+   "source": "강동구청",
+   "subSource": "주민센터 소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "NTT_ID",
+    "title": "NTT_SJ",
+    "date": "REGIST_DT_HM",
+    "body": "BBSCTT_CN",
+    "views": "INQIRE_CO"
+   },
+   "collect": false,
+   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+  },
+  {
+   "service": "GrOpEvent",
+   "oaId": "OA-12792",
+   "dataset": "서울시 구로구 주요 행사 정보",
+   "district": "guro",
+   "target": "office",
+   "agencyId": "guro-gu-office",
+   "source": "구로구청",
+   "subSource": "행사·강좌",
+   "cycle": "비정기(자료변경시)",
+   "fields": {
+    "id": "EVENT_SEQ",
+    "title": "TITLE",
+    "date": "REG_DT",
+    "body": "CONTENTS",
+    "dept": "DEPT_NM",
+    "views": "READ_CNT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "tvvWcmBoardB0277New",
+   "oaId": "OA-23050",
+   "dataset": "서울시 고시공고",
+   "district": "seoul",
+   "target": "office",
+   "agencyId": "seoul-gu-office",
+   "source": "서울시청",
+   "subSource": "고시공고",
+   "cycle": "매일1회",
+   "fields": {
+    "title": "TITLE",
+    "date": "CREATE_DATE",
+    "body": "CONTENTS",
+    "dept": "ORGAN"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GwanakGosiList",
+   "oaId": "OA-12691",
+   "dataset": "서울시 관악구 고시공고 정보",
+   "district": "gwanak",
+   "target": "office",
+   "agencyId": "gwanak-gu-office",
+   "source": "관악구청",
+   "subSource": "고시공고",
+   "cycle": "일간",
+   "fields": {
+    "id": "SEQ",
+    "title": "TITLE",
+    "date": "WRITEDAY",
+    "url": "EXPANDED_URL",
+    "body": "CONTENT",
+    "dept": "DEPT_NAME"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "SpNtfc",
+   "oaId": "OA-12687",
+   "dataset": "서울시 송파구 고시공고 정보",
+   "district": "songpa",
+   "target": "office",
+   "agencyId": "songpa-gu-office",
+   "source": "송파구청",
+   "subSource": "고시공고",
+   "cycle": "일간",
+   "fields": {
+    "id": "SEQ",
+    "title": "TITLE",
+    "date": "REG_DATE",
+    "body": "CONTENT",
+    "dept": "BUSEO"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "NowonNewsGosiList",
+   "oaId": "OA-12727",
+   "dataset": "서울시 노원구 공고고시 정보",
+   "district": "nowon",
+   "target": "office",
+   "agencyId": "nowon-gu-office",
+   "source": "노원구청",
+   "subSource": "고시공고",
+   "cycle": "일간",
+   "fields": {
+    "id": "ID",
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION",
+    "dept": "DEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "DdmHealthEventList",
+   "oaId": "OA-12749",
+   "dataset": "서울시 동대문구 보건소 행사교육 정보",
+   "district": "dongdaemun",
+   "target": "health",
+   "agencyId": "dongdaemun-health-center",
+   "source": "동대문구 보건소",
+   "subSource": "행사·강좌",
+   "cycle": "일간",
+   "fields": {
+    "id": "listNo",
+    "title": "subject",
+    "date": "pubDate",
+    "url": "linkUrl"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "NowonHealthEventList",
+   "oaId": "OA-12730",
+   "dataset": "서울시 노원구 보건소 행사강좌 정보",
+   "district": "nowon",
+   "target": "health",
+   "agencyId": "nowon-health-center",
+   "source": "노원구 보건소",
+   "subSource": "행사·강좌",
+   "cycle": "일간",
+   "fields": {
+    "id": "ID",
+    "title": "TITLE",
+    "date": "PUBDATE",
+    "url": "LINK",
+    "body": "DESCRIPTION",
+    "dept": "DEPARTMENT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "YcPbhlthHealth",
+   "oaId": "OA-12722",
+   "dataset": "서울시 양천구 보건소 건강교실 강좌 정보",
+   "district": "yangcheon",
+   "target": "health",
+   "agencyId": "yangcheon-health-center",
+   "source": "양천구 보건소",
+   "subSource": "행사·강좌",
+   "cycle": "일간",
+   "fields": {
+    "id": "LECTURE_SEQ",
+    "title": "LECTURE_NM",
+    "date": "LC_RECEIVE_SDATE",
+    "body": "LECTURE_CONTENTS"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "YdpNewsHealthList",
+   "oaId": "OA-12711",
+   "dataset": "서울시 영등포구 보건 소식 정보",
+   "district": "yeongdeungpo",
+   "target": "health",
+   "agencyId": "yeongdeungpo-health-center",
+   "source": "영등포구 보건소",
+   "subSource": "공지사항",
+   "cycle": "일간",
+   "fields": {
+    "id": "IDX_ID",
+    "title": "SUBJECT",
+    "date": "REG_SD",
+    "url": "LINK",
+    "body": "CONTENTS",
+    "dept": "DEPT_NM"
+   },
+   "collect": true,
+   "sampleLatest": "2026-10-23",
+   "verifyNote": "sample 키 1/2 응답 확인: 최신 글 2026.10.23, LINK 필드에 상세 URL 제공."
+  },
+  {
+   "service": "YdpNewshealthEduList",
+   "oaId": "OA-12712",
+   "dataset": "서울시 영등포구 건강강좌 정보",
+   "district": "yeongdeungpo",
+   "target": "office",
+   "agencyId": "yeongdeungpo-gu-office",
+   "source": "영등포구청",
+   "subSource": "행사·강좌",
+   "cycle": "일간",
+   "fields": {
+    "id": "IDX_ID",
+    "title": "SUBJECT",
+    "date": "REG_SD",
+    "url": "LINK",
+    "body": "CONTENTS",
+    "dept": "DEPT_NM"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  },
+  {
+   "service": "GdNoticeView",
+   "oaId": "OA-12650",
+   "dataset": "서울시 강동구 어린이회관 공지사항 정보",
+   "district": "gangdong",
+   "target": "office",
+   "agencyId": "gangdong-gu-office",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "cycle": "일간",
+   "fields": {
+    "id": "IDX",
+    "title": "SUBJECT",
+    "date": "REGDATE",
+    "body": "CONTENT",
+    "views": "HIT"
+   },
+   "collect": false,
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+  }
+ ]
+}

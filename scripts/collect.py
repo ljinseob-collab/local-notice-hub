@@ -14,6 +14,10 @@
   8. 탄생육아 몽땅정보통        — umppa.seoul.go.kr 공지사항 + 지원사업(임신·출산·육아 혜택)
   9. 보조금24 Open API          — api.odcloud.kr/api/gov24/v3/serviceList (행정안전부, DATA_GO_KR_KEY)
                                   전국 1만여 건 중 강남구·서울특별시·중앙부처의 실생활 혜택만 선별
+ 10. 서울 열린데이터광장 Open API — openapi.seoul.go.kr:8088 (SEOUL_DATA_KEY)
+                                  scripts/seoul_openapi.json에 전수 조사·등록한 자치구 구청·보건소·육아종합지원센터
+                                  서비스 중 collect=true(샘플 응답으로 최신 글 확인)인 것만 호출해 자치구 JSON·기관 핀에 병합
+                                  (해외 IP에서 차단되는 은평·영등포 구청·보건소, 용산·양천 육아종합지원센터 공지 보완)
 
 카드에는 원문/게시판 메타데이터에서 확인되는 항목만 선택 필드로 싣는다.
   office(담당 기관·부서), apply_place(신청처), apply_url, apply_method, target(대상), period(기간)
@@ -22,8 +26,9 @@
   python3 scripts/collect.py                # 수집 → docs/data/notices.json
   python3 scripts/collect.py --skip-detail  # 상세 본문 요약 생략(빠른 확인용)
 
-보조금24 API는 환경변수 DATA_GO_KR_KEY(공공데이터포털 인증키)가 있을 때만 호출한다.
-키는 요청 파라미터로만 쓰고 코드·출력·로그에는 남기지 않는다. 키가 없으면 이 단계는 건너뛴다.
+보조금24 API는 환경변수 DATA_GO_KR_KEY(공공데이터포털 인증키)가 있을 때만 호출하고,
+서울 열린데이터광장 Open API는 SEOUL_DATA_KEY가 있을 때만 호출한다.
+키는 요청 파라미터·URL에만 쓰고 코드·출력·로그에는 남기지 않는다. 키가 없으면 해당 단계는 건너뛴다.
 """
 from __future__ import annotations
 
@@ -461,7 +466,7 @@ def classify(title: str, source: str, sub_source: str, summary: str = "", seoul_
         scores["혜택·지원"] += 0.8
 
     # 새로 추가한 기관의 성격에 맞는 약한 가산점
-    if source == "강남구육아종합지원센터":
+    if source == "강남구육아종합지원센터" or source.endswith("육아종합지원센터"):
         scores["육아·보건"] += 1.2
     elif source == "강남구 가족센터":
         scores["육아·보건"] += 0.6
@@ -479,7 +484,7 @@ def classify(title: str, source: str, sub_source: str, summary: str = "", seoul_
     if best < 0.75:
         if "보건소" in source:
             return "육아·보건"
-        if source in ("강남구육아종합지원센터", "강남구 가족센터"):
+        if source in ("강남구육아종합지원센터", "강남구 가족센터") or source.endswith("육아종합지원센터"):
             return "육아·보건"
         if source == "탄생육아 몽땅정보통":
             return "혜택·지원"
@@ -1897,6 +1902,203 @@ def collect_datagokr_benefits() -> list[dict]:
 
 
 # --------------------------------------------------------------------------
+# 서울 열린데이터광장 Open API (자치구 구청·보건소·육아종합지원센터)
+# --------------------------------------------------------------------------
+SEOUL_OPENAPI_CFG_PATH = Path(__file__).resolve().parent / "seoul_openapi.json"
+SEOUL_OPENAPI_URL = "http://openapi.seoul.go.kr:8088/{key}/json/{service}/{start}/{end}/"
+
+
+def _strip_html(text) -> str:
+    """API 본문(HTML 조각)에서 태그를 걷어내고 한 줄 텍스트로 정리한다."""
+    if text is None:
+        return ""
+    s = str(text)
+    if "<" in s and ">" in s:
+        try:
+            s = BeautifulSoup(s, "lxml").get_text(" ", strip=True)
+        except Exception:  # noqa: BLE001
+            s = re.sub(r"<[^>]+>", " ", s)
+    return clean(html_unescape(s))
+
+
+def _api_date(value) -> str:
+    """'2026.10.23' · '20261022110729' · '2026-10-22 10:00' 등에서 YYYY-MM-DD만 뽑는다."""
+    s = str(value or "").strip()
+    m = re.search(r"(20\d{2})\D?(\d{1,2})\D?(\d{1,2})", s)
+    if not m:
+        return ""
+    y, mo, d = m.groups()
+    return f"{y}-{int(mo):02d}-{int(d):02d}"
+
+
+def _api_raw_id(value) -> str:
+    s = str(value if value is not None else "").strip()
+    if re.fullmatch(r"\d+\.0", s):
+        s = s[:-2]
+    return s
+
+
+def _seoul_api_get(key: str, service: str, start: int, end: int) -> dict | None:
+    """서울 열린데이터광장 Open API 한 쪽을 가져온다.
+
+    인증키가 URL 경로에 들어가므로 예외 원문·요청 URL을 절대 출력하지 않는다(형식 이름만 남김).
+    """
+    url = SEOUL_OPENAPI_URL.format(key=key, service=service, start=start, end=end)
+    for attempt in range(2):
+        try:
+            r = requests.get(url, timeout=30)
+            if r.status_code == 200:
+                payload = r.json()
+                if isinstance(payload, dict):
+                    return payload
+                print(f"    [warn] 서울 열린데이터광장 {service}: 예상 밖 응답 형식")
+                return None
+            print(f"    [warn] 서울 열린데이터광장 {service}: HTTP {r.status_code}")
+        except Exception as e:  # noqa: BLE001
+            print(f"    [warn] 서울 열린데이터광장 {service}: {type(e).__name__}")
+        if attempt == 0:
+            time.sleep(0.8)
+    return None
+
+
+def _seoul_api_rows(payload: dict, service: str) -> tuple[list[dict], int, str]:
+    body = payload.get(service)
+    if not isinstance(body, dict):
+        res = payload.get("RESULT") if isinstance(payload.get("RESULT"), dict) else {}
+        return [], 0, str(res.get("CODE") or "NO_DATA")
+    rows = body.get("row") if isinstance(body.get("row"), list) else []
+    res = body.get("RESULT") if isinstance(body.get("RESULT"), dict) else {}
+    try:
+        total = int(body.get("list_total_count") or 0)
+    except (TypeError, ValueError):
+        total = 0
+    return rows, total, str(res.get("CODE") or "")
+
+
+def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
+    """서울 열린데이터광장 Open API — scripts/seoul_openapi.json에 전수 조사·등록한 서비스.
+
+    SEOUL_DATA_KEY 환경변수가 있을 때만 호출한다(없으면 조용히 건너뜀).
+    기본은 collect=true(샘플 응답으로 최신 글이 확인된 서비스)만 돌고, 180일 필터·중복 제거는 main에서 한다.
+    """
+    key = os.environ.get("SEOUL_DATA_KEY", "").strip()
+    if not key:
+        print("  [info] SEOUL_DATA_KEY 없음 — 서울 열린데이터광장 Open API 건너뜀")
+        return []
+    cfg = json.loads(SEOUL_OPENAPI_CFG_PATH.read_text(encoding="utf-8"))
+    page_size = int(cfg.get("pageSize") or 30)
+    max_pages = int(cfg.get("maxPages") or 3)
+    cutoff = window_cutoff()
+    out: list[dict] = []
+    called = 0
+    for svc in cfg.get("services", []):
+        name = svc.get("service") or ""
+        if not name:
+            continue
+        if only is not None:
+            if name not in only:
+                continue
+        elif not svc.get("collect"):
+            continue
+        fmap = svc.get("fields") or {}
+        district = svc.get("district") or ""
+        if not fmap.get("title") or not fmap.get("date") or district not in DISTRICT_BY_SLUG:
+            continue
+        if not (fmap.get("url") or svc.get("urlTemplate") or svc.get("fallbackUrl")):
+            continue
+        called += 1
+        got = 0
+        for page in range(max_pages):
+            start = page * page_size + 1
+            payload = _seoul_api_get(key, name, start, start + page_size - 1)
+            if payload is None:
+                break
+            rows, total, code = _seoul_api_rows(payload, name)
+            if not rows:
+                if page == 0 and code and code not in ("INFO-000", "INFO-200"):
+                    print(f"    [warn] 서울 열린데이터광장 {svc.get('source')}({name}): {code}")
+                break
+            oldest = "9999-99-99"
+            for row in rows:
+                if not isinstance(row, dict):
+                    continue
+                title = _strip_html(row.get(fmap["title"]))
+                date = _api_date(row.get(fmap["date"]))
+                if not title or not date:
+                    continue
+                if date < oldest:
+                    oldest = date
+                if date < cutoff:
+                    continue
+                raw_id = _api_raw_id(row.get(fmap.get("id"))) if fmap.get("id") else ""
+                if not raw_id:
+                    raw_id = hashlib.sha1(f"{title}|{date}".encode()).hexdigest()[:10]
+                url = ""
+                if fmap.get("url"):
+                    u = str(row.get(fmap["url"]) or "").strip()
+                    if u.startswith("http"):
+                        url = re.sub(r":(80|443)(?=/)", "", u)
+                if not url and svc.get("urlTemplate"):
+                    url = svc["urlTemplate"].format(id=raw_id)
+                if not url:
+                    url = svc.get("fallbackUrl") or ""
+                if not url.startswith("http"):
+                    continue
+                body_text = _strip_html(row.get(fmap["body"])) if fmap.get("body") else ""
+                summary = make_summary(body_text) if body_text else ""
+                item: dict = {
+                    "id": f"seoulapi-{name.lower()}-{raw_id}",
+                    "title": title,
+                    "source": svc["source"],
+                    "subSource": svc.get("subSource") or "공지사항",
+                    "category": classify(title, svc["source"], svc.get("subSource") or "공지사항", summary),
+                    "publishedAt": date,
+                    "url": url,
+                    "summary": summary,
+                    "office": svc["source"],
+                    "agencyId": svc["agencyId"],
+                    "_district": district,
+                    "_via": "seoulapi",
+                }
+                dept = clean(str(row.get(fmap.get("dept")) or "")) if fmap.get("dept") else ""
+                if dept and dept not in svc["source"]:
+                    item["office"] = f"{svc['source']} {dept}"
+                if fmap.get("views"):
+                    v = _gov24_views(row.get(fmap.get("views")))
+                    if v:
+                        item["rank"] = min(v, 999_999)
+                out.append(item)
+                got += 1
+            if oldest < cutoff or (total and start + page_size - 1 >= total):
+                break
+        print(f"    · {svc.get('source')} {svc.get('subSource')} ({name}): {got}건")
+    print(f"    서울 열린데이터광장: 서비스 {called}개 호출 → 최근 {WINDOW_DAYS}일 {len(out)}건")
+    return out
+
+
+def collect_eunpyeong_datagokr() -> list[dict]:
+    """공공데이터포털 15128306(은평구청 홈페이지 고시공고 게시판 목록) 연계 확인.
+
+    15128306은 API 유형이 LINK(외부 Open API 연결)라 실제 호출 주소는 서울 열린데이터광장
+    openapi.seoul.go.kr:8088의 EminwonPblanc 서비스이고, 필요한 인증키도 data.seoul.go.kr 키(SEOUL_DATA_KEY)다.
+    (공공데이터포털 활용신청은 자동승인·무료지만 LINK형이라 DATA_GO_KR_KEY는 호출에 쓰이지 않는다.)
+    DATA_GO_KR_KEY·SEOUL_DATA_KEY가 모두 있을 때만 수집하고, 없으면 조용히 건너뛴다.
+    """
+    if not os.environ.get("DATA_GO_KR_KEY", "").strip():
+        print("  [info] DATA_GO_KR_KEY 없음 — 은평구청 data.go.kr 15128306 연결 확인 건너뜀")
+        return []
+    if not os.environ.get("SEOUL_DATA_KEY", "").strip():
+        print("  [info] 은평구청 data.go.kr 15128306은 LINK형(EminwonPblanc) — 필요한 키는 SEOUL_DATA_KEY라 건너뜀")
+        return []
+    cfg = json.loads(SEOUL_OPENAPI_CFG_PATH.read_text(encoding="utf-8"))
+    link = (cfg.get("datagokr_links") or {}).get("eunpyeong_gosi") or {}
+    if not link.get("collect"):
+        print("  [info] 은평구청 고시공고(EminwonPblanc)는 샘플 확인 결과 최신 글이 2022년이라 기본 비활성")
+        return []
+    return collect_seoul_openapi(only=[link.get("service") or "EminwonPblanc"])
+
+
+# --------------------------------------------------------------------------
 # 메인
 # --------------------------------------------------------------------------
 # --------------------------------------------------------------------------
@@ -2149,6 +2351,19 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 자치구 게시판: {type(e).__name__}: {e}")
 
+    print("  · 서울 열린데이터광장 Open API (은평·영등포·용산·양천·관악·노원 등)")
+    try:
+        add(collect_seoul_openapi())
+    except Exception as e:  # noqa: BLE001
+        # 예외 원문에는 요청 URL(인증키 포함)이 들어갈 수 있어 형식 이름만 남긴다.
+        print(f"    [error] 서울 열린데이터광장: {type(e).__name__}")
+
+    print("  · 은평구청 data.go.kr 15128306 연계 (EminwonPblanc)")
+    try:
+        add(collect_eunpyeong_datagokr())
+    except Exception as e:  # noqa: BLE001
+        print(f"    [error] 은평구청 data.go.kr 연계: {type(e).__name__}")
+
     print("  · 강남구 가족센터 (공지사항·프로그램 안내)")
     try:
         add(collect_family_center(skip_detail=args.skip_detail), "gangnam")
@@ -2212,6 +2427,39 @@ def main() -> int:
         deduped.append(it)
     all_items = deduped
 
+    # 2-b) 서울 열린데이터광장 Open API로 들어온 항목이 게시판·다른 소스에서 이미 수집된 같은 글과
+    #      겹치면 기존 항목만 남긴다(URL 정규화 또는 (구/버킷, 제목, 날짜) 일치).
+    def _norm_url(u: str) -> str:
+        try:
+            p = urlparse(u)
+            host = (p.hostname or "").lower()
+            if host.startswith("www."):
+                host = host[4:]
+            q = "&".join(sorted(f"{k}={v}" for k, vs in parse_qs(p.query).items() for v in vs))
+            return f"{host}{p.path.rstrip('/')}" + (f"?{q}" if q else "")
+        except Exception:  # noqa: BLE001
+            return u
+
+    def _title_key(it: dict) -> tuple[str, str, str]:
+        district = it.get("_district") or it.get("_bucket") or ""
+        return (district, re.sub(r"[\s\W_]+", "", it["title"]), it["publishedAt"])
+
+    known_urls: set[str] = set()
+    known_titles: set[tuple[str, str, str]] = set()
+    for it in all_items:
+        if it.get("_via") == "seoulapi":
+            continue
+        known_urls.add(_norm_url(it["url"]))
+        known_titles.add(_title_key(it))
+    kept: list[dict] = []
+    dropped_api_dup = 0
+    for it in all_items:
+        if it.get("_via") == "seoulapi" and (_norm_url(it["url"]) in known_urls or _title_key(it) in known_titles):
+            dropped_api_dup += 1
+            continue
+        kept.append(it)
+    all_items = kept
+
     # 3) 기준선을 이어 받아 상세 필드 보완 + 내부 키 정리 + 필수 필드 검증
     unique: dict[str, dict] = {}
     for it in all_items:
@@ -2238,6 +2486,7 @@ def main() -> int:
                     if not it.get(k) and base.get(k):
                         it[k] = base[k]
         it.pop("_reused", None)
+        it.pop("_via", None)
         bucket = it.pop("_bucket", None)
         district = it.pop("_district", None)
         it["_bucket_final"] = bucket or district or "gangnam"
@@ -2396,7 +2645,7 @@ def main() -> int:
     hi = max(district_counts_own, key=lambda x: x[1])
     print(f"자치구 자체 건수: 최소 {lo[0]} {lo[1]}건 / 최대 {hi[0]} {hi[1]}건 / 합계 {district_total_sum}건")
     print(f"공통(common): {len(common_items)}건 {common_summary['counts']}")
-    print(f"최근 {WINDOW_DAYS}일 이전 게시물 제외 {dropped_old}건, 보건소↔구청 중복 정리 {dropped_dup}건")
+    print(f"최근 {WINDOW_DAYS}일 이전 게시물 제외 {dropped_old}건, 보건소↔구청 중복 정리 {dropped_dup}건, 서울 Open API 중복 정리 {dropped_api_dup}건")
     print(f"기관 {len(all_agencies)}곳 · 파일 {len(index_districts)}개 자치구 + common.json + districts-index.json → {data_dir}")
     print(f"sitemap.xml URL {sitemap_count}개 (홈 1 + 자치구 {len(index_districts)} + sources 1) → {sitemap_path}")
 
@@ -2409,6 +2658,8 @@ def main() -> int:
     if not key_configured:
         backup_note = " (DATA_GO_KR_KEY 없음 — 보조금24는 기존 데이터 유지 확인 필요)"
     print(f"보조금24 인증키 설정: {key_configured}{backup_note}")
+    seoul_api_key = bool(os.environ.get("SEOUL_DATA_KEY", "").strip())
+    print(f"서울 열린데이터광장 인증키 설정: {seoul_api_key}" + ("" if seoul_api_key else " (SEOUL_DATA_KEY 없음 — 은평·영등포 등 자치구 API 단계 건너뜀)"))
 
     expected_gangnam = ["강남구청", "강남구 보건소", "개포동 주민센터", "강남구육아종합지원센터", "강남구 가족센터", "개포도서관"]
     missing_g = [s for s in expected_gangnam if g_counts.get(s, 0) == 0]

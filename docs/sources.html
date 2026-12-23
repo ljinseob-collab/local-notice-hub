@@ -62,7 +62,8 @@
     <section class="doc-section" id="rules">
       <h2>수집 기준 및 유의사항</h2>
       <ul class="doc-list">
-        <li><strong>자동 수집</strong> — 서울 25개 자치구 구청·보건소 공식 게시판과 서울시·탄생육아 몽땅정보통·보조금24 Open API를 매일 오전 7:40(KST)에 자동으로 모읍니다.</li>
+        <li><strong>자동 수집</strong> — 서울 25개 자치구 구청·보건소 공식 게시판과 서울시·탄생육아 몽땅정보통·보조금24 Open API를 매일 자동으로(로컬 07:40·GitHub Actions 07:17 KST) 모읍니다.</li>
+        <li><strong>서울 열린데이터광장 Open API</strong> — data.seoul.go.kr에 공개된 자치구 구청·보건소·육아종합지원센터 공지 API 중 최신 글이 확인된 서비스를 보완 수집합니다(해외 IP에서 차단되는 은평·영등포 구청·보건소와 용산·양천·관악 육아종합지원센터 공지 등). 원문 링크가 없는 API 항목은 해당 기관 공식 홈페이지로 연결합니다.</li>
         <li><strong>최근 180일</strong> — 최근 180일 안에 게시된 글만 싣습니다(오래된 행사 제외).</li>
         <li><strong>중복 정리</strong> — 같은 자치구의 구청 공지와 보건소 공지에 같은 글이 함께 올라온 경우(제목이 같은 경우) 보건소 1건으로 표시합니다.</li>
         <li><strong>공통 포함</strong> — 서울시청·탄생육아 몽땅정보통 공지와 보조금24의 서울시·전국 혜택은 ‘서울시·전국 공통 포함’으로 함께 보거나 끌 수 있습니다.</li>
@@ -115,7 +116,7 @@
         <li><strong>송파구</strong> — <a href="https://www.songpa.go.kr/www/selectBbsNttList.do?bbsNo=92&amp;key=2775" target="_blank" rel="noopener">송파구청 공지사항 ↗</a> · <a href="https://www.songpa.go.kr/ehealth/selectBbsNttList.do?bbsNo=179&amp;key=4713" target="_blank" rel="noopener">송파구 보건소 공지사항 ↗</a></li>
         <li><strong>강동구</strong> — <a href="https://www.gangdong.go.kr/web/newportal/bbs/b_068/list?baCategory1=U0072" target="_blank" rel="noopener">강동구청 강동소식 ↗</a> · <a href="https://health.gangdong.go.kr/health/site/main/board/notic/list" target="_blank" rel="noopener">강동구 보건소 공지사항 ↗</a></li>
       </ul>
-      <p class="doc-note">2026-12-23 기준 48개 게시판 중 42곳(21개 구)에서 수집합니다. <strong>용산구·은평구·영등포구</strong> 6개 게시판은 해외 IP에서 접속이 차단되어(연결 리셋·HTTP 417) 수집하지 않으며, 해당 구는 보조금24 혜택만 표시됩니다. 강남구는 아래 ‘강남구 세부 수집 출처’를 참고하세요.</p>
+      <p class="doc-note">2026-12-23 기준 48개 게시판 중 42곳(21개 구)에서 수집합니다. <strong>용산구·은평구·영등포구</strong> 6개 게시판은 해외 IP에서 접속이 차단되어(연결 리셋·HTTP 417) 게시판 직접 수집은 하지 않습니다. 이 중 은평구청·은평구 보건소·영등포구청·영등포구 보건소 4곳은 <strong>서울 열린데이터광장 Open API</strong>로 보완 수집하고, 용산구 구청·보건소는 Open API도 없어 보조금24 혜택만 표시됩니다. 강남구는 아래 ‘강남구 세부 수집 출처’를 참고하세요.</p>
     </section>
 
     <section class="doc-section" id="gangnam">
