@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "seongdong",
  "name": "성동구",
  "code": "11200",
- "total": 40,
+ "total": 80,
  "sources": [
+  "성동구청",
+  "성동구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "성동구청": 20,
+  "성동구 보건소": 20,
   "보조금24": 40
  },
  "latest": {
+  "성동구청": "2026-12-23",
+  "성동구 보건소": "2026-12-22",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 37,
-  "육아·보건": 3
+  "공지": 10,
+  "행사·이벤트": 12,
+  "혜택·지원": 39,
+  "육아·보건": 19
  },
  "windowDays": 180,
  "agencies": [
@@ -88,6 +94,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seongdong-gu-364495",
+   "title": "동북선 도시철도 101정거장 특별피난계단 공사 관련 ＂성동지하차도~성동경찰서 사이 （행당동 192-40, 지목:도로） 보도 전면 통제＂ 기간 연장(26.12.31. → 27.5.31.)",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364495&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-gu-364494",
+   "title": "성동구자원봉사센터 신규 교육강사 전문봉사단 양성과정 모집",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364494&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-seongdong-hc-364474",
+   "title": "[성동구 체력증진] 계절나기_겨울 체력증진교실 참여자 모집",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364474&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-hc-364473",
+   "title": "[성동구 체력증진] 어르신 근기능강화 체력증진교실 참여자 모집",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364473&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-hc-364438",
+   "title": "국가결핵관리사업 기간제근로자 채용 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364438&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-gu-364472",
+   "title": "[성동구 체력증진] 어르신 근기능강화 체력증진교실 참여자 모집",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364472&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-gu-364471",
+   "title": "[성동구 체력증진] 계절나기_겨울 체력증진교실 참여자 모집",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364471&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-gu-364457",
+   "title": "[바로잡습니다] SNS 속 왕십리역 개발 관련 내용은 사실이 아닙니다.",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364457&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-gu-364414",
+   "title": "[마장 글로벌 체험센터] 겨울방학 캠프 프로그램 수강생 모집",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364414&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-gu-364394",
+   "title": "2027 정미년 응봉산 해맞이 축제 개최",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-19",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364394&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-gu-364390",
+   "title": "2026년 평생교육이용권 사용기한 및 사용기관 알림",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364390&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-gu-364382",
+   "title": "2026 언더스탠드에비뉴 리테일샵, 사무공간 모집 공고",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364382&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-gu-364375",
+   "title": "「교제폭력·스토킹 레드플래그 10」 홍보",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364375&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-gu-364374",
+   "title": "[성수 글로벌 체험센터] 겨울캠프 수강생 모집",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364374&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-gu-364363",
+   "title": "2026년 연무장길 「성동형 보행 안전거리」 운영 안내 – 성탄절 기간(12.24.~26.) 추가 운영",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364363&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-gu-364356",
+   "title": "해체신고 공사감리자 지정 업무 개선 안내",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364356&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-gu-364349",
+   "title": "「특정건축물 정리에 관한 특별조치법」시행 안내",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364349&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-gu-364347",
+   "title": "2026년 성동구 10대 뉴스 선정결과 발표",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364347&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-seongdong-gu-364344",
+   "title": "[성동청소년성상담센터] 2027년 겨울방학 특강안내",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364344&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-gu-364339",
+   "title": "성수 창업보육실 입주기업 최종 선정 결과 공고",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364339&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-364322",
+   "title": "서울특별시 성동구보건소 장기요양 재택의료사업 기간제근로자 채용 면접시험 합격자 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364322&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-gu-364305",
+   "title": "독서당 인문아카데미센터 재개관",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364305&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-gu-364302",
+   "title": "금호 글로벌 체험센터 1월 겨울방학 맞이 겨울캠프 프로그램 모집(초등 1~6학년)",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364302&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-gu-364294",
+   "title": "2026 성동문화재단 송년콘서트 '고마웠어, 올해도!'",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364294&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
+   "summary": "",
+   "office": "성동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-hc-364287",
+   "title": "2027년 건강증진사업관리（여성·어린이 특화사업） 기간제근로자 채용 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364287&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-364279",
+   "title": "성동구 보건소 한방진료사업 기간제근로자（간호사） 서류전형 합격자 명단 및 면접일정 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364279&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-364233",
+   "title": "성동구 고혈압당뇨병 등록교육센터 직원 채용(간호사)",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364233&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-364221",
+   "title": "2027년 구강보건사업 및 방문구강사업 기간제근로자（치과위생사） 채용 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364221&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-364029",
+   "title": "성동구보건소 장기요양 재택의료사업 기간제근로자(간호, 사회복지 분야) 서류전형 합격자 및 면접시험 일정 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364029&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-363991",
+   "title": "보건지소 한시임기제공무원（6호） 한의사 면접시험 합격자 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363991&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-363874",
+   "title": "보건지소 한시임기제공무원（6호） 한의사 서류전형 합격자 및 면접일정 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363874&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-363800",
+   "title": "2027년 한방진료사업 기간제근로자（간호사） 채용공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363800&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-363750",
+   "title": "2027년 국민체력100사업 기간제근로자 ( 운동처방사, 체력측정사 ) 채용공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363750&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-hc-363693",
+   "title": "보건지소 건강증진사업 시간선택제임기제마급（간호사） 면접시험 합격자 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363693&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-363685",
+   "title": "서울특별시 성동구 일반임기제공무원(지방의무사무관) 채용계획 재공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363685&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongdong-hc-363571",
+   "title": "서울특별시 성동구 시간선택제임기제공무원（마급） 서류전형 합격자 명단 및 면접일정 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-27",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363571&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-363568",
+   "title": "성동구보건소 장기요양 재택의료센터（간호, 사회복지 분야） 채용 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-27",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363568&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-363471",
+   "title": "2026년 세계에이즈의 날 기념 에이즈 예방 캠페인 실시 안내",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-25",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363471&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongdong-hc-363414",
+   "title": "서울특별시 성동구 지방시간선택제임기제공무원 마급(영양사) 최종합격자 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363414&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-363376",
+   "title": "성동구보건소 엘리베이터 운행정지 일정 안내(11.30. 월)",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363376&&pageUnit=10&key=2422&pageIndex=2",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-303000000114",
    "title": "산후조리비용 지원",

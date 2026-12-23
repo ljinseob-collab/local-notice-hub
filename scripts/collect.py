@@ -36,8 +36,9 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from html import unescape as html_unescape
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import parse_qs, urljoin, urlparse
 from xml.sax.saxutils import escape
 
 import requests
@@ -49,6 +50,7 @@ DEFAULT_OUT = ROOT / "docs" / "data" / "notices.json"
 DATA_DIR = DEFAULT_OUT.parent
 SEOUL_CFG_PATH = Path(__file__).resolve().parent / "seoul_agencies.json"
 SEOUL_CFG = json.loads(SEOUL_CFG_PATH.read_text(encoding="utf-8"))
+SEOUL_BOARDS_PATH = Path(__file__).resolve().parent / "seoul_boards.json"
 SEOUL_DISTRICTS: list[dict] = SEOUL_CFG["districts"]
 DISTRICT_BY_NAME = {d["name"]: d for d in SEOUL_DISTRICTS}
 DISTRICT_BY_SLUG = {d["slug"]: d for d in SEOUL_DISTRICTS}
@@ -447,7 +449,7 @@ def classify(title: str, source: str, sub_source: str, summary: str = "", seoul_
     add(STRONG_EVENT, "행사·이벤트")
     add(WEAK_EVENT, "행사·이벤트", title_w=0.5, summ_w=0.0)
 
-    if source == "강남구 보건소":
+    if "보건소" in source:
         scores["육아·보건"] += 1.5
     if sub_source in ("행사", "행사안내"):
         scores["행사·이벤트"] += 1.5
@@ -475,7 +477,7 @@ def classify(title: str, source: str, sub_source: str, summary: str = "", seoul_
     best = max(scores.values())
     # 확실한 키워드(0.75점 이상)가 없으면 출처 기준 기본값으로 돌린다.
     if best < 0.75:
-        if source == "강남구 보건소":
+        if "보건소" in source:
             return "육아·보건"
         if source in ("강남구육아종합지원센터", "강남구 가족센터"):
             return "육아·보건"
@@ -729,6 +731,290 @@ def collect_center(dong: str, office: str, mid: str, pages: int = 2) -> list[dic
                 "summary": "",
                 "office": f"{dong} 주민센터",
             })
+    return out
+
+
+# --------------------------------------------------------------------------
+# 3-2. 서울 24개 자치구 구청·보건소 공식 게시판 (scripts/seoul_boards.json)
+#   강남구는 기존 정밀 수집(1~3)을 그대로 쓰고, 나머지 24개 구를 각 구청·보건소의
+#   공식 공지/새소식 게시판에서 최신 15~20건(첫 1~2페이지, 최근 180일)만 모은다.
+#   status가 ok인 게시판만 순차적으로(요청 간 짧은 간격) 수집하고, blocked는 건너뛴다.
+# --------------------------------------------------------------------------
+BOARD_TIMEOUT = 15     # 게시판 개별 요청 타임아웃(초)
+BOARD_DELAY = 0.2      # 게시판 요청 간격(초)
+BOARD_VIEW_RE = re.compile(
+    r"(?:view\.do|View\.do|selectBbsNttView|selectBoardArticle|BD_selectBbs\.do|/view/|"
+    r"bbsFView|goView|viewMove|b_\d+/\d+|notice/\d+/\d+|/notic/\d+|/healthnews/\d+|"
+    r"mode=view|bmode=D|gs\d+/\d+|ht\d+/\d+|board/notice/\d+)",
+    re.I,
+)
+BOARD_DATE_RE = re.compile(r"(20\d{2})\s*(?:[-./]|년)\s*(\d{1,2})\s*(?:[-./]|월)\s*(\d{1,2})")
+
+
+def _board_date(text: str) -> str:
+    """행 안에서 마지막 날짜(보통 작성일 칸)를 YYYY-MM-DD로 돌려준다."""
+    ms = list(BOARD_DATE_RE.finditer(text or ""))
+    if not ms:
+        return ""
+    y, mo, d = ms[-1].groups()
+    return f"{y}-{int(mo):02d}-{int(d):02d}"
+
+
+def _board_raw_id(url: str) -> str:
+    """상세 URL에서 게시물 번호를 뽑는다(재실행해도 같은 id가 나오도록)."""
+    q = parse_qs(urlparse(url).query)
+    for k in ("nttId", "nttNo", "bcIdx", "pcode", "sdmBoardSeq", "cid", "q_bbscttSn", "notAncmtMgtNo"):
+        v = (q.get(k) or [""])[0]
+        if v.isdigit():
+            return v
+    path = urlparse(url).path
+    m = re.search(r"/(\d{2,})/?$", path)
+    if m:
+        return m.group(1)
+    m = re.search(r"/(\d{2,})(?:/|$)", path)
+    if m:
+        return m.group(1)
+    return hashlib.sha1(url.encode()).hexdigest()[:10]
+
+
+def _board_soup(r: requests.Response) -> BeautifulSoup:
+    raw = r.content
+    head = raw[:4000].decode("ascii", "ignore").lower()
+    m = re.search(r"charset=[\"']?([\w-]+)", head)
+    enc = m.group(1) if m else None
+    if enc and ("euc" in enc or "5601" in enc):
+        enc = "euc-kr"
+    return BeautifulSoup(raw, "lxml", from_encoding=enc)
+
+
+def _board_fetch(url: str, params: dict | None, *, data: dict | None = None,
+                 verify: bool = True, gate: str | None = None) -> requests.Response:
+    """게시판 목록 요청. 강북구만 사이트가 내려주는 서명 쿠키를 그대로 붙여 한 번 더 요청한다."""
+    kwargs: dict = {"timeout": BOARD_TIMEOUT, "verify": verify}
+    if gate == "gangbuk":
+        # 강북구는 서버가 연결을 빠르게 닫아(keep-alive 불가) 매 요청을 새 연결로 보낸다.
+        if data is not None:
+            r = requests.post(url, data=data, **kwargs)
+        else:
+            r = requests.get(url, params=params, **kwargs)
+        if "sabSignature" in r.text[:800]:
+            m = re.search(r"sabSignature=([0-9A-F]+)", r.text)
+            if m:
+                host = urlparse(url).netloc
+                kwargs["headers"] = {
+                    "User-Agent": UA,
+                    "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.6",
+                    "Cookie": f"sabFingerPrint=1920,1080,{host}; sabSignature={m.group(1)}",
+                }
+                if data is not None:
+                    r = requests.post(url, data=data, **kwargs)
+                else:
+                    r = requests.get(url, params=params, **kwargs)
+        return r
+    if data is not None:
+        r = SESSION.post(url, data=data, **kwargs)
+    else:
+        r = SESSION.get(url, params=params, **kwargs)
+    return r
+
+
+def _board_get(url: str, board: dict, page_no: int = 1) -> requests.Response | None:
+    use_post = page_no > 1 and board.get("pageMethod") == "post"
+    params = None
+    data = None
+    if page_no > 1:
+        if use_post:
+            data = dict(board.get("page2Data") or {})
+        else:
+            params = {board.get("pageParam") or "pageIndex": str(page_no)}
+    gate = board.get("gate")
+    errors: list[str] = []
+    for verify in ([True, False] if board.get("tlsFallback") else [True]):
+        ssl_failed = False
+        for _ in range(2):
+            try:
+                r = _board_fetch(url, params, data=data, verify=verify, gate=gate)
+                time.sleep(BOARD_DELAY)
+                if r.status_code == 200:
+                    return r
+                errors.append(f"HTTP {r.status_code}")
+                break
+            except requests.exceptions.SSLError:
+                errors.append("SSL 인증서 체인 오류")
+                ssl_failed = True
+                break
+            except Exception as e:  # noqa: BLE001
+                errors.append(type(e).__name__)
+        if not ssl_failed:
+            break
+    if errors:
+        print(f"    [warn] {board.get('source')} 목록 {page_no}페이지 실패: {errors[-1]}")
+    return None
+
+
+def _parse_board_items(soup: BeautifulSoup, base_url: str, board: dict,
+                       district_slug: str, kind: str) -> list[dict]:
+    """목록 HTML에서 게시물(제목·작성일·상세 URL)을 뽑는다.
+
+    eGovFrame(selectBbsNttList), portal/bbs, ex/bbs, bbs.asp, content.do,
+    onclick(goView·doBbsFView·viewMove) 등 여러 CMS 모양을 컨테이너 기준으로 공통 처리한다.
+    """
+    detail = board.get("detail") or {}
+    idpat = detail.get("idPattern")
+    tpl = detail.get("template")
+    out: list[dict] = []
+    seen: set[str] = set()
+    prefix = "gu" if kind == "office" else "hc"
+    for a in soup.find_all("a"):
+        href = (a.get("href") or "").strip()
+        onclick = (a.get("onclick") or "").strip()
+        combined = f"{href} {onclick}"
+        url = ""
+        raw_id = ""
+        if idpat and tpl:
+            m = re.search(idpat, combined)
+            if m:
+                raw_id = m.group(1)
+                url = tpl.format(id=raw_id)
+        if not url and href and not href.startswith(("javascript", "#", "mailto")):
+            if BOARD_VIEW_RE.search(href):
+                url = urljoin(base_url, href)
+                raw_id = _board_raw_id(url)
+        if not url or url in seen:
+            continue
+        # 링크에서 가장 가까운, 날짜를 포함한 작은 행 컨테이너를 찾는다.
+        # (제목 안의 날짜는 작성일로 보지 않도록 링크 글자를 뺀 나머지에서 날짜를 찾는다)
+        anchor_text = a.get_text(" ", strip=True)
+        cont = None
+        p = a
+        for _ in range(6):
+            p = p.parent
+            if p is None or p.name in ("body", "html", "table"):
+                break
+            txt = p.get_text(" ", strip=True)
+            if len(txt) > 700:
+                break
+            rest = txt.replace(anchor_text, "", 1) if anchor_text else txt
+            if BOARD_DATE_RE.search(rest):
+                cont = p
+                break
+        if cont is None:
+            continue
+        title = clean(a.get_text(" ", strip=True))
+        if not title or re.fullmatch(r"\d+번글", title):
+            title_attr = clean(a.get("title") or "")
+            if title_attr and not re.fullmatch(r"\d+번글", title_attr):
+                title = title_attr
+        if not title or re.fullmatch(r"\d+번글", title):
+            # 양천구: 제목이 <script>document.write(wdigm_title('...'))</script>로 들어 있다.
+            m = re.search(r"wdigm_title\('([^']+)'\)", str(cont))
+            if m:
+                title = clean(html_unescape(m.group(1)))
+        title = re.sub(r"\s*(?:NEW|새글)\s*$", "", title or "").strip()
+        date_text = cont.get_text(" ", strip=True)
+        if anchor_text:
+            date_text = date_text.replace(anchor_text, "", 1)
+        date = _board_date(date_text)
+        if not title or len(title) < 2 or not date:
+            continue
+        seen.add(url)
+        out.append({
+            "id": f"sl-{district_slug}-{prefix}-{raw_id}",
+            "title": title,
+            "source": board["source"],
+            "subSource": board.get("subSource") or "공지사항",
+            "publishedAt": date,
+            "url": url,
+            "summary": "",
+            "office": board["source"],
+            "_district": district_slug,
+        })
+    return out
+
+
+def _collect_board_rss(board: dict, district_slug: str) -> list[dict]:
+    r = _board_get(board["listUrl"], board, 1)
+    if r is None:
+        return []
+    try:
+        root = ET.fromstring(r.content)
+    except ET.ParseError:
+        print(f"    [warn] {board.get('source')} RSS 파싱 실패")
+        return []
+    out: list[dict] = []
+    for it in root.findall("./channel/item"):
+        title = clean(html_unescape(it.findtext("title") or ""))
+        link = clean(it.findtext("link") or "")
+        date = _board_date(it.findtext("pubDate") or "")
+        if not title or not link:
+            continue
+        out.append({
+            "id": f"sl-{district_slug}-gu-{_board_raw_id(link)}",
+            "title": title,
+            "source": board["source"],
+            "subSource": board.get("subSource") or "공지사항",
+            "publishedAt": date,
+            "url": link,
+            "summary": "",
+            "office": board["source"],
+            "_district": district_slug,
+        })
+    return out
+
+
+def _collect_one_board(board: dict, district_slug: str, kind: str,
+                       cutoff: str, max_items: int, pages: int) -> list[dict]:
+    items: list[dict] = []
+    if board.get("kind") == "rss":
+        items = _collect_board_rss(board, district_slug)
+    else:
+        for pg in range(1, pages + 1):
+            r = _board_get(board["listUrl"], board, pg)
+            if r is None:
+                break
+            soup = _board_soup(r)
+            items.extend(_parse_board_items(soup, r.url, board, district_slug, kind))
+            fresh_n = len({i["id"] for i in items if i["publishedAt"] >= cutoff})
+            if fresh_n >= max_items:
+                break
+    uniq: dict[str, dict] = {}
+    for it in items:
+        uniq.setdefault(it["id"], it)
+    fresh = [it for it in uniq.values() if it["publishedAt"] >= cutoff]
+    fresh.sort(key=lambda x: (x["publishedAt"], x["id"]), reverse=True)
+    fresh = fresh[:max_items]
+    for it in fresh:
+        it["category"] = classify(it["title"], it["source"], it["subSource"], it.get("summary", ""))
+    return fresh
+
+
+def collect_seoul_district_boards() -> list[dict]:
+    """scripts/seoul_boards.json에 등록된 24개 자치구 구청·보건소 게시판을 수집한다."""
+    cfg = json.loads(SEOUL_BOARDS_PATH.read_text(encoding="utf-8"))
+    cutoff = window_cutoff()
+    max_items = int(cfg.get("maxItemsPerBoard") or 20)
+    pages = int(cfg.get("pagesPerBoard") or 2)
+    out: list[dict] = []
+    ok_n = blocked_n = 0
+    for d in cfg.get("districts", []):
+        slug = d["slug"]
+        for kind in ("office", "health"):
+            board = d.get(kind) or {}
+            st = board.get("status")
+            if st != "ok":
+                if st == "blocked":
+                    blocked_n += 1
+                continue
+            ok_n += 1
+            label = "보건소" if kind == "health" else "구청"
+            try:
+                got = _collect_one_board(board, slug, kind, cutoff, max_items, pages)
+                out.extend(got)
+                print(f"    · {d['name']} {label}: {len(got)}건")
+            except Exception as e:  # noqa: BLE001
+                print(f"    [error] {d['name']} {label}({board.get('source')}): {type(e).__name__}")
+            time.sleep(BOARD_DELAY)
+    print(f"    서울 자치구 게시판: 수집 {ok_n}곳 · 차단 {blocked_n}곳 → {len(out)}건")
     return out
 
 
@@ -1857,6 +2143,12 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 서울시: {e}")
 
+    print("  · 서울 24개 자치구 구청·보건소 공식 게시판")
+    try:
+        add(collect_seoul_district_boards())
+    except Exception as e:  # noqa: BLE001
+        print(f"    [error] 자치구 게시판: {type(e).__name__}: {e}")
+
     print("  · 강남구 가족센터 (공지사항·프로그램 안내)")
     try:
         add(collect_family_center(skip_detail=args.skip_detail), "gangnam")
@@ -1899,18 +2191,24 @@ def main() -> int:
     all_items = [it for it in all_items if it.get("publishedAt", "") >= cutoff_s]
     dropped_old = before_window - len(all_items)
 
-    # 2) 같은 글이 강남구청 공지사항과 강남구 보건소 공지에 함께 올라오는 경우
-    #    제목이 같으면 '강남구 보건소' 표기 1건만 남긴다.
+    # 2) 같은 글이 구청 공지와 보건소 공지에 함께 올라오는 경우
+    #    제목이 같으면 '{구} 보건소' 표기 1건만 남긴다(강남구 포함 모든 자치구).
     def _norm_title(t: str) -> str:
         return re.sub(r"[\s\W_]+", "", t)
 
-    health_titles = {_norm_title(it["title"]) for it in all_items if it["source"] == "강남구 보건소"}
+    health_titles_by_gun: dict[str, set[str]] = {}
+    for it in all_items:
+        if it["source"].endswith(" 보건소"):
+            gun = it["source"][: -len(" 보건소")]
+            health_titles_by_gun.setdefault(gun, set()).add(_norm_title(it["title"]))
     deduped: list[dict] = []
     dropped_dup = 0
     for it in all_items:
-        if it["source"] == "강남구청" and _norm_title(it["title"]) in health_titles:
-            dropped_dup += 1
-            continue
+        if it["source"].endswith("구청"):
+            gun = it["source"][:-2]
+            if _norm_title(it["title"]) in health_titles_by_gun.get(gun, set()):
+                dropped_dup += 1
+                continue
         deduped.append(it)
     all_items = deduped
 

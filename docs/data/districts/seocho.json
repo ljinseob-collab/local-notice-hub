@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "seocho",
  "name": "서초구",
  "code": "11650",
- "total": 25,
+ "total": 65,
  "sources": [
+  "서초구청",
+  "서초구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "서초구청": 20,
+  "서초구 보건소": 20,
   "보조금24": 25
  },
  "latest": {
+  "서초구청": "2026-12-23",
+  "서초구 보건소": "2026-12-23",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 21,
-  "육아·보건": 4
+  "공지": 21,
+  "행사·이벤트": 2,
+  "혜택·지원": 24,
+  "육아·보건": 18
  },
  "windowDays": 180,
  "agencies": [
@@ -90,6 +96,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seocho-hc-413373",
+   "title": "2026년 서초구보건소 정신건강사업 기간제근로자 채용 최종합격자 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413373",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413371",
+   "title": "서초 산모신생아 건강관리 지원사업 변경사항 안내",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413371",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-gu-413379",
+   "title": "1월 사법 견학프로그램 신청 안내",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413379",
+   "summary": "",
+   "office": "서초구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seocho-gu-413377",
+   "title": "아·태 사법정의 허브 서초역 라운지 - 1월 생활법률강좌 신청 안내",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413377",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413376",
+   "title": "아·태 사법정의 허브 서초역 라운지 - 1월 생활세무상담 신청 안내",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413376",
+   "summary": "",
+   "office": "서초구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-seocho-gu-413375",
+   "title": "강남역 집회 관련 버스 정류소 무정차 운행 안내",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413375",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413370",
+   "title": "(재공지) 2026년 12월 공휴일(성탄절, 신정) 관련 생활폐기물 배출 금지 일정 안내",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413370",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413367",
+   "title": "2026년 제5회, 제6회 서초1동 통장심사위원회 회의록 공개",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413367",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413366",
+   "title": "가축(우제류) 등에 대한 일시 이동중지 명령",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413366",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413361",
+   "title": "겨울방학 서초AI창의캠프 참여 대상자 공지",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413361",
+   "summary": "",
+   "office": "서초구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seocho-gu-413359",
+   "title": "2026년 제1회 반포본동 통장심사위원회 회의록 공개",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413359",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-hc-413354",
+   "title": "2027년 자살예방사업 기간제근로자 채용 재공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413354",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-hc-413348",
+   "title": "서초구보건소 모자보건팀 기간제근로자(간호사) 채용 최종합격자 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413348",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-gu-413357",
+   "title": "가축(오리) 등에 대한 일시 이동중지(Standstill) 명령 발령 알림",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413357",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413356",
+   "title": "반포본동 통장 임명사항 공고(제1~8통)",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413356",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413338",
+   "title": "2026년 반포4동 제6회 통장심사위원회 회의록 공개",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413338",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413321",
+   "title": "2026년 국민권익위원회 공공기관 종합청렴도 평가 결과",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413321",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413319",
+   "title": "가축(우제류) 등에 대한 일시 이동중지 명령",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413319",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413316",
+   "title": "2026년 제4회 잠원동 통장심사위원회 회의록 공개",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-20",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413316",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-hc-413305",
+   "title": "2027년 심리상담 바우처 사업 기간제근로자 채용 최종합격자 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413305",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-seocho-gu-413303",
+   "title": "반포종합운동장 배드민턴장 2027년 상반기 코트 정기배정 결과 안내",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413303",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413302",
+   "title": "가축(우제류) 등에 대한 일시 이동중지 명령",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413302",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-hc-413284",
+   "title": "건강증진팀 기간제근로자(운동사, 영양사) 채용 서류전형 합격자 및 면접시험 일정 안내",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413284",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413297",
+   "title": "강남역 집회 관련 버스 정류소 무정차 운행 안내",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413297",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413279",
+   "title": "2026년 제7회 반포1동 통장심사위원회 회의록 공개",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413279",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413264",
+   "title": "방배2동 통장 공개모집 재공고(33통)",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413264",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-hc-413250",
+   "title": "2027년 방역소독사업 기간제근로자 채용 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413250",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413234",
+   "title": "2027년 건강서비스팀 기간제근로자 채용 서류전형 합격자 및 면접시험 일정",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413234",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413212",
+   "title": "서초구보건소 만성질환관리팀 기간제근로자 (간호사, 영양사) 채용공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413212",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413197",
+   "title": "C형간염 진단·치료 연계기관 명단 안내",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413197",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413196",
+   "title": "2027년 건강돌봄센터 기간제근로자 채용공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413196",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-hc-413178",
+   "title": "서초구보건소 모자보건팀 기간제근로자 채용 최종합격자 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413178",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413157",
+   "title": "2027년 심리상담 바우처 사업 기간제근로자 서류합격자 및 면접일정 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413157",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-seocho-hc-413129",
+   "title": "2026년 서초구보건소 정신건강사업 기간제근로자 채용 재공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413129",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413126",
+   "title": "건강증진팀 기간제근로자(운동사, 영양사) 채용 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413126",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-hc-413095",
+   "title": "2026년 의료기관 세탁물 처리 실적 제출 요청",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413095",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413035",
+   "title": "2027년 모자보건팀 기간제근로자(간호사) 채용 재공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413035",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413034",
+   "title": "2027년 건강서비스팀 기간제근로자 채용공고(영양사,치위생사,운동사,사회복지사)",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413034",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-412933",
+   "title": "서초구보건소 만성질환관리팀 기간제근로자 채용 최종 합격자 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=412933",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-412890",
+   "title": "2027년 서초보건지소 기간제근로자(운동사) 채용 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-26",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=412890",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-321000000117",
    "title": "서초구 마음건강검진 및 상담지원사업",

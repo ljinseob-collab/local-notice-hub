@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "nowon",
  "name": "노원구",
  "code": "11350",
- "total": 21,
+ "total": 61,
  "sources": [
+  "노원구청",
+  "노원구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "노원구청": 20,
+  "노원구 보건소": 20,
   "보조금24": 21
  },
  "latest": {
+  "노원구청": "2026-12-23",
+  "노원구 보건소": "2026-12-22",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 19,
-  "육아·보건": 2
+  "공지": 13,
+  "행사·이벤트": 5,
+  "혜택·지원": 24,
+  "육아·보건": 19
  },
  "windowDays": 180,
  "agencies": [
@@ -89,6 +95,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-nowon-gu-20261223095247209",
+   "title": "캠퍼스타운 조성사업 중요재산 현황 공시(2026년 12월)",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261223095247209",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261223092007824",
+   "title": "2026년 공공기관 종합청렴도 평가결과 공개",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261223092007824",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-hc-20261222093141161",
+   "title": "2027년 노원구 1월 건강식단",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261222093141161",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-gu-20261222093141161",
+   "title": "2027년 노원구 1월 건강식단",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261222093141161",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261218175815959",
+   "title": "「2027~ 2028년 스마트시설물 통합유지관리 용역」 제안서평가위원회 결과 공개",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261218175815959",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261217162840555",
+   "title": "육아종합지원센터 1월 프로그램 안내",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261217162840555",
+   "summary": "",
+   "office": "노원구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-gu-20261216215854970",
+   "title": "불암산아트포레 갤러리 도자공예전 「Berry Happy」 전시 개최 안내",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261216215854970",
+   "summary": "",
+   "office": "노원구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-nowon-gu-20261214131941482",
+   "title": "2027년 제1기 「노원 원어민 영어 화상학습」 수강생 모집 안내",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261214131941482",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261211172120832",
+   "title": "「2027~2028년 노원구 음식물류 폐기물 처리 대행 용역」 제안서 평가위원회 평가결과 ...",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261211172120832",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261210135048703",
+   "title": "2027년도 수락산역 복합문화공간 갤러리 대관 신청 안내",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261210135048703",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261208170014581",
+   "title": "2026년 아동학대, 장애인학대 및 장애인 대상 성범죄 신고의무자 교육 안내(체육시설 대표...",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261208170014581",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261208101847074",
+   "title": "뉴스레터 발행 종료 및 채널 통합 안내",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261208101847074",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261206164426378",
+   "title": "정부 인증기관 가사서비스 누리집「가사랑」안내",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-06",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261206164426378",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261206141440391",
+   "title": "2027년 소상공인 민간아이돌봄서비스 이용가구 1차 모집",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-06",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261206141440391",
+   "summary": "",
+   "office": "노원구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-nowon-gu-20261204141131855",
+   "title": "커피그라인더 전시관 「말베르크」겨울특별기획전 개최",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261204141131855",
+   "summary": "",
+   "office": "노원구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-nowon-gu-20261203174803185",
+   "title": "의무관리대상 공동주택 종이팩 분리배출제도 시행 안내",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261203174803185",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261203140123678",
+   "title": "2026.11.23. 공동주택 품질점검단 점검 결과",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261203140123678",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-gu-20261203133741909",
+   "title": "국토교통부 제5차 국가철도망 구축계획(`26~`35) 공청회 개최 알림",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261203133741909",
+   "summary": "",
+   "office": "노원구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-nowon-hc-20261201153420624",
+   "title": "비만치료제(GLP-1 계열) 안전사용 안내",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261201153420624",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-gu-20261201110145287",
+   "title": "노원구 아동급식 꿈나무카드 가맹점 현황 안내(2026년 12월 1일 기준)",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261201110145287",
+   "summary": "",
+   "office": "노원구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-nowon-gu-20261130190915683",
+   "title": "2026년 겨울방학 「노원 어린이 원어민 영어캠프」 참가 안내",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261130190915683",
+   "summary": "",
+   "office": "노원구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-nowon-gu-20261124140603401",
+   "title": "[ 2026년 LH 일반 매입임대주택 예비입주자 모집 안내 ]",
+   "source": "노원구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261124140603401",
+   "summary": "",
+   "office": "노원구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-nowon-hc-20261123101637278",
+   "title": "2026년 노원구 12월 건강식단",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261123101637278",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261112141438446",
+   "title": "민간임대주택 협동조합형 회원모집 관련 유의사항 안내",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261112141438446",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-nowon-hc-20261112133815033",
+   "title": "2026년 성범죄 경력자 취업 점검․확인결과 공개",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261112133815033",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261112111721858",
+   "title": "의약품 안전성 서한 배포 알림(글루카곤유사펩타이드-1 수용체 작용제(GLP-1 RA))",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261112111721858",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261112091810982",
+   "title": "2027년 생활숲(마을숲, 학교숲) 조성사업 신청 안내(2026. 12. 31.(목) 18...",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261112091810982",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261104094744938",
+   "title": "- 2026년 11월 - 식품접객업소 위생 및 원산지 지도서비스 시행 안내",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-04",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261104094744938",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261023171730674",
+   "title": "어린이 기호식품 품질인증을 알아보아요",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-23",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261023171730674",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261023094716168",
+   "title": "2026년 김장 채소 쓰레기 특별 분리 배출 안내 (2026.11.01.~2026.12.3...",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-23",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261023094716168",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261022142903226",
+   "title": "2026년 노원구 11월 건강식단",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-22",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261022142903226",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261022141915200",
+   "title": "세마글루티드 성분제제(위고비프리필드펜 등）안전사용 관련 안내",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-22",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261022141915200",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261019140311243",
+   "title": "확인하세요! 어린이 기호식품 품질인증!!",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-19",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261019140311243",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20261016103902368",
+   "title": "65세 이상, 괜찮아도! 정기적 결핵 검진 챙기기!",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-16",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261016103902368",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20260923095547729",
+   "title": "10월『처음요리』프로그램 교육안내",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-23",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20260923095547729",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-nowon-hc-20260922145658941",
+   "title": "2026년 노원구 10월 건강식단",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-22",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20260922145658941",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20260921102656231",
+   "title": "10월『맛있는 명상』프로그램 교육안내",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-21",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20260921102656231",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-nowon-hc-20260909135639283",
+   "title": "2026-2027절기 인플루엔자 및 코로나 19 예방접종 일정 및 위탁의료기관 안내",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-09",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20260909135639283",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-nowon-hc-20260902134029941",
+   "title": "[치매가구 이불세탁 지원 사업 '빨래왔수다'] 신청자를 모집합니다!",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-02",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20260902134029941",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-nowon-hc-20260824142703334",
+   "title": "2026년 노원구 9월 건강식단",
+   "source": "노원구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-08-24",
+   "url": "https://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20260824142703334",
+   "summary": "",
+   "office": "노원구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-310000000118",
    "title": "출산 장려 지원",

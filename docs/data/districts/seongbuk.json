@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "seongbuk",
  "name": "성북구",
  "code": "11290",
- "total": 61,
+ "total": 101,
  "sources": [
+  "성북구청",
+  "성북구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "성북구청": 20,
+  "성북구 보건소": 20,
   "보조금24": 61
  },
  "latest": {
+  "성북구청": "2026-12-23",
+  "성북구 보건소": "2026-12-22",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 53,
-  "육아·보건": 8
+  "공지": 14,
+  "행사·이벤트": 8,
+  "혜택·지원": 56,
+  "육아·보건": 23
  },
  "windowDays": 180,
  "agencies": [
@@ -87,6 +93,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seongbuk-gu-9586478",
+   "title": "2026년 12월 하천 수질검사 결과",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586478&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586475",
+   "title": "2026 성북구 겨울 눈놀이터 운영",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586475&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586473",
+   "title": "[성북구 1인가구지원센터] (27.1.1.~) 1인가구 물품대여 예약 시스템 이관 안내",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586473&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586471",
+   "title": "길음2동 주민센터 신청사 개청식 알림",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586471&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586469",
+   "title": "2026 성북구 겨울 눈놀이터 행사 연기 안내",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586469&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586465",
+   "title": "성북구보건소 농식품바우처사업 기간제근로자(영양사) 최종 합격 공지",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586465&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586468",
+   "title": "[추가접수] 2027년 1월 구민 정보화교육 신청(12.23.~12.24.)",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586468&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586467",
+   "title": "2026년 성범죄 경력자 취업 점검․확인결과 공개 (영화상영관)",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586467&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586463",
+   "title": "성북근현대문학관, 2026년 기획전시 〈성북, 문학이 머문 자리〉 개막",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586463&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586460",
+   "title": "주민소통공간 운영시간 변경 안내(성북함께어울림센터, 508커뮤니티센터)",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586460&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586459",
+   "title": "2026학년도 겨울방학 성신여자대학교와 함께하는 원어민 영어캠프 수강생 모집 [12.23.(수) 오전 10:00 ~ 선착순 모집]",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586459&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586447",
+   "title": "성북구 정신건강복지센터 시간선택제임기제공무원 채용 공고(라,마급)",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586447&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586453",
+   "title": "2027년 상반기 청년 행정체험단 근무지 배치 및 오리엔테이션 안내",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586453&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586451",
+   "title": "2026학년도 겨울방학 고려대학교와 함께하는 원어민 영어캠프 수강생 모집",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586451&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586448",
+   "title": "(12.21.~ 01.05.) 우리동네키움센터 성북15호점 종사자(센터장, 돌봄교사) 채용 공고",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586448&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586444",
+   "title": "[성북리앤업사이클플라자] 1월 생활가전 관리 교실 - 냉장고, 전기밥솥, 전자렌지 관리 방법(선착순)",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586444&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586440",
+   "title": "성탄절 프로그램 「성북 작가 동화 읽기」",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-19",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586440&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586438",
+   "title": "성북구보건소 건강돌봄센터 기간제 근로자 최종합격자 안내 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586438&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586435",
+   "title": "성북구보건소 기간제근로자(금연상담사) 최종합격자 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586435&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586432",
+   "title": "성북구보건소 농식품바우처사업 기간제근로자(영양사)면접 안내",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586432&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586439",
+   "title": "[26.12.21~]성북구 U-도서관 서비스 확대 시행(상월곡역)",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586439&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586431",
+   "title": "[성북문화원] 성북문화예술네트워크 축제 개최 안내",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586431&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586429",
+   "title": "가축 등에 대한 일시 이동중지 명령(우제류)",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586429&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586428",
+   "title": "한성대학교와 함께하는 중학 수학교과서 한번에 파헤치기(초등6~중등1) 수강생 모집[12.21.(월)10:00 ~ 선착순 접수]",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586428&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586408",
+   "title": "성북구 어르신 건강주치의사업 기간제근로자(간호사) 최종합격자 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586408&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586421",
+   "title": "길음2동 청소년놀터 모락 개관식 개최 알림",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586421&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586393",
+   "title": "성북구보건소 건강돌봄센터 기간제 근로자 채용 서류전형 합격자 발표 및 면접시험 안내",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586393&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586376",
+   "title": "금연지원서비스사업 기간제근로자(금연상담사) 서류전형 합격자 발표 및 면접시험 안내",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586376&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586355",
+   "title": "건강주치의사업 기간제근로자 1차 서류전형 합격자 발표 및 2차 면접심사 안내 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586355&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586087",
+   "title": "2027년 성북구보건소 농식품바우처사업 기간제 영양사 채용 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586087&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9586030",
+   "title": "건강돌봄센터 기간제 근로자 채용 공고 (간호사, 운동사)",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586030&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-hc-9585999",
+   "title": "성북구보건소 어르신 건강주치의 사업 기간제 근로자(간호사) 채용 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585999&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9585978",
+   "title": "성북구보건소 기간제근로자(금연상담사) 채용 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585978&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9585899",
+   "title": "서울체력장 성북센터 기간제근로자 최종합격자 안내 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-27",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585899&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-hc-9585875",
+   "title": "청년마음건강센터 기간제근로자 최종합격자 발표",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-26",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585875&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9585874",
+   "title": "성북구보건소 AI IoT기반 어르신 건강관리사업 기간제 근로자 예비합격자 최종합격 안내 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-26",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585874&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9585814",
+   "title": "서울체력장 성북센터 기간제근로자 1차 서류전형 합격자 발표 및 2차 면접심사 안내 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585814&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-hc-9585776",
+   "title": "청년마음건강센터 기간제근로자 1차 서류전형 합격자 발표 및 2차 면접심사 안내 공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585776&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-hc-9585763",
+   "title": "성북구보건소 AI IoT기반 어르신 건강관리사업 기간제 근로자 채용 서류전형 합격자발표 및 면접시험 안내",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585763&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongbuk-hc-9585637",
+   "title": "서울형 「어르신 방문진료 본인부담금 지원 사업」 참여 의료기관 추가 모집",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585637&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-307000000114",
    "title": "보훈대상자 지원",

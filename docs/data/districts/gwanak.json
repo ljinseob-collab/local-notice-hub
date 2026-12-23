@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "gwanak",
  "name": "관악구",
  "code": "11620",
- "total": 30,
+ "total": 70,
  "sources": [
+  "관악구청",
+  "관악구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "관악구청": 20,
+  "관악구 보건소": 20,
   "보조금24": 30
  },
  "latest": {
+  "관악구청": "2026-12-23",
+  "관악구 보건소": "2026-12-23",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
+  "공지": 18,
+  "행사·이벤트": 4,
   "혜택·지원": 26,
-  "육아·보건": 4
+  "육아·보건": 22
  },
  "windowDays": 180,
  "agencies": [
@@ -89,6 +95,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gwanak-hc-218921",
+   "title": "서울특별시 관악구보건소 감염병예방사업 기간제근로자(임상병리사, 방사선사) 채용 최종합격자 공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=218921",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-218920",
+   "title": "2027년 모자보건사업 기간제근로자 공개채용 최종합격자 발표",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=218920",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-gu-218968",
+   "title": "제안서 평가결과 공개(2027년 스마트 통합관제시스템 유지보수 용역)",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=218968",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-hc-218834",
+   "title": "서울특별시 관악구 국가암검진사업 기간제 근로자 채용공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=218834",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-gu-218862",
+   "title": "제안서 평가결과 공개(대형폐기물 수집ㆍ운반 대행용역)",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=218862",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-hc-218826",
+   "title": "서울특별시 관악구 보건소 건강관리센터 기간제근로자(체육지도자) 채용 공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-20",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=218826",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-218728",
+   "title": "2026년 공중위생서비스 평가 최우수업소(녹색등급) 공표(숙박업·목욕장업·세탁업)",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=218728",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-gu-218730",
+   "title": "관악구 힐링명소 공유 유튜브 이벤트 당첨자 발표",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=218730",
+   "summary": "",
+   "office": "관악구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwanak-gu-218729",
+   "title": "제안서 평가결과 공개(2027~2028년 스마트관악 데이터 통합플랫폼 유지관리)",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=218729",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-gu-218724",
+   "title": "제안서 평가결과 공개(2027~2028년 정보시스템 통합 유지관리 용역)",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=218724",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-hc-218664",
+   "title": "서울특별시 관악구 결핵관리사업 기간제근로자 서류전형 합격자 명단 및 면접시험 공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=218664",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-218575",
+   "title": "2027년 모자보건사업 기간제근로자 공개채용 서류전형 합격자 명단 및 면접시험 공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=218575",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-218570",
+   "title": "감염병예방사업 기간제근로자(임상병리사, 방사선사) 공개채용 서류전형 합격자 명단 및 면접시험 공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=218570",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-gu-218571",
+   "title": "2027년 관악소리 발행 용역 제안서 평가 결과 공개",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=218571",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-gu-217096",
+   "title": "통합 폐업신고 제도 안내",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=217096",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-hc-216982",
+   "title": "보건분소 기간제근로자[간호사] 채용 공개 모집",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=216982",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-216980",
+   "title": "보건분소 장애인치과 기간제근로자[치과위생사] 채용 공개 모집",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=216980",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-216918",
+   "title": "보건지소 건강돌봄센터 기간제근로자[간호사, 영양사, 물리치료사(운동사)] 채용 공개 모집",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=216918",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-216916",
+   "title": "보건지소 영양사업 기간제근로자(영양사) 채용 공개 모집",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=216916",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-gu-216796",
+   "title": "제안서 평가결과 공개(2027년 관악구 구민 AI 리터러시 및 정보화 교육 운영)",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=216796",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-hc-216661",
+   "title": "서울특별시 관악구보건소 건강관리센터(간호사,영양사) 기간제 채용공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=216661",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-216659",
+   "title": "제1회 서울 강철체력왕 선발대회 참여자 모집",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=216659",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwanak-gu-216664",
+   "title": "2026. 11월 관악구 인구 및 세대 현황",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=216664",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-gu-216282",
+   "title": "제안서 평가결과 공개(2026년 관악아트홀 무대조명장비 구매)",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=216282",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-hc-215822",
+   "title": "서울특별시 관악구 모자보건사업 기간제근로자(간호사) 채용 공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=215822",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-215818",
+   "title": "서울특별시 관악구보건소 감염병예방사업 기간제근로자(임상병리사, 방사선사) 채용 공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=215818",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-gu-215886",
+   "title": "제안서 평가결과 공개(2027년 관악구 홈페이지 유지관리)",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=215886",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-gu-215870",
+   "title": "서울사랑상품권 부정유통 일제단속",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=215870",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-hc-215751",
+   "title": "문신사법 시행 대비 문신업소 설문조사 실시 추가 안내",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=215751",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-215700",
+   "title": "서울특별시 관악구 서울체력장 기간제근로자(건강운동관리사, 체육지도자)채용공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=215700",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-hc-215282",
+   "title": "관악구 결핵관리사업 기간제근로자 채용 공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=215282",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-hc-214812",
+   "title": "서울특별시 관악구보건소 감염병예방사업 기간제근로자(임상병리사) 채용 최종합격자 공고",
+   "source": "관악구 보건소",
+   "subSource": "새소식",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx=214812",
+   "summary": "",
+   "office": "관악구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwanak-gu-214760",
+   "title": "수영장 화학사고 안전관리 안내",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=214760",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-gu-214727",
+   "title": "2026년 관악소리 11월호 퀴즈이벤트 당첨자 안내",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=214727",
+   "summary": "",
+   "office": "관악구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwanak-gu-214072",
+   "title": "개인하수처리시설 청소수수료 변경 및 적용기준 안내",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-11-13",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=214072",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-gu-213740",
+   "title": "2026년 관악소리 만족도 조사 이벤트 당첨자 안내",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-11-10",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=213740",
+   "summary": "",
+   "office": "관악구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwanak-gu-212970",
+   "title": "2026. 10월 관악구 인구 및 세대 현황",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-11-06",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=212970",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-gu-212871",
+   "title": "2026년 성범죄 경력자 취업 점검·확인결과 공개(지역아동센터, 우리동네키움센터)",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-11-05",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=212871",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-gu-212722",
+   "title": "2026년 성범죄 경력자 취업 점검.확인결과 공개(문화유통업소)",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-11-03",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=212722",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwanak-gu-212694",
+   "title": "토지거래허가구역 조정 공고문 게시",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-11-03",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=212694",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
   {
    "id": "gov24-320000000299",
    "title": "관악구 깡충깡충 성장양육지원금",

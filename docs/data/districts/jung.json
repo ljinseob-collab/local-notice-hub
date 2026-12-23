@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "jung",
  "name": "중구",
  "code": "11140",
- "total": 26,
+ "total": 66,
  "sources": [
+  "중구청",
+  "중구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "중구청": 20,
+  "중구 보건소": 20,
   "보조금24": 26
  },
  "latest": {
+  "중구청": "2026-12-23",
+  "중구 보건소": "2026-12-23",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 22,
-  "육아·보건": 4
+  "공지": 13,
+  "행사·이벤트": 9,
+  "혜택·지원": 27,
+  "육아·보건": 17
  },
  "windowDays": 180,
  "agencies": [
@@ -83,6 +89,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-jung-hc-149924",
+   "title": "[언제나 튼튼센터]연세대학교와 함께하는 어르신 낙상예방 프로그램 참여자 모집",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149924",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jung-hc-149923",
+   "title": "[언제나 튼튼센터]27년 1기 정규 프로그램 참여자 모집",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149923",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jung-gu-1499284782",
+   "title": "2026년 정책 아이디어 공모전 참여자 추첨 결과 안내",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1499284782",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1499246536",
+   "title": "[언제나 튼튼센터]연세대학교와 함께하는 어르신 낙상예방 프로그램 참여자 모집",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1499246536",
+   "summary": "",
+   "office": "중구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jung-gu-1499238544",
+   "title": "[언제나 튼튼센터]27년 1기 정규 프로그램 참여자 모집",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1499238544",
+   "summary": "",
+   "office": "중구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jung-gu-1499149666",
+   "title": "가축 등에 대한 일시 이동중지 명령(구제역 관련 전남광주 강진군 및 인접3개시군-장흥,영암,해남)",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1499149666",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1498926654",
+   "title": "2027 신년인사회에 초대합니다!",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498926654",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1498847371",
+   "title": "가축 등에 대한 일시 이동중지 명령(오리관련)",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498847371",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-hc-149846",
+   "title": "[서울시 중구 어린이·사회복지급식관리지원센터] 2027년 1월 어린이 식단표 안내",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149846",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-jung-gu-1498614206",
+   "title": "은은빌딩 개방주차장 이용자 모집(야간)",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498614206",
+   "summary": "",
+   "office": "중구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-jung-gu-149854589",
+   "title": "전기차 충전구역 내 충전방해행위 예방 및 올바른 충전구역 이용문화 조성을 위한 안내",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=149854589",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1498522115",
+   "title": "2027 카운트다운 명동스퀘어 페스티벌 다중인파 밀집지역 안전펜스 임차(물품) 계획",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498522115",
+   "summary": "",
+   "office": "중구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jung-gu-1498513619",
+   "title": "2026년 제4차 중구 도시건축공동위원회 자문결과 알림",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498513619",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1498462514",
+   "title": "[서울시 중구 어린이·사회복지급식관리지원센터] 2027년 1월 어린이 식단표 안내",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498462514",
+   "summary": "",
+   "office": "중구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-jung-gu-1498381682",
+   "title": "<2026년 주요 정책사업 인지도 및 체감도 조사> 이벤트 당첨자 발표",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-20",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498381682",
+   "summary": "",
+   "office": "중구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jung-hc-149823",
+   "title": "감염병 환자 발생 및 병원체검사결과 신고 안내",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149823",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-hc-149807",
+   "title": "2026년도 공중위생서비스 평가 최우수업소 알림",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149807",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-gu-1498236746",
+   "title": "감염병 환자 발생 및 병원체검사결과 신고 안내",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498236746",
+   "summary": "",
+   "office": "중구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-gu-1498105014",
+   "title": "특정건축물 정리에 관한 특별조치법 시행에 따른 안내",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498105014",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1498074736",
+   "title": "2026년도 공중위생서비스 평가 최우수업소 알림",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498074736",
+   "summary": "",
+   "office": "중구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-gu-1497969305",
+   "title": "2026년도 사회복지법인 및 사회복지시설 예산서 공개",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1497969305",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1497828521",
+   "title": "2026년도 국민권익위원회 주관 공공기관 종합청렴도 평가 결과 공개",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1497828521",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-149775622",
+   "title": "2027년 위반건축물 양성화 상담센터 운영 안내",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=149775622",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1497746599",
+   "title": "2026 중구 우수건축상 민간부문 작품 선정결과 안내",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1497746599",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1497485143",
+   "title": "『충무스포츠센터 출입제어시스템·스마트락커·CRM·체육시설 전용 홈페이지 구축사업』제안서 평가위원회 결과 공개",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1497485143",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-hc-149698",
+   "title": "건강증진프로그램(근력운동) 참여자 모집합니다.",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149698",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jung-hc-149571",
+   "title": "「공중위생관리법」위반사실 공표",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149571",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-hc-149459",
+   "title": "2026년 하반기 중구건강마일리지 상품권 및 기부 신청 안내",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149459",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-jung-hc-149368",
+   "title": "통합돌봄 건강돌봄센터 기간제근로자(운동전문가, 작업치료사) 최종합격자 공고",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149368",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-hc-149350",
+   "title": "26년 12월 식중독 주의 정보 알림",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149350",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-hc-149306",
+   "title": "[언제나 튼튼센터]Wake Up! Step Up! 초등학교 고학년 겨울방학특강 참가자 모집",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=149306",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jung-hc-149262",
+   "title": "심근경색 뇌졸중 조기증상 알기",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-27",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=149262",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-hc-149156",
+   "title": "2027년 통합돌봄 건강돌봄센터 기간제근로자(간호사) 채용 재공고",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=149156",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-hc-149126",
+   "title": "중구건강마일리지 이용약관 및 운영기준 변경 안내",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-22",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=149126",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-hc-149109",
+   "title": "중구민 건강 페스티벌 프로그램 참여자 모집",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=149109",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jung-hc-149082",
+   "title": "2026년 12월 맛있는 집밥 신청안내",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-19",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=149082",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-hc-149046",
+   "title": "[서울시 중구 어린이·사회복지급식관리지원센터] 2026년 12월 어린이 식단표 안내",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-18",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=149046",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-jung-hc-148969",
+   "title": "손목닥터9988 「중구 걷기 챌린지」 참여 안내",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-14",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=148969",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-hc-148948",
+   "title": "2026년 11월 식품접객업소 민관합동 교차점검 사전예고",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-13",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=148948",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-hc-148744",
+   "title": "[2026 건강나눔 릴레이 특강] 네 번째이자 마지막, 건강한 노화 이야기",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-05",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=148744",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-301000000123",
    "title": "임산부 등록 관리 서비스",

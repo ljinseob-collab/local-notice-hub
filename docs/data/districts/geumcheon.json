@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "geumcheon",
  "name": "금천구",
  "code": "11545",
- "total": 21,
+ "total": 61,
  "sources": [
+  "금천구청",
+  "금천구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "금천구청": 20,
+  "금천구 보건소": 20,
   "보조금24": 21
  },
  "latest": {
+  "금천구청": "2026-12-23",
+  "금천구 보건소": "2026-11-25",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 21,
-  "육아·보건": 0
+  "공지": 14,
+  "행사·이벤트": 5,
+  "혜택·지원": 22,
+  "육아·보건": 20
  },
  "windowDays": 180,
  "agencies": [
@@ -91,6 +97,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-geumcheon-gu-272318",
+   "title": "2026년 12월 시흥4동 주민자치회 정기회의 자료 및 회의록 공개",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272318&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272299",
+   "title": "2026년 12월 가산동 주민자치회 정기회의 자료 및 회의록 공개",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272299&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272283",
+   "title": "2027 금천하모니축제 발전방안 수립을 위한 설문조사(참여시 추첨 커피쿠폰 제공)",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272283&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-geumcheon-gu-272275",
+   "title": "2026년도 하반기 독산3동 자치회관 프로그램 강사 만족도 조사 결과 공고",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272275&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-geumcheon-gu-272274",
+   "title": "독산3동 자치회관 프로그램 강사 선정결과 공고",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272274&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-geumcheon-gu-272272",
+   "title": "제6기 금천구 고령친화도시 모니터단 모집",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272272&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-geumcheon-gu-272260",
+   "title": "시흥1동 자치회관 프로그램 강사모집 재공고",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272260&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-geumcheon-gu-272240",
+   "title": "2026년 12월 시흥1동 주민자치회 정기회의 개최 안내",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272240&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272233",
+   "title": "시흥1동 주민자치회 체력단련실 관리자 채용 최종합격자 발표 공고",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272233&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272205",
+   "title": "시흥1동 자치회관 프로그램 강사모집 선정결과 공고",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272205&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-geumcheon-gu-272202",
+   "title": "2026년 11월 독산2동 주민자치회 정기회의 자료 및 회의록 공개",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272202&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272185",
+   "title": "2026년 11월 시흥4동 주민자치회 재정(수입·지출)현황 공개",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272185&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272182",
+   "title": "2026년 12월 시흥4동 주민자치회 정기회의 개최 안내",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272182&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272177",
+   "title": "2026년 11월 시흥2동 주민자치회 재정(수입·지출)현황 공개",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272177&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272173",
+   "title": "「2026 금천 분리배출 능력고사」 3차 결과발표",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272173&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272131",
+   "title": "2026년 11월 독산3동 주민자치회 재정(수입, 지출)현황 공개",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272131&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272128",
+   "title": "2026년 11월 독산1동 주민자치회 재정(수입·지출)현황 공개",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272128&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272127",
+   "title": "2026년 11월 가산동 주민자치회 재정(수입·지출) 현황 공개",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272127&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272126",
+   "title": "2027년 서울시 마을기업 모집 공고",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272126&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-gu-272114",
+   "title": "화학사고 행동요령",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272114&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-geumcheon-hc-271882",
+   "title": "식중독 주의 정보 알림(2026년 12월)",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-11-25",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271882&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271810",
+   "title": "독산보건지소 영양특강 참여자 모집",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-11-19",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271810&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271787",
+   "title": "2026년 12월 상설 심폐소생술 교육 신청안내",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-11-17",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271787&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271544",
+   "title": "2026년 의료기관 성범죄 경력자 취업 점검.확인 결과 공개",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-29",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271544&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271540",
+   "title": "보건소 B형간염(1ml) 예방접종 수수료 변경 안내(26.11.02.적용)",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-29",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271540&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271519",
+   "title": "2026년 「영유아모성프로그램(미술태교-글라스아트 2기)」 참여자 모집",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-28",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271519&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271504",
+   "title": "박미보건지소 <장수라이프 체조교실> 참여자 모집 안내",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-26",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271504&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271447",
+   "title": "[2026년 11월 상설 심폐소생술 교육 신청 안내]",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-22",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271447&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271396",
+   "title": "2026년 「영유아모성프로그램(바느질 교실 6기)」 참여자 모집(비대면운영)",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-16",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271396&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271395",
+   "title": "2026년 「영유아모성프로그램(아기마사지 3기)」 참여자 모집",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-16",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271395&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271273",
+   "title": "「임신부터 출산까지 - 노동법의 모든 것」 참여자 모집",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-07",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271273&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271272",
+   "title": "2026년 「영유아모성프로그램(미술태교 - 라탄만들기 2기)」 참여자 모집",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-07",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271272&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271271",
+   "title": "2026년 「영유아모성프로그램(부부태교교실 3기)」 참여자 모집",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-07",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271271&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271265",
+   "title": "손목닥터9988 _ [금천구] 다 함께 걷길 커뮤니티 신설",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-07",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271265&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271195",
+   "title": "2026-2027절기 코로나19 무료 예방접종 시행 안내",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-02",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271195&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271194",
+   "title": "2026년 「영유아모성프로그램(오감발달 음악놀이 4기)」 참여자 모집",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-02",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271194&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271193",
+   "title": "2026년 「영유아모성프로그램(바느질 교실 5기)」 참여자 모집",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-02",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271193&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271192",
+   "title": "10월15일은 세계 손씻기의 날!",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-10-02",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271192&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271111",
+   "title": "식중독 주의 정보 알림(2026년 10월)",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-09-28",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271111&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-hc-271075",
+   "title": "2026년 「영유아모성프로그램(이유식 교실 2기)」 참여자 모집",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-09-22",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271075&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-317000000367",
    "title": "금천구 금천아이성장지원금 지원",

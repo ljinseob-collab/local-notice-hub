@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "gangdong",
  "name": "강동구",
  "code": "11740",
- "total": 7,
+ "total": 41,
  "sources": [
+  "강동구청",
+  "강동구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "강동구청": 20,
+  "강동구 보건소": 14,
   "보조금24": 7
  },
  "latest": {
+  "강동구청": "2026-12-23",
+  "강동구 보건소": "2026-12-21",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 7,
-  "육아·보건": 0
+  "공지": 10,
+  "행사·이벤트": 7,
+  "혜택·지원": 10,
+  "육아·보건": 14
  },
  "windowDays": 180,
  "agencies": [
@@ -89,6 +95,380 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gangdong-gu-158847",
+   "title": "🎉2026년 강동오플제 행사 스케치 공개",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158847?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangdong-gu-158836",
+   "title": "천호3동 자치회관 강사(일본어) 모집",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158836?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gangdong-hc-1761",
+   "title": "2027년 1월 임신·출산·육아교실 안내(산욕기케어)",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1761",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-gu-158818",
+   "title": "[강동50플러스센터] 27년 1월 교육프로그램 수강생 모집",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158818?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangdong-gu-158817",
+   "title": "고덕비즈밸리 입주기업 인후 내 창업지원공간 입주기업 모집 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158817?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gangdong-gu-158801",
+   "title": "2027년 상반기 청년 행정체험단 선발자 발표 및 등록 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158801?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangdong-gu-158799",
+   "title": "화학사고예방관리계획서 지역사회 고지",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158799?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158765",
+   "title": "12월은 자동차세 납부의 달입니다.",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158765?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158698",
+   "title": "「강동구 미래교육혁신센터 겨울방학 프로그램」 수강생 모집 안내🎉",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158698?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangdong-gu-158623",
+   "title": "2027년 정미년 구정보고회 참여자 모집 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158623?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158612",
+   "title": "위반건축물 양성화 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158612?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158610",
+   "title": "[고덕비즈밸리 (주)그린스토어] 어린이 과학교실 12월 참가자 모집👩‍⚕🧪",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158610?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangdong-gu-158593",
+   "title": "강동구청 민원실 사칭 전화 주의 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158593?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158470",
+   "title": "2027년 상반기 청년 행정체험단 모집 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158470?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangdong-gu-158429",
+   "title": "2026년 LH 일반 및 고령자 매입임대주택 예비입주자 모집 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158429?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gangdong-gu-158427",
+   "title": "2026년 강동구 생활폐기물 수집운반 대행업체 평가결과 공개",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158427?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158426",
+   "title": "서울 지하철 파업 대비 비상수송대책 안내(파업 철회로 미시행)",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158426?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158424",
+   "title": "2027년 강동 원어민 화상영어 운영 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158424?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158414",
+   "title": "[강동구소식] 12월호에서 다양한 구정소식 만나보세요",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-11-23",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158414?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158401",
+   "title": "2026년 하반기 서울사랑상품권 부정유통 일제단속 안내 [단속기간 2026.11.23.~12.11.]",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158401?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-hc-1753",
+   "title": "11월 식품접객업소 위생점검 사전예고문",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-19",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1753",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-gu-158395",
+   "title": "[서울AI디지털배움터] 이마트 명일점 생성형 AI 특강 수강생 모집 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-11-19",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158395?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangdong-hc-1750",
+   "title": "2026년 12월 임신·출산·육아교실 안내(신생아실전케어 A to Z)",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-16",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1750",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1746",
+   "title": "'나의 성‧생식건강 바로 알고 미리 준비하세요' 건강 특강",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-10",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1746",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1741",
+   "title": "2026년 11월 음식점 위생 및 원산지 지도서비스 사전예고문",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-29",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1741",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1739",
+   "title": "10월~11월 공중위생업소 민관합동 점검 사전 예고",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-23",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1739",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1735",
+   "title": "2026년 11월 임신·출산·육아교실 안내(모유수유의 모든것)",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-19",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1735",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1725",
+   "title": "추석 연휴 보건소 진료 및 당직 의료기관, 약국 안내",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-23",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1725",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1724",
+   "title": "📢2026년 임신 사전건강관리 지원사업 조기 마감 안내",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-22",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1724",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1720",
+   "title": "[임산부의 날 기념] 10월 임신·출산·육아교실 안내(마감)",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-14",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1720",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1708",
+   "title": "2026 9월 음식점 위생 및 원산지 지도서비스 사전예고문",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-08-25",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1708",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1700",
+   "title": "2026년 9월 임신⬝출산⬝육아 교실 안내(신생아케어&구강관리)",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-08-18",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1700",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1695",
+   "title": "심장과 뇌혈관질환을 잡아라! 구민 건강특강",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-08-05",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1695",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangdong-hc-1694",
+   "title": "9월 야간 건강관리교실",
+   "source": "강동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-08-05",
+   "url": "https://health.gangdong.go.kr/health/site/main/board/notic/1694",
+   "summary": "",
+   "office": "강동구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-324000000107",
    "title": "다자녀특별장려금 지원",

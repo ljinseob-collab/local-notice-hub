@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "jongno",
  "name": "종로구",
  "code": "11110",
- "total": 62,
+ "total": 88,
  "sources": [
+  "종로구청",
+  "종로구 보건소",
   "종로구육아종합지원센터",
   "보조금24"
  ],
@@ -15,18 +17,22 @@
   "육아·보건"
  ],
  "counts": {
+  "종로구청": 6,
+  "종로구 보건소": 20,
   "종로구육아종합지원센터": 8,
   "보조금24": 54
  },
  "latest": {
+  "종로구청": "2026-12-23",
+  "종로구 보건소": "2026-12-11",
   "종로구육아종합지원센터": "2026-12-01",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 4,
-  "혜택·지원": 48,
-  "육아·보건": 10
+  "공지": 5,
+  "행사·이벤트": 5,
+  "혜택·지원": 49,
+  "육아·보건": 29
  },
  "windowDays": 180,
  "agencies": [
@@ -90,6 +96,105 @@
  ],
  "notices": [
   {
+   "id": "sl-jongno-gu-255971",
+   "title": "2027년~2029년 생활폐기물 수집운반 대행용역 제안서 평가결과 공개",
+   "source": "종로구청",
+   "subSource": "공지·행사",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&nttId=255971&menuId=1753",
+   "summary": "",
+   "office": "종로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jongno-gu-255970",
+   "title": "'26~'27년 종로구 겨울방학 원어민 영어캠프 참가자 명단 발표",
+   "source": "종로구청",
+   "subSource": "공지·행사",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&nttId=255970&menuId=1753",
+   "summary": "",
+   "office": "종로구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-jongno-gu-255969",
+   "title": "2027년 1월 건축안전전문(구조, 굴토, 해체)위원회 개최일정 안내",
+   "source": "종로구청",
+   "subSource": "공지·행사",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&nttId=255969&menuId=1753",
+   "summary": "",
+   "office": "종로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jongno-gu-255968",
+   "title": "2026년 종로구 1인가구 안심홈세트 지원사업 모집 마감 안내",
+   "source": "종로구청",
+   "subSource": "공지·행사",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&nttId=255968&menuId=1753",
+   "summary": "",
+   "office": "종로구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-jongno-gu-255967",
+   "title": "2026년 제24차 건축안전전문위원회 개최 일정 안내",
+   "source": "종로구청",
+   "subSource": "공지·행사",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&nttId=255967&menuId=1753",
+   "summary": "",
+   "office": "종로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jongno-gu-255966",
+   "title": "2026년 체육시설업 아동학대 및 장애인학대 신고의무자 교육이수 안내",
+   "source": "종로구청",
+   "subSource": "공지·행사",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&nttId=255966&menuId=1753",
+   "summary": "",
+   "office": "종로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jongno-hc-4814",
+   "title": "C형간염 진단·치료 연계기관 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4814",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4813",
+   "title": "2027년 공공심야약국 참여 약국 모집 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4813",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4812",
+   "title": "서울특별시 종로구 일반임기제공무원(의사) 채용 서류전형 합격자 발표 및 면접시험 안내 공고",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4812",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "공지"
+  },
+  {
    "id": "care-jongno-618CE036A12BD960E063A602216202C0",
    "title": "[종로구육아종합지원센터] 12월 프로그램 안내",
    "source": "종로구육아종합지원센터",
@@ -105,6 +210,83 @@
    "apply_method": "온라인 신청"
   },
   {
+   "id": "sl-jongno-hc-4811",
+   "title": "2026년 11월 식품접객업소 민관합동 교차점검(야간) 사전예고",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-18",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4811",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4810",
+   "title": "2026년 11월 식품접객업소 위생 및 원산지 지도서비스 시행 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-03",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4810",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4809",
+   "title": "「2026년 의원급 의료기관 감염관리 실태조사」시행 안내 및 협조 요청",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-28",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4809",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4807",
+   "title": "종로구 의료취약계층 인플루엔자 예방접종 지원 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-05",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4807",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4803",
+   "title": "2026-2027절기 인플루엔자(독감) 및 코로나19무료 예방접종 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-27",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4803",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4801",
+   "title": "요양병원 및 노인요양시설 감염병 대응 현장 모의훈련 신청 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-22",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4801",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4800",
+   "title": "2026도 추석 연휴 기간 문 여는 병 의원 및 약국 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-21",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4800",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
    "id": "care-jongno-5BB3C6E548102EB2E063A602216295AC",
    "title": "[종로구육아종합지원센터] 10월 부모-자녀체험 프로그램 안내",
    "source": "종로구육아종합지원센터",
@@ -118,6 +300,17 @@
    "apply_place": "종로구육아종합지원센터 온라인 신청",
    "apply_url": "https://www.jnccic.or.kr/main/main.php",
    "apply_method": "온라인 신청"
+  },
+  {
+   "id": "sl-jongno-hc-4799",
+   "title": "2026-2027절기 인플루엔자 유행주의보 발령 안내(9.11)",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-14",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4799",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
   },
   {
    "id": "care-jongno-5B6596C42D6D2B68E063A602216254C3",
@@ -208,6 +401,105 @@
    "apply_place": "종로구육아종합지원센터 온라인 신청",
    "apply_url": "https://naver.me/xPUiN3Gb",
    "apply_method": "온라인 신청"
+  },
+  {
+   "id": "sl-jongno-hc-4798",
+   "title": "결핵검진등 의무기관 검진이행 점검표 제출 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-08-26",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4798",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4796",
+   "title": "2026년 9월 식품접객업소 위생 및 원산지 지도서비스 시행 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-08-26",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4796",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4795",
+   "title": "코로나19 예방접종 피해보상 특례 이의신청 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-08-26",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4795",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4791",
+   "title": "2026년 장애인학대 및 장애인 대상 성범죄 신고의무자 교육 안내(의료기관)",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-08-13",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4791",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4790",
+   "title": "45세부터 시작하는 뇌 건강 관리 「브레인핏45」 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-07-30",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4790",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4787",
+   "title": "2026년 노인학대 신고의무자 교육 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-07-14",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4787",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4786",
+   "title": "2026년 아동학대 신고의무자 교육 안내(응급구조사)",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-07-14",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4786",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4785",
+   "title": "2026년 아동학대 신고의무자 교육 안내(의료기관)",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-07-14",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4785",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jongno-hc-4781",
+   "title": "「치매안심 재산관리서비스」 시범사업 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-07-08",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4781",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
   },
   {
    "id": "gov24-300000000128",

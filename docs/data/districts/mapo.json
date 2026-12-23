@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "mapo",
  "name": "마포구",
  "code": "11440",
- "total": 32,
+ "total": 72,
  "sources": [
+  "마포구청",
+  "마포구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "마포구청": 20,
+  "마포구 보건소": 20,
   "보조금24": 32
  },
  "latest": {
+  "마포구청": "2026-12-23",
+  "마포구 보건소": "2026-12-23",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 27,
-  "육아·보건": 5
+  "공지": 21,
+  "행사·이벤트": 6,
+  "혜택·지원": 32,
+  "육아·보건": 13
  },
  "windowDays": 180,
  "agencies": [
@@ -88,6 +94,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-mapo-hc-8361",
+   "title": "서울특별시 마포구 시간선택제임기제공무원[다급,약사]채용공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8361?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-gu-279946",
+   "title": "「2027년 내고장마포 제작 용역」 제안서 평가 결과 공개",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279946?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-gu-279936",
+   "title": "(재)마포문화재단 임원(이사) 공개모집 공고",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279936?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-gu-279935",
+   "title": "(재)마포문화재단 2027년 신년음악회",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279935?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-mapo-gu-279934",
+   "title": "「2027년 마포방송 운영 용역」 제안서 평가 결과 공개",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279934?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-gu-279933",
+   "title": "일산현대화(900MW) 건설사업 착공 공개",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279933?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-gu-279911",
+   "title": "2027년 서울교육협력특화지구 지역연계 교육프로그램 공모 참여기관 모집",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279911?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-mapo-hc-8359",
+   "title": "2027년 국가예방접종사업 기간제근로자(간호사) 채용 재공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8359?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-mapo-gu-279909",
+   "title": "마포중앙도서관 내 근린생활시설 입찰 결과(4차) 알림 및 공고문(5차)",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279909?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8358",
+   "title": "2027년 통합돌봄사업(특화사업) 기간제근로자 재채용 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8358?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8357",
+   "title": "2027년 건강돌봄센터 기간제근로자 채용 서류전형 합격자 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8357?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8356",
+   "title": "2027년 마포구 통합돌봄(통합돌봄 초기지원) 기간제근로자 채용 서류전형 합격자 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8356?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-mapo-gu-279901",
+   "title": "축제거리(상상마당) 행사일정 2026. 12. 18. - 2026. 12. 20",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279901?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-mapo-gu-279891",
+   "title": "2027년 1월 토요일·공휴일 난지천 인조잔디 축구장 당첨 현황 안내",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279891?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8355",
+   "title": "2027년 마포구 마음상담소 기간제근로자 채용 서류전형 합격자 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8355?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8354",
+   "title": "2026년 4분기 보건소 친절직원",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8354?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-mapo-gu-279786",
+   "title": "「2027년 서울시 마을기업」모집 공고 안내",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279786?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-gu-279778",
+   "title": "신수동 250번지 일대 주택정비형 재개발사업 신속통합기획 가이드라인 안내",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279778?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8353",
+   "title": "2026년 마포구 어린이급식관리지원센터 성범죄 경력자 점검·확인 결과 공개",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8353?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-mapo-hc-8352",
+   "title": "2027년 구강보건사업 기간제근로자(치과위생사) 채용 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8352?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-mapo-gu-279724",
+   "title": "축제거리(상상마당) 행사일정 2026. 12. 11. - 2026. 12. 13.",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279724?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-mapo-gu-279723",
+   "title": "마포중앙도서관 내 근린생활시설 입찰 결과(3차) 알림 및 공고문(4차)",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279723?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-gu-279707",
+   "title": "피난구조설비(완강기) 설치 지원사업 안내",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279707?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-mapo-hc-8351",
+   "title": "2026년 서울형 입원생활비 지원사업 지원금 지급 지연 안내",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8351?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-mapo-gu-279700",
+   "title": "2027년 상반기 행정체험 아르바이트 선발결과 발표 및 등록 안내",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279700?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-mapo-gu-279691",
+   "title": "2026년 마포구 공약이행평가단 모집 안내",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279691?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8349",
+   "title": "2027년 마포건강관리센터 기간제근로자 채용 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8349?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8348",
+   "title": "2027년 모자보건센터기간제근로자 채용 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8348?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-mapo-hc-8347",
+   "title": "2027년 마포구 마음상담소 기간제근로자 채용 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8347?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8346",
+   "title": "2027년 통합돌봄사업 기간제근로자 채용공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8346?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8345",
+   "title": "2027년 건강돌봄센터 기간제근로자(간호사,영양사) 채용 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8345?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8343",
+   "title": "2027년 건강증진사업 기간제근로자 채용 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8343?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8342",
+   "title": "2026년 신규 식품제조가공업 영업자 대상 표시제도 설명회 개최",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8342?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-mapo-gu-279531",
+   "title": "마포중앙도서관 내 근린생활시설 입찰 결과(2차) 알림 및 공고문(3차)",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279531?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8340",
+   "title": "2027년 국가예방접종사업 기간제근로자(간호사) 채용 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8340?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-mapo-gu-279512",
+   "title": "[마포 음악나눔 스테이지] 마포구민과 함께하는 2026 송년음악회",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279512?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-mapo-gu-279493",
+   "title": "2026년 겨울방학 아동급식 지원 사업 신청 안내",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279493?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-mapo-gu-279487",
+   "title": "(사전공표 7-16) 2026.11.30. 기준 주민등록 인구 및 세대수 현황",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279487?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-mapo-hc-8334",
+   "title": "2026년 성범죄 경력자 취업 점검, 확인결과 공개",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8334?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-mapo-hc-8329",
+   "title": "[카드뉴스] 어린이 기호식품 품질인증을 알아보아요",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-05",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8329?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-313000000126",
    "title": "서울시 전세보증금 반환보증 보증료 지원",

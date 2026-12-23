@@ -142,7 +142,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         assert st["district"] == "gangnam"
         assert st["heading"].strip() == "서울 동네 공지·혜택 모음", f"루트 기본 제목이 서울 동네 공지·혜택 모음이어야 함: {st['heading']}"
         assert st["canonical"] == "https://notice.mohading.com/" and st["ogUrl"] == "https://notice.mohading.com/"
-        assert st["total"] == "478", f"강남구 기본 총 건수가 478이어야 함: {st['total']}"
+        assert st["total"] == "492", f"강남구 기본 총 건수가 492여야 함: {st['total']}"
         assert len(st["markers"]) == 10, f"강남구 지도 핀 10곳이어야 함: {len(st['markers'])}"
         assert "gangnam-gu-office" in st["markers"] and "seoul-city-hall" in st["markers"]
         await common_checks(page, "PC-gangnam", errors)
@@ -162,7 +162,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page.wait_for_timeout(1100)
         st_songpa = await state_snapshot(page)
         print("[PC] 송파구 전환:", st_songpa)
-        assert st_songpa["total"] == "255", f"송파구 총 건수 255 기대: {st_songpa['total']}"
+        assert st_songpa["total"] == "295", f"송파구 총 건수 295 기대: {st_songpa['total']}"
         assert st_songpa["heading"].strip() == "송파구 공지·혜택 모음", st_songpa["heading"]
         assert st_songpa["canonical"] == "https://notice.mohading.com/?district=songpa" and st_songpa["ogUrl"] == "https://notice.mohading.com/?district=songpa"
         assert "songpa-gu-office" in st_songpa["markers"] and "songpa-health-center" in st_songpa["markers"]
@@ -180,7 +180,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page.wait_for_timeout(1100)
         st_mapo = await state_snapshot(page)
         print("[PC] 마포구 전환:", st_mapo)
-        assert st_mapo["total"] == "269", f"마포구 총 건수 269 기대: {st_mapo['total']}"
+        assert st_mapo["total"] == "309", f"마포구 총 건수 309 기대: {st_mapo['total']}"
         assert st_mapo["heading"].strip() == "마포구 공지·혜택 모음", st_mapo["heading"]
         assert st_mapo["canonical"] == "https://notice.mohading.com/?district=mapo"
         assert center_close(st_mapo["center"], 37.56621, 126.90196), f"지도 중심이 마포구청이어야 함: {st_mapo['center']}"
@@ -210,14 +210,14 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page.wait_for_timeout(300)
         off = await state_snapshot(page)
         print("[PC] 공통 제외:", off["total"], off["scope"], off["summary"])
-        assert off["total"] == "32", f"마포구 자체 32건 기대: {off['total']}"
+        assert off["total"] == "72", f"마포구 자체 72건 기대: {off['total']}"
         assert "mapo-gu-office" in off["markers"] and "seoul-city-hall" not in off["markers"]
         await common_checks(page, "PC-mapo-common-off", errors)
         await page.click("#commonToggle")
         await page.wait_for_timeout(300)
         on = await state_snapshot(page)
         print("[PC] 공통 다시 포함:", on["total"], on["scope"])
-        assert on["total"] == "269"
+        assert on["total"] == "309"
         assert "seoul-city-hall" in on["markers"]
 
         # 서울 전체 보기
@@ -229,7 +229,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page.wait_for_timeout(1200)
         st_all = await state_snapshot(page)
         print("[PC] 서울 전체:", {k: st_all[k] for k in ("heading","total","cards","zoom","compact","scope","url")} | {"markers": len(st_all["markers"])})
-        assert st_all["total"] == "1343", f"서울 전체 1343건 기대: {st_all['total']}"
+        assert st_all["total"] == "2177", f"서울 전체 2177건 기대: {st_all['total']}"
         assert st_all["heading"].strip() == "서울 동네 공지·혜택 모음", st_all["heading"]
         assert st_all["canonical"] == "https://notice.mohading.com/?district=all"
         assert len(st_all["markers"]) == 82, f"서울 전체 지도 핀 82곳 기대: {len(st_all['markers'])}"
@@ -247,7 +247,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page2.wait_for_timeout(1200)
         q = await state_snapshot(page2)
         print("[PC] ?district=songpa 직접 열기:", q["district"], q["heading"], q["total"])
-        assert q["district"] == "songpa" and "송파구" in q["heading"] and q["total"] == "255"
+        assert q["district"] == "songpa" and "송파구" in q["heading"] and q["total"] == "295"
         assert q["canonical"] == "https://notice.mohading.com/?district=songpa"
         await common_checks(page2, "PC-url-songpa", errors2)
         await page2.close()
@@ -268,7 +268,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await pm.wait_for_timeout(1500)
         st_m = await state_snapshot(pm)
         print("[Mobile336] 강남구:", {k: st_m[k] for k in ("district","total","cards","center","zoom")})
-        assert st_m["district"] == "gangnam" and st_m["total"] == "478"
+        assert st_m["district"] == "gangnam" and st_m["total"] == "492"
         await common_checks(pm, "Mobile336-gangnam", errors_m)
         await pm.screenshot(path=str(out_dir / f"{prefix}mobile-336.png"))
 
@@ -280,6 +280,11 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         )
         await pm.wait_for_timeout(1100)
         await common_checks(pm, "Mobile336-songpa", errors_m)
+        st_m_songpa = await state_snapshot(pm)
+        print("[Mobile336] 송파구:", {k: st_m_songpa[k] for k in ("district", "total", "cards")}, {"markers": len(st_m_songpa["markers"])})
+        assert st_m_songpa["total"] == "295"
+        assert "songpa-health-center" in st_m_songpa["markers"]
+        await pm.screenshot(path=str(out_dir / f"{prefix}songpa-mobile-336.png"))
         await pm.click('#categoryChips .chip[data-category="혜택·지원"]')
         await pm.wait_for_timeout(300)
         mres = await pm.evaluate(

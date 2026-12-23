@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>데이터 출처·이용 안내 — 서울 동네 공지·혜택 모음 | notice.mohading.com</title>
-<meta name="description" content="notice.mohading.com이 수집하는 서울시·탄생육아 몽땅정보통·보조금24 Open API·강남구 공식 게시판 출처와 수집 기준·이용 안내입니다.">
+<meta name="description" content="notice.mohading.com이 수집하는 서울시·탄생육아 몽땅정보통·보조금24 Open API·서울 25개 자치구 구청·보건소 공식 게시판 출처와 수집 기준·이용 안내입니다.">
 <link rel="canonical" href="https://notice.mohading.com/sources.html">
 <meta name="theme-color" content="#f5f6f8">
 <meta property="og:title" content="데이터 출처·이용 안내 | notice.mohading.com">
-<meta property="og:description" content="notice.mohading.com이 수집하는 서울시·탄생육아 몽땅정보통·보조금24 Open API·강남구 공식 게시판 출처와 수집 기준·이용 안내입니다.">
+<meta property="og:description" content="notice.mohading.com이 수집하는 서울시·탄생육아 몽땅정보통·보조금24 Open API·서울 25개 자치구 구청·보건소 공식 게시판 출처와 수집 기준·이용 안내입니다.">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="데이터 출처·이용 안내 | notice.mohading.com">
-<meta name="twitter:description" content="notice.mohading.com이 수집하는 서울시·탄생육아 몽땅정보통·보조금24 Open API·강남구 공식 게시판 출처와 수집 기준·이용 안내입니다.">
+<meta name="twitter:description" content="notice.mohading.com이 수집하는 서울시·탄생육아 몽땅정보통·보조금24 Open API·서울 25개 자치구 구청·보건소 공식 게시판 출처와 수집 기준·이용 안내입니다.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://notice.mohading.com/sources.html">
 <meta property="og:site_name" content="모하딩">
@@ -62,9 +62,9 @@
     <section class="doc-section" id="rules">
       <h2>수집 기준 및 유의사항</h2>
       <ul class="doc-list">
-        <li><strong>자동 수집</strong> — 공식 게시판과 보조금24 Open API를 매일 오전 7:40(KST)에 자동으로 모읍니다.</li>
+        <li><strong>자동 수집</strong> — 서울 25개 자치구 구청·보건소 공식 게시판과 서울시·탄생육아 몽땅정보통·보조금24 Open API를 매일 오전 7:40(KST)에 자동으로 모읍니다.</li>
         <li><strong>최근 180일</strong> — 최근 180일 안에 게시된 글만 싣습니다(오래된 행사 제외).</li>
-        <li><strong>중복 정리</strong> — 강남구청 공지사항과 강남구 보건소 공지에 같은 글이 함께 올라온 경우(제목이 같은 경우) 보건소 1건으로 표시합니다.</li>
+        <li><strong>중복 정리</strong> — 같은 자치구의 구청 공지와 보건소 공지에 같은 글이 함께 올라온 경우(제목이 같은 경우) 보건소 1건으로 표시합니다.</li>
         <li><strong>공통 포함</strong> — 서울시청·탄생육아 몽땅정보통 공지와 보조금24의 서울시·전국 혜택은 ‘서울시·전국 공통 포함’으로 함께 보거나 끌 수 있습니다.</li>
         <li><strong>보조금24 Open API</strong> — 전국 1만여 건 중 서울 25개 자치구 전체와 서울시 본청, 중앙부처 실생활 혜택을 분류해 실었습니다(자치구별 데이터는 선택한 구만 따로 불러옵니다).</li>
         <li><strong>원문 확인 필수</strong> — 수집 시점에 따라 실제 게시판과 차이가 있을 수 있습니다. 내용의 최종 확인과 신청은 카드의 <strong>원문 보기 ↗</strong> 공식 페이지에서 해 주세요.</li>
@@ -84,6 +84,38 @@
         <li><a href="https://www.bokjiro.go.kr/ssis-tbu/index.do" target="_blank" rel="noopener">복지로 ↗</a></li>
       </ul>
       <p class="doc-note">탄생육아 몽땅정보통(옛 몽땅정보 만능키)은 <a href="https://umppa.seoul.go.kr/hmpg/main.do" target="_blank" rel="noopener">umppa.seoul.go.kr ↗</a>에서도 확인할 수 있습니다.</p>
+    </section>
+
+    <section class="doc-section" id="districts24">
+      <h2>서울 24개 자치구 구청·보건소 공식 게시판 수집 현황</h2>
+      <p>강남구를 제외한 24개 자치구의 <strong>구청 공지·새소식</strong>과 <strong>보건소 공지사항</strong> 게시판을 각 구 공식 홈페이지에서 직접 모읍니다. 게시판마다 최근 180일 안의 최신 15~20건(첫 1~2페이지)만 싣고, 상세 본문은 원문 링크로 연결합니다.</p>
+      <ul class="doc-list">
+        <li><strong>종로구</strong> — <a href="https://www.jongno.go.kr/Rss.do?fid=Notice" target="_blank" rel="noopener">종로구청 공지·행사 ↗</a> · <a href="https://jongno.go.kr/health/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000548&amp;menuId=401376&amp;menuNo=401376" target="_blank" rel="noopener">종로구 보건소 공지사항 ↗</a></li>
+        <li><strong>중구</strong> — <a href="https://www.junggu.seoul.kr/content.do?cmsid=14231" target="_blank" rel="noopener">중구청 공지사항 ↗</a> · <a href="https://www.junggu.seoul.kr/health/content.do?cmsid=15750" target="_blank" rel="noopener">중구 보건소 공지사항 ↗</a></li>
+        <li><strong>용산구</strong> — 용산구청 공지사항 <span class="src-desc">해외 IP 차단으로 미수집</span> (<a href="https://www.yongsan.go.kr/portal/bbs/B0000003/list.do?menuNo=200056" target="_blank" rel="noopener">게시판 주소 ↗</a>) · 용산구 보건소 공지사항 <span class="src-desc">해외 IP 차단으로 미수집</span> (<a href="https://www.yongsan.go.kr/health/bbs/B0000114/list.do?menuNo=300132" target="_blank" rel="noopener">게시판 주소 ↗</a>)</li>
+        <li><strong>성동구</strong> — <a href="https://www.sd.go.kr/main/selectBbsNttList.do?bbsNo=183&amp;key=1472" target="_blank" rel="noopener">성동구청 새소식 ↗</a> · <a href="https://www.sd.go.kr/health/selectBbsNttList.do?bbsNo=256&amp;key=2422" target="_blank" rel="noopener">성동구 보건소 공지사항 ↗</a></li>
+        <li><strong>광진구</strong> — <a href="https://www.gwangjin.go.kr/portal/bbs/B0000001/list.do?menuNo=200190" target="_blank" rel="noopener">광진구청 새소식 ↗</a> · <a href="https://www.gwangjin.go.kr/health/bbs/B0000001/list.do?menuNo=300240" target="_blank" rel="noopener">광진구 보건소 보건소소식 ↗</a></li>
+        <li><strong>동대문구</strong> — <a href="https://www.ddm.go.kr/www/selectBbsNttList.do?bbsNo=38&amp;key=198" target="_blank" rel="noopener">동대문구청 구정소식 ↗</a> · <a href="https://www.ddm.go.kr/health/selectBbsNttList.do?bbsNo=221&amp;key=1335" target="_blank" rel="noopener">동대문구 보건소 공지사항 ↗</a></li>
+        <li><strong>중랑구</strong> — <a href="https://www.jungnang.go.kr/portal/bbs/list/B0000002.do?menuNo=200473" target="_blank" rel="noopener">중랑구청 중랑소식 ↗</a> · <a href="https://www.jungnang.go.kr/health/bbs/list/B0000173.do?menuNo=400492" target="_blank" rel="noopener">중랑구 보건소 보건소소식 ↗</a></li>
+        <li><strong>성북구</strong> — <a href="https://www.sb.go.kr/www/selectBbsNttList.do?bbsNo=41&amp;key=6350" target="_blank" rel="noopener">성북구청 새소식 ↗</a> · <a href="https://www.sb.go.kr/bogunso/selectBbsNttList.do?bbsNo=64&amp;key=271" target="_blank" rel="noopener">성북구 보건소 공지사항 ↗</a></li>
+        <li><strong>강북구</strong> — <a href="https://www.gangbuk.go.kr/portal/bbs/B0000145/list.do?menuNo=200081" target="_blank" rel="noopener">강북구청 새소식 ↗</a> · <a href="https://www.gangbuk.go.kr/health/bbs/B0000208/list.do?menuNo=400125" target="_blank" rel="noopener">강북구 보건소 공지사항 ↗</a></li>
+        <li><strong>도봉구</strong> — <a href="https://www.dobong.go.kr/bbs.asp?code=10008769" target="_blank" rel="noopener">도봉구청 공지사항 ↗</a> · <a href="https://health.dobong.go.kr/bbs.asp?code=10005006" target="_blank" rel="noopener">도봉구 보건소 공지사항 ↗</a></li>
+        <li><strong>노원구</strong> — <a href="https://www.nowon.kr/www/user/bbs/BD_selectBbsList.do?q_bbsCode=1001&amp;q_estnColumn1=11" target="_blank" rel="noopener">노원구청 공지사항 ↗</a> · <a href="https://www.nowon.kr/health/user/bbs/BD_selectBbsList.do?q_bbsCode=1001&amp;q_estnColumn1=21" target="_blank" rel="noopener">노원구 보건소 공지사항 ↗</a></li>
+        <li><strong>은평구</strong> — 은평구청 구청 공지사항 <span class="src-desc">해외 IP 차단으로 미수집</span> (<a href="https://www.ep.go.kr/iframe/selectBbsNttList.do?bbsNo=42&amp;key=51" target="_blank" rel="noopener">게시판 주소 ↗</a>) · 은평구 보건소 공지사항 <span class="src-desc">해외 IP 차단으로 미수집</span> (<a href="https://www.ep.go.kr/health/selectBbsNttList.do?bbsNo=88&amp;key=1667" target="_blank" rel="noopener">게시판 주소 ↗</a>)</li>
+        <li><strong>서대문구</strong> — <a href="https://www.sdm.go.kr/news/news/notice.do" target="_blank" rel="noopener">서대문구청 공지사항 ↗</a> · <a href="https://www.sdm.go.kr/health/board/1/list" target="_blank" rel="noopener">서대문구 보건소 공지사항 ↗</a></li>
+        <li><strong>마포구</strong> — <a href="https://www.mapo.go.kr/site/main/board/notice/list" target="_blank" rel="noopener">마포구청 공지사항 ↗</a> · <a href="https://www.mapo.go.kr/site/health/board/notice/list" target="_blank" rel="noopener">마포구 보건소 공지사항 ↗</a></li>
+        <li><strong>양천구</strong> — <a href="https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/List.do?cbIdx=254" target="_blank" rel="noopener">양천구청 공지사항 ↗</a> · <a href="https://www.yangcheon.go.kr/site/health/ex/bbs/List.do?cbIdx=723" target="_blank" rel="noopener">양천구 보건소 공지사항 ↗</a></li>
+        <li><strong>강서구</strong> — <a href="https://www.gangseo.seoul.kr/gs040101" target="_blank" rel="noopener">강서구청 공지/새소식 ↗</a> · <a href="https://www.gangseo.seoul.kr/health/ht060701" target="_blank" rel="noopener">강서구 보건소 공지/새소식 ↗</a></li>
+        <li><strong>구로구</strong> — <a href="https://www.guro.go.kr/www/selectBbsNttList.do?bbsNo=662&amp;key=1790" target="_blank" rel="noopener">구로구청 새소식 ↗</a> · <a href="https://www.guro.go.kr/health/selectBbsNttList.do?bbsNo=578&amp;key=1304" target="_blank" rel="noopener">구로구 보건소 공지사항 ↗</a></li>
+        <li><strong>금천구</strong> — <a href="https://www.geumcheon.go.kr/portal/selectBbsNttList.do?bbsNo=4&amp;key=293" target="_blank" rel="noopener">금천구청 금천소식 ↗</a> · <a href="https://www.geumcheon.go.kr/health/selectBbsNttList.do?bbsNo=310&amp;key=2281" target="_blank" rel="noopener">금천구 보건소 보건소식 ↗</a></li>
+        <li><strong>영등포구</strong> — 영등포구청 우리구소식 <span class="src-desc">해외 IP 차단으로 미수집</span> (<a href="https://www.ydp.go.kr/www/selectBbsNttList.do?bbsNo=40&amp;key=2848" target="_blank" rel="noopener">게시판 주소 ↗</a>) · 영등포구 보건소 공지사항 <span class="src-desc">해외 IP 차단으로 미수집</span> (<a href="https://www.ydp.go.kr/health/sub.do?key=3723" target="_blank" rel="noopener">게시판 주소 ↗</a>)</li>
+        <li><strong>동작구</strong> — <a href="https://www.dongjak.go.kr/portal/bbs/B0000022/list.do?menuNo=200641" target="_blank" rel="noopener">동작구청 알려드립니다(새소식) ↗</a> · <a href="https://www.dongjak.go.kr/healthcare/bbs/B0000022/list.do?siteSe=healthcare&amp;menuNo=300169" target="_blank" rel="noopener">동작구 보건소 공지사항 ↗</a></li>
+        <li><strong>관악구</strong> — <a href="https://www.gwanak.go.kr/site/gwanak/ex/bbs/List.do?cbIdx=239" target="_blank" rel="noopener">관악구청 관악소식 ↗</a> · <a href="https://www.gwanak.go.kr/site/health/ex/bbs/List.do?cbIdx=275" target="_blank" rel="noopener">관악구 보건소 새소식 ↗</a></li>
+        <li><strong>서초구</strong> — <a href="https://www.seocho.go.kr/site/seocho/ex/bbs/List.do?cbIdx=57" target="_blank" rel="noopener">서초구청 공지사항 ↗</a> · <a href="https://www.seocho.go.kr/site/sh/ex/bbs/List.do?cbIdx=91" target="_blank" rel="noopener">서초구 보건소 공지사항 ↗</a></li>
+        <li><strong>송파구</strong> — <a href="https://www.songpa.go.kr/www/selectBbsNttList.do?bbsNo=92&amp;key=2775" target="_blank" rel="noopener">송파구청 공지사항 ↗</a> · <a href="https://www.songpa.go.kr/ehealth/selectBbsNttList.do?bbsNo=179&amp;key=4713" target="_blank" rel="noopener">송파구 보건소 공지사항 ↗</a></li>
+        <li><strong>강동구</strong> — <a href="https://www.gangdong.go.kr/web/newportal/bbs/b_068/list?baCategory1=U0072" target="_blank" rel="noopener">강동구청 강동소식 ↗</a> · <a href="https://health.gangdong.go.kr/health/site/main/board/notic/list" target="_blank" rel="noopener">강동구 보건소 공지사항 ↗</a></li>
+      </ul>
+      <p class="doc-note">2026-12-23 기준 48개 게시판 중 42곳(21개 구)에서 수집합니다. <strong>용산구·은평구·영등포구</strong> 6개 게시판은 해외 IP에서 접속이 차단되어(연결 리셋·HTTP 417) 수집하지 않으며, 해당 구는 보조금24 혜택만 표시됩니다. 강남구는 아래 ‘강남구 세부 수집 출처’를 참고하세요.</p>
     </section>
 
     <section class="doc-section" id="gangnam">

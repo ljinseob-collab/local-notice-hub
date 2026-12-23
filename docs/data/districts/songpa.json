@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "songpa",
  "name": "송파구",
  "code": "11710",
- "total": 18,
+ "total": 58,
  "sources": [
+  "송파구청",
+  "송파구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "송파구청": 20,
+  "송파구 보건소": 20,
   "보조금24": 18
  },
  "latest": {
+  "송파구청": "2026-12-21",
+  "송파구 보건소": "2026-12-10",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 15,
-  "육아·보건": 3
+  "공지": 19,
+  "행사·이벤트": 3,
+  "혜택·지원": 19,
+  "육아·보건": 17
  },
  "windowDays": 180,
  "agencies": [
@@ -88,6 +94,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-songpa-gu-19281216",
+   "title": "[유니세프아동친화도시 글로벌 30주년] ＇아동이 바꾼 도시, 도시가 바꾼 30년＇ 우리 송파구도 함께합니다.",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281216&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19281209",
+   "title": "서울공항 동절기 활주로 제설장비 운영 계획 및 소음 안내",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281209&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19281183",
+   "title": "청년정책 거버넌스 활성화 사업 매니저 채용 공고",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281183&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19281177",
+   "title": "2027년도 송파구유소년축구단 정기단원 모집 최종합격자 명단 안내",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281177&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19281146",
+   "title": "공군 야간 비행 훈련 안내 (12월 4주)",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281146&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19281126",
+   "title": "우리은행 문정중앙금융센터 무인민원발급기 운영 중단 안내",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281126&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19281095",
+   "title": "신속통합기획 주택재개발사업 안내문",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281095&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19281090",
+   "title": "공군 야간 비행 훈련 안내 (12월 3주)(수정)",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281090&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-hc-19280998",
+   "title": "경영평가 결과 공개(송파구 어린이·사회복지급식관리지원센터, 친환경공공급식센터)",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19280998&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-songpa-gu-19281048",
+   "title": "[상시접수] 2026년 송파구 주거안전취약계층 안심물품 지원 사업 신청 안내",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281048&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-songpa-gu-19281047",
+   "title": "2027 겨울방학 송파 키즈 크리에이터 스쿨 참가자 모집",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281047&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-songpa-gu-19280991",
+   "title": "2027년 마을기업 모집 안내",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280991&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19280956",
+   "title": "토지거래허가구역 재지정 공고(외국인 등)",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280956&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19280894",
+   "title": "공군 야간 비행 훈련 안내 (12월 2주)",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280894&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-hc-19280843",
+   "title": "국민비서 식품위생교육 알림 서비스 시행 안내",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19280843&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-gu-19280863",
+   "title": "오금대림아파트 재건축 정비구역 및 정비계획 결정(안) 주민공람 및 주민설명회 알림",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280863&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19280859",
+   "title": "[송파여성경력이음센터] 제33기 2027. 1~3월 교육생 모집",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280859&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-songpa-gu-19280846",
+   "title": "국민비서 식품위생교육 알림 서비스 시행 안내",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280846&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19280741",
+   "title": "2026년 저수조청소업 지도점검표 제출 안내",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280741&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19280708",
+   "title": "초미세먼지 주의보 해제 알림(2026. 11. 28.(토) 5시)",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-28",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280708&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-hc-19280704",
+   "title": "건강검진센터 일부 검사 항목 수수료 조정안내",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-27",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19280704&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-gu-19280705",
+   "title": "초미세먼지 주의보 발령 알림(2026. 11. 27.(금) 20시)",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-27",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280705&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19280695",
+   "title": "공군 야간 비행 훈련 안내 (12월 1주)",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-27",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280695&&pageUnit=10&key=2775&pageIndex=2",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-hc-19280578",
+   "title": "11월 음주폐해예방의 달 맞이 온라인 퀴즈 이벤트 정답 및 당첨자 발표",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19280578&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-songpa-hc-19280389",
+   "title": "「담배사업법」개정 관련 전자담배 판매점 재점검 계획 알림",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-13",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19280389&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-hc-19280355",
+   "title": "의약품 안전성 서한 배포 알림(GLP-1 RA)",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19280355&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19280330",
+   "title": "2026년 성범죄 경력자 취업 점검?확인결과 공개",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-11",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19280330&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19280056",
+   "title": "11월 음주폐해예방의 달 온라인 홍보 이벤트",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-04",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19280056&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-songpa-hc-19279852",
+   "title": "2026년 하반기 의료업소 자율점검(자체점검) 실시 요청",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-23",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279852&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279664",
+   "title": "바르게 걷기 교육 강좌 안내(※ 내 발 족압 측정, 노르딕 워킹※)",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-15",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279664&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279587",
+   "title": "요양병원·시설 및 노숙인 입소시설 결핵 예방 및 환자 발생 시 관리 안내",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-12",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279587&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279531",
+   "title": "보건지소 배쏙쏙 운동교실 6기 모집(접수:10/19~선착순)",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-07",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279531&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279477",
+   "title": "「식품의 기준 및 규격(고시)」 개정관련 안내(식탁 위 소스류 제공 관련)",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-02",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279477&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-hc-19279432",
+   "title": "임신준비&출산부 힐링걷기 챌린지 안내",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-01",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279432&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279307",
+   "title": "2026년 의료기관 대상 법정 신고의무자 교육 실시 및 결과 제출 안내(병·의원급)",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-23",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279307&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279266",
+   "title": "2026년 하반기 소비자식품위생감시원 직무교육",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-22",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279266&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279206",
+   "title": "2026년 대상포진 예방접종 지원사업 안내",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-18",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279206&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279163",
+   "title": "2026년 추석 연휴기간(9.24.~9.27) 문 여는 병의원 및 약국 현황",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-16",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279163&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279062",
+   "title": "2026년 취약계층 인플루엔자(독감) 무료 예방접종 안내(장애인, 국가유공자, 의료급여수급자)",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-14",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279062&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-hc-19279036",
+   "title": "10월 만성질환 바로알기 교실 참여자 모집[접수일 : 9.14.(월)~ 마감 시까지]",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-11",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279036&&pageUnit=10&key=4713&pageIndex=2",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "행사·이벤트"
+  },
   {
    "id": "gov24-323000000112",
    "title": "지역화폐(송파사랑상품권·송파땡겨요상품권)",

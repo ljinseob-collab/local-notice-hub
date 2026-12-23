@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "dobong",
  "name": "도봉구",
  "code": "11320",
- "total": 18,
+ "total": 58,
  "sources": [
+  "도봉구청",
+  "도봉구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "도봉구청": 20,
+  "도봉구 보건소": 20,
   "보조금24": 18
  },
  "latest": {
+  "도봉구청": "2026-12-22",
+  "도봉구 보건소": "2026-12-17",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 15,
-  "육아·보건": 3
+  "공지": 10,
+  "행사·이벤트": 4,
+  "혜택·지원": 24,
+  "육아·보건": 20
  },
  "windowDays": 180,
  "agencies": [
@@ -86,6 +92,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-dobong-gu-12748881",
+   "title": "2026년 국민권익위원회 공공기관 종합청렴도 평가결과",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748881&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-gu-12748875",
+   "title": "2027년 상반기 청년구정체험단 부서배치 안내",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748875&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-dobong-gu-12748867",
+   "title": "탄소공감마일리지 신규가입 이벤트 결과 안내",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748867&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-dobong-gu-12748846",
+   "title": "2026년 서울특별시 평생교육이용권 사용기한(2026.12.31.)안내",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748846&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-gu-12748832",
+   "title": "『쌍문동 710번지 일대 주택재개발 정비계획 수립 및 정비구역 지정 용역』 제안서 평가위원 모집 안내",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748832&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-hc-12748750",
+   "title": "보건소 어린이 예방접종 업무 종료 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12748750&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-gu-12748767",
+   "title": "「특정건축물 정리에 관한 특별조치법」시행에 따른 위반건축물 양성화 제도 운영 안내",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748767&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-hc-12748721",
+   "title": "도봉중독관리통합지원센터 인력 채용 공고",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12748721&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-gu-12748717",
+   "title": "청소년 교육 전문강사단 이배사랑 17기 모집",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748717&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dobong-gu-12748654",
+   "title": "2026년 아동·청소년 관련 기관(영화상영관, 게임방, 노래연습장 등) 성범죄 경력자 취업 점검 확인 결과 공개",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748654&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-gu-12748648",
+   "title": "2027년 겨울방학 우리동네 돌봄터 수강생 모집",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748648&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dobong-gu-12748627",
+   "title": "아동(청소년) 무료 야외 스케이트장, '도봉 윈터파크' 운영 및 '크리스마스 아이스쇼' 안내",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748627&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dobong-gu-12748617",
+   "title": "전기차 충전방해행위 예방 안내",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748617&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-gu-12748599",
+   "title": "2027년 스포츠강좌이용권 이용자 추가모집 안내",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748599&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-gu-12748507",
+   "title": "2027년 상반기 도봉구 청년구정체험단 추첨결과 및 선발등록 안내",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748507&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-dobong-hc-12748485",
+   "title": "도봉구 어린이·사회복지급식관리지원센터 직원모집 공고 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12748485&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dobong-gu-12748499",
+   "title": "2027년 도봉구 청년창업센터 신규 입주기업 모집",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748499&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dobong-gu-12748465",
+   "title": "제3회 도봉국악제 국악공연",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-06",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748465&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-dobong-hc-12748334",
+   "title": "서울특별시 도봉구 금연구역 및 금연거리 지정 행정예고 공고",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-02",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12748334&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-gu-12748360",
+   "title": "도봉구 건축위원회 명단(2026.12.01. 기준)",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748360&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-gu-12748350",
+   "title": "2026년 도봉구 보건소 성범죄 경력자 취업 점검, 확인결과 공개",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748350&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-gu-12748290",
+   "title": "2026년 제19차 건축위원회(구조, 굴토, 해체전문위원회) 심의 결과 알림",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-01",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748290&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-gu-12748263",
+   "title": "2027년 지역사회서비스투자사업(아동청소년 및 부모 심리) 바우처 이용 대상자 모집",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748263&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dobong-gu-12748256",
+   "title": "겨울방학 대비 「도봉인강(인터넷강의) 수강권 지원」대상자 추가 모집",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748256&code=10008769&intPage=2",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dobong-hc-12748230",
+   "title": "국민비서 ‘식품위생교육 알림 서비스’ 이용 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-27",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12748230&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12748105",
+   "title": "취약계층 아토피피부염 환아 보습제 지원 신청 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-24",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12748105&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dobong-hc-12747860",
+   "title": "2026년 11월 식품접객업소 민관합동점검 사전예고",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-16",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12747860&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12747801",
+   "title": "2026년 공중위생서비스 평가 결과 공표",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-12",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12747801&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12747615",
+   "title": "어린이 기호식품 품질인증 제도 홍보",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-05",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12747615&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12747509",
+   "title": "2026년 11월 식품접객업소 위생 및 원산지 지도서비스 시행 사전예고",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-02",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12747509&code=10005006",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12747346",
+   "title": "야생동물 광견병 미끼예방약 살포 알림",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-27",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12747346&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12747319",
+   "title": "2026년도 3~4분기 공중위생업소 민관합동 점검 사전예고",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-26",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12747319&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12746927",
+   "title": "코로나19 예방접종 피해보상 특례 이의신청 신청기한 도래에 따른 피해보상 신청접수 안내(~ 26년 10월 23일까지)",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-12",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12746927&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12746204",
+   "title": "2026-2027절기 코로나19 예방접종 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-12",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12746204&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12741389",
+   "title": "2026년도 소아 야간·휴일 진료기관(달빛어린이병원) 지정 신청 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-06",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12741389&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12746498",
+   "title": "2026년 추석 연휴 문여는 병·의원 및 약국 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-23",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12746498&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12746487",
+   "title": "음식점 옥외영업 신고 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-23",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12746487&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12746451",
+   "title": "2026년 Triple S 식품안심급식소 신규 모집 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-22",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12746451&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dobong-hc-12746427",
+   "title": "반려동물 행동교정 교육 신청 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-21",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12746427&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dobong-hc-12746379",
+   "title": "2026년 정신건강 심리상담 바우처사업 대기자 접수 마감 안내",
+   "source": "도봉구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-18",
+   "url": "https://health.dobong.go.kr/bbs.asp?bmode=D&pcode=12746379&code=10005006&intPage=2",
+   "summary": "",
+   "office": "도봉구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-309000000126",
    "title": "한부모가정 명절위문금 지원",

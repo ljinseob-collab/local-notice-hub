@@ -1,0 +1,554 @@
+{
+ "note": "서울 25개 자치구 중 강남구(기존 정밀 수집)를 제외한 24개 구의 구청·보건소 공식 게시판 목록. 2026-12-23 web_search·공식 홈페이지 탐색·HTTP 응답 확인으로 조사했다. status=ok 게시판만 collect.py가 수집하고, status=blocked는 해외(미국) IP에서 차단되어 수집하지 않는다(한국 네트워크에서는 접근 가능함을 원격 브라우저로 확인).",
+ "checkedAt": "2026-12-23",
+ "maxItemsPerBoard": 20,
+ "pagesPerBoard": 2,
+ "districts": [
+  {
+   "slug": "jongno",
+   "name": "종로구",
+   "office": {
+    "name": "종로구청 공지·행사",
+    "source": "종로구청",
+    "subSource": "공지·행사",
+    "status": "ok",
+    "listUrl": "https://www.jongno.go.kr/Rss.do?fid=Notice",
+    "kind": "rss",
+    "note": "구청 포털 게시판은 스크립트 난독화(pnp4web)로 직접 파싱이 불가해 구청 공식 RSS(공지·행사)를 사용(최신 6건 제공)"
+   },
+   "health": {
+    "name": "종로구 보건소 공지사항",
+    "source": "종로구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://jongno.go.kr/health/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000548&menuId=401376&menuNo=401376",
+    "pageParam": "pageIndex",
+    "pageMethod": "post",
+    "page2Data": {
+     "pageIndex": "2",
+     "searchWrd": ""
+    },
+    "detail": {
+     "idPattern": "viewMove\\('(\\d+)'\\)",
+     "template": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId={id}"
+    }
+   }
+  },
+  {
+   "slug": "jung",
+   "name": "중구",
+   "office": {
+    "name": "중구청 공지사항",
+    "source": "중구청",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.junggu.seoul.kr/content.do?cmsid=14231",
+    "pageParam": "page"
+   },
+   "health": {
+    "name": "중구 보건소 공지사항",
+    "source": "중구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750",
+    "pageParam": "page"
+   }
+  },
+  {
+   "slug": "yongsan",
+   "name": "용산구",
+   "office": {
+    "name": "용산구청 공지사항",
+    "source": "용산구청",
+    "subSource": "공지사항",
+    "status": "blocked",
+    "listUrl": "https://www.yongsan.go.kr/portal/bbs/B0000003/list.do?menuNo=200056",
+    "reason": "해외(미국) IP에서 TLS 연결이 리셋됨(Connection reset). 한국 네트워크(원격 브라우저, KR)에서는 정상 접속 확인"
+   },
+   "health": {
+    "name": "용산구 보건소 공지사항",
+    "source": "용산구 보건소",
+    "subSource": "공지사항",
+    "status": "blocked",
+    "listUrl": "https://www.yongsan.go.kr/health/bbs/B0000114/list.do?menuNo=300132",
+    "reason": "해외(미국) IP에서 TLS 연결이 리셋됨(Connection reset). 한국 네트워크(원격 브라우저, KR)에서는 정상 접속 확인"
+   }
+  },
+  {
+   "slug": "seongdong",
+   "name": "성동구",
+   "office": {
+    "name": "성동구청 새소식",
+    "source": "성동구청",
+    "subSource": "새소식",
+    "status": "ok",
+    "listUrl": "https://www.sd.go.kr/main/selectBbsNttList.do?bbsNo=183&key=1472",
+    "pageParam": "pageIndex",
+    "tlsFallback": true
+   },
+   "health": {
+    "name": "성동구 보건소 공지사항",
+    "source": "성동구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.sd.go.kr/health/selectBbsNttList.do?bbsNo=256&key=2422",
+    "pageParam": "pageIndex",
+    "tlsFallback": true
+   }
+  },
+  {
+   "slug": "gwangjin",
+   "name": "광진구",
+   "office": {
+    "name": "광진구청 새소식",
+    "source": "광진구청",
+    "subSource": "새소식",
+    "status": "ok",
+    "listUrl": "https://www.gwangjin.go.kr/portal/bbs/B0000001/list.do?menuNo=200190",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "광진구 보건소 보건소소식",
+    "source": "광진구 보건소",
+    "subSource": "보건소소식",
+    "status": "ok",
+    "listUrl": "https://www.gwangjin.go.kr/health/bbs/B0000001/list.do?menuNo=300240",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "dongdaemun",
+   "name": "동대문구",
+   "office": {
+    "name": "동대문구청 구정소식",
+    "source": "동대문구청",
+    "subSource": "구정소식",
+    "status": "ok",
+    "listUrl": "https://www.ddm.go.kr/www/selectBbsNttList.do?bbsNo=38&key=198",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "동대문구 보건소 공지사항",
+    "source": "동대문구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.ddm.go.kr/health/selectBbsNttList.do?bbsNo=221&key=1335",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "jungnang",
+   "name": "중랑구",
+   "office": {
+    "name": "중랑구청 중랑소식",
+    "source": "중랑구청",
+    "subSource": "중랑소식",
+    "status": "ok",
+    "listUrl": "https://www.jungnang.go.kr/portal/bbs/list/B0000002.do?menuNo=200473",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "중랑구 보건소 보건소소식",
+    "source": "중랑구 보건소",
+    "subSource": "보건소소식",
+    "status": "ok",
+    "listUrl": "https://www.jungnang.go.kr/health/bbs/list/B0000173.do?menuNo=400492",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "seongbuk",
+   "name": "성북구",
+   "office": {
+    "name": "성북구청 새소식",
+    "source": "성북구청",
+    "subSource": "새소식",
+    "status": "ok",
+    "listUrl": "https://www.sb.go.kr/www/selectBbsNttList.do?bbsNo=41&key=6350",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "성북구 보건소 공지사항",
+    "source": "성북구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.sb.go.kr/bogunso/selectBbsNttList.do?bbsNo=64&key=271",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "gangbuk",
+   "name": "강북구",
+   "office": {
+    "name": "강북구청 새소식",
+    "source": "강북구청",
+    "subSource": "새소식",
+    "status": "ok",
+    "listUrl": "https://www.gangbuk.go.kr/portal/bbs/B0000145/list.do?menuNo=200081",
+    "gate": "gangbuk",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "강북구 보건소 공지사항",
+    "source": "강북구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.gangbuk.go.kr/health/bbs/B0000208/list.do?menuNo=400125",
+    "gate": "gangbuk",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "dobong",
+   "name": "도봉구",
+   "office": {
+    "name": "도봉구청 공지사항",
+    "source": "도봉구청",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.dobong.go.kr/bbs.asp?code=10008769",
+    "pageParam": "intPage"
+   },
+   "health": {
+    "name": "도봉구 보건소 공지사항",
+    "source": "도봉구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://health.dobong.go.kr/bbs.asp?code=10005006",
+    "pageParam": "intPage"
+   }
+  },
+  {
+   "slug": "nowon",
+   "name": "노원구",
+   "office": {
+    "name": "노원구청 공지사항",
+    "source": "노원구청",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.nowon.kr/www/user/bbs/BD_selectBbsList.do?q_bbsCode=1001&q_estnColumn1=11",
+    "pageParam": "q_currPage"
+   },
+   "health": {
+    "name": "노원구 보건소 공지사항",
+    "source": "노원구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.nowon.kr/health/user/bbs/BD_selectBbsList.do?q_bbsCode=1001&q_estnColumn1=21",
+    "pageParam": "q_currPage"
+   }
+  },
+  {
+   "slug": "eunpyeong",
+   "name": "은평구",
+   "office": {
+    "name": "은평구청 구청 공지사항",
+    "source": "은평구청",
+    "subSource": "공지사항",
+    "status": "blocked",
+    "listUrl": "https://www.ep.go.kr/iframe/selectBbsNttList.do?bbsNo=42&key=51",
+    "reason": "해외(미국) IP에 HTTP 417(WAF) 응답. 한국 네트워크(원격 브라우저, KR)에서는 정상 접속 확인"
+   },
+   "health": {
+    "name": "은평구 보건소 공지사항",
+    "source": "은평구 보건소",
+    "subSource": "공지사항",
+    "status": "blocked",
+    "listUrl": "https://www.ep.go.kr/health/selectBbsNttList.do?bbsNo=88&key=1667",
+    "reason": "해외(미국) IP에 HTTP 417(WAF) 응답. 한국 네트워크(원격 브라우저, KR)에서 링크 확인"
+   }
+  },
+  {
+   "slug": "seodaemun",
+   "name": "서대문구",
+   "office": {
+    "name": "서대문구청 공지사항",
+    "source": "서대문구청",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.sdm.go.kr/news/news/notice.do",
+    "pageMethod": "post",
+    "page2Data": {
+     "mode": "list",
+     "cp": "2",
+     "sdmBoardConfSeq": "106"
+    },
+    "detail": {
+     "idPattern": "goView\\('(\\d+)'\\)",
+     "template": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq={id}"
+    }
+   },
+   "health": {
+    "name": "서대문구 보건소 공지사항",
+    "source": "서대문구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.sdm.go.kr/health/board/1/list",
+    "pageMethod": "post",
+    "page2Data": {
+     "cp": "2",
+     "sdmBoardConfSeq": "1",
+     "activeMenu": "0104010000"
+    },
+    "detail": {
+     "idPattern": "goView\\('(\\d+)'\\)",
+     "template": "https://www.sdm.go.kr/health/board/1/{id}"
+    }
+   }
+  },
+  {
+   "slug": "mapo",
+   "name": "마포구",
+   "office": {
+    "name": "마포구청 공지사항",
+    "source": "마포구청",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.mapo.go.kr/site/main/board/notice/list",
+    "pageParam": "cp",
+    "tlsFallback": true
+   },
+   "health": {
+    "name": "마포구 보건소 공지사항",
+    "source": "마포구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.mapo.go.kr/site/health/board/notice/list",
+    "pageParam": "cp",
+    "tlsFallback": true
+   }
+  },
+  {
+   "slug": "yangcheon",
+   "name": "양천구",
+   "office": {
+    "name": "양천구청 공지사항",
+    "source": "양천구청",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/List.do?cbIdx=254",
+    "pageParam": "pageIndex",
+    "detail": {
+     "idPattern": "doBbsFView\\('\\d+','(\\d+)'",
+     "template": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx={id}"
+    }
+   },
+   "health": {
+    "name": "양천구 보건소 공지사항",
+    "source": "양천구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.yangcheon.go.kr/site/health/ex/bbs/List.do?cbIdx=723",
+    "pageParam": "pageIndex",
+    "detail": {
+     "idPattern": "doBbsFView\\('\\d+','(\\d+)'",
+     "template": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx={id}"
+    }
+   }
+  },
+  {
+   "slug": "gangseo",
+   "name": "강서구",
+   "office": {
+    "name": "강서구청 공지/새소식",
+    "source": "강서구청",
+    "subSource": "공지·새소식",
+    "status": "ok",
+    "listUrl": "https://www.gangseo.seoul.kr/gs040101",
+    "pageParam": "curPage"
+   },
+   "health": {
+    "name": "강서구 보건소 공지/새소식",
+    "source": "강서구 보건소",
+    "subSource": "공지/새소식",
+    "status": "ok",
+    "listUrl": "https://www.gangseo.seoul.kr/health/ht060701",
+    "pageParam": "curPage"
+   }
+  },
+  {
+   "slug": "guro",
+   "name": "구로구",
+   "office": {
+    "name": "구로구청 새소식",
+    "source": "구로구청",
+    "subSource": "새소식",
+    "status": "ok",
+    "listUrl": "https://www.guro.go.kr/www/selectBbsNttList.do?bbsNo=662&key=1790",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "구로구 보건소 공지사항",
+    "source": "구로구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.guro.go.kr/health/selectBbsNttList.do?bbsNo=578&key=1304",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "geumcheon",
+   "name": "금천구",
+   "office": {
+    "name": "금천구청 금천소식",
+    "source": "금천구청",
+    "subSource": "금천소식",
+    "status": "ok",
+    "listUrl": "https://www.geumcheon.go.kr/portal/selectBbsNttList.do?bbsNo=4&key=293",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "금천구 보건소 보건소식",
+    "source": "금천구 보건소",
+    "subSource": "보건소식",
+    "status": "ok",
+    "listUrl": "https://www.geumcheon.go.kr/health/selectBbsNttList.do?bbsNo=310&key=2281",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "yeongdeungpo",
+   "name": "영등포구",
+   "office": {
+    "name": "영등포구청 우리구소식",
+    "source": "영등포구청",
+    "subSource": "우리구소식",
+    "status": "blocked",
+    "listUrl": "https://www.ydp.go.kr/www/selectBbsNttList.do?bbsNo=40&key=2848",
+    "reason": "해외(미국) IP에서 연결이 차단됨(Connection reset / 빈 응답). 한국 네트워크(원격 브라우저, KR)에서는 정상 접속 확인"
+   },
+   "health": {
+    "name": "영등포구 보건소 공지사항",
+    "source": "영등포구 보건소",
+    "subSource": "공지사항",
+    "status": "blocked",
+    "listUrl": "https://www.ydp.go.kr/health/sub.do?key=3723",
+    "reason": "해외(미국) IP에서 연결이 차단됨(Connection reset / 빈 응답). 한국 네트워크(원격 브라우저, KR)에서 링크 확인"
+   }
+  },
+  {
+   "slug": "dongjak",
+   "name": "동작구",
+   "office": {
+    "name": "동작구청 알려드립니다(새소식)",
+    "source": "동작구청",
+    "subSource": "새소식",
+    "status": "ok",
+    "listUrl": "https://www.dongjak.go.kr/portal/bbs/B0000022/list.do?menuNo=200641",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "동작구 보건소 공지사항",
+    "source": "동작구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/list.do?siteSe=healthcare&menuNo=300169",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "gwanak",
+   "name": "관악구",
+   "office": {
+    "name": "관악구청 관악소식",
+    "source": "관악구청",
+    "subSource": "관악소식",
+    "status": "ok",
+    "listUrl": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/List.do?cbIdx=239",
+    "pageMethod": "post",
+    "page2Data": {
+     "pageIndex": "2",
+     "mode": "",
+     "cateTypeCd": "",
+     "searchStartDate": "",
+     "searchEndDate": "",
+     "searchKey": ""
+    },
+    "detail": {
+     "idPattern": "doBbsFView\\('\\d+','(\\d+)'",
+     "template": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx={id}"
+    }
+   },
+   "health": {
+    "name": "관악구 보건소 새소식",
+    "source": "관악구 보건소",
+    "subSource": "새소식",
+    "status": "ok",
+    "listUrl": "https://www.gwanak.go.kr/site/health/ex/bbs/List.do?cbIdx=275",
+    "pageMethod": "post",
+    "page2Data": {
+     "pageIndex": "2",
+     "mode": "",
+     "cateTypeCd": "",
+     "searchStartDate": "",
+     "searchEndDate": "",
+     "searchKey": ""
+    },
+    "detail": {
+     "idPattern": "doBbsFView\\('\\d+','(\\d+)'",
+     "template": "https://www.gwanak.go.kr/site/health/ex/bbs/View.do?cbIdx=275&bcIdx={id}"
+    }
+   }
+  },
+  {
+   "slug": "seocho",
+   "name": "서초구",
+   "office": {
+    "name": "서초구청 공지사항",
+    "source": "서초구청",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.seocho.go.kr/site/seocho/ex/bbs/List.do?cbIdx=57",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "서초구 보건소 공지사항",
+    "source": "서초구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.seocho.go.kr/site/sh/ex/bbs/List.do?cbIdx=91",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "songpa",
+   "name": "송파구",
+   "office": {
+    "name": "송파구청 공지사항",
+    "source": "송파구청",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.songpa.go.kr/www/selectBbsNttList.do?bbsNo=92&key=2775",
+    "pageParam": "pageIndex"
+   },
+   "health": {
+    "name": "송파구 보건소 공지사항",
+    "source": "송파구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://www.songpa.go.kr/ehealth/selectBbsNttList.do?bbsNo=179&key=4713",
+    "pageParam": "pageIndex"
+   }
+  },
+  {
+   "slug": "gangdong",
+   "name": "강동구",
+   "office": {
+    "name": "강동구청 강동소식",
+    "source": "강동구청",
+    "subSource": "강동소식",
+    "status": "ok",
+    "listUrl": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/list?baCategory1=U0072",
+    "pageParam": "cp"
+   },
+   "health": {
+    "name": "강동구 보건소 공지사항",
+    "source": "강동구 보건소",
+    "subSource": "공지사항",
+    "status": "ok",
+    "listUrl": "https://health.gangdong.go.kr/health/site/main/board/notic/list",
+    "pageParam": "cp"
+   }
+  }
+ ]
+}

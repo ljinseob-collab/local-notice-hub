@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "yangcheon",
  "name": "양천구",
  "code": "11470",
- "total": 38,
+ "total": 78,
  "sources": [
+  "양천구청",
+  "양천구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "양천구청": 20,
+  "양천구 보건소": 20,
   "보조금24": 38
  },
  "latest": {
+  "양천구청": "2026-12-21",
+  "양천구 보건소": "2026-12-21",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
+  "공지": 12,
   "행사·이벤트": 0,
-  "혜택·지원": 36,
-  "육아·보건": 2
+  "혜택·지원": 43,
+  "육아·보건": 23
  },
  "windowDays": 180,
  "agencies": [
@@ -88,6 +94,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-yangcheon-hc-317141",
+   "title": "공공심야약국 지정 신청 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=317141",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-gu-317134",
+   "title": "서울특별시양천구시설관리공단 임원(이사장) 공개모집 공고",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=317134",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-gu-317129",
+   "title": "2026년 제7차 (재)양천문화재단 직원 채용 서류전형 합격자 발표 및 면접전형 공고",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=317129",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-gu-317091",
+   "title": "양천50플러스센터 1월 강좌 수강생 모집",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=317091",
+   "summary": "",
+   "office": "양천구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-yangcheon-gu-317047",
+   "title": "소상공인 경영안정 바우처 지원사업",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=317047",
+   "summary": "",
+   "office": "양천구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-yangcheon-hc-317039",
+   "title": "2027년 농식품바우처 지원사업 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=317039",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-yangcheon-gu-317025",
+   "title": "2026년 국민권익위원회 주관 공공기관 종합청렴도 평가 결과(양천구)",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=317025",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-gu-316992",
+   "title": "양천구 8호점 우리동네키움센터 계약직 돌봄교사 대체인력 공개채용 공고",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316992",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-hc-316939",
+   "title": "어린이 기호식품 품질인증제도 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=316939",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-gu-316925",
+   "title": "2027년 1월 “임신 • 출산 • 육아 프로그램” 안내",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316925",
+   "summary": "",
+   "office": "양천구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-gu-316892",
+   "title": "8차 미세먼지 계절관리제 시행(2026. 12. ~ 2027. 3.)",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316892",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-gu-316872",
+   "title": "제안서 평가위원회 개최 결과 공개(2027~2028년 행정정보시스템 통합 유지관리)",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316872",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-gu-316866",
+   "title": "2027년 서울시 마을기업 모집 공고",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316866",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-gu-316847",
+   "title": "소상공인 민간아이돌봄서비스 이용가구 모집",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316847",
+   "summary": "",
+   "office": "양천구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-yangcheon-gu-316821",
+   "title": "산업체 등 집단급식소 위생점검 사전 예고문",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316821",
+   "summary": "",
+   "office": "양천구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-gu-316795",
+   "title": "2027년 상반기 양천구 청년 행정인턴 선발결과 안내",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-07",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316795",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-gu-316771",
+   "title": "경서농협조합장선거 공정선거지원단 모집 안내",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-05",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316771",
+   "summary": "",
+   "office": "양천구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-yangcheon-gu-316726",
+   "title": "2027년 1월 양천교육지원센터 임시 휴관 및 비대면 상담 안내(2층 목동미래교육센터 포함)",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316726",
+   "summary": "",
+   "office": "양천구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-yangcheon-gu-316721",
+   "title": "제안서 평가위원회 개최 결과 공개(2027~2028년 양천구 홈페이지 개선 및 유지관리)",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316721",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-gu-316709",
+   "title": "서울시 소상공인 온라인 MD웨비나(컬리, 카카오편) 개최 안내",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316709",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-gu-316681",
+   "title": "2027년 양천구 위기가정 통합지원센터(소나무센터) 상담원 채용 안내",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316681",
+   "summary": "",
+   "office": "양천구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-yangcheon-gu-316679",
+   "title": "양천구 7호점 우리동네키움센터 종사자(아침돌봄, 반일제) 공개 채용 안내",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316679",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-hc-316627",
+   "title": "불법 마약류 유통 예방 홍보자료 배포 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=316627",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-gu-316628",
+   "title": "[추가모집] (2027년 1월) 양천구 청년 행정인턴 학습멘토링 멘티모집 안내",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316628",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-yangcheon-hc-316449",
+   "title": "동절기 다중이용시설 점검 사전예고문",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-24",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=316449",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-316215",
+   "title": "2026년 11월 식품접객업소 위생점검 사전예고문",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=316215",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-316167",
+   "title": "비대면 진료 시범사업 지침 개정 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-13",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=316167",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-315661",
+   "title": "2026년 공중위생서비스평가 최우수업소(녹색등급) 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-30",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=315661",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-315658",
+   "title": "4분기 배달음식점 및 무인 식품판매점 점검 사전예고문",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-30",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=315658",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-315410",
+   "title": "2026년 공중위생서비스평가 컨설팅 실시 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-23",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=315410",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-315349",
+   "title": "2026년 결핵검진 등 의무이행 점검 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-21",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=315349",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-315221",
+   "title": "2026년 3-4분기 공중위생업소 민․관합동 점검 사전예고문",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-17",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=315221",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-314987",
+   "title": "소,돼지 분뇨에 대한 이동제한 명령",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-10",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=314987",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-314986",
+   "title": "고병원성 AI 전파 차단을 위한 행정명령 및 공고",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-10",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=314986",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-314881",
+   "title": "유흥시설 내 마약류 예방 등 영업자 준수사항 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-07",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=314881",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-314707",
+   "title": "건강보험 거짓청구 요양기관 명단공표",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-01",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=314707",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-314536",
+   "title": "추석연휴 운영 코로나19 치료제 처방 및 조제기관 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-23",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=314536",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-314524",
+   "title": "2026년 의료급여수급권자 일반건강검진 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-22",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=314524",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-314392",
+   "title": "편의점 및 무인 식품판매점 점검 사전예고문",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-17",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=314392",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-hc-314289",
+   "title": "< 2026-2027절기 인플루엔자(독감) 무료 예방접종 안내 >(★일정변경&대상자 확대★)",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-14",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=314289",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-314000000121",
    "title": "저소득구민 명절 위문금품 지원",

@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "guro",
  "name": "구로구",
  "code": "11530",
- "total": 55,
+ "total": 95,
  "sources": [
+  "구로구청",
+  "구로구 보건소",
   "구로구육아종합지원센터",
   "보조금24"
  ],
@@ -15,18 +17,22 @@
   "육아·보건"
  ],
  "counts": {
+  "구로구청": 20,
+  "구로구 보건소": 20,
   "구로구육아종합지원센터": 10,
   "보조금24": 45
  },
  "latest": {
+  "구로구청": "2026-12-23",
+  "구로구 보건소": "2026-12-17",
   "구로구육아종합지원센터": "2026-11-16",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 2,
-  "혜택·지원": 41,
-  "육아·보건": 12
+  "공지": 19,
+  "행사·이벤트": 5,
+  "혜택·지원": 42,
+  "육아·보건": 29
  },
  "windowDays": 180,
  "agencies": [
@@ -90,6 +96,281 @@
  ],
  "notices": [
   {
+   "id": "sl-guro-gu-243147",
+   "title": "구로사회적경제통합지원센터 매니저 채용 공고",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243147&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243144",
+   "title": "제안서 평가결과 공개(2027~2028년 정보보호시스템 유지보수 및 보안관리 용역)",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243144&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243119",
+   "title": "2027년 겨울방학 청년 행정체험 사업 선발 결과 발표 및 등록 안내",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243119&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-guro-gu-243117",
+   "title": "2027 정미년 해맞이 행사 개최 알림",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243117&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-guro-gu-243110",
+   "title": "화학사고 발생시 주민행동요령 공개",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243110&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243106",
+   "title": "2027 구로구-말레이시아 청소년교류 참가자 모집",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243106&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-guro-gu-243105",
+   "title": "화학사고 대피장소 목록 공개",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243105&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243104",
+   "title": "구로구 화학안전관리 보고서 공개",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243104&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243082",
+   "title": "[부산광역시 영도구]수영재결서 정본 반송분 공시송달 공고 게제",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243082&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243080",
+   "title": "2026년 생활폐기물 수집 운반 대행업체 평가 결과 공개",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243080&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243073",
+   "title": "[울산광역시 중구]행정대집행 계고서 공시송달 공고(2차)",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243073&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-hc-243022",
+   "title": "2027년 구로구 임신부 및 배우자 백일해 예방접종 지원사업 안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=243022&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-gu-243021",
+   "title": "구로구 견인차량보관소 장기 미 반환차량 공매 입찰공고",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243021&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243019",
+   "title": "2027년 구로구 임신부 및 배우자 백일해 예방접종 지원사업 안내",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243019&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-gu-243013",
+   "title": "2026년 제2회 구로구 적극행정 우수사례 안내",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243013&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243010",
+   "title": "위반건축물 양성화 시행 안내",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243010&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-hc-242966",
+   "title": "구로구보건소 기간제근로자(민원안내보안관) 채용 서류심사 합격자 및 면접시험 시행계획 공고",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=242966&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-242975",
+   "title": "난방에너지 절감 시민 실천 안내",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=242975&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-242972",
+   "title": "제안서 평가 결과 공개(2027년 구로구 정보화교육 운영)",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=242972&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-242951",
+   "title": "신속통합기획 주택재개발사업 정비계획 수립 관련 주민 설문조사 안내(온수동 62번지 일대)",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=242951&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-242950",
+   "title": "구로구 공공문화시설 셔틀버스 「구로타고」시범운행 안내",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=242950&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-242948",
+   "title": "2027년 유·청소년 스포츠강좌이용권 추가모집 안내(~26.12.25.까지)",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=242948&&pageUnit=10&key=1790&pageIndex=2",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-hc-242793",
+   "title": "구로구 월간 감염병 소식지(12월호)",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-09",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=242793&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-242524",
+   "title": "노로바이러스 유행 대비 「노로바이러스 감염증 전파차단방법 홍보영상」안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-30",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=242524&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-242408",
+   "title": "구로구보건소 기간제근로자(민원안내보안관) 채용 공고",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-25",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=242408&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "공지"
+  },
+  {
    "id": "care-guro-605D9CC86142D1C6E063A6022162F97E",
    "title": "[구로구육아종합지원센터] 12월 부모-자녀 체험프로그램 일정 안내",
    "source": "구로구육아종합지원센터",
@@ -100,6 +381,39 @@
    "summary": "💡[키움뜰 부모-자녀 체험프로그램] 12월 퍼포먼스놀이 '신비한 과학놀이터' 안내 📢다가오는 연말, 아이와 함께 잊지 못할 추억을 만들고 싶으신가요? 구로구육아종합지원센터에서 가족들과 함께하는 퍼포먼스놀이 프로그램을 준비했어요. 빛과 그림자놀이, 별별 우주놀이를 통해…",
    "office": "구로구육아종합지원센터",
    "agencyId": "guro-childcare-center"
+  },
+  {
+   "id": "sl-guro-hc-242044",
+   "title": "구로구 모자건강센터 주차 안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-10",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=242044&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-242020",
+   "title": "구로구 월간 감염병 소식지(11월호) 안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-11-09",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=242020&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-241702",
+   "title": "2026년 아동 청소년 관련기관 성범죄 경력자 점검결과 공개",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-29",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=241702&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
   },
   {
    "id": "care-guro-5E63D083A651C1B1E063A602216203D2",
@@ -114,6 +428,17 @@
    "agencyId": "guro-childcare-center"
   },
   {
+   "id": "sl-guro-hc-241385",
+   "title": "2026년도 3~4분기 공중위생업소 민·관합동 점검 사전예고",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-19",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=241385&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
    "id": "care-guro-5E257A08AD655259E063A60221629278",
    "title": "[구로구육아종합지원센터] 11월 오감놀이 프로그램 일정 안내",
    "source": "구로구육아종합지원센터",
@@ -126,6 +451,83 @@
    "agencyId": "guro-childcare-center"
   },
   {
+   "id": "sl-guro-hc-241213",
+   "title": "구로구 월간 감염병 소식지(10월호)안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-12",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=241213&&pageUnit=10&key=1304&pageIndex=1",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-241105",
+   "title": "서울특별시 구로구 보건소 시간선택제임기제공무원[금연상담사, 대사증후군관리 상담사(영양사)]채용 공고",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-07",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=241105&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-241058",
+   "title": "방충·방서를 통해 더욱 안전하고 청결한 시설 만들기 [바퀴벌레 편]",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-06",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=241058&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-240904",
+   "title": "거짓청구 요양기관 명단 공표(공고기간 2026. 10. 1. ~ 2027. 3. 31.)",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-10-01",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=240904&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-240843",
+   "title": "식품 등 취급종사자 건강진단 시기 사전 알림서비스 안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-29",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=240843&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-hc-240700",
+   "title": "2026-2027절기 인플루엔자(독감) 및 코로나19 예방접종 실시 안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-23",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=240700&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-240604",
+   "title": "2026년 추석 연휴 문 여는 의료기관 및 보건소 비상진료 안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-21",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=240604&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
    "id": "care-guro-5BF15CC93B854A89E063A60221627B59",
    "title": "[구로구육아종합지원센터] 10월 부모교육 및 부모-자녀 체험활동 일정 안내",
    "source": "구로구육아종합지원센터",
@@ -136,6 +538,50 @@
    "summary": "<세부 내용> 🔎(폐강) [부모 대상] 양육 스트레스 관리 모듈 4 부모교육 : 육아를 둘러싼 당사자간 또는 조력자와의 관계에서 발생하는 갈등의 문제를 해결하는 방법을 알아봅니다. 🔎[부모-자녀 체험활동] (영아) 앞치마로 공 주고받기 놀이해요 : 다양한 방법으로…",
    "office": "구로구육아종합지원센터",
    "agencyId": "guro-childcare-center"
+  },
+  {
+   "id": "sl-guro-hc-240461",
+   "title": "2026년 구로구 모기 방역 만족도 설문조사",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-15",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=240461&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-240451",
+   "title": "2026-2027절기 인플루엔자 유행주의보 발령 안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-14",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=240451&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-guro-hc-240391",
+   "title": "2026 구로G페스티벌 보건소 「건강체험 한마당」 운영 안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-11",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=240391&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-guro-hc-237992",
+   "title": "구로구 월간 감염병 소식지(9월호) 안내",
+   "source": "구로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-10",
+   "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=237992&&pageUnit=10&key=1304&pageIndex=2",
+   "summary": "",
+   "office": "구로구 보건소",
+   "category": "육아·보건"
   },
   {
    "id": "care-guro-5B1D693AAB9BF358E063A602216256DD",

@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "gwangjin",
  "name": "광진구",
  "code": "11215",
- "total": 80,
+ "total": 120,
  "sources": [
+  "광진구청",
+  "광진구 보건소",
   "광진구육아종합지원센터",
   "보조금24"
  ],
@@ -15,18 +17,22 @@
   "육아·보건"
  ],
  "counts": {
+  "광진구청": 20,
+  "광진구 보건소": 20,
   "광진구육아종합지원센터": 5,
   "보조금24": 75
  },
  "latest": {
+  "광진구청": "2026-12-23",
+  "광진구 보건소": "2026-12-16",
   "광진구육아종합지원센터": "2026-09-14",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 1,
-  "혜택·지원": 70,
-  "육아·보건": 9
+  "공지": 8,
+  "행사·이벤트": 11,
+  "혜택·지원": 76,
+  "육아·보건": 25
  },
  "windowDays": 180,
  "agencies": [
@@ -91,6 +97,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gwangjin-gu-6639741",
+   "title": "다음주(12/28~1/3) 문화행사 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639741&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639732",
+   "title": "26/27년 행정안전부 협약 광진구 한파쉼터 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639732&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639731",
+   "title": "2027. 광진 SNS 서포터스 모집",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639731&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639709",
+   "title": "광진 패션산업지원센터 명칭변경 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639709&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639683",
+   "title": "광진구 첫돌축하금 지원사업 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639683&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gwangjin-gu-6637934",
+   "title": "2027 광진구 아차산 새해맞이 축제",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6637934&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-gu-6635478",
+   "title": "26/27년 광진구 한파쉼터 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6635478&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639626",
+   "title": "[서울시] 소규모주택정비사업 초기사업비 융자 조건 확인서 제출 및 융자 대출의향서 발급 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639626&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639625",
+   "title": "2027년도 국민기초생활수급자 선정기준 변경 및 신청 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639625&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639573",
+   "title": "주간행사예정표(2026. 12. 21. ~ 12. 27.)",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639573&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639593",
+   "title": "「광진&세종사이버대 AI스마트 라이프아카데미」 강좌 오픈",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-20",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639593&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639571",
+   "title": "매장유산 출토유물 공고 알림(해남 전라우수영 정비사업부지 내 유적)",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639571&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639566",
+   "title": "나무 향기 담은 우든펜 만들기 참여자 모집",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639566&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639561",
+   "title": "- 광진그린라이프 카드뉴스 : 광진과 함께, 겨울 탄소중립 -",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639561&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639553",
+   "title": "[12/23 12:00~18:00] KU 캠퍼스타운 Showcase - KU Dream Fair(공유주방 푸드랩 시식회) 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639553&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639495",
+   "title": "차세대 부동산종합공부시스템 전환에 따른 지적공부관련 연계서비스 일시중단 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639495&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639493",
+   "title": "다음주(12/21~12/27) 문화행사 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639493&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639482",
+   "title": "2027년 유·청소년 스포츠강좌이용권 1차 추가 신청 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639482&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639476",
+   "title": "2027년 어르신 당구탁구교실 운영 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-17",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639476&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-hc-6637985",
+   "title": "-인구보건복지협회 주관- 예비부모, 양육부모 프로그램 참여자 모집",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6637985&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-gu-6637985",
+   "title": "-인구보건복지협회 주관- 예비부모, 양육부모 프로그램 참여자 모집",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6637985&menuNo=200190&pSiteId=portal&pageIndex=2",
+   "summary": "",
+   "office": "광진구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-hc-6637723",
+   "title": "▶ 내 입 속 충치균을 찾아라! ◀ 치아세균체크기 대여(12월) 안내",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6637723&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6635131",
+   "title": "<2026. 12월 제철 식재료 원데이 쿠킹클래스 참여자 모집> -모집완료-",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6635131&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6635129",
+   "title": "<2026 전통식품 '장'활용 체험교실> 참여자 모집 -모집완료-",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-12-02",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6635129&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-hc-6634863",
+   "title": "<2026. 중장년 1인 가구 11월 특강 모집>",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6634863&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-hc-6613148",
+   "title": "「2026년 서울형 안심 산후조리원 시범사업」 예약 안내",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-11-16",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6613148&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6567835",
+   "title": "광진구 방문진료서비스 안내(일차의료 방문진료수가 시범사업, 장기요양 재택의료센터 시범사업)",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-11-10",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6567835&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6632582",
+   "title": "▶ 내 입 속 충치균을 찾아라! ◀ 치아세균체크기 대여(11월) 안내",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-11-02",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6632582&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6632450",
+   "title": "<2026. 11월 제철 식재료 원데이 쿠킹클래스 참여자 모집>",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-10-29",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6632450&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6631867",
+   "title": "<2026. 중장년 1인 가구 베이킹 클래스 특강 모집> - 모집완료-",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-10-27",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6631867&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-hc-6631810",
+   "title": "[2026. 식생활 배움터 5기] 참여자 모집",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-10-16",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6631810&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6631804",
+   "title": "광진구 공공심야약국 운영 안내",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-10-16",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6631804&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6631756",
+   "title": "<2026. 중장년 1인 가구를 위한 행복한 밥상 4기 참여자 모집>",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-10-15",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6631756&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6625665",
+   "title": "코로나19 예방접종 피해보상 특례 이의신청 안내",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-10-13",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6625665&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6616122",
+   "title": "[마감] 10월 임신부 운동교실 신청 안내",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-10-08",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6616122&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6626815",
+   "title": "당뇨병 건강교실(2026년 보건소 건강교실 7기) 수강자 모집",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-10-02",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6626815&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6626727",
+   "title": "★광진구정신건강복지센터 중장년 마음건강프로그램(원예치료) 선착순 모집★",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-10-01",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6626727&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6626640",
+   "title": "2026년 서울형 「어르신 방문진료 본인부담금 지원사업(의과, 한의)」 참여 의료기관 선정결과 발표",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-09-30",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6626640&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gwangjin-hc-6626297",
+   "title": "2026-2027절기 코로나19 예방접종 안내",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-09-30",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6626297&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6625840",
+   "title": "<2026. 10월 제철 식재료 원데이 쿠킹클래스 참여자 모집>",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-09-29",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6625840&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "care-gwangjin-5B66B9730C2EE758E063A60221627798",
    "title": "[광진구육아종합지원센터] 2026 지구를 구하는 나눔 플리마켓",

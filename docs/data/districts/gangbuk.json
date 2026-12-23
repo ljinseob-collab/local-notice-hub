@@ -1,10 +1,12 @@
 {
- "generatedAt": "2026-12-23T19:41:22+09:00",
+ "generatedAt": "2026-12-23T22:11:30+09:00",
  "scope": "gangbuk",
  "name": "강북구",
  "code": "11305",
- "total": 21,
+ "total": 61,
  "sources": [
+  "강북구청",
+  "강북구 보건소",
   "보조금24"
  ],
  "categories": [
@@ -14,16 +16,20 @@
   "육아·보건"
  ],
  "counts": {
+  "강북구청": 20,
+  "강북구 보건소": 20,
   "보조금24": 21
  },
  "latest": {
+  "강북구청": "2026-12-23",
+  "강북구 보건소": "2026-12-21",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 0,
-  "혜택·지원": 20,
-  "육아·보건": 1
+  "공지": 18,
+  "행사·이벤트": 2,
+  "혜택·지원": 22,
+  "육아·보건": 19
  },
  "windowDays": 180,
  "agencies": [
@@ -89,6 +95,446 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gangbuk-gu-188095",
+   "title": "제3차 강북구 환경계획(2026~2040) 수립",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188095",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-188080",
+   "title": "제안서평가위원회 결과 공개(강북구 도서관 중장기 발전계획 수립 연구용역)",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188080",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-188076",
+   "title": "2026년도 종합청렴도 평가결과 공개",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188076",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-188074",
+   "title": "가축 등에 대한 일시이동중지명령 알림",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-23",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188074",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-188047",
+   "title": "발레리나 강수진과 함께하는 '제1기 강북구 어린이 발레 교실' 추첨 결과 안내",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188047",
+   "summary": "",
+   "office": "강북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangbuk-gu-188036",
+   "title": "강북구 꿈나무키움장학재단 제15기 재능장학생 선발 1차 서류심사 합격자 안내",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188036",
+   "summary": "",
+   "office": "강북구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gangbuk-gu-188032",
+   "title": "2026년 강북구 화학안전관리 보고서",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188032",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-188019",
+   "title": "가축 등에 대한 일시이동중지명령 알림",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-22",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188019",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-hc-187989",
+   "title": "일반임기제공무원(진료의사) 경력경쟁임용시험 서류전형 합격자 발표 및 면접시험 일정 안내 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187989",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187985",
+   "title": "2027년 미숙아 호흡기세포융합바이러스(RSV) 예방접종비 지원",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187985",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-gu-187975",
+   "title": "가축 등에 대한 일시이동중지명령 알림",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-21",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187975",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-hc-187955",
+   "title": "강북구보건소 방역취약지역 소독 관리 기간제근로자 채용 최종합격자 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187955",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187927",
+   "title": "수유보건지소 기간제근로자(청사관리) 채용 최종합격자 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187927",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-gu-187940",
+   "title": "강북구 소식지 명예기자 모집 결과 안내",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187940",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-187930",
+   "title": "가축 등에 대한 일시이동중지명령 알림",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-18",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187930",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-hc-187875",
+   "title": "2027년 대상포진 예방접종 지원 안내",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187875",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187868",
+   "title": "강북구보건소 모자보건사업 기간제근로자(간호사) 채용 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187868",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187857",
+   "title": "서울특별시 강북구 시간선택제임기제공무원(응급의료관리, 지역재난의료지원센터 운영) 경력경쟁임용시험 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187857",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187856",
+   "title": "시간선택제임기제공무원 라급(자살예방사업 전담요원) 경력경쟁임용시험 서류전형 합격자 발표 및 면접시험 일정안내 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187856",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-187880",
+   "title": "2027년도 강북구 소식지 제작 및 발행 용역 제안서 평가결과 공개",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187880",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-187870",
+   "title": "2027년도 정보통신시설 및 정보보안시스템 통합유지관리 용역 제안서평가위원회 평가결과 공개",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187870",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-187865",
+   "title": "2026년 강북구 홈페이지 이용자 만족도 조사 당첨자 안내",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-16",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187865",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-187833",
+   "title": "「강북구 행정복합타운 건립공사 지열시스템 제작·구매·설치」특정제품 선정심사위원회 평가결과 공개",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-15",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187833",
+   "summary": "",
+   "office": "강북구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gangbuk-hc-187761",
+   "title": "자살예방사업 시간선택제임기제공무원(라급) 최종합격자 발표(26.11.26. 면접건)",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187761",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187758",
+   "title": "강북구보건소 시간선택제임기제공무원(운동사) 경력경쟁임용시험 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187758",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187755",
+   "title": "강북구 보건소 기간제근로자(청사관리, 구내식당) 최종합격자 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-14",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187755",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187732",
+   "title": "방역취약지역 소독 관리 기간제근로자 채용 서류전형 합격자 발표 및 면접심사 안내 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187732",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-187719",
+   "title": "제안서 평가위원회 평가결과 공개(2027년도 u-강북구 통합관제센터 통합유지관리 용역)",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187719",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-187711",
+   "title": "[미세먼지 계절관리제] 난방에너지 절감 실천 마일리지(녹색실천) 안내",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-11",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187711",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-hc-187674",
+   "title": "수유보건지소 기간제근로자(청사관리) 채용 1차 서류전형 결과 및 면접시험 안내",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187674",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-gu-187690",
+   "title": "가축 등에 대한 일시이동중지명령 알림",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187690",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-187666",
+   "title": "「2026년 강북 미래교육 겨울방학 과학캠프」 참가자 추첨 결과 및 등록 안내",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187666",
+   "summary": "",
+   "office": "강북구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangbuk-gu-187663",
+   "title": "가축 등에 대한 일시이동중지명령 알림",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-10",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187663",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-hc-187579",
+   "title": "강북구보건소 건강센터 기간제 근로자(간호사)채용 최종 합격자 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187579",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187578",
+   "title": "일반임기제공무원(치과위생사) 경력경쟁임용시험 서류전형 합격자 발표 및 면접시험 일정 안내 공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187578",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187488",
+   "title": "[기간 연장] 영양표시 비교 챌린지 #뒷면을 돌려봐 참여 안내",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187488",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187487",
+   "title": "서울특별시 강북구 일반임기제공무원(진료의사) 경력경쟁임용시험 재공고",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-04",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187487",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-187446",
+   "title": "[염도계 대여] 국물은 싱겁게, 더 건강하게! 염도계 무료 대여 안내",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187446",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-185041",
+   "title": "2026-2027절기 코로나19 무료 예방접종 안내",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-18",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=185041",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangbuk-hc-185040",
+   "title": "2026-2027절기 인플루엔자(독감) 무료 예방접종 안내",
+   "source": "강북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-09-18",
+   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=185040",
+   "summary": "",
+   "office": "강북구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "gov24-308000000113",
    "title": "저소득구민 명절위문금 지원",
