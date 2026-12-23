@@ -38,6 +38,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
+from xml.sax.saxutils import escape
 
 import requests
 from bs4 import BeautifulSoup
@@ -82,6 +83,7 @@ CATEGORIES = ["공지", "행사·이벤트", "혜택·지원", "육아·보건"]
 
 REQUEST_DELAY = 0.15  # 서버 부담을 줄이기 위한 요청 간격(초)
 WINDOW_DAYS = 180     # 이 기간보다 오래된 게시물은 싣지 않는다
+SITE_URL = "https://notice.mohading.com"
 
 SESSION = requests.Session()
 SESSION.headers.update(
@@ -1765,6 +1767,32 @@ def _write_json(path: Path, payload: dict) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def write_sitemap(path: Path, lastmod: str, districts: list[dict]) -> int:
+    """docs/sitemap.xml — 홈 1개 + 서울 25개 자치구 ?district={slug} 25개."""
+    rows: list[tuple[str, str]] = [(f"{SITE_URL}/", "1.0")]
+    for d in districts:
+        slug = (d.get("slug") or "").strip()
+        if slug:
+            rows.append((f"{SITE_URL}/?district={slug}", "0.8"))
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for loc, prio in rows:
+        lines += [
+            "  <url>",
+            f"    <loc>{escape(loc)}</loc>",
+            f"    <lastmod>{escape(lastmod)}</lastmod>",
+            "    <changefreq>daily</changefreq>",
+            f"    <priority>{prio}</priority>",
+            "  </url>",
+        ]
+    lines.append("</urlset>")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return len(rows)
+
+
 # --------------------------------------------------------------------------
 # 메인
 # --------------------------------------------------------------------------
@@ -2042,6 +2070,8 @@ def main() -> int:
         "districts": index_districts,
     }
     _write_json(data_dir / "districts-index.json", index_payload)
+    sitemap_path = data_dir.parent / "sitemap.xml"
+    sitemap_count = write_sitemap(sitemap_path, updated_at, index_districts)
 
     agencies_payload = {
         "updatedAt": updated_at,
@@ -2069,6 +2099,7 @@ def main() -> int:
     print(f"공통(common): {len(common_items)}건 {common_summary['counts']}")
     print(f"최근 {WINDOW_DAYS}일 이전 게시물 제외 {dropped_old}건, 보건소↔구청 중복 정리 {dropped_dup}건")
     print(f"기관 {len(all_agencies)}곳 · 파일 {len(index_districts)}개 자치구 + common.json + districts-index.json → {data_dir}")
+    print(f"sitemap.xml URL {sitemap_count}개 (홈 1 + 자치구 {len(index_districts)}) → {sitemap_path}")
 
     # 강남 기존 정밀 소스 보존 확인
     gangnam_items = district_items.get("gangnam", [])
