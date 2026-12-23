@@ -1,10 +1,11 @@
-# 강남·개포 동네 공지·혜택 모음 (프로토타입)
+# 강남·개포 동네 공지·혜택 모음
 
-강남구청 · 강남구 보건소 · 개포1~4동 주민센터 · 서울시의 공식 게시판을 한 곳에서 모아 보는 정적 웹사이트 프로토타입입니다.
+강남구청 · 강남구 보건소 · 개포1~4동 주민센터 · 서울시의 공식 게시판을 한 곳에서 모아 보는 정적 웹사이트입니다.
 공지, 행사·이벤트, 혜택·지원, 육아·보건을 기관·분류 칩과 검색어로 거를 수 있습니다.
 **지도에 7개 관공서 핀(기관명 + 소식 건수)이 뜨고, 핀을 누르면 그 관공서의 소식만 필터링**됩니다.
 
-- 라이브 주소: https://ljinseob-collab.github.io/local-notice-hub/ (GitHub Pages, `main` / `docs`)
+- 라이브 주소: https://notice.mohading.com/ (GitHub Pages, `main` / `docs`, 커스텀 도메인 `docs/CNAME`)
+- 이전 주소: https://ljinseob-collab.github.io/local-notice-hub/
 - 화면: `docs/index.html` · `docs/style.css` · `docs/app.js`
 - 데이터: `docs/data/notices.json` (공식 사이트에서 실제 수집) · `docs/data/agencies.json` (관공서 좌표·주소·링크)
 - 수집 스크립트: `scripts/collect.py`
