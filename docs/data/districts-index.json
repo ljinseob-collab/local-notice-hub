@@ -1,0 +1,1273 @@
+{
+ "generatedAt": "2026-12-23T19:41:22+09:00",
+ "updatedAt": "2026-12-23",
+ "windowDays": 180,
+ "districtCount": 25,
+ "common": {
+  "total": 237,
+  "counts": {
+   "서울시": 40,
+   "탄생육아 몽땅정보통": 53,
+   "보조금24": 144
+  },
+  "categoryCounts": {
+   "공지": 12,
+   "행사·이벤트": 11,
+   "혜택·지원": 164,
+   "육아·보건": 50
+  },
+  "latest": "2026-12-23"
+ },
+ "seoul": {
+  "name": "서울특별시청",
+  "lat": 37.56682420267543,
+  "lng": 126.978652258823
+ },
+ "districts": [
+  {
+   "code": "11110",
+   "slug": "jongno",
+   "name": "종로구",
+   "shortName": "종로",
+   "center": {
+    "lat": 37.5747712,
+    "lng": 126.9796122
+   },
+   "office": {
+    "id": "jongno-gu-office",
+    "name": "종로구청",
+    "address": "서울 종로구 종로1길 50",
+    "lat": 37.5747712,
+    "lng": 126.9796122
+   },
+   "healthCenter": {
+    "id": "jongno-health-center",
+    "name": "종로구 보건소",
+    "address": "서울 종로구 자하문로19길 36",
+    "lat": 37.5818309,
+    "lng": 126.9692241
+   },
+   "childcareCenter": {
+    "id": "jongno-childcare-center",
+    "name": "종로구육아종합지원센터",
+    "address": "서울 종로구 성균관로1길 6-3",
+    "lat": 37.5834423,
+    "lng": 126.99779
+   },
+   "counts": {
+    "own": 62,
+    "common": 237,
+    "total": 299,
+    "bySource": {
+     "종로구육아종합지원센터": 8,
+     "보조금24": 54
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 4,
+     "혜택·지원": 48,
+     "육아·보건": 10
+    }
+   },
+   "sources": [
+    "종로구육아종합지원센터",
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11140",
+   "slug": "jung",
+   "name": "중구",
+   "shortName": "중",
+   "center": {
+    "lat": 37.5638078,
+    "lng": 126.9975552
+   },
+   "office": {
+    "id": "jung-gu-office",
+    "name": "중구청",
+    "address": "서울 중구 창경궁로 17",
+    "lat": 37.5638078,
+    "lng": 126.9975552
+   },
+   "healthCenter": {
+    "id": "jung-health-center",
+    "name": "중구 보건소",
+    "address": "서울 중구 다산로39길 16",
+    "lat": 37.5645817,
+    "lng": 127.0150879
+   },
+   "childcareCenter": {
+    "id": "jung-childcare-center",
+    "name": "중구육아종합지원센터",
+    "address": "서울 중구 다산로32길 5",
+    "lat": 37.561285,
+    "lng": 127.0148371
+   },
+   "counts": {
+    "own": 26,
+    "common": 237,
+    "total": 263,
+    "bySource": {
+     "보조금24": 26
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 22,
+     "육아·보건": 4
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11170",
+   "slug": "yongsan",
+   "name": "용산구",
+   "shortName": "용산",
+   "center": {
+    "lat": 37.5324256,
+    "lng": 126.9905756
+   },
+   "office": {
+    "id": "yongsan-gu-office",
+    "name": "용산구청",
+    "address": "서울 용산구 녹사평대로 150",
+    "lat": 37.5324256,
+    "lng": 126.9905756
+   },
+   "healthCenter": {
+    "id": "yongsan-health-center",
+    "name": "용산구 보건소",
+    "address": "서울 용산구 녹사평대로 150",
+    "lat": 37.5325878,
+    "lng": 126.9906095
+   },
+   "childcareCenter": {
+    "id": "yongsan-childcare-center",
+    "name": "용산구육아종합지원센터",
+    "address": "서울 용산구 백범로 329",
+    "lat": 37.538827,
+    "lng": 126.9653721
+   },
+   "counts": {
+    "own": 17,
+    "common": 237,
+    "total": 254,
+    "bySource": {
+     "보조금24": 17
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 12,
+     "육아·보건": 5
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11200",
+   "slug": "seongdong",
+   "name": "성동구",
+   "shortName": "성동",
+   "center": {
+    "lat": 37.5634272,
+    "lng": 127.0369301
+   },
+   "office": {
+    "id": "seongdong-gu-office",
+    "name": "성동구청",
+    "address": "서울 성동구 고산자로 270",
+    "lat": 37.5634272,
+    "lng": 127.0369301
+   },
+   "healthCenter": {
+    "id": "seongdong-health-center",
+    "name": "성동구 보건소",
+    "address": "서울 성동구 마장로23길 10",
+    "lat": 37.5670918,
+    "lng": 127.0332102
+   },
+   "childcareCenter": {
+    "id": "seongdong-childcare-center",
+    "name": "성동구육아종합지원센터",
+    "address": "서울 성동구 고산자로16길 10-53",
+    "lat": 37.5641478,
+    "lng": 127.0375779
+   },
+   "counts": {
+    "own": 40,
+    "common": 237,
+    "total": 277,
+    "bySource": {
+     "보조금24": 40
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 37,
+     "육아·보건": 3
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11215",
+   "slug": "gwangjin",
+   "name": "광진구",
+   "shortName": "광진",
+   "center": {
+    "lat": 37.5362821,
+    "lng": 127.0877536
+   },
+   "office": {
+    "id": "gwangjin-gu-office",
+    "name": "광진구청",
+    "address": "서울 광진구 아차산로 400",
+    "lat": 37.5362821,
+    "lng": 127.0877536
+   },
+   "healthCenter": {
+    "id": "gwangjin-health-center",
+    "name": "광진구 보건소",
+    "address": "서울특별시 광진구 아차산로 400",
+    "lat": 37.5358533,
+    "lng": 127.087743
+   },
+   "childcareCenter": {
+    "id": "gwangjin-childcare-center",
+    "name": "광진구육아종합지원센터",
+    "address": "서울 광진구 능동로 400",
+    "lat": 37.5655795,
+    "lng": 127.0846029
+   },
+   "counts": {
+    "own": 80,
+    "common": 237,
+    "total": 317,
+    "bySource": {
+     "광진구육아종합지원센터": 5,
+     "보조금24": 75
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 1,
+     "혜택·지원": 70,
+     "육아·보건": 9
+    }
+   },
+   "sources": [
+    "광진구육아종합지원센터",
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11230",
+   "slug": "dongdaemun",
+   "name": "동대문구",
+   "shortName": "동대문",
+   "center": {
+    "lat": 37.5744184,
+    "lng": 127.0397474
+   },
+   "office": {
+    "id": "dongdaemun-gu-office",
+    "name": "동대문구청",
+    "address": "서울 동대문구 천호대로 145",
+    "lat": 37.5744184,
+    "lng": 127.0397474
+   },
+   "healthCenter": {
+    "id": "dongdaemun-health-center",
+    "name": "동대문구 보건소",
+    "address": "서울 동대문구 천호대로 145",
+    "lat": 37.5746994,
+    "lng": 127.0402231
+   },
+   "childcareCenter": {
+    "id": "dongdaemun-childcare-center",
+    "name": "동대문구육아종합지원센터",
+    "address": "서울특별시 동대문구 황물로 62",
+    "lat": 37.57204,
+    "lng": 127.04794
+   },
+   "counts": {
+    "own": 90,
+    "common": 237,
+    "total": 327,
+    "bySource": {
+     "동대문구육아종합지원센터": 20,
+     "보조금24": 70
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 64,
+     "육아·보건": 26
+    }
+   },
+   "sources": [
+    "동대문구육아종합지원센터",
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11260",
+   "slug": "jungnang",
+   "name": "중랑구",
+   "shortName": "중랑",
+   "center": {
+    "lat": 37.6065432,
+    "lng": 127.0928203
+   },
+   "office": {
+    "id": "jungnang-gu-office",
+    "name": "중랑구청",
+    "address": "서울 중랑구 봉화산로 179",
+    "lat": 37.6065432,
+    "lng": 127.0928203
+   },
+   "healthCenter": {
+    "id": "jungnang-health-center",
+    "name": "중랑구 보건소",
+    "address": "서울 중랑구 봉화산로 179",
+    "lat": 37.6068748,
+    "lng": 127.0928547
+   },
+   "childcareCenter": {
+    "id": "jungnang-childcare-center",
+    "name": "중랑구육아종합지원센터",
+    "address": "서울특별시 중랑구 망우동 망우로67길 10",
+    "lat": 37.5950331,
+    "lng": 127.0747371
+   },
+   "counts": {
+    "own": 20,
+    "common": 237,
+    "total": 257,
+    "bySource": {
+     "보조금24": 20
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 16,
+     "육아·보건": 4
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11290",
+   "slug": "seongbuk",
+   "name": "성북구",
+   "shortName": "성북",
+   "center": {
+    "lat": 37.5893588,
+    "lng": 127.0167006
+   },
+   "office": {
+    "id": "seongbuk-gu-office",
+    "name": "성북구청",
+    "address": "서울 성북구 보문로 168",
+    "lat": 37.5893588,
+    "lng": 127.0167006
+   },
+   "healthCenter": {
+    "id": "seongbuk-health-center",
+    "name": "성북구 보건소",
+    "address": "서울 성북구 화랑로 63",
+    "lat": 37.6027061,
+    "lng": 127.0395225
+   },
+   "childcareCenter": {
+    "id": "seongbuk-childcare-center",
+    "name": "성북구육아종합지원센터",
+    "address": "서울 성북구 오패산로10길 19",
+    "lat": 37.6056438,
+    "lng": 127.0379476
+   },
+   "counts": {
+    "own": 61,
+    "common": 237,
+    "total": 298,
+    "bySource": {
+     "보조금24": 61
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 53,
+     "육아·보건": 8
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11305",
+   "slug": "gangbuk",
+   "name": "강북구",
+   "shortName": "강북",
+   "center": {
+    "lat": 37.6348293,
+    "lng": 127.0292071
+   },
+   "office": {
+    "id": "gangbuk-gu-office",
+    "name": "강북구청",
+    "address": "서울특별시 강북구 덕릉로 138",
+    "lat": 37.6348293,
+    "lng": 127.0292071
+   },
+   "healthCenter": {
+    "id": "gangbuk-health-center",
+    "name": "강북구 보건소",
+    "address": "서울 강북구 한천로 897",
+    "lat": 37.6321596,
+    "lng": 127.0387428
+   },
+   "childcareCenter": {
+    "id": "gangbuk-childcare-center",
+    "name": "강북구육아종합지원센터",
+    "address": "서울 강북구 인수봉로66길 9",
+    "lat": 37.6404778,
+    "lng": 127.0125765
+   },
+   "counts": {
+    "own": 21,
+    "common": 237,
+    "total": 258,
+    "bySource": {
+     "보조금24": 21
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 20,
+     "육아·보건": 1
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11320",
+   "slug": "dobong",
+   "name": "도봉구",
+   "shortName": "도봉",
+   "center": {
+    "lat": 37.6686914,
+    "lng": 127.0472105
+   },
+   "office": {
+    "id": "dobong-gu-office",
+    "name": "도봉구청",
+    "address": "서울 도봉구 마들로 656",
+    "lat": 37.6686914,
+    "lng": 127.0472105
+   },
+   "healthCenter": {
+    "id": "dobong-health-center",
+    "name": "도봉구 보건소",
+    "address": "서울 도봉구 방학로3길 117",
+    "lat": 37.6579151,
+    "lng": 127.0388445
+   },
+   "childcareCenter": {
+    "id": "dobong-childcare-center",
+    "name": "도봉구육아종합지원센터",
+    "address": "서울 도봉구 방학로12길 28",
+    "lat": 37.663174,
+    "lng": 127.0303119
+   },
+   "counts": {
+    "own": 18,
+    "common": 237,
+    "total": 255,
+    "bySource": {
+     "보조금24": 18
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 15,
+     "육아·보건": 3
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11350",
+   "slug": "nowon",
+   "name": "노원구",
+   "shortName": "노원",
+   "center": {
+    "lat": 37.6543618,
+    "lng": 127.0564305
+   },
+   "office": {
+    "id": "nowon-gu-office",
+    "name": "노원구청",
+    "address": "서울 노원구 노해로 437",
+    "lat": 37.6543618,
+    "lng": 127.0564305
+   },
+   "healthCenter": {
+    "id": "nowon-health-center",
+    "name": "노원구 보건소",
+    "address": "서울 노원구 노해로 437",
+    "lat": 37.6546498,
+    "lng": 127.0569452
+   },
+   "childcareCenter": {
+    "id": "nowon-childcare-center",
+    "name": "노원구육아종합지원센터",
+    "address": "서울 노원구 덕릉로 859",
+    "lat": 37.6729097,
+    "lng": 127.0832363
+   },
+   "counts": {
+    "own": 21,
+    "common": 237,
+    "total": 258,
+    "bySource": {
+     "보조금24": 21
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 19,
+     "육아·보건": 2
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11380",
+   "slug": "eunpyeong",
+   "name": "은평구",
+   "shortName": "은평",
+   "center": {
+    "lat": 37.6028174,
+    "lng": 126.9289387
+   },
+   "office": {
+    "id": "eunpyeong-gu-office",
+    "name": "은평구청",
+    "address": "서울 은평구 은평로 195",
+    "lat": 37.6028174,
+    "lng": 126.9289387
+   },
+   "healthCenter": {
+    "id": "eunpyeong-health-center",
+    "name": "은평구 보건소",
+    "address": "서울 은평구 은평로 195",
+    "lat": 37.602457,
+    "lng": 126.9288236
+   },
+   "childcareCenter": {
+    "id": "eunpyeong-childcare-center",
+    "name": "은평구육아종합지원센터",
+    "address": "서울 은평구 서오릉로25가길 4",
+    "lat": 37.6175343,
+    "lng": 126.9058567
+   },
+   "counts": {
+    "own": 44,
+    "common": 237,
+    "total": 281,
+    "bySource": {
+     "보조금24": 44
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 39,
+     "육아·보건": 5
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11410",
+   "slug": "seodaemun",
+   "name": "서대문구",
+   "shortName": "서대문",
+   "center": {
+    "lat": 37.5791619,
+    "lng": 126.9368157
+   },
+   "office": {
+    "id": "seodaemun-gu-office",
+    "name": "서대문구청",
+    "address": "서울 서대문구 연희로 248",
+    "lat": 37.5791619,
+    "lng": 126.9368157
+   },
+   "healthCenter": {
+    "id": "seodaemun-health-center",
+    "name": "서대문구 보건소",
+    "address": "서울 서대문구 연희로 242",
+    "lat": 37.5786102,
+    "lng": 126.9362727
+   },
+   "childcareCenter": {
+    "id": "seodaemun-childcare-center",
+    "name": "서대문구육아종합지원센터",
+    "address": "서울 서대문구 모래내로15길 31",
+    "lat": 37.5730321,
+    "lng": 126.919945
+   },
+   "counts": {
+    "own": 18,
+    "common": 237,
+    "total": 255,
+    "bySource": {
+     "보조금24": 18
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 15,
+     "육아·보건": 3
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11440",
+   "slug": "mapo",
+   "name": "마포구",
+   "shortName": "마포",
+   "center": {
+    "lat": 37.5662142,
+    "lng": 126.9019551
+   },
+   "office": {
+    "id": "mapo-gu-office",
+    "name": "마포구청",
+    "address": "서울 마포구 월드컵로 212",
+    "lat": 37.5662142,
+    "lng": 126.9019551
+   },
+   "healthCenter": {
+    "id": "mapo-health-center",
+    "name": "마포구 보건소",
+    "address": "서울 마포구 월드컵로 212",
+    "lat": 37.5669493,
+    "lng": 126.9018591
+   },
+   "childcareCenter": {
+    "id": "mapo-childcare-center",
+    "name": "마포구육아종합지원센터",
+    "address": "서울 마포구 상암산로1길 71",
+    "lat": 37.5805692,
+    "lng": 126.8835667
+   },
+   "counts": {
+    "own": 32,
+    "common": 237,
+    "total": 269,
+    "bySource": {
+     "보조금24": 32
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 27,
+     "육아·보건": 5
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11470",
+   "slug": "yangcheon",
+   "name": "양천구",
+   "shortName": "양천",
+   "center": {
+    "lat": 37.5169885,
+    "lng": 126.8665014
+   },
+   "office": {
+    "id": "yangcheon-gu-office",
+    "name": "양천구청",
+    "address": "서울 양천구 목동동로 105",
+    "lat": 37.5169885,
+    "lng": 126.8665014
+   },
+   "healthCenter": {
+    "id": "yangcheon-health-center",
+    "name": "양천구 보건소",
+    "address": "서울 양천구 목동서로 339",
+    "lat": 37.5175896,
+    "lng": 126.8658578
+   },
+   "childcareCenter": {
+    "id": "yangcheon-childcare-center",
+    "name": "양천구육아종합지원센터",
+    "address": "서울 양천구 목동남로 98",
+    "lat": 37.5109636,
+    "lng": 126.8690118
+   },
+   "counts": {
+    "own": 38,
+    "common": 237,
+    "total": 275,
+    "bySource": {
+     "보조금24": 38
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 36,
+     "육아·보건": 2
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11500",
+   "slug": "gangseo",
+   "name": "강서구",
+   "shortName": "강서",
+   "center": {
+    "lat": 37.5614364,
+    "lng": 126.8231865
+   },
+   "office": {
+    "id": "gangseo-gu-office",
+    "name": "강서구청",
+    "address": "서울 강서구 공항대로 135",
+    "lat": 37.5614364,
+    "lng": 126.8231865
+   },
+   "healthCenter": {
+    "id": "gangseo-health-center",
+    "name": "강서구 보건소",
+    "address": "서울 강서구 공항대로 135",
+    "lat": 37.5619048,
+    "lng": 126.8236732
+   },
+   "childcareCenter": {
+    "id": "gangseo-childcare-center",
+    "name": "강서구육아종합지원센터",
+    "address": "서울 강서구 수명로2길 50",
+    "lat": 37.5494298,
+    "lng": 126.8262794
+   },
+   "counts": {
+    "own": 32,
+    "common": 237,
+    "total": 269,
+    "bySource": {
+     "보조금24": 32
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 29,
+     "육아·보건": 3
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11530",
+   "slug": "guro",
+   "name": "구로구",
+   "shortName": "구로",
+   "center": {
+    "lat": 37.4954331,
+    "lng": 126.8875053
+   },
+   "office": {
+    "id": "guro-gu-office",
+    "name": "구로구청",
+    "address": "서울 구로구 가마산로 245",
+    "lat": 37.4954331,
+    "lng": 126.8875053
+   },
+   "healthCenter": {
+    "id": "guro-health-center",
+    "name": "구로구 보건소",
+    "address": "서울 구로구 구로중앙로28길 66",
+    "lat": 37.5001092,
+    "lng": 126.8893258
+   },
+   "childcareCenter": {
+    "id": "guro-childcare-center",
+    "name": "구로구육아종합지원센터",
+    "address": "서울 구로구 가마산로 203",
+    "lat": 37.4933769,
+    "lng": 126.8837338
+   },
+   "counts": {
+    "own": 55,
+    "common": 237,
+    "total": 292,
+    "bySource": {
+     "구로구육아종합지원센터": 10,
+     "보조금24": 45
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 2,
+     "혜택·지원": 41,
+     "육아·보건": 12
+    }
+   },
+   "sources": [
+    "구로구육아종합지원센터",
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11545",
+   "slug": "geumcheon",
+   "name": "금천구",
+   "shortName": "금천",
+   "center": {
+    "lat": 37.4568411,
+    "lng": 126.8954568
+   },
+   "office": {
+    "id": "geumcheon-gu-office",
+    "name": "금천구청",
+    "address": "서울 금천구 시흥대로73길 70",
+    "lat": 37.4568411,
+    "lng": 126.8954568
+   },
+   "healthCenter": {
+    "id": "geumcheon-health-center",
+    "name": "금천구 보건소",
+    "address": "서울 금천구 시흥대로73길 70",
+    "lat": 37.4570723,
+    "lng": 126.8960657
+   },
+   "childcareCenter": {
+    "id": "geumcheon-childcare-center",
+    "name": "금천구육아종합지원센터",
+    "address": "서울특별시 금천구 시흥대로73길 70 (금천구청 지하1층)",
+    "lat": 37.45688,
+    "lng": 126.89541
+   },
+   "counts": {
+    "own": 21,
+    "common": 237,
+    "total": 258,
+    "bySource": {
+     "보조금24": 21
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 21,
+     "육아·보건": 0
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11560",
+   "slug": "yeongdeungpo",
+   "name": "영등포구",
+   "shortName": "영등포",
+   "center": {
+    "lat": 37.5263618,
+    "lng": 126.8962717
+   },
+   "office": {
+    "id": "yeongdeungpo-gu-office",
+    "name": "영등포구청",
+    "address": "서울 영등포구 당산로 123",
+    "lat": 37.5263618,
+    "lng": 126.8962717
+   },
+   "healthCenter": {
+    "id": "yeongdeungpo-health-center",
+    "name": "영등포구 보건소",
+    "address": "서울 영등포구 당산로 123",
+    "lat": 37.5263485,
+    "lng": 126.8955047
+   },
+   "childcareCenter": {
+    "id": "yeongdeungpo-childcare-center",
+    "name": "영등포구육아종합지원센터",
+    "address": "서울 영등포구 신길로40길 5",
+    "lat": 37.5069651,
+    "lng": 126.9120126
+   },
+   "counts": {
+    "own": 38,
+    "common": 237,
+    "total": 275,
+    "bySource": {
+     "보조금24": 38
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 35,
+     "육아·보건": 3
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11590",
+   "slug": "dongjak",
+   "name": "동작구",
+   "shortName": "동작",
+   "center": {
+    "lat": 37.5042374,
+    "lng": 126.9402695
+   },
+   "office": {
+    "id": "dongjak-gu-office",
+    "name": "동작구청",
+    "address": "서울 동작구 장승배기로 70",
+    "lat": 37.5042374,
+    "lng": 126.9402695
+   },
+   "healthCenter": {
+    "id": "dongjak-health-center",
+    "name": "동작구 보건소",
+    "address": "서울 동작구 만양로3길 80",
+    "lat": 37.505729,
+    "lng": 126.9411244
+   },
+   "childcareCenter": {
+    "id": "dongjak-childcare-center",
+    "name": "동작구육아종합지원센터",
+    "address": "서울 동작구 장승배기로 161",
+    "lat": 37.5124713,
+    "lng": 126.9394644
+   },
+   "counts": {
+    "own": 51,
+    "common": 237,
+    "total": 288,
+    "bySource": {
+     "보조금24": 51
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 44,
+     "육아·보건": 7
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11620",
+   "slug": "gwanak",
+   "name": "관악구",
+   "shortName": "관악",
+   "center": {
+    "lat": 37.4782566,
+    "lng": 126.9515212
+   },
+   "office": {
+    "id": "gwanak-gu-office",
+    "name": "관악구청",
+    "address": "서울 관악구 관악로 145",
+    "lat": 37.4782566,
+    "lng": 126.9515212
+   },
+   "healthCenter": {
+    "id": "gwanak-health-center",
+    "name": "관악구 보건소",
+    "address": "서울 관악구 관악로 145",
+    "lat": 37.4784727,
+    "lng": 126.9511593
+   },
+   "childcareCenter": {
+    "id": "gwanak-childcare-center",
+    "name": "관악구육아종합지원센터",
+    "address": "서울 관악구 남부순환로 1491",
+    "lat": 37.4824627,
+    "lng": 126.9164011
+   },
+   "counts": {
+    "own": 30,
+    "common": 237,
+    "total": 267,
+    "bySource": {
+     "보조금24": 30
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 26,
+     "육아·보건": 4
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11650",
+   "slug": "seocho",
+   "name": "서초구",
+   "shortName": "서초",
+   "center": {
+    "lat": 37.483587,
+    "lng": 127.0327323
+   },
+   "office": {
+    "id": "seocho-gu-office",
+    "name": "서초구청",
+    "address": "서울 서초구 남부순환로 2584",
+    "lat": 37.483587,
+    "lng": 127.0327323
+   },
+   "healthCenter": {
+    "id": "seocho-health-center",
+    "name": "서초구 보건소",
+    "address": "서울 서초구 남부순환로 2584",
+    "lat": 37.4836228,
+    "lng": 127.0334898
+   },
+   "childcareCenter": {
+    "id": "seocho-childcare-center",
+    "name": "서초구육아종합지원센터",
+    "address": "서울 서초구 남부순환로347길 46",
+    "lat": 37.486421,
+    "lng": 127.0314027
+   },
+   "counts": {
+    "own": 25,
+    "common": 237,
+    "total": 262,
+    "bySource": {
+     "보조금24": 25
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 21,
+     "육아·보건": 4
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11680",
+   "slug": "gangnam",
+   "name": "강남구",
+   "shortName": "강남",
+   "center": {
+    "lat": 37.51733192586,
+    "lng": 127.047377408384
+   },
+   "office": {
+    "id": "gangnam-gu-office",
+    "name": "강남구청",
+    "address": "서울특별시 강남구 학동로 426",
+    "lat": 37.51733192586,
+    "lng": 127.047377408384
+   },
+   "healthCenter": {
+    "id": "gangnam-health-center",
+    "name": "강남구 보건소",
+    "address": "서울특별시 강남구 선릉로 668",
+    "lat": 37.51632112050374,
+    "lng": 127.04231377611299
+   },
+   "childcareCenter": {
+    "id": "gangnam-childcare-center",
+    "name": "강남구육아종합지원센터",
+    "address": "서울특별시 강남구 삼성로72길 7",
+    "lat": 37.5026255239312,
+    "lng": 127.059754121793
+   },
+   "counts": {
+    "own": 241,
+    "common": 237,
+    "total": 478,
+    "bySource": {
+     "강남구청": 33,
+     "강남구 보건소": 20,
+     "개포동 주민센터": 80,
+     "강남구육아종합지원센터": 14,
+     "강남구 가족센터": 66,
+     "개포도서관": 10,
+     "보조금24": 18
+    },
+    "byCategory": {
+     "공지": 64,
+     "행사·이벤트": 49,
+     "혜택·지원": 60,
+     "육아·보건": 68
+    }
+   },
+   "sources": [
+    "강남구청",
+    "강남구 보건소",
+    "개포동 주민센터",
+    "강남구육아종합지원센터",
+    "강남구 가족센터",
+    "개포도서관",
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11710",
+   "slug": "songpa",
+   "name": "송파구",
+   "shortName": "송파",
+   "center": {
+    "lat": 37.5145837,
+    "lng": 127.1059177
+   },
+   "office": {
+    "id": "songpa-gu-office",
+    "name": "송파구청",
+    "address": "서울 송파구 올림픽로 326",
+    "lat": 37.5145837,
+    "lng": 127.1059177
+   },
+   "healthCenter": {
+    "id": "songpa-health-center",
+    "name": "송파구 보건소",
+    "address": "서울 송파구 올림픽로 326",
+    "lat": 37.5145921,
+    "lng": 127.1066111
+   },
+   "childcareCenter": {
+    "id": "songpa-childcare-center",
+    "name": "송파구육아종합지원센터",
+    "address": "서울 송파구 중대로 235",
+    "lat": 37.5027429,
+    "lng": 127.128401
+   },
+   "counts": {
+    "own": 18,
+    "common": 237,
+    "total": 255,
+    "bySource": {
+     "보조금24": 18
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 15,
+     "육아·보건": 3
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "code": "11740",
+   "slug": "gangdong",
+   "name": "강동구",
+   "shortName": "강동",
+   "center": {
+    "lat": 37.5301933,
+    "lng": 127.1237925
+   },
+   "office": {
+    "id": "gangdong-gu-office",
+    "name": "강동구청",
+    "address": "서울 강동구 성내로 25",
+    "lat": 37.5301933,
+    "lng": 127.1237925
+   },
+   "healthCenter": {
+    "id": "gangdong-health-center",
+    "name": "강동구 보건소",
+    "address": "서울 강동구 성내로 45",
+    "lat": 37.5292688,
+    "lng": 127.1256147
+   },
+   "childcareCenter": {
+    "id": "gangdong-childcare-center",
+    "name": "강동구육아종합지원센터",
+    "address": "서울특별시 강동구 성내로6길 16 (강동어린이회관)",
+    "lat": 37.5291865,
+    "lng": 127.1224185
+   },
+   "counts": {
+    "own": 7,
+    "common": 237,
+    "total": 244,
+    "bySource": {
+     "보조금24": 7
+    },
+    "byCategory": {
+     "공지": 0,
+     "행사·이벤트": 0,
+     "혜택·지원": 7,
+     "육아·보건": 0
+    }
+   },
+   "sources": [
+    "보조금24"
+   ],
+   "latest": "2026-12-23"
+  }
+ ]
+}

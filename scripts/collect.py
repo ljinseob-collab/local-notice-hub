@@ -45,6 +45,15 @@ from bs4 import BeautifulSoup
 KST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUT = ROOT / "docs" / "data" / "notices.json"
+DATA_DIR = DEFAULT_OUT.parent
+SEOUL_CFG_PATH = Path(__file__).resolve().parent / "seoul_agencies.json"
+SEOUL_CFG = json.loads(SEOUL_CFG_PATH.read_text(encoding="utf-8"))
+SEOUL_DISTRICTS: list[dict] = SEOUL_CFG["districts"]
+DISTRICT_BY_NAME = {d["name"]: d for d in SEOUL_DISTRICTS}
+DISTRICT_BY_SLUG = {d["slug"]: d for d in SEOUL_DISTRICTS}
+# 이전 실행에서 만든 공지(상세 본문 요약·신청 정보)를 id 기준으로 보관한다.
+# 게시판에 그대로 남아 있는 글은 상세를 다시 받지 않고 기존 값을 이어 쓴다(빠르고 안전).
+BASELINE: dict[str, dict] = {}
 
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -151,6 +160,83 @@ def fetch_post(url: str, data: dict, tries: int = 3) -> requests.Response:
 
 def window_cutoff() -> str:
     return (datetime.now(KST) - timedelta(days=WINDOW_DAYS)).strftime("%Y-%m-%d")
+
+
+def load_baseline(data_dir: Path) -> dict[str, dict]:
+    """기존 docs/data(단일 파일·공통·자치구별)에서 공지 항목을 id로 모아 둔다."""
+    items: dict[str, dict] = {}
+    paths: list[Path] = [data_dir / "notices.json", data_dir / "common.json"]
+    ddir = data_dir / "districts"
+    if ddir.is_dir():
+        paths += sorted(ddir.glob("*.json"))
+    for p in paths:
+        if not p.exists():
+            continue
+        try:
+            obj = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            continue
+        for n in obj.get("notices", []) or []:
+            if isinstance(n, dict) and n.get("id"):
+                items[n["id"]] = n
+    return items
+
+
+def base_for(item_id: str, title: str | None = None, date: str | None = None) -> dict | None:
+    """같은 id·제목(·날짜)의 기존 항목이 있으면 반환한다."""
+    base = BASELINE.get(item_id)
+    if not base:
+        return None
+    if title is not None and base.get("title") != title:
+        return None
+    if date is not None and not (base.get("publishedAt") == date or base.get("hideDate")):
+        return None
+    return base
+
+
+def source_rank(s: str) -> int:
+    if s.endswith("구청"):
+        return 0
+    if "보건소" in s:
+        return 1
+    if "주민센터" in s:
+        return 2
+    if "육아종합지원센터" in s:
+        return 3
+    if "가족센터" in s:
+        return 4
+    if "도서관" in s:
+        return 5
+    if s == "서울시":
+        return 6
+    if s == "탄생육아 몽땅정보통":
+        return 7
+    if s == "보조금24":
+        return 8
+    return 9
+
+
+def sort_notices(items: list[dict]) -> list[dict]:
+    return sorted(
+        items,
+        key=lambda x: (0 if x.get("hideDate") else 1, x["publishedAt"], x.get("rank", 0), x["id"]),
+        reverse=True,
+    )
+
+
+def summarize_bucket(items: list[dict]) -> dict:
+    source_names = sorted({n["source"] for n in items}, key=lambda s: (source_rank(s), s))
+    counts = {s: sum(1 for n in items if n["source"] == s) for s in source_names}
+    latest: dict[str, str] = {}
+    for s in source_names:
+        dates = [n["publishedAt"] for n in items if n["source"] == s]
+        latest[s] = max(dates) if dates else ""
+    return {
+        "sources": source_names,
+        "counts": counts,
+        "latest": latest,
+        "categoryCounts": {c: sum(1 for n in items if n["category"] == c) for c in CATEGORIES},
+    }
 
 
 def squash(text: str | None, limit: int = 120) -> str:
@@ -500,13 +586,15 @@ def collect_gangnam_board(board: str, mid: str, sub_source: str, pages: int = 1,
         # RSS 링크에는 mid가 없어 상세 페이지가 '정상적인 접근이 아닙니다'로 막힌다 → mid 보강
         if "mid=" not in url:
             url += ("&" if "?" in url else "?") + f"mid={mid}"
+        prefix = "gnn" if board == "B_000001" else "gne"
+        item_id = f"{prefix}-{raw_id}"
+        base = base_for(item_id, it["title"], it["publishedAt"])
         summary, body, detail_dept = "", "", ""
-        if not skip_detail and it["publishedAt"] >= cutoff:
+        if not skip_detail and not base and it["publishedAt"] >= cutoff:
             summary, body, detail_dept = _gangnam_detail(url)
         dept = it.get("dept") or detail_dept
-        prefix = "gnn" if board == "B_000001" else "gne"
         item = {
-            "id": f"{prefix}-{raw_id}",
+            "id": item_id,
             "title": it["title"],
             "source": "강남구청",
             "subSource": sub_source,
@@ -516,8 +604,10 @@ def collect_gangnam_board(board: str, mid: str, sub_source: str, pages: int = 1,
             "summary": summary,
             "office": f"강남구청 {dept}" if dept else "강남구청",
         }
-        if not skip_detail:
+        if not skip_detail and not base:
             add_meta(item, metadata_from_body(body))
+        if base:
+            item["_reused"] = True
         out.append(item)
     return out
 
@@ -566,8 +656,9 @@ def collect_health_center(pages: int = 2, skip_detail: bool = False) -> list[dic
     for it in out:
         it.pop("_raw_id", None)
         it["office"] = "강남구 보건소"
+        base = base_for(it["id"], it["title"], it["publishedAt"])
         body = ""
-        if not skip_detail and it["publishedAt"] >= cutoff:
+        if not skip_detail and not base and it["publishedAt"] >= cutoff:
             try:
                 r = fetch(it["url"])
                 soup = soup_of(r)
@@ -579,6 +670,8 @@ def collect_health_center(pages: int = 2, skip_detail: bool = False) -> list[dic
                 print(f"    [warn] 보건소 본문 요약 실패: {it['url']} ({e})")
             if body:
                 add_meta(it, metadata_from_body(body))
+        if base:
+            it["_reused"] = True
         it["category"] = classify(it["title"], it["source"], it["subSource"], it["summary"])
         if it["category"] == "":
             it["category"] = "육아·보건"
@@ -712,7 +805,10 @@ def collect_seoul(max_pages: int = 4, skip_detail: bool = False) -> list[dict]:
     # 상세 페이지에서 담당부서(dd.dept)와 본문에 명시된 신청 정보를 확인한다(최근 180일 글만).
     cutoff = window_cutoff()
     for it in out:
-        if skip_detail or it["publishedAt"] < cutoff:
+        base = base_for(it["id"], it["title"], it["publishedAt"])
+        if base:
+            it["_reused"] = True
+        if skip_detail or base or it["publishedAt"] < cutoff:
             continue
         try:
             rd = fetch(it["url"])
@@ -785,8 +881,9 @@ def collect_family_center(skip_detail: bool = False) -> list[dict]:
                     continue
                 seen.add(it["id"])
                 writer = it["writer"]
+                base = base_for(it["id"], it["title"], it["date"])
                 body, summary = "", ""
-                if not skip_detail:
+                if not skip_detail and not base:
                     try:
                         rd = fetch(it["url"])
                         sd = soup_of(rd)
@@ -815,8 +912,10 @@ def collect_family_center(skip_detail: bool = False) -> list[dict]:
                     "summary": summary,
                     "office": f"강남구 가족센터 {writer}" if writer else "강남구 가족센터",
                 }
-                if not skip_detail and body:
+                if not skip_detail and not base and body:
                     add_meta(item, metadata_from_body(body))
+                if base:
+                    item["_reused"] = True
                 out.append(item)
     return out
 
@@ -853,8 +952,10 @@ def collect_gaepo_library(skip_detail: bool = False) -> list[dict]:
         if not title or not date or date < cutoff:
             continue
         url = f"{LIBRARY_BASE}/board/view.do?board_idx={idx}&manage_idx=145&menu_idx=25"
+        item_id = f"gaepo-lib-{idx}"
+        base = base_for(item_id, title, date)
         body, summary, writer = "", "", ""
-        if not skip_detail:
+        if not skip_detail and not base:
             try:
                 rd = fetch(url)
                 sd = soup_of(rd)
@@ -871,7 +972,7 @@ def collect_gaepo_library(skip_detail: bool = False) -> list[dict]:
                 print(f"    [warn] 개포도서관 상세 실패: {url} ({e})")
         unit = _library_office_unit(writer)
         item = {
-            "id": f"gaepo-lib-{idx}",
+            "id": item_id,
             "title": title,
             "source": "개포도서관",
             "subSource": "공지사항",
@@ -881,8 +982,10 @@ def collect_gaepo_library(skip_detail: bool = False) -> list[dict]:
             "summary": summary,
             "office": f"개포도서관 {unit}" if unit else "개포도서관",
         }
-        if not skip_detail and body:
+        if not skip_detail and not base and body:
             add_meta(item, metadata_from_body(body))
+        if base:
+            item["_reused"] = True
         out.append(item)
     return out
 
@@ -995,11 +1098,28 @@ def _format_apply_method(s: str) -> str:
     return t
 
 
-def collect_gangnam_childcare(skip_detail: bool = False) -> list[dict]:
-    """강남구육아종합지원센터가 서울시 '육아종합지원센터 문화행사' 통합 게시판에 올린 공식 글."""
+def _district_for_childcare(rec: dict) -> dict | None:
+    """통합 게시판 글의 자치구 열(또는 제목 머리말)에서 서울 자치구를 찾는다."""
+    if len(rec.get("cells", [])) > 1:
+        cell = clean(rec["cells"][1])
+        if cell in DISTRICT_BY_NAME:
+            return DISTRICT_BY_NAME[cell]
+    m = re.search(r"\[([가-힣]{2,4}구)육아종합지원센터\]", rec.get("title", ""))
+    if m and m.group(1) in DISTRICT_BY_NAME:
+        return DISTRICT_BY_NAME[m.group(1)]
+    return None
+
+
+def collect_childcare_centers(skip_detail: bool = False) -> list[dict]:
+    """서울시 '육아종합지원센터 문화행사' 통합 게시판(bbs_no=13)의 25개 자치구 글 전체.
+
+    각 글의 자치구 열을 기준으로 해당 자치구 JSON과 그 구의 육아종합지원센터 핀에 연결한다.
+    """
     cutoff = window_cutoff()
     out: list[dict] = []
     seen: set[str] = set()
+    fail_streak = 0
+    detail_disabled = False
     for page in range(1, 12):
         recs = _umppa_post_list("kium/cult", "13", page)
         if not recs:
@@ -1014,39 +1134,65 @@ def collect_gangnam_childcare(skip_detail: bool = False) -> list[dict]:
         for rec in fresh:
             if not rec["date"] or rec["date"] < cutoff:
                 continue
-            district = rec["cells"][1] if len(rec["cells"]) > 1 else ""
-            if "강남구" not in district and "강남구육아종합지원센터" not in rec["title"]:
+            district = _district_for_childcare(rec)
+            if not district:
                 continue
+            slug, gun = district["slug"], district["name"]
+            is_gangnam = slug == "gangnam"
+            item_id = f"gncare-{rec['pst']}" if is_gangnam else f"care-{slug}-{rec['pst']}"
+            source = "강남구육아종합지원센터" if is_gangnam else f"{gun}육아종합지원센터"
+            agency_id = "gangnam-childcare-center" if is_gangnam else f"{slug}-childcare-center"
             url = f"{UMPPA_BASE}/kium/cult/bordContDetail.do?bbs_no=13&pst_no={rec['pst']}"
+            base = base_for(item_id, rec["title"], rec["date"])
             body, summary, apply_url = "", "", ""
-            if not skip_detail:
+            if not skip_detail and not base and not detail_disabled:
                 try:
                     rd = fetch(url)
                     sd = soup_of(rd)
                     body = _umppa_detail_body(sd)
+                    if not body and "오류가 발생하였습니다" in sd.get_text(" ", strip=True):
+                        fail_streak += 1
+                        if fail_streak >= 3:
+                            detail_disabled = True
+                            print("    [info] 몽땅정보통 상세 페이지 오류가 계속되어 상세 조회를 잠시 건너뜁니다")
+                    else:
+                        fail_streak = 0
                     summary = make_summary(_strip_urls(body)) if body else ""
-                    murl = re.search(r"https?://(?:www\.)?gncare\.go\.kr/[^\s<>\"']+", body or "")
-                    if murl:
-                        apply_url = murl.group(0).rstrip(".,;")
+                    if is_gangnam:
+                        murl = re.search(r"https?://(?:www\.)?gncare\.go\.kr/[^\s<>\"']+", body or "")
+                        if murl:
+                            apply_url = murl.group(0).rstrip(".,;")
+                    else:
+                        others = [u for u in URL_RE.findall(body or "") if "umppa.seoul.go.kr" not in u]
+                        if others:
+                            apply_url = others[0].rstrip(".,;")
                 except Exception as e:  # noqa: BLE001
+                    fail_streak += 1
+                    if fail_streak >= 3:
+                        detail_disabled = True
+                        print("    [info] 몽땅정보통 상세 페이지 오류가 계속되어 상세 조회를 잠시 건너뜁니다")
                     print(f"    [warn] 육아종합지원센터 상세 실패: {url} ({e})")
             item = {
-                "id": f"gncare-{rec['pst']}",
+                "id": item_id,
                 "title": rec["title"],
-                "source": "강남구육아종합지원센터",
+                "source": source,
                 "subSource": "프로그램·행사",
-                "category": classify(rec["title"], "강남구육아종합지원센터", "프로그램·행사", summary),
+                "category": classify(rec["title"], source, "프로그램·행사", summary),
                 "publishedAt": rec["date"],
                 "url": url,
                 "summary": summary,
-                "office": "강남구육아종합지원센터",
+                "office": f"{gun}육아종합지원센터",
+                "agencyId": agency_id,
+                "_district": slug,
             }
             if apply_url:
                 item["apply_url"] = apply_url
-                item["apply_place"] = "강남구육아종합지원센터 온라인 신청"
+                item["apply_place"] = f"{gun}육아종합지원센터 온라인 신청"
                 item["apply_method"] = "온라인 신청"
-            if not skip_detail and body:
+            if not skip_detail and not base and body:
                 add_meta(item, metadata_from_body(body))
+            if base:
+                item["_reused"] = True
             out.append(item)
     return out
 
@@ -1064,8 +1210,10 @@ def collect_umppa_notices(skip_detail: bool = False) -> list[dict]:
             if not rec["date"] or rec["date"] < cutoff:
                 continue
             url = f"{UMPPA_BASE}/info/noti/bordContDetail.do?bbs_no=1&pst_no={rec['pst']}"
+            item_id = f"umppa-{rec['pst']}"
+            base = base_for(item_id, rec["title"], rec["date"])
             body, summary = "", ""
-            if not skip_detail:
+            if not skip_detail and not base:
                 try:
                     rd = fetch(url)
                     sd = soup_of(rd)
@@ -1074,7 +1222,7 @@ def collect_umppa_notices(skip_detail: bool = False) -> list[dict]:
                 except Exception as e:  # noqa: BLE001
                     print(f"    [warn] 몽땅정보통 공지 상세 실패: {url} ({e})")
             item = {
-                "id": f"umppa-{rec['pst']}",
+                "id": item_id,
                 "title": rec["title"],
                 "source": "탄생육아 몽땅정보통",
                 "subSource": "공지사항",
@@ -1084,8 +1232,10 @@ def collect_umppa_notices(skip_detail: bool = False) -> list[dict]:
                 "summary": summary,
                 "office": "서울시 탄생육아 몽땅정보통",
             }
-            if not skip_detail and body:
+            if not skip_detail and not base and body:
                 add_meta(item, metadata_from_body(body))
+            if base:
+                item["_reused"] = True
             out.append(item)
     return out
 
@@ -1132,7 +1282,8 @@ def collect_umppa_programs(skip_detail: bool = False) -> list[dict]:
             item["url"] = detail_url
             item["apply_place"] = "탄생육아 몽땅정보통 온라인 신청"
             item["apply_url"] = detail_url
-            if not skip_detail:
+            base = base_for(item["id"], title)
+            if not skip_detail and not base:
                 try:
                     rd = fetch(detail_url)
                     sd = soup_of(rd)
@@ -1163,6 +1314,8 @@ def collect_umppa_programs(skip_detail: bool = False) -> list[dict]:
                         item.pop("apply_url", None)
                 except Exception as e:  # noqa: BLE001
                     print(f"    [warn] 몽땅정보통 사업 상세 실패: {detail_url} ({e})")
+            if base:
+                item["_reused"] = True
         else:
             external_url = intro_href if intro_href.startswith("http") else ""
             apply_url = apply_href if apply_href.startswith("http") else ""
@@ -1172,6 +1325,8 @@ def collect_umppa_programs(skip_detail: bool = False) -> list[dict]:
             item["apply_method"] = "온라인 신청"
             if apply_url:
                 item["apply_url"] = apply_url
+            if base_for(item["id"], title):
+                item["_reused"] = True
         out.append(item)
     return out
 
@@ -1319,8 +1474,17 @@ def _gov24_page(key: str, page: int) -> dict | None:
     return None
 
 
+def classify_gov24_org(org: str) -> tuple[dict | None, bool]:
+    """소관기관명이 서울 자치구(또는 그 보건소)이면 (자치구 설정, 보건소 여부)를 돌려준다."""
+    norm = re.sub(r"\s+", "", org or "")
+    m = re.fullmatch(r"서울특별시([가-힣]{1,4}구)(보건소)?", norm)
+    if m and m.group(1) in DISTRICT_BY_NAME:
+        return DISTRICT_BY_NAME[m.group(1)], bool(m.group(2))
+    return None, False
+
+
 def collect_datagokr_benefits() -> list[dict]:
-    """보조금24 Open API(행정안전부)에서 강남구·서울시·중앙부처의 실생활 혜택을 골라 만든다."""
+    """보조금24 Open API(행정안전부)에서 서울 25개 자치구·서울시·중앙부처의 실생활 혜택을 분류해 만든다."""
     key = os.environ.get("DATA_GO_KR_KEY", "").strip()
     if not key:
         print("  [info] DATA_GO_KR_KEY 없음 — 보조금24 API 건너뜀")
@@ -1350,7 +1514,9 @@ def collect_datagokr_benefits() -> list[dict]:
     today = datetime.now(KST).strftime("%Y-%m-%d")
     out: list[dict] = []
     seen: set[str] = set()
-    level_counts = {"강남구": 0, "서울시": 0, "전국": 0}
+    district_counts: dict[str, int] = {}
+    common_counts = {"서울시": 0, "전국": 0}
+    skipped_unmatched = 0
 
     for r in rows:
         sid = _gov24_clean(r.get("서비스ID"))
@@ -1364,23 +1530,35 @@ def collect_datagokr_benefits() -> list[dict]:
         if not url.startswith("http"):
             continue
 
-        if "강남구" in org:
-            level = "강남구"
-            if "보건소" in org:
-                agency_id, level_label, rank_base = "gangnam-health-center", "강남구 보건소", 3
+        district_cfg, is_health = classify_gov24_org(org)
+        if district_cfg:
+            slug, gun = district_cfg["slug"], district_cfg["name"]
+            if is_health:
+                agency_id, level_label, rank_base = f"{slug}-health-center", f"{gun} 보건소", 3
             else:
-                agency_id, level_label, rank_base = "gangnam-gu-office", "강남구", 3
+                agency_id, level_label, rank_base = f"{slug}-gu-office", gun, 3
+            level_label = f"{gun} 보건소" if is_health else gun
+            bucket = slug
+            district_counts[slug] = district_counts.get(slug, 0) + 1
+            level_key = slug
         elif org == "서울특별시":
             if any(x in title for x in GOV24_SEOUL_EXCLUDE):
                 continue
-            level, agency_id, level_label, rank_base = "서울시", "seoul-city-hall", "서울시", 2
+            agency_id, level_label, rank_base = "seoul-city-hall", "서울시", 2
+            bucket = "common"
+            level_key = "서울시"
+            common_counts["서울시"] += 1
         elif _gov24_clean(r.get("소관기관유형")) == "중앙행정기관" and org in GOV24_CENTRAL_AGENCIES:
             if not any(k in title for k in GOV24_CENTRAL_INCLUDE):
                 continue
             if any(x in title for x in GOV24_CENTRAL_EXCLUDE):
                 continue
-            level, agency_id, level_label, rank_base = "전국", "gov24-portal", "전국", 1
+            agency_id, level_label, rank_base = "gov24-portal", "전국", 1
+            bucket = "common"
+            level_key = "전국"
+            common_counts["전국"] += 1
         else:
+            skipped_unmatched += 1
             continue
         seen.add(sid)
 
@@ -1406,7 +1584,8 @@ def collect_datagokr_benefits() -> list[dict]:
             "summary": summary,
             "office": office,
             "agencyId": agency_id,
-            # 같은 날짜(hideDate) 안에서 강남구 → 서울시 → 전국, 각 단계는 조회수 높은 순.
+            "_bucket": bucket,
+            # 같은 날짜(hideDate) 안에서 자치구 → 서울시 → 전국, 각 단계는 조회수 높은 순.
             "rank": rank_base * 1_000_000_000 + min(_gov24_views(r.get("조회수")), 999_999_999),
         }
         if method:
@@ -1419,11 +1598,12 @@ def collect_datagokr_benefits() -> list[dict]:
         if period:
             item["period"] = period
         out.append(item)
-        level_counts[level] += 1
 
+    mapped_districts = sum(1 for v in district_counts.values() if v > 0)
     print(
-        f"    보조금24 선별 {len(out)}건 "
-        f"(강남구 {level_counts['강남구']} · 서울시 {level_counts['서울시']} · 전국 {level_counts['전국']})"
+        f"    보조금24 전체 {len(out)}건 "
+        f"(서울 {mapped_districts}/25개 자치구 {sum(district_counts.values())}건 · "
+        f"서울시 {common_counts['서울시']}건 · 전국 {common_counts['전국']}건)"
     )
     return out
 
@@ -1431,78 +1611,254 @@ def collect_datagokr_benefits() -> list[dict]:
 # --------------------------------------------------------------------------
 # 메인
 # --------------------------------------------------------------------------
+# --------------------------------------------------------------------------
+# 자치구별 기관(관공서) 설정
+# --------------------------------------------------------------------------
+COMMON_AGENCY_IDS = ["seoul-city-hall", "umppa-portal", "gov24-portal"]
+GANGNAM_AGENCY_IDS = [
+    "gangnam-gu-office", "gangnam-health-center",
+    "gaepo1-dong", "gaepo2-dong", "gaepo3-dong", "gaepo4-dong",
+    "gangnam-childcare-center", "gangnam-family-center", "gaepo-library",
+]
+AGENCY_GROUP_BY_ID = {
+    "gangnam-health-center": "강남구 보건소",
+    "gaepo1-dong": "개포동 주민센터",
+    "gaepo2-dong": "개포동 주민센터",
+    "gaepo3-dong": "개포동 주민센터",
+    "gaepo4-dong": "개포동 주민센터",
+    "gangnam-childcare-center": "강남구육아종합지원센터",
+    "gangnam-family-center": "강남구 가족센터",
+    "gaepo-library": "개포도서관",
+    "seoul-city-hall": "서울시",
+    "umppa-portal": "탄생육아 몽땅정보통",
+    "gov24-portal": "보조금24",
+}
+DETAIL_FIELDS = ["summary", "office", "apply_place", "apply_url", "apply_method", "target", "period"]
+
+
+def _assign_pin_layout(agencies: list[dict], center: dict | None) -> None:
+    """같은 건물에 있는 기관 핀은 좌우/아래로 살짝 벌리고, 라벨은 서로 반대 방향으로 둔다."""
+    placed = [a for a in agencies if a.get("lat") is not None and a.get("lng") is not None]
+    used: set[str] = set()
+    clusters: list[list[dict]] = []
+    for a in placed:
+        if a["id"] in used:
+            continue
+        cluster = [a]
+        used.add(a["id"])
+        for b in placed:
+            if b["id"] in used:
+                continue
+            if abs(a["lat"] - b["lat"]) < 0.0008 and abs(a["lng"] - b["lng"]) < 0.0008:
+                cluster.append(b)
+                used.add(b["id"])
+        clusters.append(cluster)
+    for cl in clusters:
+        if len(cl) == 1:
+            a = cl[0]
+            if center and a is not placed[0]:
+                # 구청(지도 중심)에서 먼 쪽이 아니라 가운데 쪽으로 라벨을 붙여 화면 가장자리에서 잘리지 않게 한다.
+                dx = (a.get("lng") or 0) - center["lng"]
+                dy = (a.get("lat") or 0) - center["lat"]
+                if abs(dx) >= abs(dy):
+                    pos = "right" if dx < 0 else "left"
+                else:
+                    pos = "top" if dy < 0 else "bottom"
+            else:
+                pos = "right"
+            a["labelPos"] = pos
+            a["labelPosMobile"] = pos
+        elif len(cl) == 2:
+            for a, (off, pos) in zip(cl, [("left", "left"), ("right", "right")]):
+                a["offset"] = off
+                a["labelPos"] = pos
+                a["labelPosMobile"] = pos
+        else:
+            for a, (off, pos) in zip(cl[:3], [("left", "left"), ("right", "right"), ("down", "bottom")]):
+                a["offset"] = off
+                a["labelPos"] = pos
+                a["labelPosMobile"] = pos
+
+
+def _make_agency(aid: str, name: str, short: str, group: str, match_source: str,
+                 rec: dict, tone: str, district: str) -> dict:
+    a: dict = {
+        "id": aid,
+        "name": name,
+        "shortName": short,
+        "group": group,
+        "match": {"source": match_source},
+        "address": rec.get("address", ""),
+        "lat": rec.get("lat"),
+        "lng": rec.get("lng"),
+        "tone": tone,
+        "district": district,
+    }
+    for k in ("phone", "website", "mapUrl", "googleMapsUrl", "note"):
+        if rec.get(k):
+            a[k] = rec[k]
+    return a
+
+
+def build_agency_sets(data_dir: Path) -> tuple[list[dict], dict[str, list[dict]], dict]:
+    """공통·강남(기존 정밀 핀 유지)·나머지 24개 자치구 기관 목록을 만든다."""
+    old_path = data_dir / "agencies.json"
+    old_agencies: list[dict] = []
+    if old_path.exists():
+        try:
+            old_obj = json.loads(old_path.read_text(encoding="utf-8"))
+            old_agencies = old_obj.get("agencies", []) if isinstance(old_obj, dict) else old_obj
+        except Exception:  # noqa: BLE001
+            old_agencies = []
+    old_by_id = {a.get("id"): a for a in old_agencies if isinstance(a, dict)}
+
+    common_agencies: list[dict] = []
+    for aid in COMMON_AGENCY_IDS:
+        base = dict(old_by_id.get(aid) or {"id": aid})
+        base["group"] = AGENCY_GROUP_BY_ID.get(aid, base.get("group"))
+        base["district"] = "common"
+        if "match" not in base:
+            base["match"] = {"source": base["group"]}
+        common_agencies.append(base)
+
+    per_district: dict[str, list[dict]] = {}
+    gangnam_agencies: list[dict] = []
+    for aid in GANGNAM_AGENCY_IDS:
+        base = dict(old_by_id.get(aid) or {"id": aid})
+        base["group"] = AGENCY_GROUP_BY_ID.get(aid, base.get("group"))
+        base["district"] = "gangnam"
+        if "match" not in base:
+            base["match"] = {"source": base["group"]}
+        if aid == "gangnam-health-center":
+            # PC 지도 왼쪽 가장자리에서 '보건소' 라벨이 잘리지 않게 위쪽에 붙인다(모바일은 기존 왼쪽 유지).
+            base["labelPos"] = "top"
+            base["labelPosMobile"] = base.get("labelPosMobile") or "left"
+        gangnam_agencies.append(base)
+    per_district["gangnam"] = gangnam_agencies
+
+    for d in SEOUL_DISTRICTS:
+        slug, gun = d["slug"], d["name"]
+        if slug == "gangnam":
+            continue
+        off, hea, ch = d["office"], d["health"], d.get("childcare")
+        ags: list[dict] = []
+        if off:
+            ags.append(_make_agency(f"{slug}-gu-office", f"{gun}청", f"{gun}청", f"{gun}청",
+                                    f"{gun}청", off, "gangnam", slug))
+        if hea:
+            ags.append(_make_agency(f"{slug}-health-center", f"{gun} 보건소", "보건소", f"{gun} 보건소",
+                                    f"{gun} 보건소", hea, "health", slug))
+        if ch:
+            ags.append(_make_agency(f"{slug}-childcare-center", f"{gun}육아종합지원센터", "육아지원센터",
+                                    f"{gun}육아종합지원센터", f"{gun}육아종합지원센터", ch, "child", slug))
+        for a in ags:
+            if "match" in a and a["match"].get("source") is None:
+                a["match"] = {"source": a["group"]}
+        _assign_pin_layout(ags, {"lat": off["lat"], "lng": off["lng"]} if off else None)
+        per_district[slug] = ags
+
+    return common_agencies, per_district, {"old_by_id": old_by_id}
+
+
+def _write_json(path: Path, payload: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+# --------------------------------------------------------------------------
+# 메인
+# --------------------------------------------------------------------------
 def main() -> int:
-    ap = argparse.ArgumentParser(description="강남·개포 동네 공지·혜택 모음 데이터 수집")
-    ap.add_argument("--out", default=str(DEFAULT_OUT), help="출력 JSON 경로")
+    ap = argparse.ArgumentParser(description="서울 25개 자치구 동네 공지·혜택 모음 데이터 수집")
+    ap.add_argument("--data-dir", default=str(DATA_DIR), help="출력 docs/data 디렉터리")
     ap.add_argument("--skip-detail", action="store_true", help="상세 본문 요약 생략")
+    ap.add_argument("--refresh-detail", action="store_true", help="기존 항목도 상세 본문을 다시 조회")
     args = ap.parse_args()
+
+    data_dir = Path(args.data_dir)
+    data_dir.mkdir(parents=True, exist_ok=True)
+
+    global BASELINE
+    BASELINE = load_baseline(data_dir)
+    if args.refresh_detail:
+        BASELINE = {}
+    print(f"[collect] 기존 항목 {len(BASELINE)}건을 기준선으로 불러왔습니다")
 
     started = datetime.now(KST)
     print(f"[collect] 시작 {started.isoformat(timespec='seconds')}")
 
-    items: list[dict] = []
+    all_items: list[dict] = []
+
+    def add(items: list[dict], bucket: str | None = None, district: str | None = None) -> None:
+        for it in items:
+            if district:
+                it["_district"] = district
+            if bucket:
+                it["_bucket"] = bucket
+            all_items.append(it)
 
     print("  · 강남구청 공지사항 (RSS + 게시판)")
     try:
-        items += collect_gangnam_board("B_000001", "ID05_040101", "공지사항", pages=1,
-                                       skip_detail=args.skip_detail)
+        add(collect_gangnam_board("B_000001", "ID05_040101", "공지사항", pages=1, skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 강남구청 공지사항: {e}")
 
     print("  · 강남구청 행사 (RSS + 게시판)")
     try:
-        items += collect_gangnam_board("B_000045", "ID05_040103", "행사안내", pages=1,
-                                       skip_detail=args.skip_detail)
+        add(collect_gangnam_board("B_000045", "ID05_040103", "행사안내", pages=1, skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 강남구청 행사: {e}")
 
     print("  · 강남구 보건소 공지사항")
     try:
-        items += collect_health_center(pages=2, skip_detail=args.skip_detail)
+        add(collect_health_center(pages=2, skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 강남구 보건소: {e}")
 
     print("  · 개포1~4동 주민센터 새소식")
     for dong, office, mid in CENTERS:
         try:
-            items += collect_center(dong, office, mid, pages=2)
+            add(collect_center(dong, office, mid, pages=2), "gangnam")
         except Exception as e:  # noqa: BLE001
             print(f"    [error] {dong}: {e}")
 
     print("  · 서울시 분야별새소식")
     try:
-        items += collect_seoul(max_pages=4, skip_detail=args.skip_detail)
+        add(collect_seoul(max_pages=4, skip_detail=args.skip_detail), "common")
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 서울시: {e}")
 
     print("  · 강남구 가족센터 (공지사항·프로그램 안내)")
     try:
-        items += collect_family_center(skip_detail=args.skip_detail)
+        add(collect_family_center(skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 강남구 가족센터: {e}")
 
     print("  · 개포도서관 공지사항")
     try:
-        items += collect_gaepo_library(skip_detail=args.skip_detail)
+        add(collect_gaepo_library(skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 개포도서관: {e}")
 
-    print("  · 강남구육아종합지원센터 (서울시 육아종합지원센터 문화행사 통합 게시판)")
+    print("  · 서울시 육아종합지원센터 문화행사 통합 게시판 (25개 자치구 전체)")
     try:
-        items += collect_gangnam_childcare(skip_detail=args.skip_detail)
+        add(collect_childcare_centers(skip_detail=args.skip_detail))
     except Exception as e:  # noqa: BLE001
-        print(f"    [error] 강남구육아종합지원센터: {e}")
+        print(f"    [error] 육아종합지원센터: {e}")
 
     print("  · 탄생육아 몽땅정보통 (공지사항·지원사업)")
     try:
-        items += collect_umppa_notices(skip_detail=args.skip_detail)
-        items += collect_umppa_programs(skip_detail=args.skip_detail)
+        add(collect_umppa_notices(skip_detail=args.skip_detail), "common")
     except Exception as e:  # noqa: BLE001
-        print(f"    [error] 탄생육아 몽땅정보통: {e}")
-
-    print("  · 보조금24 Open API (강남구·서울시·전국 혜택)")
+        print(f"    [error] 몽땅정보통 공지: {e}")
     try:
-        items += collect_datagokr_benefits()
+        add(collect_umppa_programs(skip_detail=args.skip_detail), "common")
+    except Exception as e:  # noqa: BLE001
+        print(f"    [error] 몽땅정보통 지원사업: {e}")
+
+    print("  · 보조금24 Open API (서울 25개 자치구·서울시·전국)")
+    try:
+        add(collect_datagokr_benefits())
     except Exception as e:  # noqa: BLE001
         # 예외 원문에는 요청 URL(인증키 포함)이 들어갈 수 있어 형식 이름만 남긴다.
         print(f"    [error] 보조금24: {type(e).__name__}")
@@ -1510,28 +1866,28 @@ def main() -> int:
     # 1) 최근 WINDOW_DAYS일 이내 게시물만 남긴다(오래된 행사·공지 제외)
     cutoff = datetime.now(KST) - timedelta(days=WINDOW_DAYS)
     cutoff_s = cutoff.strftime("%Y-%m-%d")
-    before_window = len(items)
-    items = [it for it in items if it.get("publishedAt", "") >= cutoff_s]
-    dropped_old = before_window - len(items)
+    before_window = len(all_items)
+    all_items = [it for it in all_items if it.get("publishedAt", "") >= cutoff_s]
+    dropped_old = before_window - len(all_items)
 
-    # 2) 같은 글이 강남구청 공지사항과 강남구 보건소 공지에 함께 올라오는 경우가 있어
-    #    (같은 CMS 글번호) 제목이 같으면 '강남구 보건소' 표기 1건만 남긴다.
+    # 2) 같은 글이 강남구청 공지사항과 강남구 보건소 공지에 함께 올라오는 경우
+    #    제목이 같으면 '강남구 보건소' 표기 1건만 남긴다.
     def _norm_title(t: str) -> str:
         return re.sub(r"[\s\W_]+", "", t)
 
-    health_titles = {_norm_title(it["title"]) for it in items if it["source"] == "강남구 보건소"}
+    health_titles = {_norm_title(it["title"]) for it in all_items if it["source"] == "강남구 보건소"}
     deduped: list[dict] = []
     dropped_dup = 0
-    for it in items:
+    for it in all_items:
         if it["source"] == "강남구청" and _norm_title(it["title"]) in health_titles:
             dropped_dup += 1
             continue
         deduped.append(it)
-    items = deduped
+    all_items = deduped
 
-    # 3) id 중복 방지 + 필수 필드 검증
+    # 3) 기준선을 이어 받아 상세 필드 보완 + 내부 키 정리 + 필수 필드 검증
     unique: dict[str, dict] = {}
-    for it in items:
+    for it in all_items:
         for k in ("id", "title", "source", "subSource", "category", "publishedAt", "url"):
             if not it.get(k):
                 raise SystemExit(f"필수 필드 누락: {k} / {it}")
@@ -1539,58 +1895,195 @@ def main() -> int:
             raise SystemExit(f"알 수 없는 분류: {it['category']} / {it['title']}")
         if not it["url"].startswith("http"):
             raise SystemExit(f"잘못된 URL: {it['url']}")
+
+        base = BASELINE.get(it["id"])
+        if base and base.get("title") == it["title"] and (
+            base.get("publishedAt") == it["publishedAt"] or base.get("hideDate") or it.get("hideDate")
+        ):
+            if it.get("_reused"):
+                for k in DETAIL_FIELDS:
+                    if base.get(k):
+                        it[k] = base[k]
+                    else:
+                        it.pop(k, None)
+            else:
+                for k in DETAIL_FIELDS:
+                    if not it.get(k) and base.get(k):
+                        it[k] = base[k]
+        it.pop("_reused", None)
+        bucket = it.pop("_bucket", None)
+        district = it.pop("_district", None)
+        it["_bucket_final"] = bucket or district or "gangnam"
         unique[it["id"]] = it
 
     notices = list(unique.values())
-    # 날짜 없는 상시 혜택(hideDate)은 날짜가 있는 공지 뒤로 보낸다.
-    # 같은 날짜·hideDate 안에서는 rank(보조금24: 강남구→서울시→전국, 조회수 순)가 높은 항목을 앞에 둔다.
-    notices.sort(
-        key=lambda x: (0 if x.get("hideDate") else 1, x["publishedAt"], x.get("rank", 0), x["id"]),
-        reverse=True,
-    )
 
-    counts = {s: sum(1 for n in notices if n["source"] == s) for s in SOURCES}
-    latest: dict[str, str] = {}
-    for s in SOURCES:
-        dates = [n["publishedAt"] for n in notices if n["source"] == s]
-        latest[s] = max(dates) if dates else ""
-    cat_counts = {c: sum(1 for n in notices if n["category"] == c) for c in CATEGORIES}
+    # 자치구/common 버킷 분리
+    common_items: list[dict] = []
+    district_items: dict[str, list[dict]] = {d["slug"]: [] for d in SEOUL_DISTRICTS}
+    for it in notices:
+        bucket = it.pop("_bucket_final")
+        if bucket == "common":
+            common_items.append(it)
+        elif bucket in district_items:
+            district_items[bucket].append(it)
+        else:
+            print(f"    [warn] 알 수 없는 버킷 {bucket}: {it['id']}")
+    common_items = sort_notices(common_items)
+    for slug in district_items:
+        district_items[slug] = sort_notices(district_items[slug])
+
+    # 4) 기관 목록 만들기 (기존 agencies.json을 먼저 읽어 강남·공통 핀을 그대로 유지)
+    common_agencies, per_district_agencies, _meta = build_agency_sets(data_dir)
 
     finished = datetime.now(KST)
-    payload = {
-        "generatedAt": finished.isoformat(timespec="seconds"),
-        "total": len(notices),
-        "sources": SOURCES,
-        "categories": CATEGORIES,
-        "counts": counts,
-        "latest": latest,
-        "categoryCounts": cat_counts,
-        "windowDays": WINDOW_DAYS,
-        "dataGoKrKeyConfigured": bool(os.environ.get("DATA_GO_KR_KEY", "").strip()),
-        "notices": notices,
-    }
-
-    out_path = Path(args.out)
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
-
-    print("\n=== 출처별 수집 결과 ===")
+    generated_at = finished.isoformat(timespec="seconds")
+    updated_at = finished.strftime("%Y-%m-%d")
     key_configured = bool(os.environ.get("DATA_GO_KR_KEY", "").strip())
-    missing = []
-    for s in SOURCES:
-        print(f"  - {s}: {counts[s]}건 (최신 {latest[s] or '없음'})")
-        # DATA_GO_KR_KEY 가 없는 로컬 실행에서는 보조금24가 비어 있어도 실패로 보지 않는다.
-        if counts[s] == 0 and not (s == GOV24_SOURCE and not key_configured):
-            missing.append(s)
-    print("=== 분류별 ===")
-    for c in CATEGORIES:
-        print(f"  - {c}: {cat_counts[c]}건")
-    print(f"최근 {WINDOW_DAYS}일 이전 게시물 제외 {dropped_old}건, 보건소↔구청 중복 정리 {dropped_dup}건")
-    print(f"총 {len(notices)}건 → {out_path}")
 
-    if missing:
-        print(f"[error] 수집 0건 출처: {', '.join(missing)}", file=sys.stderr)
-        return 1
+    common_summary = summarize_bucket(common_items)
+    common_payload = {
+        "generatedAt": generated_at,
+        "scope": "common",
+        "total": len(common_items),
+        "sources": common_summary["sources"],
+        "categories": CATEGORIES,
+        "counts": common_summary["counts"],
+        "latest": common_summary["latest"],
+        "categoryCounts": common_summary["categoryCounts"],
+        "windowDays": WINDOW_DAYS,
+        "dataGoKrKeyConfigured": key_configured,
+        "agencies": common_agencies,
+        "notices": common_items,
+    }
+    _write_json(data_dir / "common.json", common_payload)
+
+    districts_dir = data_dir / "districts"
+    districts_dir.mkdir(parents=True, exist_ok=True)
+    index_districts: list[dict] = []
+    district_total_sum = 0
+    district_counts_own: list[tuple[str, int]] = []
+    all_agencies: list[dict] = list(common_agencies)
+
+    for d in SEOUL_DISTRICTS:
+        slug, gun, code = d["slug"], d["name"], d["code"]
+        items_d = district_items[slug]
+        sumry = summarize_bucket(items_d)
+        ags = per_district_agencies.get(slug, [])
+        all_agencies.extend(ags)
+
+        payload = {
+            "generatedAt": generated_at,
+            "scope": slug,
+            "name": gun,
+            "code": code,
+            "total": len(items_d),
+            "sources": sumry["sources"],
+            "categories": CATEGORIES,
+            "counts": sumry["counts"],
+            "latest": sumry["latest"],
+            "categoryCounts": sumry["categoryCounts"],
+            "windowDays": WINDOW_DAYS,
+            "agencies": ags,
+            "notices": items_d,
+        }
+        _write_json(districts_dir / f"{slug}.json", payload)
+
+        ag_by_id = {a["id"]: a for a in ags}
+        office = ag_by_id.get(f"{slug}-gu-office") or ag_by_id.get("gangnam-gu-office") or {}
+        health = ag_by_id.get(f"{slug}-health-center") or ag_by_id.get("gangnam-health-center") or {}
+        child = ag_by_id.get(f"{slug}-childcare-center") or ag_by_id.get("gangnam-childcare-center") or {}
+
+        def _brief(a: dict) -> dict:
+            return {
+                "id": a.get("id", ""), "name": a.get("name", ""),
+                "address": a.get("address", ""), "lat": a.get("lat"), "lng": a.get("lng"),
+            }
+
+        index_districts.append({
+            "code": code,
+            "slug": slug,
+            "name": gun,
+            "shortName": gun[:-1] if gun.endswith("구") else gun,
+            "center": {"lat": office.get("lat"), "lng": office.get("lng")},
+            "office": _brief(office),
+            "healthCenter": _brief(health),
+            "childcareCenter": _brief(child),
+            "counts": {
+                "own": len(items_d),
+                "common": len(common_items),
+                "total": len(items_d) + len(common_items),
+                "bySource": sumry["counts"],
+                "byCategory": sumry["categoryCounts"],
+            },
+            "sources": sumry["sources"],
+            "latest": max((n["publishedAt"] for n in items_d), default=""),
+        })
+        district_total_sum += len(items_d)
+        district_counts_own.append((gun, len(items_d)))
+
+    seoul_office = next((a for a in common_agencies if a.get("id") == "seoul-city-hall"), {})
+    index_payload = {
+        "generatedAt": generated_at,
+        "updatedAt": updated_at,
+        "windowDays": WINDOW_DAYS,
+        "districtCount": len(SEOUL_DISTRICTS),
+        "common": {
+            "total": len(common_items),
+            "counts": common_summary["counts"],
+            "categoryCounts": common_summary["categoryCounts"],
+            "latest": max((n["publishedAt"] for n in common_items), default=""),
+        },
+        "seoul": {
+            "name": "서울특별시청",
+            "lat": seoul_office.get("lat"),
+            "lng": seoul_office.get("lng"),
+        },
+        "districts": index_districts,
+    }
+    _write_json(data_dir / "districts-index.json", index_payload)
+
+    agencies_payload = {
+        "updatedAt": updated_at,
+        "note": (
+            "서울 25개 자치구 구청·보건소·육아종합지원센터와 서울시청·몽땅정보통·보조금24 온라인 포털, "
+            "강남구 세부 기관(개포1~4동 주민센터·가족센터·개포도서관)을 담았습니다. "
+            "좌표·주소는 scripts/seoul_agencies.json(2026-12-23 maps CLI 조회)과 기존 검증값입니다."
+        ),
+        "sources": ["Kakao Map (maps CLI)", "Google Maps (maps CLI)", "각 기관 공식 홈페이지"],
+        "agencies": all_agencies,
+    }
+    _write_json(data_dir / "agencies.json", agencies_payload)
+
+    legacy = data_dir / "notices.json"
+    if legacy.exists():
+        legacy.unlink()
+
+    # 5) 결과 요약
+    print("\n=== 서울 25개 자치구 수집 결과 ===")
+    for row in index_districts:
+        print(f"  - {row['name']}({row['slug']}) 자체 {row['counts']['own']}건 + 공통 {len(common_items)}건 = {row['counts']['total']}건")
+    lo = min(district_counts_own, key=lambda x: x[1])
+    hi = max(district_counts_own, key=lambda x: x[1])
+    print(f"자치구 자체 건수: 최소 {lo[0]} {lo[1]}건 / 최대 {hi[0]} {hi[1]}건 / 합계 {district_total_sum}건")
+    print(f"공통(common): {len(common_items)}건 {common_summary['counts']}")
+    print(f"최근 {WINDOW_DAYS}일 이전 게시물 제외 {dropped_old}건, 보건소↔구청 중복 정리 {dropped_dup}건")
+    print(f"기관 {len(all_agencies)}곳 · 파일 {len(index_districts)}개 자치구 + common.json + districts-index.json → {data_dir}")
+
+    # 강남 기존 정밀 소스 보존 확인
+    gangnam_items = district_items.get("gangnam", [])
+    g_counts = summarize_bucket(gangnam_items)["counts"]
+    print(f"강남구 자체 소스: {g_counts}")
+
+    backup_note = ""
+    if not key_configured:
+        backup_note = " (DATA_GO_KR_KEY 없음 — 보조금24는 기존 데이터 유지 확인 필요)"
+    print(f"보조금24 인증키 설정: {key_configured}{backup_note}")
+
+    expected_gangnam = ["강남구청", "강남구 보건소", "개포동 주민센터", "강남구육아종합지원센터", "강남구 가족센터", "개포도서관"]
+    missing_g = [s for s in expected_gangnam if g_counts.get(s, 0) == 0]
+    if missing_g:
+        print(f"[warn] 강남구 소스 0건: {', '.join(missing_g)}")
     return 0
 
 

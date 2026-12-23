@@ -783,3 +783,65 @@ main { padding-bottom: 28px; }
 @media (prefers-reduced-motion: reduce) {
   .map-link-btn { transition: none !important; }
 }
+
+/* ---------- 서울 25개 자치구 확장 UI ---------- */
+.district-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 4px 0 9px;
+}
+.district-label {
+  flex: 0 0 auto;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 4px 9px;
+  white-space: nowrap;
+}
+.district-select {
+  min-width: 0;
+  max-width: 100%;
+  height: 36px;
+  padding: 0 30px 0 11px;
+  border: 1px solid #c9d8f2;
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+.district-select:hover { border-color: var(--accent); }
+.district-select:disabled { opacity: 0.6; cursor: default; }
+.district-hint {
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.chip-toggle.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-dark);
+}
+.chip-toggle.active::before { content: "✓ "; }
+
+/* 같은 건물에 겹치는 관공서 핀을 살짝 벌린다 */
+.agency-pin[data-offset="left"] { transform: translateX(-14px); }
+.agency-pin[data-offset="right"] { transform: translateX(14px); }
+.agency-pin[data-offset="down"] { transform: translateY(14px); }
+
+/* 서울 전체 보기처럼 핀이 많은 축소 화면에서는 이름을 숨기고 건수만 표시 */
+.map-canvas.pins-compact .agency-pin .pin-name { display: none; }
+.map-canvas.pins-compact .agency-pin .pin-label { height: 18px; padding: 0 3px; }
+
+@media (max-width: 480px) {
+  .district-picker { gap: 5px 6px; }
+  .district-select { flex: 1 1 150px; font-size: 13.5px; height: 34px; }
+  .district-hint { flex: 1 0 100%; }
+}

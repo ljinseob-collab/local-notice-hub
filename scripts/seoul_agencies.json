@@ -1,0 +1,821 @@
+{
+ "note": "서울 25개 자치구 구청·보건소·육아종합지원센터 주소/좌표는 2026-12-23 maps CLI(--country KR, Kakao Map·Google Maps)로 조회한 실제 값만 사용했습니다. 예외: 강북구청은 신청사 건립으로 임시청사(창강빌딩, 덕릉로 138)를 대표 주소로 사용(강북구 공식 임시청사 안내), 강동구육아종합지원센터는 강동어린이회관(성내로6길 16) 1층(강동구 공식 안내), 동대문구육아종합지원센터는 답십리 본원(황물로 62), 금천구육아종합지원센터는 시흥점 본관(금천구청 지하1층).",
+ "districts": [
+  {
+   "slug": "jongno",
+   "name": "종로구",
+   "code": "11110",
+   "office": {
+    "name": "종로구청",
+    "address": "서울 종로구 종로1길 50",
+    "lat": 37.5747712,
+    "lng": 126.9796122,
+    "phone": "02-2148-1114",
+    "mapUrl": "http://place.map.kakao.com/18618105"
+   },
+   "health": {
+    "name": "종로구 보건소",
+    "address": "서울 종로구 자하문로19길 36",
+    "lat": 37.5818309,
+    "lng": 126.9692241,
+    "phone": "02-2148-3520",
+    "website": "http://www.jongno.go.kr/healthMain.do",
+    "mapUrl": "http://place.map.kakao.com/15434114",
+    "googleMapsUrl": "https://maps.google.com/?cid=2806209430162855463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "childcare": {
+    "name": "종로구육아종합지원센터",
+    "address": "서울 종로구 성균관로1길 6-3",
+    "lat": 37.5834423,
+    "lng": 126.99779,
+    "phone": "02-737-0890",
+    "mapUrl": "http://place.map.kakao.com/23209218",
+    "googleMapsUrl": "https://maps.google.com/?cid=10287799622623302315&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  },
+  {
+   "slug": "jung",
+   "name": "중구",
+   "code": "11140",
+   "office": {
+    "name": "중구청",
+    "address": "서울 중구 창경궁로 17",
+    "lat": 37.5638078,
+    "lng": 126.9975552,
+    "phone": "02-3396-4114",
+    "mapUrl": "http://place.map.kakao.com/7942399"
+   },
+   "health": {
+    "name": "중구 보건소",
+    "address": "서울 중구 다산로39길 16",
+    "lat": 37.5645817,
+    "lng": 127.0150879,
+    "phone": "02-3396-6317",
+    "mapUrl": "http://place.map.kakao.com/13500411"
+   },
+   "childcare": {
+    "name": "중구육아종합지원센터",
+    "address": "서울 중구 다산로32길 5",
+    "lat": 37.561285,
+    "lng": 127.0148371,
+    "phone": "02-2263-2626",
+    "mapUrl": "http://place.map.kakao.com/23211592"
+   }
+  },
+  {
+   "slug": "yongsan",
+   "name": "용산구",
+   "code": "11170",
+   "office": {
+    "name": "용산구청",
+    "address": "서울 용산구 녹사평대로 150",
+    "lat": 37.5324256,
+    "lng": 126.9905756,
+    "phone": "02-2199-6114",
+    "website": "http://www.yongsan.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/11986555",
+    "googleMapsUrl": "https://maps.google.com/?cid=8583530570487014673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "용산구 보건소",
+    "address": "서울 용산구 녹사평대로 150",
+    "lat": 37.5325878,
+    "lng": 126.9906095,
+    "phone": "02-2199-8012",
+    "website": "http://www.yongsan.go.kr/site/ha/index.jsp",
+    "mapUrl": "http://place.map.kakao.com/830052328",
+    "googleMapsUrl": "https://maps.google.com/?cid=6889920853518359279&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "childcare": {
+    "name": "용산구육아종합지원센터",
+    "address": "서울 용산구 백범로 329",
+    "lat": 37.538827,
+    "lng": 126.9653721,
+    "phone": "02-749-9673",
+    "mapUrl": "http://place.map.kakao.com/2040276825"
+   }
+  },
+  {
+   "slug": "seongdong",
+   "name": "성동구",
+   "code": "11200",
+   "office": {
+    "name": "성동구청",
+    "address": "서울 성동구 고산자로 270",
+    "lat": 37.5634272,
+    "lng": 127.0369301,
+    "phone": "02-2286-5114",
+    "website": "https://www.sd.go.kr/main/index.do",
+    "mapUrl": "http://place.map.kakao.com/16327522",
+    "googleMapsUrl": "https://maps.google.com/?cid=9885996369792861707&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "성동구 보건소",
+    "address": "서울 성동구 마장로23길 10",
+    "lat": 37.5670918,
+    "lng": 127.0332102,
+    "phone": "02-2286-7000",
+    "website": "https://www.sd.go.kr/main/index.do",
+    "mapUrl": "http://place.map.kakao.com/7943168"
+   },
+   "childcare": {
+    "name": "성동구육아종합지원센터",
+    "address": "서울 성동구 고산자로16길 10-53",
+    "lat": 37.5641478,
+    "lng": 127.0375779,
+    "phone": "02-499-5675",
+    "mapUrl": "http://place.map.kakao.com/1432282257"
+   }
+  },
+  {
+   "slug": "gwangjin",
+   "name": "광진구",
+   "code": "11215",
+   "office": {
+    "name": "광진구청",
+    "address": "서울 광진구 아차산로 400",
+    "lat": 37.5362821,
+    "lng": 127.0877536,
+    "phone": "02-450-1114",
+    "mapUrl": "http://place.map.kakao.com/8660382",
+    "googleMapsUrl": "https://maps.google.com/?cid=11745726267218747528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "광진구 보건소",
+    "address": "서울특별시 광진구 아차산로 400",
+    "lat": 37.5358533,
+    "lng": 127.087743,
+    "phone": "02-450-1422",
+    "website": "https://www.gwangjin.go.kr/health/main/main.do",
+    "mapUrl": "http://place.map.kakao.com/8211779",
+    "googleMapsUrl": "https://maps.google.com/?cid=9537936265855335808&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "childcare": {
+    "name": "광진구육아종합지원센터",
+    "address": "서울 광진구 능동로 400",
+    "lat": 37.5655795,
+    "lng": 127.0846029,
+    "phone": "02-467-1827",
+    "mapUrl": "http://place.map.kakao.com/27369850"
+   }
+  },
+  {
+   "slug": "dongdaemun",
+   "name": "동대문구",
+   "code": "11230",
+   "office": {
+    "name": "동대문구청",
+    "address": "서울 동대문구 천호대로 145",
+    "lat": 37.5744184,
+    "lng": 127.0397474,
+    "phone": "02-2127-5000",
+    "website": "https://www.ddm.go.kr/www/index.do",
+    "mapUrl": "http://place.map.kakao.com/1394496477",
+    "googleMapsUrl": "https://maps.google.com/?cid=6929198660731194531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "동대문구 보건소",
+    "address": "서울 동대문구 천호대로 145",
+    "lat": 37.5746994,
+    "lng": 127.0402231,
+    "phone": "02-2127-5365",
+    "website": "https://www.ddm.go.kr/www/index.do",
+    "mapUrl": "http://place.map.kakao.com/7842115"
+   },
+   "childcare": {
+    "name": "동대문구육아종합지원센터",
+    "address": "서울특별시 동대문구 황물로 62",
+    "lat": 37.57204,
+    "lng": 127.04794,
+    "phone": "02-2237-5800",
+    "website": "https://www.ddmccic.or.kr",
+    "mapUrl": "http://place.map.kakao.com/26910745",
+    "note": "답십리 본원 · 제기점(약령시로7길 19) 별도 운영"
+   }
+  },
+  {
+   "slug": "jungnang",
+   "name": "중랑구",
+   "code": "11260",
+   "office": {
+    "name": "중랑구청",
+    "address": "서울 중랑구 봉화산로 179",
+    "lat": 37.6065432,
+    "lng": 127.0928203,
+    "phone": "02-2094-0114",
+    "website": "https://www.jungnang.go.kr/portal/main.do",
+    "mapUrl": "http://place.map.kakao.com/8082204",
+    "googleMapsUrl": "https://maps.google.com/?cid=8522373780878793918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "중랑구 보건소",
+    "address": "서울 중랑구 봉화산로 179",
+    "lat": 37.6068748,
+    "lng": 127.0928547,
+    "phone": "02-2094-0115",
+    "website": "https://www.jungnang.go.kr/portal/main.do",
+    "mapUrl": "http://place.map.kakao.com/8071144"
+   },
+   "childcare": {
+    "name": "중랑구육아종합지원센터",
+    "address": "서울특별시 중랑구 망우동 망우로67길 10",
+    "lat": 37.5950331,
+    "lng": 127.0747371,
+    "phone": "+82 2-495-0030",
+    "website": "https://www.jccic.or.kr/",
+    "mapUrl": "https://maps.google.com/?cid=12085436784612062053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  },
+  {
+   "slug": "seongbuk",
+   "name": "성북구",
+   "code": "11290",
+   "office": {
+    "name": "성북구청",
+    "address": "서울 성북구 보문로 168",
+    "lat": 37.5893588,
+    "lng": 127.0167006,
+    "phone": "02-2241-3114",
+    "website": "https://www.sb.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/10485530",
+    "googleMapsUrl": "https://maps.google.com/?cid=6791515551553390775&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "성북구 보건소",
+    "address": "서울 성북구 화랑로 63",
+    "lat": 37.6027061,
+    "lng": 127.0395225,
+    "phone": "02-2241-6055",
+    "website": "https://www.sb.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/11505164"
+   },
+   "childcare": {
+    "name": "성북구육아종합지원센터",
+    "address": "서울 성북구 오패산로10길 19",
+    "lat": 37.6056438,
+    "lng": 127.0379476,
+    "phone": "02-918-8080",
+    "mapUrl": "http://place.map.kakao.com/23256116",
+    "googleMapsUrl": "https://maps.google.com/?cid=130173509455676183&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  },
+  {
+   "slug": "gangbuk",
+   "name": "강북구",
+   "code": "11305",
+   "office": {
+    "name": "강북구청",
+    "address": "서울특별시 강북구 덕릉로 138",
+    "lat": 37.6348293,
+    "lng": 127.0292071,
+    "phone": "02-901-6114",
+    "website": "https://www.gangbuk.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/1363847579",
+    "googleMapsUrl": "https://maps.google.com/?cid=8940609854533581233",
+    "note": "신청사 건립(2030년 완공 예정)으로 임시청사 운영 중 — 창강빌딩(대표·민원), 코스타타워(복지·주택), 용신빌딩(문화·교육), 번동청사(경제·환경)"
+   },
+   "health": {
+    "name": "강북구 보건소",
+    "address": "서울 강북구 한천로 897",
+    "lat": 37.6321596,
+    "lng": 127.0387428,
+    "phone": "02-901-7600",
+    "website": "https://www.gangbuk.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/11540075"
+   },
+   "childcare": {
+    "name": "강북구육아종합지원센터",
+    "address": "서울 강북구 인수봉로66길 9",
+    "lat": 37.6404778,
+    "lng": 127.0125765,
+    "phone": "02-994-7480",
+    "website": "https://childcare.gangbuk.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/26313935",
+    "googleMapsUrl": "https://maps.google.com/?cid=18439309731959021839&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  },
+  {
+   "slug": "dobong",
+   "name": "도봉구",
+   "code": "11320",
+   "office": {
+    "name": "도봉구청",
+    "address": "서울 도봉구 마들로 656",
+    "lat": 37.6686914,
+    "lng": 127.0472105,
+    "phone": "02-2091-2120",
+    "website": "https://www.dobong.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/10307470",
+    "googleMapsUrl": "https://maps.google.com/?cid=7384401325210197179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "도봉구 보건소",
+    "address": "서울 도봉구 방학로3길 117",
+    "lat": 37.6579151,
+    "lng": 127.0388445,
+    "phone": "02-2091-4600",
+    "website": "https://www.dobong.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/13503622"
+   },
+   "childcare": {
+    "name": "도봉구육아종합지원센터",
+    "address": "서울 도봉구 방학로12길 28",
+    "lat": 37.663174,
+    "lng": 127.0303119,
+    "phone": "02-3494-3341",
+    "mapUrl": "http://place.map.kakao.com/20058075"
+   }
+  },
+  {
+   "slug": "nowon",
+   "name": "노원구",
+   "code": "11350",
+   "office": {
+    "name": "노원구청",
+    "address": "서울 노원구 노해로 437",
+    "lat": 37.6543618,
+    "lng": 127.0564305,
+    "phone": "02-2116-3114",
+    "website": "https://www.nowon.kr/www/index.do",
+    "mapUrl": "http://place.map.kakao.com/8210789",
+    "googleMapsUrl": "https://maps.google.com/?cid=11814021825729975412&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "노원구 보건소",
+    "address": "서울 노원구 노해로 437",
+    "lat": 37.6546498,
+    "lng": 127.0569452,
+    "phone": "02-2116-4501",
+    "website": "https://www.nowon.kr/health/index.do",
+    "mapUrl": "http://place.map.kakao.com/10183251",
+    "googleMapsUrl": "https://maps.google.com/?cid=13961417504019479600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "childcare": {
+    "name": "노원구육아종합지원센터",
+    "address": "서울 노원구 덕릉로 859",
+    "lat": 37.6729097,
+    "lng": 127.0832363,
+    "phone": "02-930-1944",
+    "mapUrl": "http://place.map.kakao.com/26459158"
+   }
+  },
+  {
+   "slug": "eunpyeong",
+   "name": "은평구",
+   "code": "11380",
+   "office": {
+    "name": "은평구청",
+    "address": "서울 은평구 은평로 195",
+    "lat": 37.6028174,
+    "lng": 126.9289387,
+    "phone": "02-351-6114",
+    "website": "https://www.ep.go.kr/www/index.do",
+    "mapUrl": "http://place.map.kakao.com/11176503",
+    "googleMapsUrl": "https://maps.google.com/?cid=2041633820301095615&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "은평구 보건소",
+    "address": "서울 은평구 은평로 195",
+    "lat": 37.602457,
+    "lng": 126.9288236,
+    "phone": "02-351-8114",
+    "website": "https://www.ep.go.kr/www/index.do",
+    "mapUrl": "http://place.map.kakao.com/14625012"
+   },
+   "childcare": {
+    "name": "은평구육아종합지원센터",
+    "address": "서울 은평구 서오릉로25가길 4",
+    "lat": 37.6175343,
+    "lng": 126.9058567,
+    "phone": "02-351-8932",
+    "mapUrl": "http://place.map.kakao.com/1670221190"
+   }
+  },
+  {
+   "slug": "seodaemun",
+   "name": "서대문구",
+   "code": "11410",
+   "office": {
+    "name": "서대문구청",
+    "address": "서울 서대문구 연희로 248",
+    "lat": 37.5791619,
+    "lng": 126.9368157,
+    "phone": "02-330-1301",
+    "website": "https://www.sdm.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/11143979",
+    "googleMapsUrl": "https://maps.google.com/?cid=16795149870537860815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "서대문구 보건소",
+    "address": "서울 서대문구 연희로 242",
+    "lat": 37.5786102,
+    "lng": 126.9362727,
+    "phone": "02-330-1801",
+    "website": "https://www.sdm.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/7938251"
+   },
+   "childcare": {
+    "name": "서대문구육아종합지원센터",
+    "address": "서울 서대문구 모래내로15길 31",
+    "lat": 37.5730321,
+    "lng": 126.919945,
+    "phone": "02-3217-9550",
+    "mapUrl": "http://place.map.kakao.com/12792367"
+   }
+  },
+  {
+   "slug": "mapo",
+   "name": "마포구",
+   "code": "11440",
+   "office": {
+    "name": "마포구청",
+    "address": "서울 마포구 월드컵로 212",
+    "lat": 37.5662142,
+    "lng": 126.9019551,
+    "phone": "02-3153-8450",
+    "website": "https://www.mapo.go.kr/site/main/home",
+    "mapUrl": "http://place.map.kakao.com/7873173",
+    "googleMapsUrl": "https://maps.google.com/?cid=9388578369532716782&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "마포구 보건소",
+    "address": "서울 마포구 월드컵로 212",
+    "lat": 37.5669493,
+    "lng": 126.9018591,
+    "phone": "02-3153-9020",
+    "website": "https://www.mapo.go.kr/site/main/home",
+    "mapUrl": "http://place.map.kakao.com/18038701"
+   },
+   "childcare": {
+    "name": "마포구육아종합지원센터",
+    "address": "서울 마포구 상암산로1길 71",
+    "lat": 37.5805692,
+    "lng": 126.8835667,
+    "phone": "02-308-0202",
+    "mapUrl": "http://place.map.kakao.com/11971052"
+   }
+  },
+  {
+   "slug": "yangcheon",
+   "name": "양천구",
+   "code": "11470",
+   "office": {
+    "name": "양천구청",
+    "address": "서울 양천구 목동동로 105",
+    "lat": 37.5169885,
+    "lng": 126.8665014,
+    "phone": "02-2620-3114",
+    "website": "http://www.yangcheon.go.kr/site/yangcheon/main.do",
+    "mapUrl": "http://place.map.kakao.com/8426698",
+    "googleMapsUrl": "https://maps.google.com/?cid=7176554716452054438&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "양천구 보건소",
+    "address": "서울 양천구 목동서로 339",
+    "lat": 37.5175896,
+    "lng": 126.8658578,
+    "phone": "02-2620-3114",
+    "website": "http://www.yangcheon.go.kr/site/yangcheon/main.do",
+    "mapUrl": "http://place.map.kakao.com/11106606"
+   },
+   "childcare": {
+    "name": "양천구육아종합지원센터",
+    "address": "서울 양천구 목동남로 98",
+    "lat": 37.5109636,
+    "lng": 126.8690118,
+    "phone": "02-2646-7790",
+    "mapUrl": "http://place.map.kakao.com/25731780"
+   }
+  },
+  {
+   "slug": "gangseo",
+   "name": "강서구",
+   "code": "11500",
+   "office": {
+    "name": "강서구청",
+    "address": "서울 강서구 공항대로 135",
+    "lat": 37.5614364,
+    "lng": 126.8231865,
+    "phone": "02-2600-6114",
+    "website": "https://www.gangseo.seoul.kr/index",
+    "mapUrl": "http://place.map.kakao.com/8162335",
+    "googleMapsUrl": "https://maps.google.com/?cid=13570888462599050385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "강서구 보건소",
+    "address": "서울 강서구 공항대로 135",
+    "lat": 37.5619048,
+    "lng": 126.8236732,
+    "phone": "02-2600-5809",
+    "website": "https://www.gangseo.seoul.kr/index",
+    "mapUrl": "http://place.map.kakao.com/156759074"
+   },
+   "childcare": {
+    "name": "강서구육아종합지원센터",
+    "address": "서울 강서구 수명로2길 50",
+    "lat": 37.5494298,
+    "lng": 126.8262794,
+    "phone": "02-2064-2732",
+    "mapUrl": "http://place.map.kakao.com/27262166"
+   }
+  },
+  {
+   "slug": "guro",
+   "name": "구로구",
+   "code": "11530",
+   "office": {
+    "name": "구로구청",
+    "address": "서울 구로구 가마산로 245",
+    "lat": 37.4954331,
+    "lng": 126.8875053,
+    "phone": "02-860-2114",
+    "website": "https://www.guro.go.kr/www/index.do",
+    "mapUrl": "http://place.map.kakao.com/8191658",
+    "googleMapsUrl": "https://maps.google.com/?cid=4148191112918469281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "구로구 보건소",
+    "address": "서울 구로구 구로중앙로28길 66",
+    "lat": 37.5001092,
+    "lng": 126.8893258,
+    "phone": "02-860-2600",
+    "website": "https://www.guro.go.kr/www/index.do",
+    "mapUrl": "http://place.map.kakao.com/16088851"
+   },
+   "childcare": {
+    "name": "구로구육아종합지원센터",
+    "address": "서울 구로구 가마산로 203",
+    "lat": 37.4933769,
+    "lng": 126.8837338,
+    "phone": "02-859-5678",
+    "mapUrl": "http://place.map.kakao.com/26528032"
+   }
+  },
+  {
+   "slug": "geumcheon",
+   "name": "금천구",
+   "code": "11545",
+   "office": {
+    "name": "금천구청",
+    "address": "서울 금천구 시흥대로73길 70",
+    "lat": 37.4568411,
+    "lng": 126.8954568,
+    "phone": "02-2627-2114",
+    "website": "http://www.geumcheon.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/8203023",
+    "googleMapsUrl": "https://maps.google.com/?cid=9873979634487937075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "금천구 보건소",
+    "address": "서울 금천구 시흥대로73길 70",
+    "lat": 37.4570723,
+    "lng": 126.8960657,
+    "phone": "02-2627-2114",
+    "website": "http://www.geumcheon.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/8209256"
+   },
+   "childcare": {
+    "name": "금천구육아종합지원센터",
+    "address": "서울특별시 금천구 시흥대로73길 70 (금천구청 지하1층)",
+    "lat": 37.45688,
+    "lng": 126.89541,
+    "phone": "02-894-2264",
+    "website": "https://www.happycare.or.kr/",
+    "mapUrl": "http://place.map.kakao.com/25784295",
+    "note": "시흥점(본관·구청 지하1층) · 독산점(두산로 70) 별도 운영"
+   }
+  },
+  {
+   "slug": "yeongdeungpo",
+   "name": "영등포구",
+   "code": "11560",
+   "office": {
+    "name": "영등포구청",
+    "address": "서울 영등포구 당산로 123",
+    "lat": 37.5263618,
+    "lng": 126.8962717,
+    "phone": "02-2670-3114",
+    "website": "https://www.ydp.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/8507540",
+    "googleMapsUrl": "https://maps.google.com/?cid=144083278939348437&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "영등포구 보건소",
+    "address": "서울 영등포구 당산로 123",
+    "lat": 37.5263485,
+    "lng": 126.8955047,
+    "phone": "02-2670-4820",
+    "website": "https://www.ydp.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/8484409"
+   },
+   "childcare": {
+    "name": "영등포구육아종합지원센터",
+    "address": "서울 영등포구 신길로40길 5",
+    "lat": 37.5069651,
+    "lng": 126.9120126,
+    "phone": "02-833-6022",
+    "website": "http://ydpccic.or.kr/",
+    "mapUrl": "http://place.map.kakao.com/27029356",
+    "googleMapsUrl": "https://maps.google.com/?cid=5118326772562861469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  },
+  {
+   "slug": "dongjak",
+   "name": "동작구",
+   "code": "11590",
+   "office": {
+    "name": "동작구청",
+    "address": "서울 동작구 장승배기로 70",
+    "lat": 37.5042374,
+    "lng": 126.9402695,
+    "phone": "02-820-1114",
+    "website": "https://www.dongjak.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/10287154",
+    "googleMapsUrl": "https://maps.google.com/?cid=8960749928961088422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "동작구 보건소",
+    "address": "서울 동작구 만양로3길 80",
+    "lat": 37.505729,
+    "lng": 126.9411244,
+    "phone": "02-820-1423",
+    "website": "https://www.dongjak.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/8282551"
+   },
+   "childcare": {
+    "name": "동작구육아종합지원센터",
+    "address": "서울 동작구 장승배기로 161",
+    "lat": 37.5124713,
+    "lng": 126.9394644,
+    "phone": "02-1811-6579",
+    "mapUrl": "http://place.map.kakao.com/25691755"
+   }
+  },
+  {
+   "slug": "gwanak",
+   "name": "관악구",
+   "code": "11620",
+   "office": {
+    "name": "관악구청",
+    "address": "서울 관악구 관악로 145",
+    "lat": 37.4782566,
+    "lng": 126.9515212,
+    "phone": "02-879-5000",
+    "website": "http://www.gwanak.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/8226304",
+    "googleMapsUrl": "https://maps.google.com/?cid=16143613842455070853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "관악구 보건소",
+    "address": "서울 관악구 관악로 145",
+    "lat": 37.4784727,
+    "lng": 126.9511593,
+    "phone": "02-879-7010",
+    "website": "http://www.gwanak.go.kr/site/health/main.do",
+    "mapUrl": "http://place.map.kakao.com/27224647",
+    "googleMapsUrl": "https://maps.google.com/?cid=12948685557829434673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "childcare": {
+    "name": "관악구육아종합지원센터",
+    "address": "서울 관악구 남부순환로 1491",
+    "lat": 37.4824627,
+    "lng": 126.9164011,
+    "phone": "02-851-2834",
+    "mapUrl": "http://place.map.kakao.com/22925957"
+   }
+  },
+  {
+   "slug": "seocho",
+   "name": "서초구",
+   "code": "11650",
+   "office": {
+    "name": "서초구청",
+    "address": "서울 서초구 남부순환로 2584",
+    "lat": 37.483587,
+    "lng": 127.0327323,
+    "phone": "02-2155-6114",
+    "website": "https://www.seocho.go.kr/site/seocho/main.do",
+    "mapUrl": "http://place.map.kakao.com/10492143",
+    "googleMapsUrl": "https://maps.google.com/?cid=7870281909924042443&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "서초구 보건소",
+    "address": "서울 서초구 남부순환로 2584",
+    "lat": 37.4836228,
+    "lng": 127.0334898,
+    "phone": "02-2155-8114",
+    "website": "https://www.seocho.go.kr/site/seocho/main.do",
+    "mapUrl": "http://place.map.kakao.com/7953837"
+   },
+   "childcare": {
+    "name": "서초구육아종합지원센터",
+    "address": "서울 서초구 남부순환로347길 46",
+    "lat": 37.486421,
+    "lng": 127.0314027,
+    "phone": "02-598-9340",
+    "website": "http://www.scscc.or.kr/",
+    "mapUrl": "http://place.map.kakao.com/10487882",
+    "googleMapsUrl": "https://maps.google.com/?cid=12305399007452723718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  },
+  {
+   "slug": "gangnam",
+   "name": "강남구",
+   "code": "11680",
+   "office": {
+    "name": "강남구청",
+    "address": "서울 강남구 학동로 426",
+    "lat": 37.5173319,
+    "lng": 127.0473774,
+    "phone": "02-3423-5114",
+    "website": "https://www.gangnam.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/10120514",
+    "googleMapsUrl": "https://maps.google.com/?cid=16057723206699743475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "강남구 보건소",
+    "address": "서울 강남구 선릉로 668",
+    "lat": 37.5163211,
+    "lng": 127.0423138,
+    "phone": "02-3423-7200",
+    "website": "https://www.gangnam.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/18416044"
+   },
+   "childcare": {
+    "name": "강남구육아종합지원센터",
+    "address": "서울 강남구 삼성로72길 7",
+    "lat": 37.5026255,
+    "lng": 127.0597541,
+    "phone": "02-546-1736",
+    "mapUrl": "http://place.map.kakao.com/25449432"
+   }
+  },
+  {
+   "slug": "songpa",
+   "name": "송파구",
+   "code": "11710",
+   "office": {
+    "name": "송파구청",
+    "address": "서울 송파구 올림픽로 326",
+    "lat": 37.5145837,
+    "lng": 127.1059177,
+    "phone": "02-2147-2000",
+    "website": "http://www.songpa.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/7962209",
+    "googleMapsUrl": "https://maps.google.com/?cid=9981849039540092740&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "송파구 보건소",
+    "address": "서울 송파구 올림픽로 326",
+    "lat": 37.5145921,
+    "lng": 127.1066111,
+    "phone": "02-2147-2000",
+    "website": "http://www.songpa.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/7963512"
+   },
+   "childcare": {
+    "name": "송파구육아종합지원센터",
+    "address": "서울 송파구 중대로 235",
+    "lat": 37.5027429,
+    "lng": 127.128401,
+    "phone": "02-449-0505",
+    "mapUrl": "http://place.map.kakao.com/27371151"
+   }
+  },
+  {
+   "slug": "gangdong",
+   "name": "강동구",
+   "code": "11740",
+   "office": {
+    "name": "강동구청",
+    "address": "서울 강동구 성내로 25",
+    "lat": 37.5301933,
+    "lng": 127.1237925,
+    "phone": "1577-1188",
+    "website": "http://www.gangdong.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/10121607",
+    "googleMapsUrl": "https://maps.google.com/?cid=2665564053302927011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   "health": {
+    "name": "강동구 보건소",
+    "address": "서울 강동구 성내로 45",
+    "lat": 37.5292688,
+    "lng": 127.1256147,
+    "phone": "02-3425-8500",
+    "website": "http://www.gangdong.go.kr/",
+    "mapUrl": "http://place.map.kakao.com/18267881"
+   },
+   "childcare": {
+    "name": "강동구육아종합지원센터",
+    "address": "서울특별시 강동구 성내로6길 16 (강동어린이회관)",
+    "lat": 37.5291865,
+    "lng": 127.1224185,
+    "phone": "02-486-3556",
+    "website": "https://www.gdkids.or.kr:8443/front/user/main.do",
+    "mapUrl": "http://place.map.kakao.com/12186372",
+    "googleMapsUrl": "https://maps.google.com/?cid=6588690522257863990",
+    "note": "강동어린이회관 1층"
+   }
+  }
+ ]
+}

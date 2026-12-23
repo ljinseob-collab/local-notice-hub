@@ -1,15 +1,24 @@
-# 강남·개포 동네 공지·혜택 모음
+# 서울 25개 자치구 동네 공지·혜택 모음 (기본: 강남·개포)
 
-강남구청 · 강남구 보건소 · 개포1~4동 주민센터 · 서울시 · 강남구육아종합지원센터 · 강남구 가족센터 · 개포도서관 · 탄생육아 몽땅정보통의 공식 게시판과 **보조금24 Open API**(강남구·서울시·중앙부처 혜택)를 한 곳에서 모아 보는 정적 웹사이트입니다.
+**서울시 25개 자치구**의 구청 · 보건소 · 육아종합지원센터와 서울시 · 탄생육아 몽땅정보통의 공식 게시판, **보조금24 Open API**(서울 25개 자치구·서울시 본청·중앙부처 혜택)를 한 곳에서 모아 보는 정적 웹사이트입니다. 기본 화면은 **강남구**이며(강남구청 · 보건소 · 개포1~4동 주민센터 · 가족센터 · 개포도서관 세부 핀 유지), 상단 **지역 선택**에서 다른 자치구나 서울 전체를 고를 수 있습니다(`?district=songpa` URL 쿼리 지원).
 공지, 행사·이벤트, 혜택·지원, 육아·보건을 기관·분류 칩과 검색어로 거를 수 있습니다.
 카드에는 원문·게시판 메타데이터에서 확인되는 **담당 관공서(부서) · 신청처/방법 · 대상 · 기간**을 표시하고(없는 항목은 숨김), **📍 지도에서 보기**로 해당 관공서 핀으로 이동합니다.
-**지도에 10개 관공서 핀(기관명 + 소식 건수)**이 뜨고, 핀을 누르면 그 관공서의 소식만 필터링됩니다(탄생육아 몽땅정보통·보조금24는 온라인 포털이라 핀 없이 배지·목록으로 선택).
+구를 고르면 그 구의 JSON만 불러와 지도 `flyTo`·기관 핀·카드 목록을 바꾸고, 서울시청·몽땅정보통·보조금24의 서울시/전국 혜택은 **서울시·전국 공통 포함** 토글로 함께 보거나 끌 수 있습니다.
 
 - 라이브 주소: https://notice.mohading.com/ (GitHub Pages, `main` / `docs`, 커스텀 도메인 `docs/CNAME`)
 - 이전 주소: https://ljinseob-collab.github.io/local-notice-hub/
 - 화면: `docs/index.html` · `docs/style.css` · `docs/app.js`
-- 데이터: `docs/data/notices.json` (공식 사이트에서 실제 수집) · `docs/data/agencies.json` (관공서 좌표·주소·링크)
-- 수집 스크립트: `scripts/collect.py`
+- 데이터: `docs/data/districts-index.json`(25개 구 메타) · `docs/data/common.json`(서울시·몽땅정보통·보조금24 공통) · `docs/data/districts/{slug}.json`(자치구별 25개) · `docs/data/agencies.json`(전체 84개 기관)
+- 수집 스크립트: `scripts/collect.py` · 검증 스크립트: `scripts/verify_seoul25.py` · 기관 좌표 원본: `scripts/seoul_agencies.json`
+
+## 서울 25개 자치구 확장 구조 (2026-12-23)
+
+- **데이터 분리 로딩**: 첫 화면은 `districts-index.json` + `common.json`(237건: 서울시 40 · 탄생육아 몽땅정보통 53 · 보조금24 서울시 45/전국 99) + 선택한 자치구 JSON 하나만 fetch·캐시합니다. `서울 전체`를 고르면 25개 구 JSON을 합쳐 보여줍니다(페이지당 30건).
+- **보조금24 Open API**: 전국 10,857건을 1회 조회해 `소관기관명`이 `서울특별시 <구>(보건소)`인 항목을 25개 자치구에 100% 매핑합니다(2026-12-23 기준 840건). 보건소 항목은 `{slug}-health-center`, 그 밖은 `{slug}-gu-office` 핀에 연결합니다.
+- **탄생육아 몽땅정보통 `bbs_no=13`**(육아종합지원센터 문화행사 통합 게시판): 강남구만 거르던 것을 25개 자치구 전체로 확장해 각 구의 육아종합지원센터 핀·자치구 JSON에 연결합니다(최근 180일 57건 중 강남 14건).
+- **강남구 기존 정밀 수집 보존**: 강남구청 33 · 강남구 보건소 20 · 개포1~4동 80 · 강남구육아종합지원센터 14 · 강남구 가족센터 66 · 개포도서관 10 · 보조금24(강남구) 18 = 241건이 그대로 `districts/gangnam.json`에 있습니다.
+- **기관 좌표**: 서울시청 + 25개 구청·보건소·육아종합지원센터 좌표/주소를 `maps` CLI(Kakao Map·Google Maps)로 조회해 검증했습니다(강북구청은 임시청사 창강빌딩, 강동구육아종합지원센터는 강동어린이회관 등 공식 안내 반영).
+- 기존 `docs/data/notices.json` 단일 파일은 더 이상 만들지 않습니다. 수집 시 이전 `common.json`·`districts/*.json`·`notices.json`을 기준선으로 읽어 같은 글의 상세 필드를 이어 씁니다.
 
 ## 수집 출처 (실제 공식 페이지)
 
@@ -72,7 +81,7 @@
 - 기관 칩(전체/강남구청/보건소/개포동/서울시/육아지원센터/가족센터/도서관/몽땅정보통/보조금24)·분류 칩·검색어·빠른 태그와 함께 동작하며, 1:1인 기관 칩(강남구청·보건소·서울시·육아지원센터·가족센터·도서관·몽땅정보통·보조금24)은 해당 관공서(온라인 포털 포함) 선택과 같습니다. 강남구청·보건소·서울시 핀/칩을 고르면 기존 게시판 공지와 함께 보조금24의 해당 지자체 혜택이 같이 보입니다.
 - 카드의 **📍 지도에서 보기**는 그 공지를 담당하는 관공서를 선택하고 핀으로 이동합니다(모바일은 지도 패널로 스크롤). 몽땅정보통 지원사업 카드는 담당·신청(방법+신청처 링크)·대상·기간을 보여주고, 지도 핀이 없는 온라인 포털이라 지도 버튼은 붙지 않습니다.
 
-## `docs/data/notices.json` 구조
+## `docs/data/districts/{slug}.json` · `common.json` 구조 (예: 기존 통합 478건 기준)
 
 ```json
 {
@@ -128,9 +137,12 @@
 
 ```bash
 pip install -r requirements.txt
-python3 scripts/collect.py            # 공식 사이트에서 새로 수집 → docs/data/notices.json
+python3 scripts/collect.py            # 공식 사이트에서 새로 수집 → docs/data/ (25개 구 + common + index)
 python3 -m http.server 8000 --directory docs
 # 브라우저에서 http://localhost:8000/ 열기
+
+# Playwright 검증·캡처 (로컬 또는 --url https://notice.mohading.com/)
+LD_LIBRARY_PATH=/workspace/pwlibs/usr/lib/x86_64-linux-gnu python3 scripts/verify_seoul25.py
 ```
 
 `python3 scripts/collect.py --skip-detail`로 실행하면 상세 본문 요약(강남구청·보건소 상세 페이지 요청)을
@@ -139,7 +151,7 @@ python3 -m http.server 8000 --directory docs
 ## 보조금24 Open API 연동 (`DATA_GO_KR_KEY`)
 
 행정안전부 보조금24 Open API `https://api.odcloud.kr/api/gov24/v3/serviceList` (전국 약 1만 8백 건)를
-`scripts/collect.py`의 `collect_datagokr_benefits()`가 호출해 **강남구 · 서울시 · 중앙부처의 핵심 생활 혜택 162건**을 싣습니다.
+`scripts/collect.py`의 `collect_datagokr_benefits()`가 호출해 **서울 25개 자치구 840건 + 서울시 본청 45건 + 중앙부처 핵심 생활 혜택 99건(합계 984건)**을 분류해 싣습니다(자치구 항목은 그 구 JSON, 서울시·전국은 `common.json`).
 - 인증키는 환경변수 `DATA_GO_KR_KEY`로만 읽고, 요청 파라미터에만 씁니다. 코드·JSON·README·로그에는 남기지 않으며, API 오류를 출력할 때도 예외 원문(요청 URL 포함 가능) 대신 형식 이름만 남깁니다.
 - 키가 없으면 보조금24 단계만 건너뛰고 나머지 출처는 그대로 수집합니다(`dataGoKrKeyConfigured: false`).
 - 선별 규칙(강남구 18 · 서울시 45 · 전국 99)은 위 "수집 출처" 표 아래 설명과 코드의 `GOV24_*` 상수를 참고하세요.

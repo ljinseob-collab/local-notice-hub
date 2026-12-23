@@ -1,24 +1,32 @@
-/* 강남·개포 동네 공지·혜택 모음 — 프론트엔드 (지도 연동) */
+/* 서울 25개 자치구 동네 공지·혜택 모음 — 프론트엔드 (자치구 전환 + 지도 연동) */
 (function () {
   "use strict";
 
-  var NOTICES_URL = "data/notices.json";
-  var AGENCIES_URL = "data/agencies.json";
+  var INDEX_URL = "data/districts-index.json";
+  var COMMON_URL = "data/common.json";
+  var DISTRICT_URL_PREFIX = "data/districts/";
   var PAGE_SIZE = 30;
   var MOBILE_QUERY = "(max-width: 999px)";
+  var DEFAULT_DISTRICT = "gangnam";
 
   // 위치 권한이 없거나 실패했을 때 지도의 기본 중심 (개포동 일대)
   var DEFAULT_CENTER = [37.4955, 127.0585];
 
   var state = {
-    data: null,
-    agencies: [],
-    agency: null,      // 선택된 관공서 id
+    index: null,           // districts-index.json
+    common: null,          // common.json
+    district: null,        // slug 또는 "all"
+    districtData: null,    // 현재 자치구 데이터
+    cache: {},             // slug | "all" → 데이터
+    commonIncluded: true,  // 서울시·전국 공통 포함 여부
+    data: null,            // 합쳐진 현재 공지 { notices, total, sources, generatedAt }
+    agencies: [],          // 현재 자치구 + 공통 기관
+    agency: null,          // 선택된 관공서 id
     source: "전체",
     category: "전체",
     query: "",
     shown: PAGE_SIZE,
-    user: null,        // { lat, lng, accuracy }
+    user: null,            // { lat, lng, accuracy }
     counts: {},
     mapReady: false
   };
@@ -31,6 +39,13 @@
     agencyStrip: document.getElementById("agencyStrip"),
     locationStatus: document.getElementById("locationStatus"),
     locateBtn: document.getElementById("locateBtn"),
+    pageHeading: document.getElementById("pageHeading"),
+    headEyebrow: document.getElementById("headEyebrow"),
+    headDesc: document.getElementById("headDesc"),
+    scopeNote: document.getElementById("scopeNote"),
+    districtSelect: document.getElementById("districtSelect"),
+    districtHint: document.getElementById("districtHint"),
+    commonToggle: document.getElementById("commonToggle"),
     updatedAt: document.getElementById("updatedAt"),
     totalCount: document.getElementById("totalCount"),
     sourceChips: document.getElementById("sourceChips"),
@@ -55,31 +70,6 @@
     errorState: document.getElementById("errorState"),
     retryLoad: document.getElementById("retryLoad"),
     loadMore: document.getElementById("loadMore")
-  };
-
-  var SRC_CLASS = {
-    "강남구청": "src-gangnam",
-    "강남구 보건소": "src-health",
-    "개포동 주민센터": "src-gepo",
-    "서울시": "src-seoul",
-    "강남구육아종합지원센터": "src-childcare",
-    "강남구 가족센터": "src-family",
-    "개포도서관": "src-library",
-    "탄생육아 몽땅정보통": "src-umppa",
-    "보조금24": "src-gov24"
-  };
-
-  // 기관 필터 칩(data-source) → notices.json의 source 값
-  var SOURCE_NAME = {
-    "강남구청": "강남구청",
-    "보건소": "강남구 보건소",
-    "개포동": "개포동 주민센터",
-    "서울시": "서울시",
-    "육아지원센터": "강남구육아종합지원센터",
-    "가족센터": "강남구 가족센터",
-    "도서관": "개포도서관",
-    "몽땅정보통": "탄생육아 몽땅정보통",
-    "보조금24": "보조금24"
   };
 
   var CAT_CLASS = {
@@ -124,7 +114,6 @@
     return state.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
   }
 
-  // 검색어 하나가 가리키는 동의어 묶음
   function expandToken(token) {
     return ALIASES[token] || [token];
   }
@@ -209,6 +198,46 @@
     return distanceKm(state.user.lat, state.user.lng, ag.lat, ag.lng);
   }
 
+  // ---------- 출처 표시 ----------
+  function sourceRank(s) {
+    if (/구청$/.test(s)) return 0;
+    if (s.indexOf("보건소") !== -1) return 1;
+    if (s.indexOf("주민센터") !== -1) return 2;
+    if (s.indexOf("육아종합지원센터") !== -1) return 3;
+    if (s.indexOf("가족센터") !== -1) return 4;
+    if (s.indexOf("도서관") !== -1) return 5;
+    if (s === "서울시") return 6;
+    if (s === "탄생육아 몽땅정보통") return 7;
+    if (s === "보조금24") return 8;
+    return 9;
+  }
+
+  function sourceLabel(source) {
+    if (source === "서울시") return "서울시";
+    if (source === "탄생육아 몽땅정보통") return "몽땅정보통";
+    if (source === "보조금24") return "보조금24";
+    if (source.indexOf("보건소") !== -1) return "보건소";
+    if (source.indexOf("육아종합지원센터") !== -1) return "육아지원센터";
+    if (source.indexOf("가족센터") !== -1) return "가족센터";
+    if (source.indexOf("주민센터") !== -1) return "개포동";
+    if (source.indexOf("도서관") !== -1) return "도서관";
+    if (source.indexOf("구청") !== -1) return source;
+    return source;
+  }
+
+  function srcClassFor(source) {
+    if (source === "서울시") return "src-seoul";
+    if (source.indexOf("보건소") !== -1) return "src-health";
+    if (source.indexOf("주민센터") !== -1) return "src-gepo";
+    if (source.indexOf("가족센터") !== -1) return "src-family";
+    if (source.indexOf("도서관") !== -1) return "src-library";
+    if (source.indexOf("육아종합지원센터") !== -1) return "src-childcare";
+    if (source.indexOf("구청") !== -1) return "src-gangnam";
+    if (source === "탄생육아 몽땅정보통") return "src-umppa";
+    if (source === "보조금24") return "src-gov24";
+    return "src-gangnam";
+  }
+
   // ---------- 관공서 매칭 ----------
   function agencyById(id) {
     for (var i = 0; i < state.agencies.length; i++) {
@@ -225,7 +254,7 @@
       if (ag.match.subSource && n.subSource !== ag.match.subSource) return false;
       return true;
     }
-    // 보조금24로 들어온 강남구·서울시 혜택은 agencyId로 해당 관공서 핀에 연결한다.
+    // 보조금24로 들어온 자치구·서울시 혜택은 agencyId로 해당 관공서 핀에 연결한다.
     if (n.agencyId) return n.agencyId === ag.id;
     if (!ag.match) return false;
     if (n.source !== ag.match.source) return false;
@@ -256,8 +285,7 @@
   // ---------- 필터 ----------
   function matchesSource(n, filter) {
     if (filter === "전체") return true;
-    var name = SOURCE_NAME[filter];
-    return name ? n.source === name : n.source === filter;
+    return n.source === filter;
   }
 
   function filteredNotices(opts) {
@@ -334,7 +362,7 @@
   }
 
   function cardHtml(n, tokens) {
-    var srcCls = SRC_CLASS[n.source] || "src-gangnam";
+    var srcCls = srcClassFor(n.source);
     var catCls = CAT_CLASS[n.category] || "cat-공지";
     var title = highlight(n.title, tokens);
     var summary = n.summary ? highlight(n.summary, tokens) : "";
@@ -398,8 +426,16 @@
       els.bannerDist.textContent = "내 위치를 찾으면 여기까지 거리를 알려드려요";
     }
 
-    els.bannerSite.href = ag.website;
-    if (els.bannerSite) els.bannerSite.textContent = ag.online ? "온라인 포털 열기 ↗" : "기관 홈페이지 ↗";
+    if (els.bannerSite) {
+      if (ag.website) {
+        els.bannerSite.hidden = false;
+        els.bannerSite.href = ag.website;
+        els.bannerSite.textContent = ag.online ? "온라인 포털 열기 ↗" : "기관 홈페이지 ↗";
+      } else {
+        els.bannerSite.hidden = true;
+        els.bannerSite.removeAttribute("href");
+      }
+    }
     if (els.bannerNote) {
       if (ag.note) {
         els.bannerNote.hidden = false;
@@ -478,8 +514,9 @@
   }
 
   function makePinIcon(ag) {
+    var offsetAttr = ag.offset ? ' data-offset="' + escapeHtml(ag.offset) + '"' : "";
     var html =
-      '<div class="agency-pin" data-tone="' + escapeHtml(ag.tone || "gangnam") + '" data-pos="' + escapeHtml(pinPos(ag)) + '" data-id="' + escapeHtml(ag.id) + '">' +
+      '<div class="agency-pin" data-tone="' + escapeHtml(ag.tone || "gangnam") + '" data-pos="' + escapeHtml(pinPos(ag)) + '"' + offsetAttr + ' data-id="' + escapeHtml(ag.id) + '">' +
         '<span class="pin-dot" aria-hidden="true"></span>' +
         '<span class="pin-label">' +
           '<span class="pin-name">' + escapeHtml(ag.shortName) + '</span>' +
@@ -502,6 +539,22 @@
     });
     marker.addTo(map);
     markers[ag.id] = marker;
+  }
+
+  function clearMarkers() {
+    if (!map) return;
+    Object.keys(markers).forEach(function (id) {
+      if (markers[id]) map.removeLayer(markers[id]);
+    });
+    markers = {};
+  }
+
+  function rebuildMarkers() {
+    if (!state.mapReady) return;
+    clearMarkers();
+    state.agencies.forEach(addAgencyMarker);
+    buildAgencyStrip();
+    updateAgencyStrip(state.counts);
   }
 
   function updateMarkerStates(counts) {
@@ -541,6 +594,22 @@
       if (marker) marker.setIcon(makePinIcon(ag));
     });
     updateMarkerStates(state.counts);
+  }
+
+  function syncMapAttrs() {
+    if (!map || !els.map) return;
+    try {
+      var c = map.getCenter();
+      els.map.setAttribute("data-center", c.lat.toFixed(5) + "," + c.lng.toFixed(5));
+      els.map.setAttribute("data-zoom", String(map.getZoom()));
+    } catch (e) { /* 지도 준비 전 */ }
+  }
+
+  function updateCompactPins() {
+    if (!map || !els.map) return;
+    var compact = state.district === "all" && map.getZoom() < 13;
+    els.map.classList.toggle("pins-compact", compact);
+    syncMapAttrs();
   }
 
   function setupTiles() {
@@ -638,9 +707,20 @@
     var placed = state.agencies.filter(function (a) { return !a.online && a.lat != null && a.lng != null; });
     if (!placed.length) return;
 
+    if (state.district === "all") {
+      map.fitBounds(L.latLngBounds(placed.map(function (a) { return [a.lat, a.lng]; })), {
+        paddingTopLeft: [14, 14], paddingBottomRight: [14, 14], maxZoom: 11.5
+      });
+      updateCompactPins();
+      return;
+    }
+
+    var focusPlaced = placed.filter(function (a) { return a.district !== "common"; });
+    if (!focusPlaced.length) focusPlaced = placed;
+
     if (state.user) {
       var user = state.user;
-      var sorted = placed.slice().sort(function (a, b) {
+      var sorted = focusPlaced.slice().sort(function (a, b) {
         return distanceKm(user.lat, user.lng, a.lat, a.lng) - distanceKm(user.lat, user.lng, b.lat, b.lng);
       });
       var nearest = distanceKm(user.lat, user.lng, sorted[0].lat, sorted[0].lng);
@@ -655,20 +735,36 @@
       map.fitBounds(L.latLngBounds(pts), {
         paddingTopLeft: [24, 24], paddingBottomRight: [24, 24], maxZoom: 15
       });
+      updateCompactPins();
       return;
     }
 
-    // 모바일(폴드8 336px)은 개포·강남 쪽에 맞추고 서울시청은 칩으로 이동해 본다.
-    // PC는 지도 핀이 있는 곳을 모두 한 화면에 담는다.
-    var list = isMobileLayout()
-      ? placed.filter(function (a) { return a.group !== "서울시"; })
-      : placed;
-    if (!list.length) list = placed;
-    var bounds = L.latLngBounds(list.map(function (a) { return [a.lat, a.lng]; }));
-    var pad = isMobileLayout() ? 14 : 24;
+    var bounds = L.latLngBounds(focusPlaced.map(function (a) { return [a.lat, a.lng]; }));
+    var pad = isMobileLayout() ? 14 : 20;
     map.fitBounds(bounds, {
-      paddingTopLeft: [pad, pad], paddingBottomRight: [pad, pad]
+      paddingTopLeft: [pad, pad], paddingBottomRight: [pad, pad], maxZoom: 13.5
     });
+    updateCompactPins();
+  }
+
+  function focusDistrict(slug, animate) {
+    if (!state.mapReady) return;
+    if (slug === "all") {
+      applyDefaultView();
+      return;
+    }
+    var meta = districtMeta(slug);
+    if (!meta || !meta.center || meta.center.lat == null || meta.center.lng == null) {
+      applyDefaultView();
+      return;
+    }
+    var target = [meta.center.lat, meta.center.lng];
+    if (animate) {
+      map.flyTo(target, 13, { duration: 0.5 });
+    } else {
+      map.setView(target, 13);
+    }
+    updateCompactPins();
   }
 
   function initMap() {
@@ -692,14 +788,12 @@
     });
     L.control.zoom({ position: "topright" }).addTo(map);
     if (map.attributionControl) map.attributionControl.setPrefix(false);
+    map.on("zoomend", updateCompactPins);
+    map.on("moveend", syncMapAttrs);
 
     setupTiles();
-    state.agencies.forEach(addAgencyMarker);
-    buildAgencyStrip();
-
     state.mapReady = true;
     map.invalidateSize();
-    applyDefaultView();
     return true;
   }
 
@@ -774,7 +868,7 @@
 
   function findMyLocation(isAuto) {
     if (!("geolocation" in navigator)) {
-      setLocationStatus("이 브라우저에서는 위치 기능을 지원하지 않아 개포동 일대를 기본으로 보여드려요.", "warn");
+      setLocationStatus("이 브라우저에서는 위치 기능을 지원하지 않아 기본 위치로 보여드려요.", "warn");
       return;
     }
     setLocateBusy(true);
@@ -797,11 +891,11 @@
       setLocateBusy(false);
       var msg;
       if (err && err.code === 1) {
-        msg = "위치 권한이 허용되지 않아 거리 표시 없이 개포동 일대를 기본으로 보여드려요.";
+        msg = "위치 권한이 허용되지 않아 거리 표시 없이 기본 위치로 보여드려요.";
       } else if (err && err.code === 3) {
-        msg = "위치 확인이 늦어져 개포동 일대를 기본으로 보여드려요. 잠시 후 다시 시도해 보세요.";
+        msg = "위치 확인이 늦어져 기본 위치로 보여드려요. 잠시 후 다시 시도해 보세요.";
       } else {
-        msg = "위치를 확인할 수 없어 개포동 일대를 기본으로 보여드려요.";
+        msg = "위치를 확인할 수 없어 기본 위치로 보여드려요.";
       }
       setLocationStatus(msg, "warn");
       if (!isAuto && state.mapReady && !state.user) applyDefaultView();
@@ -814,7 +908,6 @@
   }
 
   var countFromLastRender = 0;
-
 
   // ---------- 렌더 ----------
   function updateChipStates() {
@@ -831,6 +924,10 @@
     Array.prototype.forEach.call(document.querySelectorAll(".quick-tag"), function (b) {
       b.classList.toggle("active", b.getAttribute("data-q") === state.query.trim());
     });
+    if (els.commonToggle) {
+      els.commonToggle.classList.toggle("active", state.commonIncluded);
+      els.commonToggle.setAttribute("aria-pressed", state.commonIncluded ? "true" : "false");
+    }
     els.clearSearch.hidden = state.query === "";
     els.resetFilters.hidden = !hasActiveFilter();
   }
@@ -841,7 +938,7 @@
 
     var tokens = expandTokens(getTokens());
     var results = filteredNotices();
-    var total = state.data.total || state.data.notices.length;
+    var total = state.data.notices.length;
     var ag = state.agency ? agencyById(state.agency) : null;
 
     state.counts = agencyCounts();
@@ -879,7 +976,7 @@
     }
   }
 
-  // ---------- 데이터 로드 ----------
+  // ---------- 자치구 데이터 ----------
   function fetchJson(url) {
     return fetch(url, { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
@@ -887,34 +984,273 @@
     });
   }
 
-  function load() {
-    els.errorState.hidden = true;
-    Promise.all([
-      fetchJson(NOTICES_URL),
-      fetchJson(AGENCIES_URL).catch(function (err) {
-        console.warn("관공서 데이터 로드 실패:", err);
-        return null;
-      })
-    ]).then(function (res) {
-      var data = res[0];
-      var agencyData = res[1];
-      if (!data || !Array.isArray(data.notices)) throw new Error("잘못된 데이터 형식");
+  function districtMeta(slug) {
+    if (!state.index || !state.index.districts) return null;
+    for (var i = 0; i < state.index.districts.length; i++) {
+      if (state.index.districts[i].slug === slug) return state.index.districts[i];
+    }
+    return null;
+  }
 
-      state.data = data;
-      if (agencyData && Array.isArray(agencyData.agencies)) {
-        state.agencies = agencyData.agencies;
+  function sortNotices(list) {
+    return list.slice().sort(function (a, b) {
+      var ga = a.hideDate ? 0 : 1, gb = b.hideDate ? 0 : 1;
+      if (ga !== gb) return ga - gb;
+      if (a.publishedAt !== b.publishedAt) return a.publishedAt < b.publishedAt ? 1 : -1;
+      var ra = a.rank || 0, rb = b.rank || 0;
+      if (ra !== rb) return rb - ra;
+      return a.id < b.id ? 1 : (a.id > b.id ? -1 : 0);
+    });
+  }
+
+  function combineDataset() {
+    var notices = [];
+    var agencies = [];
+    var sourceMap = {};
+    if (state.districtData) {
+      (state.districtData.notices || []).forEach(function (n) {
+        notices.push(n);
+        sourceMap[n.source] = true;
+      });
+      (state.districtData.agencies || []).forEach(function (a) {
+        if (!agencies.some(function (x) { return x.id === a.id; })) agencies.push(a);
+      });
+    }
+    if (state.common && state.commonIncluded) {
+      (state.common.notices || []).forEach(function (n) {
+        notices.push(n);
+        sourceMap[n.source] = true;
+      });
+      (state.common.agencies || []).forEach(function (a) {
+        if (!agencies.some(function (x) { return x.id === a.id; })) agencies.push(a);
+      });
+    }
+    var sources = Object.keys(sourceMap).sort(function (a, b) {
+      return sourceRank(a) - sourceRank(b) || (a < b ? -1 : (a > b ? 1 : 0));
+    });
+    state.data = {
+      notices: sortNotices(notices),
+      total: notices.length,
+      sources: sources,
+      generatedAt: (state.districtData && state.districtData.generatedAt) ||
+        (state.common && state.common.generatedAt) || ""
+    };
+    state.agencies = agencies;
+  }
+
+  function buildSourceChips() {
+    var sources = (state.data && state.data.sources) || [];
+    var html = '<button type="button" class="chip' + (state.source === "전체" ? " active" : "") +
+      '" data-source="전체" aria-pressed="' + (state.source === "전체" ? "true" : "false") + '">전체</button>';
+    sources.forEach(function (s) {
+      var on = state.source === s;
+      html += '<button type="button" class="chip' + (on ? " active" : "") + '" data-source="' + escapeHtml(s) +
+        '" aria-pressed="' + (on ? "true" : "false") + '">' + escapeHtml(sourceLabel(s)) + '</button>';
+    });
+    els.sourceChips.innerHTML = html;
+  }
+
+  function populateDistrictSelect() {
+    if (!els.districtSelect || !state.index) return;
+    var html = "";
+    state.index.districts.forEach(function (d) {
+      var cnt = d.counts && d.counts.total != null ? " (" + d.counts.total + "건)" : "";
+      html += '<option value="' + escapeHtml(d.slug) + '">' + escapeHtml(d.name + cnt) + '</option>';
+    });
+    html += '<option value="all">서울 전체 (25개 자치구)</option>';
+    els.districtSelect.innerHTML = html;
+  }
+
+  function updateHeader() {
+    if (!state.index || !state.data) return;
+    var slug = state.district;
+    var dmeta = slug === "all" ? null : districtMeta(slug);
+    var total = state.data.notices.length;
+    els.updatedAt.textContent = formatGeneratedAt(state.data.generatedAt || state.index.generatedAt);
+    els.totalCount.textContent = String(total);
+
+    var heading, eyebrow, desc, title, metaDesc;
+    if (slug === "all") {
+      heading = "서울 25개 자치구 동네 공지·혜택 모음";
+      eyebrow = "SEOUL 25 DISTRICTS · ALL";
+      desc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공식 게시판·Open API를 한 곳에 모았습니다. 지역 선택에서 자치구를 고르면 그 구만 빠르게 불러옵니다.";
+      title = "서울 25개 자치구 동네 공지·혜택 모음 — 구청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
+      metaDesc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공지·행사·혜택을 한 곳에서.";
+      els.scopeNote.textContent = "서울 전체 " + total + "건";
+      if (els.districtHint) els.districtHint.textContent = "서울 25개 자치구 전체 보기 · 지도를 확대하면 핀 이름이 보여요";
+    } else if (dmeta) {
+      heading = slug === "gangnam" ? "강남·개포 동네 공지·혜택 모음" : (dmeta.name + " 동네 공지·혜택 모음");
+      eyebrow = slug === "gangnam" ? "SEOUL 25 DISTRICTS · GANGNAM · GAEPO" : ("SEOUL 25 DISTRICTS · " + dmeta.name);
+      var agNames = (state.districtData && state.districtData.agencies ? state.districtData.agencies : [])
+        .map(function (a) { return a.name; });
+      var commonNames = (state.commonIncluded && state.common && state.common.agencies)
+        ? state.common.agencies.map(function (a) { return a.name; }) : [];
+      desc = agNames.concat(commonNames).join(" · ") +
+        "의 공식 게시판·Open API를 한 곳에 모았습니다. 카드에서 담당 관공서 · 신청처 · 대상 · 기간을 확인하고, 지도의 관공서 핀을 누르면 그 기관의 소식만 골라 볼 수 있어요.";
+      title = dmeta.name + " 동네 공지·혜택 모음 — " + dmeta.name + "청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
+      metaDesc = dmeta.name + "청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 최신 공지·행사·혜택을 담당 관공서·신청처·대상·기간과 함께 모아 봅니다.";
+      var own = state.districtData && state.districtData.total != null ? state.districtData.total : 0;
+      var commonCount = (state.commonIncluded && state.common && state.common.total != null) ? state.common.total : 0;
+      els.scopeNote.textContent = dmeta.name + " " + own + "건" +
+        (state.commonIncluded ? (" + 공통 " + commonCount + "건") : " · 공통 제외");
+      if (els.districtHint) {
+        els.districtHint.textContent = dmeta.name + " · 구청·보건소·육아종합지원센터" +
+          (slug === "gangnam" ? " · 개포동" : "");
       }
+    }
+    if (!heading) return;
+    els.pageHeading.textContent = heading;
+    els.headEyebrow.textContent = eyebrow;
+    els.headDesc.textContent = desc;
+    document.title = title;
+    var md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute("content", metaDesc);
+    var ogt = document.querySelector('meta[property="og:title"]');
+    if (ogt) ogt.setAttribute("content", heading + " | notice.mohading.com");
+    var ogd = document.querySelector('meta[property="og:description"]');
+    if (ogd) ogd.setAttribute("content", metaDesc);
+  }
 
-      els.updatedAt.textContent = formatGeneratedAt(data.generatedAt);
-      els.totalCount.textContent = String(data.total != null ? data.total : data.notices.length);
+  function applyDataset() {
+    combineDataset();
+    if (state.agency && !agencyById(state.agency)) {
+      state.agency = null;
+      state.source = "전체";
+    }
+    if (state.source !== "전체" && state.data.sources.indexOf(state.source) === -1) {
+      state.source = "전체";
+    }
+    buildSourceChips();
+    updateHeader();
+    if (state.mapReady) rebuildMarkers();
+    updateChipStates();
+  }
 
-      if (state.agencies.length) {
-        initMap();
-      } else if (els.mapPanel) {
-        els.mapPanel.hidden = true;
+  function loadDistrictData(slug) {
+    if (state.cache[slug]) return Promise.resolve(state.cache[slug]);
+    if (slug === "all") {
+      var tasks = state.index.districts.map(function (d) {
+        if (state.cache[d.slug]) return Promise.resolve(state.cache[d.slug]);
+        return fetchJson(DISTRICT_URL_PREFIX + d.slug + ".json").then(function (data) {
+          state.cache[d.slug] = data;
+          return data;
+        });
+      });
+      return Promise.all(tasks).then(function (list) {
+        var notices = [];
+        var agencies = [];
+        list.forEach(function (d) {
+          (d.notices || []).forEach(function (n) { notices.push(n); });
+          (d.agencies || []).forEach(function (a) { agencies.push(a); });
+        });
+        var combined = {
+          slug: "all",
+          name: "서울 전체",
+          generatedAt: state.index.generatedAt,
+          total: notices.length,
+          notices: notices,
+          agencies: agencies
+        };
+        state.cache.all = combined;
+        return combined;
+      });
+    }
+    return fetchJson(DISTRICT_URL_PREFIX + slug + ".json").then(function (data) {
+      state.cache[slug] = data;
+      return data;
+    });
+  }
+
+  function updateUrl(slug) {
+    try {
+      var url = new URL(window.location.href);
+      if (slug === DEFAULT_DISTRICT) url.searchParams.delete("district");
+      else url.searchParams.set("district", slug);
+      var qs = url.searchParams.toString();
+      window.history.replaceState(null, "", url.pathname + (qs ? "?" + qs : "") + url.hash);
+    } catch (e) { /* URL API 미지원 시 생략 */ }
+  }
+
+  function initialDistrictFromUrl() {
+    var val = "";
+    try {
+      val = (new URLSearchParams(window.location.search).get("district") || "").trim();
+    } catch (e) { val = ""; }
+    if (!val) return DEFAULT_DISTRICT;
+    if (val === "all" || val === "서울전체" || val === "서울") return "all";
+    if (districtMeta(val)) return val;
+    var ds = (state.index && state.index.districts) || [];
+    for (var i = 0; i < ds.length; i++) {
+      if (ds[i].name === val || ds[i].shortName === val) return ds[i].slug;
+    }
+    return DEFAULT_DISTRICT;
+  }
+
+  function selectDistrict(slug, opts) {
+    opts = opts || {};
+    if (!state.index) return;
+    if (slug !== "all" && !districtMeta(slug)) slug = DEFAULT_DISTRICT;
+    if (!opts.force && state.district === slug) return;
+
+    els.resultSummary.textContent = "공지를 불러오는 중…";
+    if (els.districtSelect) els.districtSelect.disabled = true;
+    state.district = slug;
+
+    loadDistrictData(slug).then(function (data) {
+      state.districtData = data;
+      if (!opts.keepFilters) {
+        state.agency = null;
+        state.source = "전체";
+        state.category = "전체";
+        state.query = "";
+        els.searchInput.value = "";
+      }
+      state.shown = PAGE_SIZE;
+      if (els.districtSelect) {
+        els.districtSelect.value = slug;
+        els.districtSelect.disabled = false;
+      }
+      applyDataset();
+      if (state.mapReady) {
+        if (opts.initial) applyDefaultView();
+        else focusDistrict(slug, true);
       }
       render(true);
-      autoLocateIfGranted();
+      updateUrl(slug);
+    }).catch(function (err) {
+      console.error("지역 데이터 로드 실패:", err);
+      if (els.districtSelect) els.districtSelect.disabled = false;
+      els.resultSummary.textContent = "공지 데이터를 불러오지 못했어요.";
+      els.errorState.hidden = false;
+    });
+  }
+
+  // ---------- 초기 로드 ----------
+  function load() {
+    els.errorState.hidden = true;
+    Promise.all([fetchJson(INDEX_URL), fetchJson(COMMON_URL)]).then(function (res) {
+      state.index = res[0];
+      state.common = res[1];
+      if (!state.index || !Array.isArray(state.index.districts)) throw new Error("잘못된 지역 색인 형식");
+      if (!state.common || !Array.isArray(state.common.notices)) throw new Error("잘못된 공통 데이터 형식");
+
+      populateDistrictSelect();
+      initMap();
+
+      var slug = initialDistrictFromUrl();
+      state.district = slug;
+      if (els.districtSelect) els.districtSelect.value = slug;
+      return loadDistrictData(slug).then(function (data) {
+        state.districtData = data;
+        applyDataset();
+        if (state.mapReady) {
+          rebuildMarkers();
+          applyDefaultView();
+        }
+        render(true);
+        updateUrl(slug);
+        autoLocateIfGranted();
+      });
     }).catch(function (err) {
       console.error("공지 데이터 로드 실패:", err);
       els.updatedAt.textContent = "불러오기 실패";
@@ -942,6 +1278,20 @@
   }
 
   // ---------- 이벤트 ----------
+  if (els.districtSelect) {
+    els.districtSelect.addEventListener("change", function () {
+      selectDistrict(els.districtSelect.value);
+    });
+  }
+
+  if (els.commonToggle) {
+    els.commonToggle.addEventListener("click", function () {
+      state.commonIncluded = !state.commonIncluded;
+      applyDataset();
+      render(true);
+    });
+  }
+
   els.sourceChips.addEventListener("click", function (e) {
     var b = e.target.closest("button[data-source]");
     if (!b) return;
@@ -950,13 +1300,14 @@
 
     var group = agenciesForSource(src);
     if (group.length === 1) {
-      // 강남구청·보건소·서울시 칩은 해당 관공서 선택과 같다.
+      // 구청·보건소·육아지원센터·서울시 칩은 해당 관공서 선택과 같다.
       state.agency = group[0].id;
       render(true);
       updateAgencyStrip(state.counts);
       updateMarkerStates(state.counts);
       scrollChipIntoView(group[0].id);
-      if (state.mapReady && group[0].lat != null && !map.getBounds().contains([group[0].lat, group[0].lng])) {
+      if (state.mapReady && group[0].lat != null && !group[0].online &&
+          !map.getBounds().contains([group[0].lat, group[0].lng])) {
         map.flyTo([group[0].lat, group[0].lng], Math.max(map.getZoom(), 14), { duration: 0.45 });
       }
       return;
@@ -967,10 +1318,13 @@
     updateAgencyStrip(state.counts);
     updateMarkerStates(state.counts);
 
-    if (src === "개포동" && state.mapReady && group.length) {
-      map.fitBounds(L.latLngBounds(group.map(function (a) { return [a.lat, a.lng]; })), {
-        paddingTopLeft: [30, 30], paddingBottomRight: [30, 30], maxZoom: 14
-      });
+    if (group.length > 1 && state.mapReady) {
+      var placed = group.filter(function (a) { return a.lat != null && a.lng != null; });
+      if (placed.length) {
+        map.fitBounds(L.latLngBounds(placed.map(function (a) { return [a.lat, a.lng]; })), {
+          paddingTopLeft: [30, 30], paddingBottomRight: [30, 30], maxZoom: 14
+        });
+      }
     }
   });
 

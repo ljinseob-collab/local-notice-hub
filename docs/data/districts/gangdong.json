@@ -1,0 +1,218 @@
+{
+ "generatedAt": "2026-12-23T19:41:22+09:00",
+ "scope": "gangdong",
+ "name": "강동구",
+ "code": "11740",
+ "total": 7,
+ "sources": [
+  "보조금24"
+ ],
+ "categories": [
+  "공지",
+  "행사·이벤트",
+  "혜택·지원",
+  "육아·보건"
+ ],
+ "counts": {
+  "보조금24": 7
+ },
+ "latest": {
+  "보조금24": "2026-12-23"
+ },
+ "categoryCounts": {
+  "공지": 0,
+  "행사·이벤트": 0,
+  "혜택·지원": 7,
+  "육아·보건": 0
+ },
+ "windowDays": 180,
+ "agencies": [
+  {
+   "id": "gangdong-gu-office",
+   "name": "강동구청",
+   "shortName": "강동구청",
+   "group": "강동구청",
+   "match": {
+    "source": "강동구청"
+   },
+   "address": "서울 강동구 성내로 25",
+   "lat": 37.5301933,
+   "lng": 127.1237925,
+   "tone": "gangnam",
+   "district": "gangdong",
+   "phone": "1577-1188",
+   "website": "http://www.gangdong.go.kr/",
+   "mapUrl": "http://place.map.kakao.com/10121607",
+   "googleMapsUrl": "https://maps.google.com/?cid=2665564053302927011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "labelPos": "right",
+   "labelPosMobile": "right"
+  },
+  {
+   "id": "gangdong-health-center",
+   "name": "강동구 보건소",
+   "shortName": "보건소",
+   "group": "강동구 보건소",
+   "match": {
+    "source": "강동구 보건소"
+   },
+   "address": "서울 강동구 성내로 45",
+   "lat": 37.5292688,
+   "lng": 127.1256147,
+   "tone": "health",
+   "district": "gangdong",
+   "phone": "02-3425-8500",
+   "website": "http://www.gangdong.go.kr/",
+   "mapUrl": "http://place.map.kakao.com/18267881",
+   "labelPos": "left",
+   "labelPosMobile": "left"
+  },
+  {
+   "id": "gangdong-childcare-center",
+   "name": "강동구육아종합지원센터",
+   "shortName": "육아지원센터",
+   "group": "강동구육아종합지원센터",
+   "match": {
+    "source": "강동구육아종합지원센터"
+   },
+   "address": "서울특별시 강동구 성내로6길 16 (강동어린이회관)",
+   "lat": 37.5291865,
+   "lng": 127.1224185,
+   "tone": "child",
+   "district": "gangdong",
+   "phone": "02-486-3556",
+   "website": "https://www.gdkids.or.kr:8443/front/user/main.do",
+   "mapUrl": "http://place.map.kakao.com/12186372",
+   "googleMapsUrl": "https://maps.google.com/?cid=6588690522257863990",
+   "note": "강동어린이회관 1층",
+   "labelPos": "right",
+   "labelPosMobile": "right"
+  }
+ ],
+ "notices": [
+  {
+   "id": "gov24-324000000107",
+   "title": "다자녀특별장려금 지원",
+   "source": "보조금24",
+   "subSource": "강동구 · 임신·출산",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001558&bnefType=all&svcId=324000000107",
+   "summary": "강동구 거주하는 세자녀이상 가정에 지속적인 양육지원",
+   "office": "서울특별시 강동구 가족정책과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000002614,
+   "apply_method": "방문 신청",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001558&bnefType=all&svcId=324000000107",
+   "target": "막내가 만 6세 미만인 다자녀가정 중 세자녀가정은 세대당 월 10만원, 네자녀 이상 가정은 세대당 월 20만원 지원",
+   "period": "상시 신청"
+  },
+  {
+   "id": "gov24-324000000319",
+   "title": "강동구 구민안전보험",
+   "source": "보조금24",
+   "subSource": "강동구 · 행정·안전",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128742&bnefType=all&svcId=324000000319",
+   "summary": "재난이나 그밖의 각종 사고로 피해가 발생한 경우 그 피해를 보상",
+   "office": "서울특별시 강동구 재난안전과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000001765,
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128742&bnefType=all&svcId=324000000319",
+   "target": "지역 주민 모두",
+   "period": "상시 신청"
+  },
+  {
+   "id": "gov24-324000000103",
+   "title": "취약계층 예방접종 지원",
+   "source": "보조금24",
+   "subSource": "강동구 · 보건·의료",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001532&bnefType=all&svcId=324000000103",
+   "summary": "취약계층에게 인플루엔자, 대상포진 무료예방접종 지원",
+   "office": "서울특별시 강동구 보건행정과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000001712,
+   "apply_method": "정부24 온라인 신청 · 신청 불필요",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001532&bnefType=all&svcId=324000000103",
+   "target": "취약계층에게 인플루엔자, 대상포진 무료예방접종 지원",
+   "period": "신청 불필요"
+  },
+  {
+   "id": "gov24-324000000106",
+   "title": "입학축하금 지원",
+   "source": "보조금24",
+   "subSource": "강동구 · 보육·교육",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001535&bnefType=all&svcId=324000000106",
+   "summary": "넷째 이상 자녀가 초·중·고 입학시 입학축하금 50만원 지원",
+   "office": "서울특별시 강동구 가족정책과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000001597,
+   "apply_method": "방문 신청",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001535&bnefType=all&svcId=324000000106",
+   "target": "강동구에 넷째 이상 입학대상 자녀와 주민등록상 동일세대를 구성하는 다자녀 가정의 넷째 이상 자녀가 초중고등학교에 입학하는 가정",
+   "period": "입학 후 1년 이내 신청"
+  },
+  {
+   "id": "gov24-324000000105",
+   "title": "배움나눔사업",
+   "source": "보조금24",
+   "subSource": "강동구 · 보육·교육",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001534&bnefType=all&svcId=324000000105",
+   "summary": "저소득가정 청소년에게 학원 수강권 및 교재비 지원",
+   "office": "서울특별시 강동구 복지정책과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000001429,
+   "apply_method": "방문 신청",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001534&bnefType=all&svcId=324000000105",
+   "target": "관내 법정 저소득 가정 - 교육급여 수급자, 법정 한부모가정, 초중고학생교육비 지원 대상자",
+   "period": "상시 신청"
+  },
+  {
+   "id": "gov24-324000000115",
+   "title": "국가보훈대상자 보훈수당 및 위문금 지급",
+   "source": "보조금24",
+   "subSource": "강동구 · 생활안정",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005708&bnefType=all&svcId=324000000115",
+   "summary": "국가보훈대상자에게 정기적인 보훈수당 및 위문금 지급",
+   "office": "서울특별시 강동구 복지정책과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000001391,
+   "apply_method": "방문 신청",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005708&bnefType=all&svcId=324000000115",
+   "target": "강동구 거주 수급자격요건을 갖춘 국가보훈대상자",
+   "period": "상시 신청"
+  },
+  {
+   "id": "gov24-324000000111",
+   "title": "입양축하금 지원",
+   "source": "보조금24",
+   "subSource": "강동구 · 임신·출산",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-23",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004270&bnefType=all&svcId=324000000111",
+   "summary": "아동입양자에게 입양축하금 지급",
+   "office": "서울특별시 강동구 아동청소년과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000001055,
+   "apply_method": "방문 신청",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004270&bnefType=all&svcId=324000000111",
+   "target": "국내입양에 관한 특별법에 따라 만18세 미만의 아동을 입양한 가정 - 입양 신고일 기준 6개월 이상 계속 우리구에 주민등록을 두고 실제 거주하고 있는 입양가정 (장애아동의 경우 장애증명서 및…",
+   "period": "상시 신청"
+  }
+ ]
+}

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>강남·개포 동네 공지·혜택 모음 — 구청·보건소·주민센터·육아지원센터·가족센터·도서관·서울시·보조금24 | notice.mohading.com</title>
-<meta name="description" content="강남구청·강남구 보건소·개포1~4동 주민센터·서울시·강남구육아종합지원센터·강남구 가족센터·개포도서관·탄생육아 몽땅정보통·보조금24의 공지, 행사·이벤트, 혜택·지원, 육아·보건 소식을 한 곳에서 모아 보고, 담당 관공서·신청처·대상·기간을 확인해 지도에서 관공서를 눌러 그 기관 소식만 골라 보는 무료 서비스.">
+<title>서울 25개 자치구 동네 공지·혜택 모음 — 구청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com</title>
+<meta name="description" content="서울 25개 자치구(강남구·서초구·송파구·마포구 등) 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공지, 행사·이벤트, 혜택·지원, 육아·보건 소식을 한 곳에서 모아 보고, 담당 관공서·신청처·대상·기간을 확인해 지도에서 관공서를 눌러 그 기관 소식만 골라 보는 무료 서비스.">
 <link rel="canonical" href="https://notice.mohading.com/">
 <meta name="theme-color" content="#f5f6f8">
-<meta property="og:title" content="강남·개포 동네 공지·혜택 모음 | notice.mohading.com">
-<meta property="og:description" content="강남구청, 강남구 보건소, 개포동 주민센터, 서울시, 육아종합지원센터, 가족센터, 개포도서관, 탄생육아 몽땅정보통, 보조금24의 최신 공지·행사·혜택을 담당 관공서·신청처·대상·기간과 함께 지도에서 관공서별로 모아 봅니다.">
+<meta property="og:title" content="서울 25개 자치구 동네 공지·혜택 모음 | notice.mohading.com">
+<meta property="og:description" content="서울 25개 자치구 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 최신 공지·행사·혜택을 담당 관공서·신청처·대상·기간과 함께 지도에서 관공서별로 모아 봅니다. 기본 지역은 강남구입니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://notice.mohading.com/">
 <meta property="og:site_name" content="모하딩">
@@ -33,16 +33,25 @@
 <header class="site-head">
   <div class="wrap">
     <div class="head-top">
-      <p class="eyebrow">GANGNAM · GAEPO · SEOUL</p>
+      <p class="eyebrow" id="headEyebrow">SEOUL 25 DISTRICTS · GANGNAM · GAEPO</p>
       <span class="proto-badge">공식 게시판 자동 수집</span>
     </div>
-    <h1>강남·개포 동네 공지·혜택 모음</h1>
+    <h1 id="pageHeading">강남·개포 동네 공지·혜택 모음</h1>
+    <div class="district-picker" id="districtPicker">
+      <label class="district-label" for="districtSelect"><span aria-hidden="true">🗺️</span> 지역 선택</label>
+      <select id="districtSelect" class="district-select" aria-label="서울 자치구 선택">
+        <option value="gangnam">강남구</option>
+      </select>
+      <span class="district-hint" id="districtHint">서울 25개 자치구 · 구청·보건소·육아종합지원센터</span>
+    </div>
     <p class="head-meta">
       <span>마지막 수집 <strong id="updatedAt">불러오는 중…</strong></span>
       <span class="dot" aria-hidden="true">·</span>
       <span>전체 <strong id="totalCount">–</strong>건</span>
+      <span class="dot" aria-hidden="true">·</span>
+      <span id="scopeNote">불러오는 중…</span>
     </p>
-    <p class="head-desc">강남구청 · 강남구 보건소 · 개포1~4동 주민센터 · 서울시 · 강남구육아종합지원센터 · 강남구 가족센터 · 개포도서관 · 탄생육아 몽땅정보통 · 보조금24의 공식 게시판·Open API를 한 곳에 모았습니다. 카드에서 담당 관공서 · 신청처 · 대상 · 기간을 확인하고, 지도의 관공서 핀을 누르면 그 기관의 소식만 골라 볼 수 있어요.</p>
+    <p class="head-desc" id="headDesc">강남구청 · 강남구 보건소 · 개포1~4동 주민센터 · 서울시 · 강남구육아종합지원센터 · 강남구 가족센터 · 개포도서관 · 탄생육아 몽땅정보통 · 보조금24의 공식 게시판·Open API를 한 곳에 모았습니다. 카드에서 담당 관공서 · 신청처 · 대상 · 기간을 확인하고, 지도의 관공서 핀을 누르면 그 기관의 소식만 골라 볼 수 있어요.</p>
   </div>
 </header>
 
@@ -60,7 +69,7 @@
         </div>
 
         <div class="map-wrap">
-          <div id="map" class="map-canvas" role="application" aria-label="강남·개포 주변 관공서 위치 지도"></div>
+          <div id="map" class="map-canvas" role="application" aria-label="서울 자치구 관공서 위치 지도"></div>
           <p class="map-notice" id="mapNotice" role="status" hidden></p>
         </div>
 
@@ -76,15 +85,13 @@
           <span class="filter-label" id="sourceLabel">기관</span>
           <div class="chips" role="group" aria-labelledby="sourceLabel" id="sourceChips">
             <button type="button" class="chip active" data-source="전체" aria-pressed="true">전체</button>
-            <button type="button" class="chip" data-source="강남구청" aria-pressed="false">강남구청</button>
-            <button type="button" class="chip" data-source="보건소" aria-pressed="false">보건소</button>
-            <button type="button" class="chip" data-source="개포동" aria-pressed="false">개포동</button>
-            <button type="button" class="chip" data-source="서울시" aria-pressed="false">서울시</button>
-            <button type="button" class="chip" data-source="육아지원센터" aria-pressed="false">육아지원센터</button>
-            <button type="button" class="chip" data-source="가족센터" aria-pressed="false">가족센터</button>
-            <button type="button" class="chip" data-source="도서관" aria-pressed="false">도서관</button>
-            <button type="button" class="chip" data-source="몽땅정보통" aria-pressed="false">몽땅정보통</button>
-            <button type="button" class="chip" data-source="보조금24" aria-pressed="false">보조금24</button>
+          </div>
+        </div>
+
+        <div class="filter-group common-toggle-group">
+          <span class="filter-label" id="commonLabel">공통</span>
+          <div class="chips" role="group" aria-labelledby="commonLabel">
+            <button type="button" class="chip chip-toggle active" id="commonToggle" aria-pressed="true">서울시·전국 공통 포함</button>
           </div>
         </div>
 
@@ -171,13 +178,13 @@
   <div class="wrap">
     <h2>이 사이트는</h2>
     <p class="foot-intro">
-      <strong>notice.mohading.com</strong>은 강남구청 · 강남구 보건소 · 개포1~4동 주민센터 · 서울시 · 강남구육아종합지원센터 · 강남구 가족센터 · 개포도서관 · 탄생육아 몽땅정보통이 공개한 공식 게시판의 최신 글과 보조금24 Open API의 강남구·서울시·전국(중앙부처) 혜택을 한곳에 모아 보여주는 무료 서비스입니다.
+      <strong>notice.mohading.com</strong>은 서울시 25개 자치구의 구청 · 보건소 · 육아종합지원센터가 공개한 공식 게시판·행사 글과 서울시 · 탄생육아 몽땅정보통의 공지, 보조금24 Open API의 25개 자치구·서울시·전국(중앙부처) 혜택을 한곳에 모아 보여주는 무료 서비스입니다. 기본 화면은 강남구이며, 위쪽 <strong>지역 선택</strong>에서 다른 자치구나 서울 전체를 고를 수 있습니다.
       최근 180일 안에 올라온 공지·행사·혜택·육아·보건 소식을 기관별·분류별로 거르고, 카드의 담당 관공서 · 신청처 · 대상 · 기간과 <strong>📍 지도에서 보기</strong> · 지도의 관공서 핀으로 그 기관 소식만 따로 볼 수 있습니다. 회원가입도 결제도 없습니다.
     </p>
     <ul class="foot-guide">
       <li><strong>지도에서 찾기</strong> — 관공서 핀을 누르면 그 기관의 소식만 모아 보여주고, 카드의 <strong>📍 지도에서 보기</strong>를 누르면 해당 관공서 핀으로 이동합니다. <strong>📍 내 위치 찾기</strong>를 누르면 각 관공서까지의 거리도 표시됩니다.</li>
       <li><strong>어디서 신청하나요</strong> — 카드에 담당 기관·부서, 신청처(온라인·방문), 대상, 기간이 원문에 적혀 있을 때만 표시합니다. 비어 있는 항목은 숨깁니다.</li>
-      <li><strong>골라 보기</strong> — 위쪽 기관·분류 칩과 검색창으로 원하는 소식만 추릴 수 있고, 빠른 검색으로 ‘아기·접종·지원·축제·무료·공연’을 바로 찾을 수 있습니다.</li>
+      <li><strong>지역·기관 골라 보기</strong> — 위쪽 <strong>지역 선택</strong>에서 서울 25개 자치구나 서울 전체를 고르면 지도와 기관 칩이 그 구 기준으로 바뀝니다. 기관·분류 칩과 검색창으로 원하는 소식만 추릴 수 있고, 빠른 검색으로 ‘아기·접종·지원·축제·무료·공연’을 바로 찾을 수 있습니다.</li>
       <li><strong>신청·확인은 원문에서</strong> — 카드의 <strong>원문 보기 ↗</strong>를 누르면 기관 공식 페이지로 이동합니다. 접수 기간과 조건은 반드시 원문에서 확인해 주세요.</li>
     </ul>
 
@@ -194,10 +201,10 @@
       <li><a href="https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/list.do?mid=gngfamily_notice" target="_blank" rel="noopener">강남구 가족센터 공지사항 ↗</a></li>
       <li><a href="https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/list.do?mid=gngfamily_program" target="_blank" rel="noopener">강남구 가족센터 프로그램 안내 ↗</a></li>
       <li><a href="https://gplib.sen.go.kr/gplib/board/index.do?manage_idx=145&amp;menu_idx=25" target="_blank" rel="noopener">개포도서관 공지사항 ↗</a></li>
-      <li><a href="https://umppa.seoul.go.kr/hmpg/kium/cult/bordContListPage.do?bbs_no=13" target="_blank" rel="noopener">서울시 육아종합지원센터 문화행사(강남구 글) ↗</a></li>
+      <li><a href="https://umppa.seoul.go.kr/hmpg/kium/cult/bordContListPage.do?bbs_no=13" target="_blank" rel="noopener">서울시 육아종합지원센터 문화행사(25개 자치구 글) ↗</a></li>
       <li><a href="https://umppa.seoul.go.kr/hmpg/info/noti/bordContListPage.do?bbs_no=1" target="_blank" rel="noopener">탄생육아 몽땅정보통 공지사항 ↗</a></li>
       <li><a href="https://umppa.seoul.go.kr/hmpg/sprt/bzin/bzmgComtList.do" target="_blank" rel="noopener">탄생육아 몽땅정보통 지원사업신청 ↗</a></li>
-      <li><a href="https://plus.gov.kr/portal/benefitV2/" target="_blank" rel="noopener">보조금24 (정부24) — 강남구·서울시·전국 혜택 Open API ↗</a></li>
+      <li><a href="https://plus.gov.kr/portal/benefitV2/" target="_blank" rel="noopener">보조금24 (정부24) — 서울 25개 자치구·서울시·전국 혜택 Open API ↗</a></li>
     </ul>
 
     <h2>혜택·지원 더 찾아보기</h2>
@@ -212,10 +219,11 @@
     <p class="foot-note">
       이 페이지는 각 기관이 공개한 공식 게시판의 제목·요약을 자동으로 모아 보여주는 무료 서비스입니다.
       내용의 최종 확인과 신청은 카드의 <strong>원문 보기 ↗</strong> 공식 페이지에서 해 주세요.
-      최근 180일 안에 게시된 글만 싣고, 같은 글이 강남구청과 보건소에 함께 올라온 경우 보건소 1건으로 표시합니다.
-      보조금24 Open API 항목은 전국 1만여 건 중 강남구·서울시·중앙부처의 실생활(임신·출산·육아·가족·청년·주거·생활) 혜택만 선별해 실었습니다.
+      최근 180일 안에 게시된 글만 싣고, 강남구청과 보건소에 같은 글이 함께 올라온 경우 보건소 1건으로 표시합니다.
+      보조금24 Open API 항목은 전국 1만여 건 중 서울 25개 자치구 전체와 서울시 본청, 중앙부처 실생활 혜택을 분류해 실었습니다(자치구별 데이터는 선택한 구만 따로 불러옵니다).
+      서울시청·탄생육아 몽땅정보통 공지와 보조금24의 서울시·전국 혜택은 <strong>서울시·전국 공통 포함</strong>으로 함께 보거나 끌 수 있습니다.
       수집 시점에 따라 실제 게시판과 차이가 있을 수 있습니다.
-      지도 배경 © OpenStreetMap contributors, 관공서 위치·주소는 Kakao Map 기준입니다.
+      지도 배경 © OpenStreetMap contributors, 관공서 위치·주소는 Kakao Map·Google Maps 기준입니다.
     </p>
 
     <nav class="foot-nav" aria-label="모하딩 사이트 안내">
