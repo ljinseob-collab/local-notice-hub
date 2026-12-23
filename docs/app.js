@@ -1073,19 +1073,19 @@
 
     // 제목: 기본 '/'·서울 전체 = '서울 동네 공지·혜택 모음', 특정 구 직접 선택 = '{구이름} 공지·혜택 모음'
     var seoulHeading = "서울 동네 공지·혜택 모음";
+    var seoulDesc = "서울 25개 자치구 공지·행사·육아·보조금24 혜택을 한곳에서 찾고 지도로 확인하세요.";
     var heading, eyebrow, desc, title, metaDesc;
     if (slug === "all" || !explicit) {
       heading = seoulHeading;
-      eyebrow = slug === "all" ? "SEOUL 25 DISTRICTS · ALL" : "SEOUL 25 DISTRICTS · GANGNAM · GAEPO";
+      eyebrow = "SEOUL 25 DISTRICTS";
       title = seoulHeading + " — 서울 25개 자치구 구청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
       metaDesc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공지·행사·육아·혜택을 한 곳에서 모아 봅니다.";
+      desc = seoulDesc;
       if (slug === "all") {
-        desc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공식 게시판·Open API를 한 곳에 모았습니다. 지역 선택에서 자치구를 고르면 그 구만 빠르게 불러옵니다.";
         els.scopeNote.textContent = "서울 전체 " + total + "건";
         if (els.districtHint) els.districtHint.textContent = "서울 25개 자치구 전체 보기 · 지도를 확대하면 핀 이름이 보여요";
       } else {
         // 루트 기본 화면: 보여주는 데이터는 강남구(기본 지역)이지만 제목은 서울 전체 서비스명
-        desc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공식 게시판·Open API를 한 곳에 모았습니다. 지금은 기본 지역인 강남구 소식을 보여드리며, 위 지역 선택에서 다른 자치구나 서울 전체로 바꿀 수 있어요.";
         var ownDefault = state.districtData && state.districtData.total != null ? state.districtData.total : 0;
         var commonDefault = (state.commonIncluded && state.common && state.common.total != null) ? state.common.total : 0;
         els.scopeNote.textContent = "강남구 " + ownDefault + "건" +
@@ -1094,13 +1094,8 @@
       }
     } else if (dmeta) {
       heading = dmeta.name + " 공지·혜택 모음";
-      eyebrow = slug === "gangnam" ? "SEOUL 25 DISTRICTS · GANGNAM · GAEPO" : ("SEOUL 25 DISTRICTS · " + dmeta.name);
-      var agNames = (state.districtData && state.districtData.agencies ? state.districtData.agencies : [])
-        .map(function (a) { return a.name; });
-      var commonNames = (state.commonIncluded && state.common && state.common.agencies)
-        ? state.common.agencies.map(function (a) { return a.name; }) : [];
-      desc = agNames.concat(commonNames).join(" · ") +
-        "의 공식 게시판·Open API를 한 곳에 모았습니다. 카드에서 담당 관공서 · 신청처 · 대상 · 기간을 확인하고, 지도의 관공서 핀을 누르면 그 기관의 소식만 골라 볼 수 있어요.";
+      eyebrow = "SEOUL 25 DISTRICTS · " + dmeta.name;
+      desc = dmeta.name + " 공지·행사·육아·보조금24 혜택을 한곳에서 찾고 지도로 확인하세요.";
       title = heading + " — " + dmeta.name + "청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
       metaDesc = dmeta.name + "청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공지·행사·육아·혜택을 한 곳에서 모아 봅니다.";
       var own = state.districtData && state.districtData.total != null ? state.districtData.total : 0;

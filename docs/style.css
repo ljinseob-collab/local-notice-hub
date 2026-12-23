@@ -320,52 +320,82 @@ main { padding-bottom: 28px; }
 
 .load-more-wrap { display: flex; justify-content: center; margin: 16px 0 4px; }
 
-/* ---------- 푸터 ---------- */
+/* ---------- 푸터 (미니멀 2줄) ---------- */
 .site-foot {
   margin-top: 20px;
   border-top: 1px solid var(--line);
   background: #fff;
-  padding: 18px 0 26px;
+  padding: 16px 0 24px;
 }
-.site-foot h2 {
-  margin: 14px 0 8px;
-  font-size: 12px; font-weight: 800; color: var(--muted);
-  letter-spacing: 0.03em;
+.foot-min-note {
+  margin: 0 0 8px;
+  font-size: 12px; line-height: 1.6; color: var(--muted);
 }
-.site-foot h2:first-child { margin-top: 0; }
-.foot-links {
-  list-style: none; margin: 0; padding: 0;
-  display: flex; flex-wrap: wrap; gap: 6px 12px;
-  font-size: 12.5px;
-}
-.foot-links a { color: var(--sub); }
-.foot-links a:hover { color: var(--accent-dark); }
-.foot-note {
-  margin: 16px 0 0;
-  padding-top: 12px;
-  border-top: 1px dashed var(--line);
-  font-size: 11.5px; line-height: 1.65; color: var(--muted);
-}
-.foot-intro {
-  margin: 0 0 10px;
-  max-width: 760px;
-  font-size: 12.5px; line-height: 1.7; color: var(--sub);
-}
-.foot-guide {
-  margin: 0 0 16px; padding-left: 16px;
-  max-width: 760px;
-  display: grid; gap: 4px;
-  font-size: 12.5px; line-height: 1.65; color: var(--sub);
-}
-.foot-guide strong { color: var(--text); }
-.foot-nav {
-  margin: 16px 0 0; padding-top: 12px;
-  border-top: 1px dashed var(--line);
-  display: flex; flex-wrap: wrap; gap: 6px 14px;
+.foot-min-links {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px;
   font-size: 12.5px; font-weight: 600;
 }
-.foot-nav a { color: var(--sub); }
-.foot-nav a:hover { color: var(--accent-dark); }
+.foot-min-links a { color: var(--sub); }
+.foot-min-links a:hover { color: var(--accent-dark); }
+.foot-min-sites {
+  margin: 8px 0 0;
+  display: flex; flex-wrap: wrap; gap: 4px 10px;
+  font-size: 11px;
+}
+.foot-min-sites a { color: var(--muted); }
+.foot-min-sites a:hover { color: var(--accent-dark); }
+
+/* ---------- 데이터 출처·이용 안내 (/sources.html) ---------- */
+.doc-head { padding: 20px 0 16px; }
+.back-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  margin: 10px 0 10px;
+  padding: 6px 12px;
+  border: 1px solid #c9d8f2; border-radius: 999px;
+  background: #fff; color: var(--accent-dark);
+  font-size: 12.5px; font-weight: 700;
+}
+.back-btn:hover { background: var(--accent-soft); text-decoration: none; }
+.doc-main { padding: 16px 0 8px; }
+.doc-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 16px 14px;
+}
+.doc-section + .doc-section {
+  margin-top: 20px; padding-top: 18px;
+  border-top: 1px solid var(--line-soft);
+}
+.doc-section h2 {
+  margin: 0 0 8px;
+  font-size: 15px; font-weight: 800; letter-spacing: -0.01em;
+}
+.doc-section h3 {
+  margin: 14px 0 6px;
+  font-size: 12.5px; font-weight: 800; color: var(--sub);
+}
+.doc-section p {
+  margin: 0 0 8px;
+  font-size: 13px; line-height: 1.7; color: var(--sub);
+}
+.doc-section p strong { color: var(--text); }
+.doc-list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 8px;
+}
+.doc-list li { font-size: 13px; line-height: 1.55; color: var(--sub); }
+.doc-list a { font-weight: 600; }
+.doc-list .src-desc { display: block; font-size: 11.5px; color: var(--muted); }
+.doc-note {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f7f9fc;
+  font-size: 12px; line-height: 1.65; color: var(--sub);
+}
+.doc-back-bottom { margin: 14px 0 0; }
 
 /* ---------- 넓은 화면 ---------- */
 @media (min-width: 560px) {
@@ -373,6 +403,9 @@ main { padding-bottom: 28px; }
   .site-head { padding: 26px 0 20px; }
   .controls { padding: 14px; gap: 11px; }
   .card-top .date { font-size: 12px; }
+  .doc-head { padding: 28px 0 22px; }
+  .doc-card { padding: 24px 26px; }
+  .doc-section h2 { font-size: 16px; }
 }
 
 @media (min-width: 760px) {

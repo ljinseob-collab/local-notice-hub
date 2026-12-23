@@ -1768,12 +1768,13 @@ def _write_json(path: Path, payload: dict) -> None:
 
 
 def write_sitemap(path: Path, lastmod: str, districts: list[dict]) -> int:
-    """docs/sitemap.xml — 홈 1개 + 서울 25개 자치구 ?district={slug} 25개."""
+    """docs/sitemap.xml — 홈 1개 + 서울 25개 자치구 ?district={slug} 25개 + sources.html 1개(총 27)."""
     rows: list[tuple[str, str]] = [(f"{SITE_URL}/", "1.0")]
     for d in districts:
         slug = (d.get("slug") or "").strip()
         if slug:
             rows.append((f"{SITE_URL}/?district={slug}", "0.8"))
+    rows.append((f"{SITE_URL}/sources.html", "0.6"))
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -2099,7 +2100,7 @@ def main() -> int:
     print(f"공통(common): {len(common_items)}건 {common_summary['counts']}")
     print(f"최근 {WINDOW_DAYS}일 이전 게시물 제외 {dropped_old}건, 보건소↔구청 중복 정리 {dropped_dup}건")
     print(f"기관 {len(all_agencies)}곳 · 파일 {len(index_districts)}개 자치구 + common.json + districts-index.json → {data_dir}")
-    print(f"sitemap.xml URL {sitemap_count}개 (홈 1 + 자치구 {len(index_districts)}) → {sitemap_path}")
+    print(f"sitemap.xml URL {sitemap_count}개 (홈 1 + 자치구 {len(index_districts)} + sources 1) → {sitemap_path}")
 
     # 강남 기존 정밀 소스 보존 확인
     gangnam_items = district_items.get("gangnam", [])
