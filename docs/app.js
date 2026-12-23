@@ -65,7 +65,8 @@
     "강남구육아종합지원센터": "src-childcare",
     "강남구 가족센터": "src-family",
     "개포도서관": "src-library",
-    "탄생육아 몽땅정보통": "src-umppa"
+    "탄생육아 몽땅정보통": "src-umppa",
+    "보조금24": "src-gov24"
   };
 
   // 기관 필터 칩(data-source) → notices.json의 source 값
@@ -77,7 +78,8 @@
     "육아지원센터": "강남구육아종합지원센터",
     "가족센터": "강남구 가족센터",
     "도서관": "개포도서관",
-    "몽땅정보통": "탄생육아 몽땅정보통"
+    "몽땅정보통": "탄생육아 몽땅정보통",
+    "보조금24": "보조금24"
   };
 
   var CAT_CLASS = {
@@ -216,7 +218,16 @@
   }
 
   function agencyMatchesNotice(ag, n) {
-    if (!ag || !ag.match) return false;
+    if (!ag) return false;
+    // 출처가 기관과 1:1로 맞으면 그 기관 소속(예: 보조금24 포털은 보조금24 항목 전체,
+    // 강남구청은 강남구청 공지)으로 본다.
+    if (ag.match && ag.match.source && n.source === ag.match.source) {
+      if (ag.match.subSource && n.subSource !== ag.match.subSource) return false;
+      return true;
+    }
+    // 보조금24로 들어온 강남구·서울시 혜택은 agencyId로 해당 관공서 핀에 연결한다.
+    if (n.agencyId) return n.agencyId === ag.id;
+    if (!ag.match) return false;
     if (n.source !== ag.match.source) return false;
     if (ag.match.subSource && n.subSource !== ag.match.subSource) return false;
     return true;

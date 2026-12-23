@@ -2,7 +2,7 @@
 """
 강남·개포 동네 공지·혜택 모음 — 공식 사이트 수집 스크립트
 
-수집 출처 (모두 공개된 공식 게시판/새소식 페이지, 로그인·API 키 불필요)
+수집 출처 (1~8은 공개된 공식 게시판/새소식 페이지 — 로그인·키 불필요, 9는 공공데이터포털 인증키 필요)
   1. 강남구청 공지사항 / 행사  — gangnam.go.kr 공식 RSS + 게시판 목록
   2. 강남구 보건소 공지사항     — health.gangnam.go.kr 게시판 목록
   3. 개포1~4동 주민센터 새소식  — gangnam.go.kr 주민센터 게시판 목록
@@ -12,6 +12,8 @@
   7. 강남구육아종합지원센터      — 탄생육아 몽땅정보통의 '육아종합지원센터 문화행사' 통합 게시판(강남구 글)
                                   (센터 자체 사이트 gncare.go.kr은 해외 IP 요청을 연결 리셋으로 차단해 이 게시판에서 수집)
   8. 탄생육아 몽땅정보통        — umppa.seoul.go.kr 공지사항 + 지원사업(임신·출산·육아 혜택)
+  9. 보조금24 Open API          — api.odcloud.kr/api/gov24/v3/serviceList (행정안전부, DATA_GO_KR_KEY)
+                                  전국 1만여 건 중 강남구·서울특별시·중앙부처의 실생활 혜택만 선별
 
 카드에는 원문/게시판 메타데이터에서 확인되는 항목만 선택 필드로 싣는다.
   office(담당 기관·부서), apply_place(신청처), apply_url, apply_method, target(대상), period(기간)
@@ -20,8 +22,8 @@
   python3 scripts/collect.py                # 수집 → docs/data/notices.json
   python3 scripts/collect.py --skip-detail  # 상세 본문 요약 생략(빠른 확인용)
 
-DATA_GO_KR_KEY 환경변수가 있으면 보조금24/복지 API 연동 지점(collect_datagokr_benefits)을
-호출할 자리를 남겨 둔다. 키가 없으면 이 단계는 건너뛴다.
+보조금24 API는 환경변수 DATA_GO_KR_KEY(공공데이터포털 인증키)가 있을 때만 호출한다.
+키는 요청 파라미터로만 쓰고 코드·출력·로그에는 남기지 않는다. 키가 없으면 이 단계는 건너뛴다.
 """
 from __future__ import annotations
 
@@ -65,6 +67,7 @@ SOURCES = [
     "강남구 가족센터",
     "개포도서관",
     "탄생육아 몽땅정보통",
+    "보조금24",
 ]
 CATEGORIES = ["공지", "행사·이벤트", "혜택·지원", "육아·보건"]
 
@@ -1174,21 +1177,255 @@ def collect_umppa_programs(skip_detail: bool = False) -> list[dict]:
 
 
 # --------------------------------------------------------------------------
-# 5. 혜택/지원금 공공 API 연동 지점 (DATA_GO_KR_KEY)
+# 9. 보조금24 Open API (행정안전부, api.odcloud.kr/api/gov24/v3/serviceList)
 # --------------------------------------------------------------------------
+# 전국 1만여 건 전체를 다 싣지 않고, 강남구·서울시 주민(특히 아기·육아·가족·청년·주거·생활)
+# 에게 실제로 쓸모 있는 항목만 골라 싣는다.
+#   - 강남구(소관기관명에 '강남구')       → agencyId gangnam-gu-office (보건소면 gangnam-health-center)
+#   - 서울특별시 본청(소관기관명 == 서울특별시) → agencyId seoul-city-hall
+#   - 중앙행정기관(보건복지부 등) 핵심 생활 혜택 → agencyId gov24-portal (online, 지도 핀 없음)
+GOV24_API_URL = "https://api.odcloud.kr/api/gov24/v3/serviceList"
+GOV24_PER_PAGE = 1000
+GOV24_MAX_PAGES = 20
+GOV24_SOURCE = "보조금24"
+
+GOV24_CENTRAL_AGENCIES = {
+    "보건복지부", "성평등가족부", "여성가족부", "교육부", "고용노동부", "국토교통부",
+    "국세청", "질병관리청", "과학기술정보통신부", "기후에너지환경부",
+}
+# 중앙부처 중 실생활 핵심 혜택(제목 기준 포함 키워드)
+GOV24_CENTRAL_INCLUDE = [
+    # 임신·출산·육아·가족
+    "아동수당", "첫만남", "부모급여", "가정양육", "영유아보육료", "시간제보육", "유아교육비", "틈새돌봄",
+    "임산부", "영양플러스", "고위험 임산부", "고위험 산모", "난임", "산모·신생아", "엽산제",
+    "임신·출산 진료비", "임산부 외래진료비", "2세미만 영유아", "영유아 발달", "미숙아", "선천성",
+    "기저귀", "조제분유", "아동 입원진료비", "어린이 불소", "영유아건강검진", "모자보건", "해산급여",
+    "청소년산모", "입양", "가정위탁", "아이돌봄", "한부모", "청소년부모", "양육비", "온가족보듬",
+    "육아휴직", "육아기 근로시간", "배우자 출산휴가", "출산전후", "난임치료휴가",
+    "고용보험 미적용자 출산급여", "가족돌봄휴가", "아동양육", "아동발달지원계좌", "디딤씨앗",
+    # 청년·주거
+    "청년월세", "청년주택드림", "버팀목", "전세보증금반환보증", "주거급여", "전세임대", "매입임대",
+    "영구임대주택", "행복주택", "장기전세", "주거안정 월세대출", "주거취약계층", "디딤돌", "내집마련",
+    "청년 부동산", "청년부동산", "청년내일저축", "청년성장", "청년 일경험", "청년도전",
+    "청년 국가기술자격", "신혼",
+    # 의료·건강
+    "인플루엔자 국가예방접종", "어린이 국가예방접종", "HPV 국가예방접종", "재난적 의료비", "마음투자",
+    # 생활지원
+    "긴급복지", "생계급여", "차상위 본인부담", "근로·자녀장려금", "국민연금출산크레딧",
+    "자산형성지원사업", "자립준비청년", "일상돌봄", "K-패스", "만원의행복보험", "통신요금감면",
+    "에너지바우처", "교육급여", "평생교육이용권", "국민내일배움카드", "국민취업지원제도", "구직급여",
+    "조기재취업수당", "자립수당",
+]
+# 기관 운영·시설 지원, 특정 대상(장애·노인·다문화 등) 전용은 빼고 일반 가구가 쓸 만한 것만 남긴다.
+GOV24_CENTRAL_EXCLUDE = [
+    "운영 지원", "기능보강", "보수교육", "시설", "센터 운영", "사업 운영", "지원센터", "전담기관",
+    "후견", "재활", "보조기기", "훈련기관", "교육훈련", "양성", "연구", "학습기업", "컨소시엄", "인턴제",
+    "고용장려금지원", "장애", "노인", "치매", "장기요양", "의료급여", "금연", "마약", "중독", "한센",
+    "원폭", "사할린", "노숙", "암환자", "희귀질환", "상병수당", "노후", "장제", "가족요양비", "진폐",
+    "산재", "외국인", "북한", "난민", "국적", "귀화", "방과후학교", "국가장학금", "학자금대출",
+    "학자금 융자", "유학", "멘토링", "특수교육", "대학원", "연구장학", "해외", "지역인재", "예술체육",
+    "드림장학", "꿈사다리", "교육연구", "국외체험", "취업 후 상환", "고용안정장려금", "유연근무제",
+    "워라밸일자리", "직장어린이집", "법률구조", "다문화",
+]
+# 서울시 본청 혜택 중 보훈·기념·산업 지원 등 일반 가구와 먼 것만 제외한다.
+GOV24_SEOUL_EXCLUDE = [
+    "보훈", "참전", "독립유공", "국가유공", "위안부", "대일항쟁기", "민주화운동", "강제동원",
+    "농산물 인증", "박물관", "아리수 품질", "스포츠 영재", "소상공인", "대학생 동아리",
+    "중증장애인 자산형성", "정신질환자 자립생활주택", "외로움안녕", "서울마음편의점", "인공달팽이관",
+    "장애인", "어르신", "동행센터", "이주여성", "다문화", "안심장비",
+]
+# 이 키워드가 제목에 있으면 분류를 '육아·보건'으로 둔다(나머지는 '혜택·지원').
+GOV24_CHILDCARE_WORDS = [
+    "영유아", "영아", "유아", "신생아", "산모", "임신", "임산부", "출산", "난임", "육아", "보육",
+    "어린이집", "유치원", "아동수당", "양육", "첫만남", "아이돌봄", "어린이", "기저귀", "조제분유",
+    "모자보건", "해산급여", "청소년산모", "육아휴직",
+]
+GOV24_METHOD_MAP = {
+    "방문신청": "방문 신청",
+    "기타 온라인신청": "온라인 신청",
+    "정부24온라인신청": "정부24 온라인 신청",
+    "신청불필요": "신청 불필요",
+    "직접입력": "",  # 기관이 별도 문구로 적은 경우 — 표시할 문구가 없어 비운다
+}
+
+
+def _gov24_clean(value) -> str:
+    if value is None:
+        return ""
+    s = str(value).strip()
+    if s.lower() in ("none", "null", "nan"):
+        return ""
+    return re.sub(r"\s+", " ", s.replace("\r", " ").replace("\n", " ")).strip()
+
+
+def _gov24_text(value) -> str:
+    """지원대상·신청기한처럼 줄바꿈·○ 불릿이 섞인 긴 문장을 한 줄로 읽기 좋게 정리."""
+    s = _gov24_clean(value)
+    s = re.sub(r"\s*※\s*.*$", "", s)
+    s = re.sub(r"(?:^|\s)[○●◯□■◇◆▶▷ㅇ]\s*", " ", s)
+    return re.sub(r"\s+", " ", s).strip(" -·")
+
+
+def _gov24_clip(text: str, limit: int) -> str:
+    s = clean(text)
+    if len(s) <= limit:
+        return s
+    cut = s[:limit]
+    sp = cut.rfind(" ")
+    if sp > limit * 0.55:
+        cut = cut[:sp]
+    return cut.rstrip(" ,.;·…") + "…"
+
+
+def _gov24_apply_method(value) -> str:
+    out: list[str] = []
+    for tok in re.split(r"\|\|", _gov24_clean(value)):
+        tok = tok.strip()
+        if not tok:
+            continue
+        label = GOV24_METHOD_MAP.get(tok, tok)
+        if label and label not in out:
+            out.append(label)
+    return " · ".join(out)
+
+
+def _gov24_views(value) -> int:
+    try:
+        return max(0, int(float(str(value).strip() or 0)))
+    except (TypeError, ValueError):
+        return 0
+
+
+def _gov24_page(key: str, page: int) -> dict | None:
+    """보조금24 목록 한 쪽을 가져온다. 오류 메시지에 인증키가 섞이지 않게 예외 원문은 출력하지 않는다."""
+    for attempt in range(3):
+        try:
+            r = requests.get(
+                GOV24_API_URL,
+                params={"serviceKey": key, "page": page, "perPage": GOV24_PER_PAGE, "returnType": "JSON"},
+                timeout=60,
+            )
+            if r.status_code == 200:
+                payload = r.json()
+                if isinstance(payload, dict) and isinstance(payload.get("data"), list):
+                    return payload
+                print(f"    [warn] 보조금24 {page}쪽: 예상 밖 응답 형식")
+            else:
+                print(f"    [warn] 보조금24 {page}쪽: HTTP {r.status_code}")
+        except Exception as e:  # noqa: BLE001
+            print(f"    [warn] 보조금24 {page}쪽 요청 오류: {type(e).__name__}")
+        if attempt < 2:
+            time.sleep(1.0 * (attempt + 1))
+    return None
+
+
 def collect_datagokr_benefits() -> list[dict]:
-    """
-    보조금24/복지 API 는 공공데이터포털 인증키(DATA_GO_KR_KEY)가 필요하다.
-    키가 설정되면 이 함수에서 호출해 같은 스키마의 항목을 반환하도록 확장한다.
-    (프로토타입에서는 키가 없으면 아무 것도 하지 않는다.)
-    """
+    """보조금24 Open API(행정안전부)에서 강남구·서울시·중앙부처의 실생활 혜택을 골라 만든다."""
     key = os.environ.get("DATA_GO_KR_KEY", "").strip()
     if not key:
+        print("  [info] DATA_GO_KR_KEY 없음 — 보조금24 API 건너뜀")
         return []
-    # TODO: DATA_GO_KR_KEY 가 준비되면 보조금24/복지서비스 API 호출을 여기에 구현한다.
-    #       예) https://apis.data.go.kr/...?serviceKey={key}
-    print("  [info] DATA_GO_KR_KEY 감지됨 — 보조금24 API 연동 지점은 아직 미구현(0건)")
-    return []
+
+    rows: list[dict] = []
+    total = 0
+    page = 1
+    while page <= GOV24_MAX_PAGES:
+        payload = _gov24_page(key, page)
+        if payload is None:
+            break
+        data = payload.get("data") or []
+        rows.extend(data)
+        try:
+            total = int(payload.get("totalCount") or 0)
+        except (TypeError, ValueError):
+            total = 0
+        if not data or (total and len(rows) >= total):
+            break
+        page += 1
+    if not rows:
+        print("    [warn] 보조금24 응답이 비어 있습니다.")
+        return []
+    print(f"    보조금24 원본 {len(rows)}건 조회 (전체 {total or len(rows)}건)")
+
+    today = datetime.now(KST).strftime("%Y-%m-%d")
+    out: list[dict] = []
+    seen: set[str] = set()
+    level_counts = {"강남구": 0, "서울시": 0, "전국": 0}
+
+    for r in rows:
+        sid = _gov24_clean(r.get("서비스ID"))
+        title = _gov24_clean(r.get("서비스명"))
+        if not sid or not title or sid in seen:
+            continue
+        org = _gov24_clean(r.get("소관기관명"))
+        dept = _gov24_clean(r.get("부서명"))
+        field = _gov24_clean(r.get("서비스분야"))
+        url = _gov24_clean(r.get("상세조회URL"))
+        if not url.startswith("http"):
+            continue
+
+        if "강남구" in org:
+            level = "강남구"
+            if "보건소" in org:
+                agency_id, level_label, rank_base = "gangnam-health-center", "강남구 보건소", 3
+            else:
+                agency_id, level_label, rank_base = "gangnam-gu-office", "강남구", 3
+        elif org == "서울특별시":
+            if any(x in title for x in GOV24_SEOUL_EXCLUDE):
+                continue
+            level, agency_id, level_label, rank_base = "서울시", "seoul-city-hall", "서울시", 2
+        elif _gov24_clean(r.get("소관기관유형")) == "중앙행정기관" and org in GOV24_CENTRAL_AGENCIES:
+            if not any(k in title for k in GOV24_CENTRAL_INCLUDE):
+                continue
+            if any(x in title for x in GOV24_CENTRAL_EXCLUDE):
+                continue
+            level, agency_id, level_label, rank_base = "전국", "gov24-portal", "전국", 1
+        else:
+            continue
+        seen.add(sid)
+
+        summary = make_summary(_gov24_text(r.get("서비스목적요약")), 150)
+        target = _gov24_clip(_gov24_text(r.get("지원대상")), 110)
+        period = _gov24_clip(_gov24_text(r.get("신청기한")), 80)
+        if period == "상시신청":
+            period = "상시 신청"
+        method = _gov24_apply_method(r.get("신청방법"))
+        place = _gov24_clean(r.get("접수기관"))
+        office = f"{org} {dept}" if dept else org
+        category = "육아·보건" if any(w in title for w in GOV24_CHILDCARE_WORDS) else "혜택·지원"
+
+        item: dict = {
+            "id": f"gov24-{sid}",
+            "title": title,
+            "source": GOV24_SOURCE,
+            "subSource": f"{level_label} · {field}" if field else level_label,
+            "category": category,
+            "publishedAt": today,
+            "hideDate": True,
+            "url": url,
+            "summary": summary,
+            "office": office,
+            "agencyId": agency_id,
+            # 같은 날짜(hideDate) 안에서 강남구 → 서울시 → 전국, 각 단계는 조회수 높은 순.
+            "rank": rank_base * 1_000_000_000 + min(_gov24_views(r.get("조회수")), 999_999_999),
+        }
+        if method:
+            item["apply_method"] = method
+        if place:
+            item["apply_place"] = place
+        item["apply_url"] = url
+        if target:
+            item["target"] = target
+        if period:
+            item["period"] = period
+        out.append(item)
+        level_counts[level] += 1
+
+    print(
+        f"    보조금24 선별 {len(out)}건 "
+        f"(강남구 {level_counts['강남구']} · 서울시 {level_counts['서울시']} · 전국 {level_counts['전국']})"
+    )
+    return out
 
 
 # --------------------------------------------------------------------------
@@ -1263,11 +1500,12 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         print(f"    [error] 탄생육아 몽땅정보통: {e}")
 
-    print("  · 보조금24 API 연동 지점")
+    print("  · 보조금24 Open API (강남구·서울시·전국 혜택)")
     try:
         items += collect_datagokr_benefits()
     except Exception as e:  # noqa: BLE001
-        print(f"    [error] DATA_GO_KR: {e}")
+        # 예외 원문에는 요청 URL(인증키 포함)이 들어갈 수 있어 형식 이름만 남긴다.
+        print(f"    [error] 보조금24: {type(e).__name__}")
 
     # 1) 최근 WINDOW_DAYS일 이내 게시물만 남긴다(오래된 행사·공지 제외)
     cutoff = datetime.now(KST) - timedelta(days=WINDOW_DAYS)
@@ -1305,7 +1543,11 @@ def main() -> int:
 
     notices = list(unique.values())
     # 날짜 없는 상시 혜택(hideDate)은 날짜가 있는 공지 뒤로 보낸다.
-    notices.sort(key=lambda x: (0 if x.get("hideDate") else 1, x["publishedAt"], x["id"]), reverse=True)
+    # 같은 날짜·hideDate 안에서는 rank(보조금24: 강남구→서울시→전국, 조회수 순)가 높은 항목을 앞에 둔다.
+    notices.sort(
+        key=lambda x: (0 if x.get("hideDate") else 1, x["publishedAt"], x.get("rank", 0), x["id"]),
+        reverse=True,
+    )
 
     counts = {s: sum(1 for n in notices if n["source"] == s) for s in SOURCES}
     latest: dict[str, str] = {}
@@ -1333,10 +1575,12 @@ def main() -> int:
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
     print("\n=== 출처별 수집 결과 ===")
+    key_configured = bool(os.environ.get("DATA_GO_KR_KEY", "").strip())
     missing = []
     for s in SOURCES:
         print(f"  - {s}: {counts[s]}건 (최신 {latest[s] or '없음'})")
-        if counts[s] == 0:
+        # DATA_GO_KR_KEY 가 없는 로컬 실행에서는 보조금24가 비어 있어도 실패로 보지 않는다.
+        if counts[s] == 0 and not (s == GOV24_SOURCE and not key_configured):
             missing.append(s)
     print("=== 분류별 ===")
     for c in CATEGORIES:

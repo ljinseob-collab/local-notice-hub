@@ -670,6 +670,7 @@ main { padding-bottom: 28px; }
 .badge.src-family { background: #e1f5f2; color: #0b6b61; }
 .badge.src-library { background: #eef6de; color: #4b6b14; }
 .badge.src-umppa { background: #e8edf5; color: #334155; }
+.badge.src-gov24 { background: #ffe8d9; color: #a63d00; }
 
 .agency-pin[data-tone="child"] { --pin: #c0266b; --pin-soft: #fde8f1; --pin-dark: #9c1c55; }
 .agency-pin[data-tone="family"] { --pin: #0e8a7d; --pin-soft: #e2f5f2; --pin-dark: #0b6b61; }
