@@ -12,9 +12,10 @@
   "collect": 8,
   "byTarget": {
    "childcare": 11,
-   "health": 19,
-   "office": 31,
-   "dong": 38,
+   "health": 20,
+   "office": 29,
+   "dong": 37,
+   "other": 2,
    "city": 1
   },
   "office": 20,
@@ -796,9 +797,10 @@
    "oaId": "OA-12606",
    "dataset": "서울시 강동구 강동소식 정보",
    "district": "gangdong",
-   "target": "dong",
+   "target": "office",
+   "agencyId": "gangdong-gu-office",
    "source": "강동구청",
-   "subSource": "주민센터 소식",
+   "subSource": "강동소식",
    "cycle": "일간",
    "fields": {
     "id": "NTT_ID",
@@ -808,7 +810,7 @@
     "views": "INQIRE_CO"
    },
    "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
   },
   {
    "service": "EpBoardViewNT",
@@ -918,10 +920,9 @@
    "oaId": "OA-12635",
    "dataset": "서울시 은평구 자치회관 홈페이지 공지사항 정보",
    "district": "eunpyeong",
-   "target": "office",
-   "agencyId": "eunpyeong-gu-office",
+   "target": "other",
    "source": "은평구청",
-   "subSource": "공지사항",
+   "subSource": "시설 공지",
    "cycle": "일간",
    "fields": {
     "id": "NTT_NO",
@@ -2022,9 +2023,9 @@
    "oaId": "OA-12712",
    "dataset": "서울시 영등포구 건강강좌 정보",
    "district": "yeongdeungpo",
-   "target": "office",
-   "agencyId": "yeongdeungpo-gu-office",
-   "source": "영등포구청",
+   "target": "health",
+   "agencyId": "yeongdeungpo-health-center",
+   "source": "영등포구 보건소",
    "subSource": "행사·강좌",
    "cycle": "일간",
    "fields": {
@@ -2043,10 +2044,9 @@
    "oaId": "OA-12650",
    "dataset": "서울시 강동구 어린이회관 공지사항 정보",
    "district": "gangdong",
-   "target": "office",
-   "agencyId": "gangdong-gu-office",
+   "target": "other",
    "source": "강동구청",
-   "subSource": "강동소식",
+   "subSource": "시설 공지",
    "cycle": "일간",
    "fields": {
     "id": "IDX",
