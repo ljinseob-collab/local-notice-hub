@@ -88,6 +88,9 @@ async def state_snapshot(page) -> dict:
           compact: document.getElementById('map').classList.contains('pins-compact'),
           banner: document.getElementById('agencyBanner').hidden ? '' : document.getElementById('bannerName').textContent,
           url: location.search,
+          title: document.title,
+          canonical: document.querySelector('link[rel="canonical"]') ? document.querySelector('link[rel="canonical"]').getAttribute('href') : '',
+          ogUrl: document.querySelector('meta[property="og:url"]') ? document.querySelector('meta[property="og:url"]').getAttribute('content') : '',
         })"""
     )
 
@@ -137,7 +140,8 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         st = await state_snapshot(page)
         print("[PC] 기본(강남구):", st)
         assert st["district"] == "gangnam"
-        assert "강남" in st["heading"]
+        assert st["heading"].strip() == "서울 동네 공지·혜택 모음", f"루트 기본 제목이 서울 동네 공지·혜택 모음이어야 함: {st['heading']}"
+        assert st["canonical"] == "https://notice.mohading.com/" and st["ogUrl"] == "https://notice.mohading.com/"
         assert st["total"] == "478", f"강남구 기본 총 건수가 478이어야 함: {st['total']}"
         assert len(st["markers"]) == 10, f"강남구 지도 핀 10곳이어야 함: {len(st['markers'])}"
         assert "gangnam-gu-office" in st["markers"] and "seoul-city-hall" in st["markers"]
@@ -159,6 +163,8 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         st_songpa = await state_snapshot(page)
         print("[PC] 송파구 전환:", st_songpa)
         assert st_songpa["total"] == "255", f"송파구 총 건수 255 기대: {st_songpa['total']}"
+        assert st_songpa["heading"].strip() == "송파구 공지·혜택 모음", st_songpa["heading"]
+        assert st_songpa["canonical"] == "https://notice.mohading.com/?district=songpa" and st_songpa["ogUrl"] == "https://notice.mohading.com/?district=songpa"
         assert "songpa-gu-office" in st_songpa["markers"] and "songpa-health-center" in st_songpa["markers"]
         assert center_close(st_songpa["center"], 37.51458, 127.10592), f"지도 중심이 송파구청으로 이동해야 함: {st_songpa['center']}"
         assert "district=songpa" in st_songpa["url"]
@@ -175,6 +181,8 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         st_mapo = await state_snapshot(page)
         print("[PC] 마포구 전환:", st_mapo)
         assert st_mapo["total"] == "269", f"마포구 총 건수 269 기대: {st_mapo['total']}"
+        assert st_mapo["heading"].strip() == "마포구 공지·혜택 모음", st_mapo["heading"]
+        assert st_mapo["canonical"] == "https://notice.mohading.com/?district=mapo"
         assert center_close(st_mapo["center"], 37.56621, 126.90196), f"지도 중심이 마포구청이어야 함: {st_mapo['center']}"
         assert "mapo-gu-office" in st_mapo["markers"]
         await common_checks(page, "PC-mapo", errors)
@@ -222,6 +230,8 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         st_all = await state_snapshot(page)
         print("[PC] 서울 전체:", {k: st_all[k] for k in ("heading","total","cards","zoom","compact","scope","url")} | {"markers": len(st_all["markers"])})
         assert st_all["total"] == "1343", f"서울 전체 1343건 기대: {st_all['total']}"
+        assert st_all["heading"].strip() == "서울 동네 공지·혜택 모음", st_all["heading"]
+        assert st_all["canonical"] == "https://notice.mohading.com/?district=all"
         assert len(st_all["markers"]) == 82, f"서울 전체 지도 핀 82곳 기대: {len(st_all['markers'])}"
         assert "district=all" in st_all["url"]
         await common_checks(page, "PC-all", errors)
@@ -238,6 +248,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         q = await state_snapshot(page2)
         print("[PC] ?district=songpa 직접 열기:", q["district"], q["heading"], q["total"])
         assert q["district"] == "songpa" and "송파구" in q["heading"] and q["total"] == "255"
+        assert q["canonical"] == "https://notice.mohading.com/?district=songpa"
         await common_checks(page2, "PC-url-songpa", errors2)
         await page2.close()
         await ctx.close()

@@ -16,6 +16,7 @@
     index: null,           // districts-index.json
     common: null,          // common.json
     district: null,        // slug 또는 "all"
+    explicitDistrict: false, // URL 쿼리·콤보박스로 특정 구를 직접 고른 상태인지 (false = 루트 기본 화면)
     districtData: null,    // 현재 자치구 데이터
     cache: {},             // slug | "all" → 데이터
     commonIncluded: true,  // 서울시·전국 공통 포함 여부
@@ -1065,21 +1066,34 @@
     if (!state.index || !state.data) return;
     var slug = state.district;
     var dmeta = slug === "all" ? null : districtMeta(slug);
+    var explicit = !!state.explicitDistrict;   // false = 루트(/) 기본 화면(강남구 데이터)
     var total = state.data.notices.length;
     els.updatedAt.textContent = formatGeneratedAt(state.data.generatedAt || state.index.generatedAt);
     els.totalCount.textContent = String(total);
 
+    // 제목: 기본 '/'·서울 전체 = '서울 동네 공지·혜택 모음', 특정 구 직접 선택 = '{구이름} 공지·혜택 모음'
+    var seoulHeading = "서울 동네 공지·혜택 모음";
     var heading, eyebrow, desc, title, metaDesc;
-    if (slug === "all") {
-      heading = "서울 25개 자치구 동네 공지·혜택 모음";
-      eyebrow = "SEOUL 25 DISTRICTS · ALL";
-      desc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공식 게시판·Open API를 한 곳에 모았습니다. 지역 선택에서 자치구를 고르면 그 구만 빠르게 불러옵니다.";
-      title = "서울 25개 자치구 동네 공지·혜택 모음 — 구청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
-      metaDesc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공지·행사·혜택을 한 곳에서.";
-      els.scopeNote.textContent = "서울 전체 " + total + "건";
-      if (els.districtHint) els.districtHint.textContent = "서울 25개 자치구 전체 보기 · 지도를 확대하면 핀 이름이 보여요";
+    if (slug === "all" || !explicit) {
+      heading = seoulHeading;
+      eyebrow = slug === "all" ? "SEOUL 25 DISTRICTS · ALL" : "SEOUL 25 DISTRICTS · GANGNAM · GAEPO";
+      title = seoulHeading + " — 서울 25개 자치구 구청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
+      metaDesc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공지·행사·육아·혜택을 한 곳에서 모아 봅니다.";
+      if (slug === "all") {
+        desc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공식 게시판·Open API를 한 곳에 모았습니다. 지역 선택에서 자치구를 고르면 그 구만 빠르게 불러옵니다.";
+        els.scopeNote.textContent = "서울 전체 " + total + "건";
+        if (els.districtHint) els.districtHint.textContent = "서울 25개 자치구 전체 보기 · 지도를 확대하면 핀 이름이 보여요";
+      } else {
+        // 루트 기본 화면: 보여주는 데이터는 강남구(기본 지역)이지만 제목은 서울 전체 서비스명
+        desc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공식 게시판·Open API를 한 곳에 모았습니다. 지금은 기본 지역인 강남구 소식을 보여드리며, 위 지역 선택에서 다른 자치구나 서울 전체로 바꿀 수 있어요.";
+        var ownDefault = state.districtData && state.districtData.total != null ? state.districtData.total : 0;
+        var commonDefault = (state.commonIncluded && state.common && state.common.total != null) ? state.common.total : 0;
+        els.scopeNote.textContent = "강남구 " + ownDefault + "건" +
+          (state.commonIncluded ? (" + 공통 " + commonDefault + "건") : " · 공통 제외");
+        if (els.districtHint) els.districtHint.textContent = "기본 화면 · 강남구 · 구청·보건소·육아종합지원센터 · 개포동";
+      }
     } else if (dmeta) {
-      heading = slug === "gangnam" ? "강남·개포 동네 공지·혜택 모음" : (dmeta.name + " 동네 공지·혜택 모음");
+      heading = dmeta.name + " 공지·혜택 모음";
       eyebrow = slug === "gangnam" ? "SEOUL 25 DISTRICTS · GANGNAM · GAEPO" : ("SEOUL 25 DISTRICTS · " + dmeta.name);
       var agNames = (state.districtData && state.districtData.agencies ? state.districtData.agencies : [])
         .map(function (a) { return a.name; });
@@ -1087,8 +1101,8 @@
         ? state.common.agencies.map(function (a) { return a.name; }) : [];
       desc = agNames.concat(commonNames).join(" · ") +
         "의 공식 게시판·Open API를 한 곳에 모았습니다. 카드에서 담당 관공서 · 신청처 · 대상 · 기간을 확인하고, 지도의 관공서 핀을 누르면 그 기관의 소식만 골라 볼 수 있어요.";
-      title = dmeta.name + " 동네 공지·혜택 모음 — " + dmeta.name + "청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
-      metaDesc = dmeta.name + "청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 최신 공지·행사·혜택을 담당 관공서·신청처·대상·기간과 함께 모아 봅니다.";
+      title = heading + " — " + dmeta.name + "청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
+      metaDesc = dmeta.name + "청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공지·행사·육아·혜택을 한 곳에서 모아 봅니다.";
       var own = state.districtData && state.districtData.total != null ? state.districtData.total : 0;
       var commonCount = (state.commonIncluded && state.common && state.common.total != null) ? state.common.total : 0;
       els.scopeNote.textContent = dmeta.name + " " + own + "건" +
@@ -1109,6 +1123,17 @@
     if (ogt) ogt.setAttribute("content", heading + " | notice.mohading.com");
     var ogd = document.querySelector('meta[property="og:description"]');
     if (ogd) ogd.setAttribute("content", metaDesc);
+    var twt = document.querySelector('meta[name="twitter:title"]');
+    if (twt) twt.setAttribute("content", heading + " | notice.mohading.com");
+    var twd = document.querySelector('meta[name="twitter:description"]');
+    if (twd) twd.setAttribute("content", metaDesc);
+
+    // canonical·og:url 도 현재 선택한 주소에 맞춰 갱신 (루트 기본 = /, 특정 구·서울 전체 = ?district={slug})
+    var canonicalUrl = "https://notice.mohading.com/" + (explicit ? "?district=" + encodeURIComponent(slug) : "");
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute("href", canonicalUrl);
+    var ogurl = document.querySelector('meta[property="og:url"]');
+    if (ogurl) ogurl.setAttribute("content", canonicalUrl);
   }
 
   function applyDataset() {
@@ -1164,7 +1189,8 @@
   function updateUrl(slug) {
     try {
       var url = new URL(window.location.href);
-      if (slug === DEFAULT_DISTRICT) url.searchParams.delete("district");
+      // 루트 기본 화면만 쿼리를 지운다. 콤보박스·URL로 특정 구를 고른 경우엔 강남구라도 ?district=gangnam 유지
+      if (!state.explicitDistrict) url.searchParams.delete("district");
       else url.searchParams.set("district", slug);
       var qs = url.searchParams.toString();
       window.history.replaceState(null, "", url.pathname + (qs ? "?" + qs : "") + url.hash);
@@ -1176,25 +1202,26 @@
     try {
       val = (new URLSearchParams(window.location.search).get("district") || "").trim();
     } catch (e) { val = ""; }
-    if (!val) return DEFAULT_DISTRICT;
-    if (val === "all" || val === "서울전체" || val === "서울") return "all";
-    if (districtMeta(val)) return val;
+    if (!val) return { slug: DEFAULT_DISTRICT, explicit: false };
+    if (val === "all" || val === "서울전체" || val === "서울") return { slug: "all", explicit: true };
+    if (districtMeta(val)) return { slug: val, explicit: true };
     var ds = (state.index && state.index.districts) || [];
     for (var i = 0; i < ds.length; i++) {
-      if (ds[i].name === val || ds[i].shortName === val) return ds[i].slug;
+      if (ds[i].name === val || ds[i].shortName === val) return { slug: ds[i].slug, explicit: true };
     }
-    return DEFAULT_DISTRICT;
+    return { slug: DEFAULT_DISTRICT, explicit: false };
   }
 
   function selectDistrict(slug, opts) {
     opts = opts || {};
     if (!state.index) return;
     if (slug !== "all" && !districtMeta(slug)) slug = DEFAULT_DISTRICT;
-    if (!opts.force && state.district === slug) return;
+    if (!opts.force && state.district === slug && state.explicitDistrict) return;
 
     els.resultSummary.textContent = "공지를 불러오는 중…";
     if (els.districtSelect) els.districtSelect.disabled = true;
     state.district = slug;
+    state.explicitDistrict = true;   // 콤보박스에서 고른 구는 제목·canonical 도 그 구 기준으로
 
     loadDistrictData(slug).then(function (data) {
       state.districtData = data;
@@ -1237,8 +1264,10 @@
       populateDistrictSelect();
       initMap();
 
-      var slug = initialDistrictFromUrl();
+      var init = initialDistrictFromUrl();
+      var slug = init.slug;
       state.district = slug;
+      state.explicitDistrict = init.explicit;
       if (els.districtSelect) els.districtSelect.value = slug;
       return loadDistrictData(slug).then(function (data) {
         state.districtData = data;
