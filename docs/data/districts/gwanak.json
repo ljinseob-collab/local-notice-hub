@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-23T23:41:54+09:00",
+ "generatedAt": "2026-12-23T23:51:06+09:00",
  "scope": "gwanak",
  "name": "관악구",
  "code": "11620",
- "total": 70,
+ "total": 160,
  "sources": [
   "관악구청",
   "관악구 보건소",
+  "관악구육아종합지원센터",
   "보조금24"
  ],
  "categories": [
@@ -18,18 +19,20 @@
  "counts": {
   "관악구청": 20,
   "관악구 보건소": 20,
+  "관악구육아종합지원센터": 90,
   "보조금24": 30
  },
  "latest": {
   "관악구청": "2026-12-23",
   "관악구 보건소": "2026-12-23",
+  "관악구육아종합지원센터": "2026-12-23",
   "보조금24": "2026-12-23"
  },
  "categoryCounts": {
   "공지": 18,
-  "행사·이벤트": 4,
-  "혜택·지원": 26,
-  "육아·보건": 22
+  "행사·이벤트": 17,
+  "혜택·지원": 34,
+  "육아·보건": 91
  },
  "windowDays": 180,
  "agencies": [
@@ -129,6 +132,42 @@
    "category": "공지"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-218929",
+   "title": "[관악구 장난감도서관 신사동점] 26년 전체 소독 완료",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-23",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218929&parentSeq=218929",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-218923",
+   "title": "[서울형키즈카페 은천동점] 1월 프로그램 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-23",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218923&parentSeq=218923",
+   "summary": "안녕하세요. 서울형키즈카페 은천동점 12월 영아 프로그램 을 안내드립니다. 자유놀이 시간에는 스파를 자유롭게 이용 하실 수 있으며, 자유놀이 종료 후에는 플레이랩으로 이동하여 프로그램이 진행 됩니다. *본 프로그램은 12개월~20개월 영아를 대상으로 운영됩니다. 신청…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-218889",
+   "title": "[관악구육아종합지원센터] 2026년 크리스마스 트리케이크 만들기 후기",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-22",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218889&parentSeq=218889",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-hc-218834",
    "title": "서울특별시 관악구 국가암검진사업 기간제 근로자 채용공고",
    "source": "관악구 보건소",
@@ -206,6 +245,42 @@
    "category": "공지"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-218723",
+   "title": "[서울형 키즈카페 신사동점] 키즈 피트니스 리뉴얼 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-16",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218723&parentSeq=218723",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-218714",
+   "title": "[서울형 키즈카페 난향동점] 크리스마스이벤트 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-16",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218714&parentSeq=218714",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-218680",
+   "title": "[서울형 키즈카페 보라매동점] 12월 밀가루 놀이방 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-16",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218680&parentSeq=218680",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-hc-218664",
    "title": "서울특별시 관악구 결핵관리사업 기간제근로자 서류전형 합격자 명단 및 면접시험 공고",
    "source": "관악구 보건소",
@@ -215,6 +290,30 @@
    "summary": "",
    "office": "관악구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-218671",
+   "title": "[관악구육아종합지원센터 장난감도서관 신사동점] 똑똑똑!! 1월 장난감 배달 왔어요~",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-15",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218671&parentSeq=218671",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-218620",
+   "title": "[관악구육아종합지원센터] 모바일 웹진 '아이가 자랍니다' 69호 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-15",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218620&parentSeq=218620",
+   "summary": "안녕하세요. 관악구육아종합지원센터입니다. 모바일 웹진 '아이가 자랍니다 69호 겨울 소식지'가 발행되었습니다. 아래의 웹진 주소를 클릭하시면 확인 가능합니다. 많은 관심바랍니다. https://gwanak.mnz.co.kr/g0eX 감사합니다.",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
   },
   {
    "id": "sl-gwanak-hc-218575",
@@ -250,6 +349,30 @@
    "category": "공지"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-218582",
+   "title": "[시간제보육실 신사동점] 크리스마스 이벤트 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-14",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218582&parentSeq=218582",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-218555",
+   "title": "[서울형키즈카페 은천동점] 12월 프로그램 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-13",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=218555&parentSeq=218555",
+   "summary": "안녕하세요. 서울형키즈카페 은천동점 12월 영아 프로그램 을 안내드립니다. 자유놀이 시간에는 스파를 자유롭게 이용 하실 수 있으며, 자유놀이 종료 후에는 플레이랩으로 이동하여 프로그램이 진행 됩니다. *본 프로그램은 12개월~20개월 영아를 대상으로 운영됩니다. 신청…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-gu-217096",
    "title": "통합 폐업신고 제도 안내",
    "source": "관악구청",
@@ -259,6 +382,18 @@
    "summary": "",
    "office": "관악구청",
    "category": "공지"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-217105",
+   "title": "[서울형 키즈카페 보라매동점] 크리스마스이벤트 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-11",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=217105&parentSeq=217105",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
   },
   {
    "id": "sl-gwanak-hc-216982",
@@ -283,6 +418,42 @@
    "category": "육아·보건"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-217059",
+   "title": "관악구육아종합지원센터 직원 [시간제보육교사] 채용 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=217059&parentSeq=217059",
+   "summary": "1 관악구육아종합지원센터 직원 [ 시간제보육교사 ] 모집 공고 관악구육아종합지원센터에서는 보육정책의 전달체계로서 영유아보육에 대한 제반 정보 제공과 다양한 보육사업을 추진하기 위해 직원 ( 시간제보육교사 ) 을 아래와 같이 공개모집 하오니 많은 응시 바랍니다…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-217012",
+   "title": "[관악구육아종합지원센터] 2026년도 관악구육아종합지원센터 이용자 만족도 조사 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=217012&parentSeq=217012",
+   "summary": "안녕하세요. 관악구육아종합지원센터입니다. 2026년 한 해 동안 관악구육아종합지원센터에 많은 관심과 적극적인 참여를 해주셔서 감사합니다. 이번 설문조사는 이용자 여러분의 의견에 귀 기울이는 중요한 기초 자료로 활용될 예정입니다. 많은 관심과 참여 부탁드립니다…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216994",
+   "title": "[관악구육아종합지원센터] 2026년 크리스마스 이벤트 안내드립니다.",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216994&parentSeq=216994",
+   "summary": "안녕하세요. 관악구육아종합지원센터입니다. 센터에서는 크리스마스를 맞아 가족이 함께 참여하고 즐길 수 잇는 다양한 체험 프로그램을 마련하였습니다. 센터를 방문하시는 모든 분들이 즐겁고 따뜻한 추억이 되길 바라며, 많은 관심과 참여 바랍니다.",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-hc-216918",
    "title": "보건지소 건강돌봄센터 기간제근로자[간호사, 영양사, 물리치료사(운동사)] 채용 공개 모집",
    "source": "관악구 보건소",
@@ -305,6 +476,18 @@
    "category": "육아·보건"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-216924",
+   "title": "[관악구육아종합지원센터] 2026년도 지역사회 거점형 양육지원 「육아쉼표」 공모사업 교육부장관상 수상 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-09",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216924&parentSeq=216924",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-gu-216796",
    "title": "제안서 평가결과 공개(2027년 관악구 구민 AI 리터러시 및 정보화 교육 운영)",
    "source": "관악구청",
@@ -314,6 +497,54 @@
    "summary": "",
    "office": "관악구청",
    "category": "공지"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216852",
+   "title": "[관악구육아종합지원센터 장난감도서관 신사동점] 우수회원 선정 및 시상 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-08",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216852&parentSeq=216852",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216813",
+   "title": "[관악구육아종합지원센터] 2026년 11월~12월 유치원·어린이집 안전관리 시설지원관 경보수 신청 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-08",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216813&parentSeq=216813",
+   "summary": "관악구육아종합지원센터에서는 관악구 내 사립유치원 및 어린이집의 안전 사각지대 해소와 안전한 교육·보육환경 조성을 위해 현장 중심의 시설 점검 및 경보수를 지원하는 시범사업을 운영합니다. 관내 사립유치원 및 어린이집의 많은 관심과 참여 바랍니다. 1. 대상: 관악구 내…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216812",
+   "title": "[관악구육아종합지원센터] 2026년 11월~12월 어린이집 안전관리 지원사업 경보수 및 안전진단 신청 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-08",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216812&parentSeq=216812",
+   "summary": "관악구육아종합지원센터에서는 영유아가 안심하고 생활할 수 있는 안전한 보육환경 조성을 위해 관악구 내 어린이집을 대상으로 맞춤형 안전진단 및 경보수를 지원하고 있습니다. 관악구 내 어린이집의 많은 관심과 참여 부탁드립니다. 1. 대상: 관악구 내 어린이집 2. 지원…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216808",
+   "title": "[금천구육아종합지원센터] 2026년 12월 뉴스레터",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-08",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216808&parentSeq=216808",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
   },
   {
    "id": "sl-gwanak-hc-216661",
@@ -349,6 +580,30 @@
    "category": "공지"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-216652",
+   "title": "[한국영유아보육·교육진흥원] 빈틈을 잇는 한마디국 이벤트 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-07",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216652&parentSeq=216652",
+   "summary": "2026년 현장 의견 수렴 이벤트 「빈틈을 잇는 한마디」 많은 참여 부탁드립니다. 출처: 한국영유아보육·교육진흥원",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216540",
+   "title": "[서울형 키즈카페 난곡동점] 크리스마스이벤트 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-05",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216540&parentSeq=216540",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-gu-216282",
    "title": "제안서 평가결과 공개(2026년 관악아트홀 무대조명장비 구매)",
    "source": "관악구청",
@@ -358,6 +613,66 @@
    "summary": "",
    "office": "관악구청",
    "category": "공지"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216311",
+   "title": "[관악구육아종합지원센터] 직원(서울형 키즈카페 안전관리요원) 채용 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-04",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216311&parentSeq=216311",
+   "summary": "1 관악구육아종합지원센터 직원 [ 서울형 키즈카페 안전관리요원 ] 모집 공고 관악구육아종합지원센터에서는 보육정책의 전달체계로서 영유아보육에 대한 제반 정보 제공과 다양한 보육사업을 추진하기 위해 직원 ( 서울형 키즈카페 안전관리요원 ) 을 아래와 같이 공개모집 하오니…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216296",
+   "title": "[관악구육아종합지원센터]2026년도 제2회 관악구육아종합지원센터 사업보고대회 결과 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-04",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216296&parentSeq=216296",
+   "summary": "지난 11월 27일(금), 관악구육아종합지원센터 3층 대강당에서 「2026년도 제2회 관악구육아종합지원센터 사업보고대회」가 개최되었습니다. 이번 사업보고대회는 2026년 한 해 동안 센터가 추진해 온 다양한 사업과 성과를 함께 돌아보고, 관악의 보육과 육아를 위해…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216217",
+   "title": "[한국영유아보육·교육진흥원] 필요한 순간에, 필요한 만큼, 시간제보육!",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-04",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216217&parentSeq=216217",
+   "summary": "시간제보육 이런 날 이용해 보세요! 출처: 한국보육 진흥원",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216216",
+   "title": "[한국영유아보육·교육진흥원] 시간제보육 이용 후기.zip",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-04",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216216&parentSeq=216216",
+   "summary": "어린이집 입소 전 시간제보육으로 어린이집 일상을 미리 경험해 봤어요! 출처: 한국보육 진흥원",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-216214",
+   "title": "[한국영유아보육·교육진흥원] 시간제보육 육아툰",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-04",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=216214&parentSeq=216214",
+   "summary": "육아 한 스푼- 기저귀 졸업 프로젝트! 출처: 한국보육 진흥원",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
   },
   {
    "id": "sl-gwanak-hc-215822",
@@ -404,6 +719,18 @@
    "category": "공지"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-215877",
+   "title": "[서울형 키즈카페 은천동점] 크리스마스이벤트 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-03",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=215877&parentSeq=215877",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-hc-215751",
    "title": "문신사법 시행 대비 문신업소 설문조사 실시 추가 안내",
    "source": "관악구 보건소",
@@ -426,6 +753,18 @@
    "category": "공지"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-215680",
+   "title": "[서울형 키즈카페 신사동점] \"CHRISTMAS EVENT!!\" 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-02",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=215680&parentSeq=215680",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-hc-215282",
    "title": "관악구 결핵관리사업 기간제근로자 채용 공고",
    "source": "관악구 보건소",
@@ -437,6 +776,42 @@
    "category": "육아·보건"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-215193",
+   "title": "[관악구육아종합지원센터] 직원(서울형키즈카페 돌봄요원, 안전관리요원, 운영요원) 최종 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-27",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=215193&parentSeq=215193",
+   "summary": "관악구육아종합지원센터 직원 ( 서울형키즈카페 돌봄요원 , 안전관리요원 , 운영요원 ) 최종 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 최종 합격자 명단을 알려드립니다 . 2026 년 11 월 27 일 관악구육아종합지원센터장 ○ 최종 합격자 명단 1 연번…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-215048",
+   "title": "[관악구육아종합지원센터] 직원(서울형키즈카페 돌봄요원, 안전관리요원, 운영요원) 서류전형 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-25",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=215048&parentSeq=215048",
+   "summary": "관악구육아종합지원센터 직원 ( 서울형키즈카페 돌봄요원 , 안전관리요원 , 운영요원 ) 서류전형 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 1 차 서류전형 합격자 명단을 알려드립니다 . 2026 년 11 월 25 일 관악구육아종합지원센터장 ○ 1 차…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214938",
+   "title": "[관악구육아종합지원센터 장난감도서관 신사동점] 크리스마스 트리 케이크 만들기",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-25",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214938&parentSeq=214938",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-hc-214812",
    "title": "서울특별시 관악구보건소 감염병예방사업 기간제근로자(임상병리사) 채용 최종합격자 공고",
    "source": "관악구 보건소",
@@ -446,6 +821,18 @@
    "summary": "",
    "office": "관악구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214913",
+   "title": "[관악구육아종합지원센터] 2026년 12월 교육 및 행사일정 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-24",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214913&parentSeq=214913",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
   },
   {
    "id": "sl-gwanak-gu-214760",
@@ -470,6 +857,90 @@
    "category": "행사·이벤트"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-214497",
+   "title": "[관악구육아종합지원센터 장난감도서관 신사동점] 새 장난감 입고안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-18",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214497&parentSeq=214497",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214496",
+   "title": "[관악구육아종합지원센터 장난감도서관 신사동점] 12월 3차 소독기간 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-18",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214496&parentSeq=214496",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214489",
+   "title": "[서울형 키즈카페 신사동점] 12월 기관 프로그램 [키즈 요가교실] 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-18",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214489&parentSeq=214489",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214488",
+   "title": "[서울형 키즈카페 신사동점] 12월 부모-자녀 프로그램 [짐짐펀 신체놀이] 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-18",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214488&parentSeq=214488",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214487",
+   "title": "[서울형 키즈카페 신사동점] NEW TOYS! 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-18",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214487&parentSeq=214487",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214486",
+   "title": "[서울형 키즈카페 신사동점] 두들아트_베이커리 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-18",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214486&parentSeq=214486",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214403",
+   "title": "[관악구육아종합지원센터] 직원(서울형키즈카페 돌봄요원, 안전관리요원, 운영요원) 1차 서류전형 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-17",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214403&parentSeq=214403",
+   "summary": "관악구육아종합지원센터 직원 ( 서울형키즈카페 돌봄요원 , 안전관리요원 , 운영요원 ) 서류전형 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 1 차 서류전형 합격자 명단을 알려드립니다 . 2026 년 11 월 17 일 관악구육아종합지원센터장 ○ 1 차…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-gu-214072",
    "title": "개인하수처리시설 청소수수료 변경 및 적용기준 안내",
    "source": "관악구청",
@@ -479,6 +950,42 @@
    "summary": "",
    "office": "관악구청",
    "category": "공지"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214033",
+   "title": "[관악구육아종합지원센터] 직원(대체교사) 모집 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-12",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214033&parentSeq=214033",
+   "summary": ". 관악구육아종합지원센터 대체교사 모집 공고 관악구육아종합지원센터에서는 어린이집 보육교사 및 보육교사를 겸직한 원장의 결혼 , 휴가 , 교육 , 병가 등에 따른 보육공백을 최소화하고 보육교사의 열악한 근무환경을 개선하기 위하여 대체교사 지원사업을 실시합니다 . 이에…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214030",
+   "title": "[관악구육아종합지원센터 장난감도서관 신사동점] 똑똑똑!! 12월 장난감 배달 왔어요~",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-12",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214030&parentSeq=214030",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-214029",
+   "title": "[관악구육아종합지원센터 장난감도서관 신사동점] SNS 해시태그 인증샷 이벤트",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-12",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=214029&parentSeq=214029",
+   "summary": "필수해시태그를 달아주세요. #관악구육아종합지원센터#관악구장난감도서관신사동점 업로드한 게시물을 인증해 주시는 회원 중 선착순 50분께 가죽 곰돌이 필통을 드립니다! 신세계 초록우산의 후원으로 진행되는 이번 이벤트에 회원 여러분의 많은 괌심과 참여 부탁드립니다…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
   },
   {
    "id": "sl-gwanak-gu-213740",
@@ -492,6 +999,18 @@
    "category": "행사·이벤트"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-213842",
+   "title": "[관악구육아종합지원센터] 직원(서울형키즈카페 돌봄요원, 서울형 키즈카페 안전관리요원, 서울형 키즈카페 운영요원) 채용 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=213842&parentSeq=213842",
+   "summary": "1 관악구육아종합지원센터 직원 [ 서울형 키즈카페 돌봄요원 , 서울형 키즈카페 안전관리요원 , 운영요원 ] 모집 공고 관악구육아종합지원센터에서는 보육정책의 전달체계로서 영유아보육에 대한 제반 정보 제공과 다양한 보육사업을 추진하기 위해 직원 ( 서울형 키즈카페…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-gu-212970",
    "title": "2026. 10월 관악구 인구 및 세대 현황",
    "source": "관악구청",
@@ -503,6 +1022,30 @@
    "category": "공지"
   },
   {
+   "id": "seoulapi-gwanakedunewslist-213408",
+   "title": "2026년도 제2회 관악구육아종합지원센터 「사업보고대회」안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-06",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=213408&parentSeq=213408",
+   "summary": "안녕하세요. 관악구육아종합지원센터에서는 2026년 한 해 동안의 주요 사업 추진 성과를 공유하고, 앞으로의 보육 방향과 비전을 함께 모색하고자 「사업보고대회」를 개최합니다. 아울러 보육 현장에서 애써주신 원장님과 보육교직원분들의 노고를 격려하고, 재충전과 활력을 더할…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-213120",
+   "title": "제 5회 관악 가치 UP+ 환경 공모전 「놀면서 지구를 지켜요! 친환경 놀이 프로젝트」 결과안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-06",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=213120&parentSeq=213120",
+   "summary": "안녕하세요, 관악구육아종합지원센터입니다. 제 5회 관악 가치 UP+「놀면서 지구를 지켜요! 친환경 놀이 프로젝트」환경 공모전 수상을 축하드립니다. 이번 공모전에 참여해주신 모든 분들께 감사드립니다. 앞으로도 관악구육아종합지원센터에서 진행되는 다양한 사업에 많은 관심…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
    "id": "sl-gwanak-gu-212871",
    "title": "2026년 성범죄 경력자 취업 점검·확인결과 공개(지역아동센터, 우리동네키움센터)",
    "source": "관악구청",
@@ -512,6 +1055,54 @@
    "summary": "",
    "office": "관악구청",
    "category": "공지"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-212897",
+   "title": "[관악구육아종합지원센터] 2026년 11월 뉴스레터",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-05",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=212897&parentSeq=212897",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-212896",
+   "title": "[관악구육아종합지원센터] 2026년 10월 뉴스레터",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-05",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=212896&parentSeq=212896",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-212863",
+   "title": "[한국영유아보육·교육진흥원] 시간제보육 육아툰",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-04",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=212863&parentSeq=212863",
+   "summary": "육아 한 스푼- 싫어싫어! 안 해 안 해! 출처: 한국보육진흥원",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-212862",
+   "title": "[한국영유아보육·교육진흥원] 시간제보육 후기",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-04",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=212862&parentSeq=212862",
+   "summary": "걱정에서 안심으로, 믿고 맡기는 시간제보육 출처: 한국보육진흥원",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
   },
   {
    "id": "sl-gwanak-gu-212722",
@@ -534,6 +1125,498 @@
    "summary": "",
    "office": "관악구청",
    "category": "공지"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-212620",
+   "title": "[관악구육아종합지원센터] 직원(서울형키즈카페 돌봄요원, 서울형 키즈카페 안전관리요원) 채용 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-02",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=212620&parentSeq=212620",
+   "summary": "1 관악구육아종합지원센터 직원 [ 서울형 키즈카페 돌봄요원 , 서울형 키즈카페 안전관리요원 ] 모집 공고 관악구육아종합지원센터에서는 보육정책의 전달체계로서 영유아보육에 대한 제반 정보 제공과 다양한 보육사업을 추진하기 위해 직원 ( 서울형 키즈카페 돌봄요원 ) 을…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-212482",
+   "title": "[관악구육아종합지원센터] 직원(대체교사) 최종 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-30",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=212482&parentSeq=212482",
+   "summary": "관악구육아종합지원센터 직원 ( 대체교사 ) 최종 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 최종 합격자 명단을 알려드립니다 . 2026 년 10 월 30 일 관악구육아종합지원센터장 ○ 최종 합격자 명단 1 연번 직종 이름 전화번호 뒷자리 1 대체교사 서…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-212418",
+   "title": "[관악구육아종합지원센터] 직원(서울형키즈카페 돌봄요원) 1차 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-10-29",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=212418&parentSeq=212418",
+   "summary": "관악구육아종합지원센터 직원 ( 서울형키즈카페 돌봄요원 ) 1차 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 1차 합격자 명단을 알려드립니다 . 2026 년 10 월 28 일 관악구육아종합지원센터장 ○ 1차 합격자 명단 1 연번 직종 이름 뒷번호 1…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-212322",
+   "title": "[관악구육아종합지원센터] 직원(대체교사) 1차 서류전형 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-28",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=212322&parentSeq=212322",
+   "summary": "관악구육아종합지원센터 채용관련 안내입니다 . 1 차 서류전형 합격자 명단을 알려드립니다 . 2026 년 10 월 28 일 관악구육아종합지원센터장 ○ 1 차 서류전형 합격자 명단 1 연번 직종 이름 전화번호 뒷자리 면접시간 1 대체교사 박 ** 0**4 14:00 ~…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-211488",
+   "title": "[관악구육아종합지원센터] 2026년 11월 교육 및 행사일정 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-23",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=211488&parentSeq=211488",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-210610",
+   "title": "[장난감도서관 신사동점]똑똑똑! 11월 장난감 배달왔어요!",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-21",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=210610&parentSeq=210610",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-210453",
+   "title": "[관악구육아종합지원센터] 직원(서울형키즈카페 돌봄요원) 최종 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-10-16",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=210453&parentSeq=210453",
+   "summary": "관악구육아종합지원센터 직원 ( 서울형키즈카페 돌봄요원 ) 최종 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 최종 합격자 명단을 알려드립니다 . 2026 년 10 월 16 일 관악구육아종합지원센터장 ○ 최종 합격자 명단 . 연번 직종 이름 뒷번호 1…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-210382",
+   "title": "[관악구육아종합지원센터] 직원(서울형키즈카페 돌봄요원) 1차 서류전형 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-10-14",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=210382&parentSeq=210382",
+   "summary": "[ 관악구육아종합지원센터 ] 직원 ( 서울형키즈카페 돌봄요원 ) 서류전형 합격자 안내 관악구육아종합지원센터 직원 ( 서울형키즈카페 돌봄요원 ) 서류전형 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 1 차 서류전형 합격자 명단을 알려드립니다 . 2026 년…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-210306",
+   "title": "관악구육아종합지원센터 직원 [서울형 키즈카페 돌봄요원] 모집 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-10-13",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=210306&parentSeq=210306",
+   "summary": "1 관악구육아종합지원센터 직원 [ 서울형 키즈카페 돌봄요원 ] 모집 공고 관악구육아종합지원센터에서는 보육정책의 전달체계로서 영유아보육에 대한 제반 정보 제공과 다양한 보육사업을 추진하기 위해 직원 ( 서울형 키즈카페 돌봄요원 ) 을 아래와 같이 공개모집 하오니 많은…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-210299",
+   "title": "[관악구육아종합지원센터] 직원(대체교사) 모집 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-13",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=210299&parentSeq=210299",
+   "summary": "1 관악구육아종합지원센터 대체교사 모집 공고 관악구육아종합지원센터에서는 어린이집 보육교사 및 보육교사를 겸직한 원장의 결혼 , 휴가 , 교육 , 병가 등에 따른 보육공백을 최소화하고 보육교사의 열악한 근무환경을 개선하기 위하여 대체교사 지원사업을 실시합니다 . 이에…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-210174",
+   "title": "[한국영유아보육·교육진흥원] 엄마의 시간제보육 첫 이용 후기. talk",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-12",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=210174&parentSeq=210174",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-210173",
+   "title": "[한국영유아보육·교육진흥원] 시간제보육 육아툰",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-12",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=210173&parentSeq=210173",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-210070",
+   "title": "[관악구 장난감도서관 신사동점] 다시 만나는 장난감 이야기",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-07",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=210070&parentSeq=210070",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-209312",
+   "title": "[관악구육아종합지원센터]9월 12일(토) 가족참여행사 「관악구 가족 꿈·JOB 페스티벌」 스케치영상 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-06",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=209312&parentSeq=209312",
+   "summary": "안녕하세요. 관악구육아종합지원센터에서 지난 9월 12일(토) 진행되었던 가족참여행사 '관악구 가족 꿈·JOB 페스티벌'과 관련하여 스케치영상이 관악구청 홈페이지에 업로드 되었습니다. 행사에 참여해 주신 모든 분들께 다시 한 번 감사를 드리며, 앞으로도…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-205588",
+   "title": "[서울형 키즈카페 신사동점] 10월 기관 프로그램 '키즈 요가교실' 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-01",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=205588&parentSeq=205588",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-205534",
+   "title": "관악구육아종합지원센터 직원 [서울형 키즈카페 돌봄요원] 모집 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-09-29",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=205534&parentSeq=205534",
+   "summary": "1 관악구육아종합지원센터 직원 [ 서울형 키즈카페 돌봄요원 ] 모집 공고 관악구육아종합지원센터에서는 보육정책의 전달체계로서 영유아보육에 대한 제반 정보 제공과 다양한 보육사업을 추진하기 위해 직원 ( 서울형 키즈카페 돌봄요원 ) 을 아래와 같이 공개모집 하오니 많은…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-205478",
+   "title": "[관악구육아종합지원센터] 2026년 10월 교육 및 행사일정 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-28",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=205478&parentSeq=205478",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-205364",
+   "title": "[관악구육아종합지원센터] 직원(시간제보육교사, 서울형키즈카페 돌봄요원) 서류전형 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-23",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=205364&parentSeq=205364",
+   "summary": "관악구육아종합지원센터 직원 ( 시간제보육교사 , 서울형키즈카페 돌봄요원 ) 서류전형 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 1 차 서류전형 합격자 명단을 알려드립니다 . 2026 년 9 월 23 일 관악구육아종합지원센터장 ○ 1 차 서류전형 합격자…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-205363",
+   "title": "[관악구육아종합지원센터] 대체교사 1차 서류합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-23",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=205363&parentSeq=205363",
+   "summary": "[ 관악구육아종합지원센터 ] 대체교사 1 차 서류합격자 안내 관악구육아종합지원센터 직원 ( 대체교사 ) 서류전형 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 2026 년 9 월 23 일 관악구육아종합지원센터장 ○ 1 차 서류전형 합격자 명단 1 연번 직종…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-205311",
+   "title": "[서울형 키즈카페 신사동점] 10월 부모-자녀 프로그램 '짐짐펀 신체놀이' 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-09-22",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=205311&parentSeq=205311",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-205205",
+   "title": "[관악구육아종합지원센터] 2026년 추석 인사",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-21",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=205205&parentSeq=205205",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-205189",
+   "title": "[장난감도서관 신사동점]똑똑똑! 10월 장난감 배달왔어요!",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-19",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=205189&parentSeq=205189",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-205102",
+   "title": "[관악구육아종합지원센터] 모바일 웹진 '아이가 자랍니다' 68호 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-16",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=205102&parentSeq=205102",
+   "summary": "안녕하세요. 관악구육아종합지원센터입니다. 모바일 웹진 '아이가 자랍니다 68호 가을 소식지'가 발행되었습니다. 아래의 웹진 주소를 클릭하시면 확인 가능합니다. 많은 관심바랍니다. https://gwanak.mnz.co.kr/g0e0 감사합니다.",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-204712",
+   "title": "[관악구육아종합지원센터] 2026년 9월 뉴스레터",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-08",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=204712&parentSeq=204712",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-204653",
+   "title": "[서울형 키즈카페 신사동점] '키즈 피트니스 재개관 이벤트' 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-09-07",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=204653&parentSeq=204653",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-204588",
+   "title": "[관악구육아종합지원센터] 2026년 9월 교육 및 행사일정 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-03",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=204588&parentSeq=204588",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-204568",
+   "title": "[장난감도서관 신사동점] 새 장난감, 도서 입고 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-03",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=204568&parentSeq=204568",
+   "summary": "관악구육아종합지원센터 장난감도서관 신사동점에서는 새로운 장난감 31점과 도서 99권을 입고 하여 대여 서비스를 제공하고자 합니다. 대여는 9월 30일(수) 9:30~ 가능합니다. 문의 02) 871-2836",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-204536",
+   "title": "관악구육아종합지원센터 직원 [시간제보육교사, 서울형 키즈카페 돌봄요원] 모집 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-01",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=204536&parentSeq=204536",
+   "summary": "1 관악구육아종합지원센터 직원 [ 시간제보육교사 , 서울형 키즈카페 돌봄요원 ] 모집 공고 관악구육아종합지원센터에서는 보육정책의 전달체계로서 영유아보육에 대한 제반 정보 제공과 다양한 보육사업을 추진하기 위해 직원 ( 시간제보육교사 , 서울형 키즈카페 돌봄요원 ) 을…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-204534",
+   "title": "[관악구육아종합지원센터] 직원(대체교사) 모집 공고",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-09-01",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=204534&parentSeq=204534",
+   "summary": "1 관악구육아종합지원센터 대체교사 모집 공고 관악구육아종합지원센터에서는 어린이집 보육교사 및 보육교사를 겸직한 원장의 결혼 , 휴가 , 교육 , 병가 등에 따른 보육공백을 최소화하고 보육교사의 열악한 근무환경을 개선하기 위하여 대체교사 지원사업을 실시합니다 . 이에…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-204465",
+   "title": "[관악구육아종합지원센터] 직원(대체교사) 최종 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-28",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=204465&parentSeq=204465",
+   "summary": "관악구육아종합지원센터 직원 ( 대체교사 ) 최종 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 최종 합격자 명단을 알려드립니다 . 2026 년 8 월 28 일 관악구육아종합지원센터장 ○ 최종 합격자 명단 1 연번 직종 이름 전화번호 뒷자리 1 대체교사 송…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-204400",
+   "title": "[관악구육아종합지원센터] 직원(대체교사) 1차 서류전형 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-26",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=204400&parentSeq=204400",
+   "summary": "[ 관악구육아종합지원센터 ] 직원( 대체교사) 1 차 서류전형 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 1 차 서류전형 합격자 명단을 알려드립니다 . 2026 년 8 월 26 일 관악구육아종합지원센터장 ○ 1 차 서류전형 합격자 명단 1 연번 직종…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-204034",
+   "title": "[장난감도서관 신사동점]똑똑똑! 9월 장난감 배달왔어요!",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-22",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=204034&parentSeq=204034",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-203950",
+   "title": "[관악구육아종합지원센터] 2026년도 가족참여행사 「관악구 가족 꿈·JOB 페스티벌」 참여 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-08-19",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=203950&parentSeq=203950",
+   "summary": "안녕하세요. 관악구육아종합지원센터에서는 건강한 가족문화 조성을 위해 2026년도 가족참여행사 「관악구 가족 꿈·JOB 페스티벌」을 진행하고자 합니다. 가족이 함께 참여하며 소통할 수 있는 기회를 제공하며 긍정적인 양육환경을 조성하고자 하오니, 많은 관심과 참여를…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-203947",
+   "title": "[관악구육아종합지원센터] 직원(대체교사) 모집 공고 (긴급)",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-19",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=203947&parentSeq=203947",
+   "summary": ". 관악구육아종합지원센터 대체교사 모집 채용 공고 ( 긴급 ) 관악구육아종합지원센터에서는 어린이집 보육교사 및 보육교사를 겸직한 원장의 결혼 , 휴가 , 교육 , 병가 등에 따른 보육공백을 최소화하고 보육교사의 열악한 근무환경을 개선하기 위하여 대체교사 지원사업을…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-203700",
+   "title": "[서울형 키즈카페 신사동점] 공사 지연으로 운영일 변경 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-13",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=203700&parentSeq=203700",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-203688",
+   "title": "[관악구육아종합지원센터] 대체인력(시간제보육교사) 최종 합격자 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-12",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=203688&parentSeq=203688",
+   "summary": "관악구육아종합지원센터 대체인력 ( 시간제보육교사 ) 최종 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 최종 합격자 명단을 알려드립니다 . 2026 년 8 월 12 일 관악구육아종합지원센터장 ○ 최종 합격자 명단 1 연번 직종 이름 뒷번호 1 시간제보육교사…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-203599",
+   "title": "[서울시육아종합지원센터] 「보육교직원 AI 디지털 리터러시 가이드」 홈페이지 개설 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-11",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=203599&parentSeq=203599",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-203589",
+   "title": "[관악구육아종합지원센터] 관악구 내 어린이집 보육교직원 대상 도서 대여 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-11",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=203589&parentSeq=203589",
+   "summary": "관악구육아종합지원센터에서는 보육교직원의 전문성 향상 및 자기계발을 지원 하기 위해 다양한 보육·교육 관련 도서를 비치하고 있습니다. 보육 현장에서 활용할 수 있는 보육 전문서적, 부모교육, 영유아 발달 및 놀이, 그림책 등 다양한 분야의 도서를 자유롭게 대여하실 수…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-203568",
+   "title": "[관악구육아종합지원센터] 한림대학교 강남성심병원과 함께하는 부모강연 「부모가 궁금한 우리 아이 성장의 골든타임」 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=203568&parentSeq=203568",
+   "summary": "안녕하세요. 관악구육아종합지원센터입니다. 한림대학교 강남성심병원 소아내분비 클리닉 박상희 교수님을 모시고 우리 아이의 성장, 비만, 소아당뇨 등 건강에 대한 궁금증을 함께 나누는 부모강연을 진행합니다. 성장 과정에서 꼭 알아야 할 건강 정보를 전문가에게 직접 듣고…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-203562",
+   "title": "[관악구육아종합지원센터] 2026년 8월 뉴스레터",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=203562&parentSeq=203562",
+   "summary": "",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakedunewslist-203432",
+   "title": "[보육과정 전문 컨설팅] 2026년 보육과정 전문 컨설팅「관악, 놀이지원을 위한 상호작용」 모집 안내",
+   "source": "관악구육아종합지원센터",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-08-05",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=263&bcIdx=203432&parentSeq=203432",
+   "summary": "안녕하십니까? 관악구육아종합지원센터에서는 관내 어린이집 5개소를 대상으로 2026년 보육과정 전문 컨설팅 「 놀이지원을 위한 상호작용」 을 실시합니다. 본 사업은 전문 컨설턴트가 어린이집을 직접 방문하여 교사의 상호작용과 보육환경을 함께 점검하고, 1:1 맞춤형…",
+   "office": "관악구육아종합지원센터",
+   "agencyId": "gwanak-childcare-center"
   },
   {
    "id": "gov24-320000000299",
