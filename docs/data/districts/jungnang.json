@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:53:16+09:00",
+ "generatedAt": "2026-12-24T11:41:35+09:00",
  "scope": "jungnang",
  "name": "중랑구",
  "code": "11260",
@@ -21,13 +21,13 @@
   "보조금24": 20
  },
  "latest": {
-  "중랑구청": "2026-12-22",
+  "중랑구청": "2026-12-24",
   "중랑구 보건소": "2026-12-23",
   "보조금24": "2026-12-24"
  },
  "categoryCounts": {
-  "공지": 15,
-  "행사·이벤트": 5,
+  "공지": 14,
+  "행사·이벤트": 6,
   "혜택·지원": 17,
   "육아·보건": 23
  },
@@ -95,6 +95,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-jungnang-gu-519a81babc",
+   "title": "[중랑구 환경교육센터] 1월 환경교육 프로그램 수강생 모집",
+   "source": "중랑구청",
+   "subSource": "중랑소식",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.jungnang.go.kr/portal/bbs/view/B0000002/34190.do?searchCnd=&searchWrd=&gubun=&delCode=0&useAt=&replyAt=&menuNo=200473&sdate=&edate=&deptId=&deptName=&popupYn=&dept=&dong=&option1=&viewType=&searchCnd2=&pageIndex=1",
+   "summary": "",
+   "office": "중랑구청",
+   "category": "행사·이벤트"
+  },
   {
    "id": "sl-jungnang-hc-9e2f214c11",
    "title": "[손목닥터9988] 중랑동행버스 탐방 걷기 챌린지 참여 안내",
@@ -261,17 +272,6 @@
    "category": "육아·보건"
   },
   {
-   "id": "sl-jungnang-gu-6ac2c9a0b2",
-   "title": "전기차 충전구역 내 불법주차 및 충전방해 행위 안내",
-   "source": "중랑구청",
-   "subSource": "중랑소식",
-   "publishedAt": "2026-12-08",
-   "url": "https://www.jungnang.go.kr/portal/bbs/view/B0000002/34158.do?searchCnd=&searchWrd=&gubun=&delCode=0&useAt=&replyAt=&menuNo=200473&sdate=&edate=&deptId=&deptName=&popupYn=&dept=&dong=&option1=&viewType=&searchCnd2=&pageIndex=1",
-   "summary": "",
-   "office": "중랑구청",
-   "category": "공지"
-  },
-  {
    "id": "sl-jungnang-gu-603d747e0b",
    "title": "2026 중랑구를 빛낸 10대 뉴스 결과 발표",
    "source": "중랑구청",
@@ -289,6 +289,17 @@
    "subSource": "중랑소식",
    "publishedAt": "2026-12-08",
    "url": "https://www.jungnang.go.kr/portal/bbs/view/B0000002/34157.do?searchCnd=&searchWrd=&gubun=&delCode=0&useAt=&replyAt=&menuNo=200473&sdate=&edate=&deptId=&deptName=&popupYn=&dept=&dong=&option1=&viewType=&searchCnd2=&pageIndex=2",
+   "summary": "",
+   "office": "중랑구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jungnang-gu-09e2c5ae6b",
+   "title": "전기차 충전구역 내 불법주차 및 충전방해 행위 안내",
+   "source": "중랑구청",
+   "subSource": "중랑소식",
+   "publishedAt": "2026-12-08",
+   "url": "https://www.jungnang.go.kr/portal/bbs/view/B0000002/34158.do?searchCnd=&searchWrd=&gubun=&delCode=0&useAt=&replyAt=&menuNo=200473&sdate=&edate=&deptId=&deptName=&popupYn=&dept=&dong=&option1=&viewType=&searchCnd2=&pageIndex=2",
    "summary": "",
    "office": "중랑구청",
    "category": "공지"
@@ -479,17 +490,6 @@
    "summary": "",
    "office": "중랑구청",
    "category": "육아·보건"
-  },
-  {
-   "id": "sl-jungnang-gu-9ff2f040d3",
-   "title": "중랑구 공동주택 품질점검(2026. 11. 25.) 결과",
-   "source": "중랑구청",
-   "subSource": "중랑소식",
-   "publishedAt": "2026-11-30",
-   "url": "https://www.jungnang.go.kr/portal/bbs/view/B0000002/34132.do?searchCnd=&searchWrd=&gubun=&delCode=0&useAt=&replyAt=&menuNo=200473&sdate=&edate=&deptId=&deptName=&popupYn=&dept=&dong=&option1=&viewType=&searchCnd2=&pageIndex=2",
-   "summary": "",
-   "office": "중랑구청",
-   "category": "공지"
   },
   {
    "id": "sl-jungnang-hc-d8fbbeee5d",

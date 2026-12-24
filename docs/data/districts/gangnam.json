@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:53:16+09:00",
+ "generatedAt": "2026-12-24T11:41:35+09:00",
  "scope": "gangnam",
  "name": "강남구",
  "code": "11680",
@@ -29,19 +29,19 @@
   "보조금24": 18
  },
  "latest": {
-  "강남구청": "2026-12-23",
+  "강남구청": "2026-12-24",
   "강남구 보건소": "2026-12-23",
-  "개포동 주민센터": "2026-12-23",
+  "개포동 주민센터": "2026-12-24",
   "강남구육아종합지원센터": "2026-10-22",
   "강남구 가족센터": "2026-12-22",
   "개포도서관": "2026-12-15",
   "보조금24": "2026-12-24"
  },
  "categoryCounts": {
-  "공지": 68,
+  "공지": 66,
   "행사·이벤트": 50,
-  "혜택·지원": 58,
-  "육아·보건": 79
+  "혜택·지원": 61,
+  "육아·보건": 78
  },
  "windowDays": 180,
  "agencies": [
@@ -231,6 +231,72 @@
   }
  ],
  "notices": [
+  {
+   "id": "gp1-1110823",
+   "title": "북서울 하늘채 시그니프 1BL 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110823/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "gp1-1110822",
+   "title": "북서울 하늘채 시그니프 3BL 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110822/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "gp1-1110821",
+   "title": "북서울 하늘채 시그니프 2BL 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110821/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "gp1-1110819",
+   "title": "북서울 하늘채 시그니프 4BL 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110819/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "gp1-1110817",
+   "title": "북서울 하늘채 시그니프 5BL 서울시 장애인 특별공급 기관추천 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110817/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
+   "id": "gnn-1076773",
+   "title": "2027년 새해 해맞이 행사",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076773/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "",
+   "office": "강남구청 문화도시과"
+  },
   {
    "id": "hc-1076772",
    "title": "「마약류의 오남용 방지를 위한 조치기준」 (식약처 고시) 안내",
@@ -771,7 +837,7 @@
    "subSource": "개포1동",
    "category": "혜택·지원",
    "publishedAt": "2026-12-07",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110684/view.do?office=3220057&mid=MC011301&pgno=1",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110684/view.do?office=3220057&mid=MC011301&pgno=2",
    "summary": "",
    "office": "개포1동 주민센터"
   },
@@ -840,7 +906,7 @@
    "subSource": "개포1동",
    "category": "공지",
    "publishedAt": "2026-12-04",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110670/view.do?office=3220057&mid=MC011301&pgno=1",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110670/view.do?office=3220057&mid=MC011301&pgno=2",
    "summary": "",
    "office": "개포1동 주민센터"
   },
@@ -926,7 +992,7 @@
    "subSource": "개포1동",
    "category": "혜택·지원",
    "publishedAt": "2026-12-02",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110647/view.do?office=3220057&mid=MC011301&pgno=1",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110647/view.do?office=3220057&mid=MC011301&pgno=2",
    "summary": "",
    "office": "개포1동 주민센터"
   },
@@ -937,7 +1003,7 @@
    "subSource": "개포1동",
    "category": "혜택·지원",
    "publishedAt": "2026-12-02",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110646/view.do?office=3220057&mid=MC011301&pgno=1",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110646/view.do?office=3220057&mid=MC011301&pgno=2",
    "summary": "",
    "office": "개포1동 주민센터"
   },
@@ -948,7 +1014,7 @@
    "subSource": "개포1동",
    "category": "혜택·지원",
    "publishedAt": "2026-12-02",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110645/view.do?office=3220057&mid=MC011301&pgno=1",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110645/view.do?office=3220057&mid=MC011301&pgno=2",
    "summary": "",
    "office": "개포1동 주민센터"
   },
@@ -1334,16 +1400,6 @@
    "office": "강남구청 자원순환과"
   },
   {
-   "id": "gnn-1076737",
-   "title": "2차전지는 폐배터리 수거함에 안전하게 버려요!!",
-   "source": "강남구청",
-   "subSource": "공지사항",
-   "category": "공지",
-   "publishedAt": "2026-11-20",
-   "url": "https://www.gangnam.go.kr/board/B_000001/1076737/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "office": "강남구청 자원순환과"
-  },
-  {
    "id": "fam-p-1495",
    "title": "[공동육아나눔터 개포점] 12월 상시프로그램 모모요리-크리스마스 머핀만들기",
    "source": "강남구 가족센터",
@@ -1586,17 +1642,6 @@
    "office": "개포1동 주민센터"
   },
   {
-   "id": "gp1-1110304",
-   "title": "26-27절기 인플루엔자(독감) 예방접종 안내",
-   "source": "개포동 주민센터",
-   "subSource": "개포1동",
-   "category": "육아·보건",
-   "publishedAt": "2026-11-12",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110304/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": "",
-   "office": "개포1동 주민센터"
-  },
-  {
    "id": "fam-p-1491",
    "title": "[열린마루] 다문화가족 여러분의 의견을 들려주세요!",
    "source": "강남구 가족센터",
@@ -1656,28 +1701,6 @@
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110272/view.do?office=3220272&mid=MC211301&pgno=2",
    "summary": "",
    "office": "개포3동 주민센터"
-  },
-  {
-   "id": "gp1-1110296",
-   "title": "의정부법조타운 S3블록 서울시 장애인 특별공급 기관추천 안내",
-   "source": "개포동 주민센터",
-   "subSource": "개포1동",
-   "category": "혜택·지원",
-   "publishedAt": "2026-11-11",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110296/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": "",
-   "office": "개포1동 주민센터"
-  },
-  {
-   "id": "gp1-1110295",
-   "title": "의정부법조타운 S1블록 서울시 장애인 특별공급 기관추천 안내",
-   "source": "개포동 주민센터",
-   "subSource": "개포1동",
-   "category": "혜택·지원",
-   "publishedAt": "2026-11-11",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110295/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": "",
-   "office": "개포1동 주민센터"
   },
   {
    "id": "fam-p-1489",
@@ -1907,17 +1930,6 @@
    "office": "강남구 가족센터 다문화팀"
   },
   {
-   "id": "gp1-1110123",
-   "title": "2027년 스포츠강좌이용권 사업계획 알림 및 이용자 모집 협조 안내",
-   "source": "개포동 주민센터",
-   "subSource": "개포1동",
-   "category": "공지",
-   "publishedAt": "2026-11-03",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110123/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": "",
-   "office": "개포1동 주민센터"
-  },
-  {
    "id": "hc-1076708",
    "title": "서울체력장 강남센터 무료 체력측정 및 맞춤형 운동처방 안내",
    "source": "강남구 보건소",
@@ -1928,17 +1940,6 @@
    "summary": "서울체력장 강남센터 운영 안내 내 체력은 어느 정도일까요? 서울체력장 강남센터에서 체력을 측정하고 나에게 맞는 운동 방법을 알아보세요! 과학적인 체력측정과 개인별 맞춤형 운동 상담을 제공하는 서울체력장 강남센터 를 운영하오니 많은 관심과 참여 바랍니다. ■ 이용 대상…",
    "office": "강남구 보건소",
    "target": "만 19세 이상 서울시민"
-  },
-  {
-   "id": "gp1-1110097",
-   "title": "바르게살기운동 강남구협의회 자전거 수리 캠페인(11월)",
-   "source": "개포동 주민센터",
-   "subSource": "개포1동",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-11-02",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110097/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": "",
-   "office": "개포1동 주민센터"
   },
   {
    "id": "fam-p-1484",

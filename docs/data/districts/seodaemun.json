@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:53:16+09:00",
+ "generatedAt": "2026-12-24T11:41:35+09:00",
  "scope": "seodaemun",
  "name": "서대문구",
  "code": "11410",
@@ -21,14 +21,14 @@
   "보조금24": 18
  },
  "latest": {
-  "서대문구청": "2026-12-23",
+  "서대문구청": "2026-12-24",
   "서대문구 보건소": "2026-12-11",
   "보조금24": "2026-12-24"
  },
  "categoryCounts": {
-  "공지": 12,
+  "공지": 11,
   "행사·이벤트": 8,
-  "혜택·지원": 15,
+  "혜택·지원": 16,
   "육아·보건": 23
  },
  "windowDays": 180,
@@ -94,6 +94,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seodaemun-gu-319095",
+   "title": "진로진학지원센터] 2027년 단 한 번,「우수대학 캠퍼스투어」 참가자 모집!",
+   "source": "서대문구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=319095",
+   "summary": "",
+   "office": "서대문구청",
+   "category": "혜택·지원"
+  },
   {
    "id": "sl-seodaemun-gu-319081",
    "title": "계절관리 난방에너지 절감실천(난방비 아끼고 에코마일리지까지!)",
@@ -299,17 +310,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-12-14",
    "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318729",
-   "summary": "",
-   "office": "서대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-seodaemun-gu-318726",
-   "title": "마을활력소 (천연옹달샘, 하하호호홍제) 기간제근로자 (공간지기) 채용 공고 [12.21. 월 15시까지]",
-   "source": "서대문구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-14",
-   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318726",
    "summary": "",
    "office": "서대문구청",
    "category": "공지"

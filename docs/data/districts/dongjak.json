@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:53:16+09:00",
+ "generatedAt": "2026-12-24T11:41:35+09:00",
  "scope": "dongjak",
  "name": "동작구",
  "code": "11590",
@@ -21,14 +21,14 @@
   "보조금24": 51
  },
  "latest": {
-  "동작구청": "2026-12-23",
-  "동작구 보건소": "2026-12-22",
+  "동작구청": "2026-12-24",
+  "동작구 보건소": "2026-12-24",
   "보조금24": "2026-12-24"
  },
  "categoryCounts": {
-  "공지": 10,
+  "공지": 11,
   "행사·이벤트": 1,
-  "혜택·지원": 50,
+  "혜택·지원": 49,
   "육아·보건": 30
  },
  "windowDays": 180,
@@ -92,6 +92,39 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-dongjak-hc-10759589",
+   "title": "동작구 금연구역 현황(2026.12.24.기준)",
+   "source": "동작구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10759589&siteSe=healthcare&menuNo=300169&pageIndex=1",
+   "summary": "",
+   "office": "동작구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dongjak-gu-10759589",
+   "title": "동작구 금연구역 현황(2026.12.24.기준)",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759589&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dongjak-gu-10759587",
+   "title": "한국전력 관악동작지사 위탁개발사업 미술작품 제작·설치 공모 공고",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759587&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "공지"
+  },
   {
    "id": "sl-dongjak-gu-10759579",
    "title": "제안서평가위원회 회의록 공개(2027년 동작구 관제센터 및 CCTV 통합유지보수 용역)",
@@ -208,7 +241,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-16",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759058&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759058&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "육아·보건"
@@ -219,7 +252,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-16",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759054&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759054&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "혜택·지원"
@@ -335,28 +368,6 @@
    "category": "육아·보건"
   },
   {
-   "id": "sl-dongjak-gu-10758524",
-   "title": "노량진동 215-153번지 일대 모아타운 주민제안 후보지 신청 접수 알림",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-08",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10758524&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "혜택·지원"
-  },
-  {
-   "id": "sl-dongjak-gu-10758504",
-   "title": "<영유아와 60세 이상 고위험군에 치명적인 호흡기세포융합바이러스(RSV)감염증> 최근 4주 입원환자 증가 추세! 예방수칙 준수로 이겨내요!",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-08",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10758504&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "육아·보건"
-  },
-  {
    "id": "sl-dongjak-hc-10758433",
    "title": "2026년 정신건강 명사 초청 12월 특강 「스트레스 수용하기」",
    "source": "동작구 보건소",
@@ -417,7 +428,7 @@
    "source": "동작구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-11-11",
-   "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10758075&siteSe=healthcare&menuNo=300169&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10758075&siteSe=healthcare&menuNo=300169&pageIndex=2",
    "summary": "",
    "office": "동작구 보건소",
    "category": "육아·보건"
@@ -517,17 +528,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-10-02",
    "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10757446&siteSe=healthcare&menuNo=300169&pageIndex=2",
-   "summary": "",
-   "office": "동작구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongjak-hc-10757427",
-   "title": "2026 동작구 금연지도원(자원봉사자) 모집선발 안내",
-   "source": "동작구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-01",
-   "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10757427&siteSe=healthcare&menuNo=300169&pageIndex=2",
    "summary": "",
    "office": "동작구 보건소",
    "category": "육아·보건"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:53:16+09:00",
+ "generatedAt": "2026-12-24T11:41:35+09:00",
  "scope": "seongbuk",
  "name": "성북구",
  "code": "11290",
@@ -21,15 +21,15 @@
   "보조금24": 61
  },
  "latest": {
-  "성북구청": "2026-12-23",
-  "성북구 보건소": "2026-12-22",
+  "성북구청": "2026-12-24",
+  "성북구 보건소": "2026-12-24",
   "보조금24": "2026-12-24"
  },
  "categoryCounts": {
-  "공지": 14,
+  "공지": 15,
   "행사·이벤트": 8,
   "혜택·지원": 56,
-  "육아·보건": 23
+  "육아·보건": 22
  },
  "windowDays": 180,
  "agencies": [
@@ -93,6 +93,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seongbuk-hc-9586486",
+   "title": "어르신 건강주치의 사업 기간제 근로자(간호사) 채용 (재)공고",
+   "source": "성북구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586486&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구 보건소",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seongbuk-gu-9586488",
+   "title": "2027 정미년 성북 해맞이 개최 안내",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586488&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "공지"
+  },
   {
    "id": "sl-seongbuk-gu-9586478",
    "title": "2026년 12월 하천 수질검사 결과",
@@ -209,7 +231,7 @@
    "source": "성북구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-22",
-   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586459&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586459&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
    "summary": "",
    "office": "성북구청",
    "category": "행사·이벤트"
@@ -369,17 +391,6 @@
    "category": "육아·보건"
   },
   {
-   "id": "sl-seongbuk-gu-9586421",
-   "title": "길음2동 청소년놀터 모락 개관식 개최 알림",
-   "source": "성북구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-17",
-   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586421&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
-   "summary": "",
-   "office": "성북구청",
-   "category": "공지"
-  },
-  {
    "id": "sl-seongbuk-hc-9586393",
    "title": "성북구보건소 건강돌봄센터 기간제 근로자 채용 서류전형 합격자 발표 및 면접시험 안내",
    "source": "성북구 보건소",
@@ -418,7 +429,7 @@
    "source": "성북구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-12-07",
-   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586087&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9586087&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
    "summary": "",
    "office": "성북구 보건소",
    "category": "육아·보건"
@@ -518,17 +529,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-11-20",
    "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585763&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
-   "summary": "",
-   "office": "성북구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-seongbuk-hc-9585637",
-   "title": "서울형 「어르신 방문진료 본인부담금 지원 사업」 참여 의료기관 추가 모집",
-   "source": "성북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-12",
-   "url": "https://www.sb.go.kr/bogunso/selectBbsNttView.do?key=271&bbsNo=64&nttNo=9585637&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
    "summary": "",
    "office": "성북구 보건소",
    "category": "육아·보건"
