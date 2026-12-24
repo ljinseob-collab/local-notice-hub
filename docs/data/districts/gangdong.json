@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:41:35+09:00",
+ "generatedAt": "2026-12-25T07:48:33+09:00",
  "scope": "gangdong",
  "name": "강동구",
  "code": "11740",
@@ -21,13 +21,13 @@
   "보조금24": 7
  },
  "latest": {
-  "강동구청": "2026-12-23",
+  "강동구청": "2026-12-24",
   "강동구 보건소": "2026-12-21",
-  "보조금24": "2026-12-24"
+  "보조금24": "2026-12-25"
  },
  "categoryCounts": {
-  "공지": 10,
-  "행사·이벤트": 8,
+  "공지": 11,
+  "행사·이벤트": 7,
   "혜택·지원": 9,
   "육아·보건": 14
  },
@@ -95,6 +95,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gangdong-gu-158860",
+   "title": "📣「AI디지털 배움터」 1월 교육 수강신청 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158860?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
   {
    "id": "sl-gangdong-gu-158847",
    "title": "🎉2026년 강동오플제 행사 스케치 공개",
@@ -327,17 +338,6 @@
    "category": "행사·이벤트"
   },
   {
-   "id": "sl-gangdong-gu-158392",
-   "title": "[강동50플러스센터] 12월 교육프로그램 수강생 모집",
-   "source": "강동구청",
-   "subSource": "강동소식",
-   "publishedAt": "2026-11-19",
-   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158392?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
-   "summary": "",
-   "office": "강동구청",
-   "category": "행사·이벤트"
-  },
-  {
    "id": "sl-gangdong-hc-1750",
    "title": "2026년 12월 임신·출산·육아교실 안내(신생아실전케어 A to Z)",
    "source": "강동구 보건소",
@@ -475,7 +475,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 임신·출산",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-24",
+   "publishedAt": "2026-12-25",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001558&bnefType=all&svcId=324000000107",
    "summary": "강동구 거주하는 세자녀이상 가정에 지속적인 양육지원",
@@ -493,7 +493,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-24",
+   "publishedAt": "2026-12-25",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128742&bnefType=all&svcId=324000000319",
    "summary": "재난이나 그밖의 각종 사고로 피해가 발생한 경우 그 피해를 보상",
@@ -510,7 +510,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-24",
+   "publishedAt": "2026-12-25",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001532&bnefType=all&svcId=324000000103",
    "summary": "취약계층에게 인플루엔자, 대상포진 무료예방접종 지원",
@@ -528,7 +528,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 보육·교육",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-24",
+   "publishedAt": "2026-12-25",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001535&bnefType=all&svcId=324000000106",
    "summary": "넷째 이상 자녀가 초·중·고 입학시 입학축하금 50만원 지원",
@@ -546,7 +546,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 보육·교육",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-24",
+   "publishedAt": "2026-12-25",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001534&bnefType=all&svcId=324000000105",
    "summary": "저소득가정 청소년에게 학원 수강권 및 교재비 지원",
@@ -564,7 +564,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-24",
+   "publishedAt": "2026-12-25",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005708&bnefType=all&svcId=324000000115",
    "summary": "국가보훈대상자에게 정기적인 보훈수당 및 위문금 지급",
@@ -582,7 +582,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 임신·출산",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-24",
+   "publishedAt": "2026-12-25",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004270&bnefType=all&svcId=324000000111",
    "summary": "아동입양자에게 입양축하금 지급",
