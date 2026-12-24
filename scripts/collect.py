@@ -62,6 +62,11 @@ DISTRICT_BY_SLUG = {d["slug"]: d for d in SEOUL_DISTRICTS}
 # 이전 실행에서 만든 공지(상세 본문 요약·신청 정보)를 id 기준으로 보관한다.
 # 게시판에 그대로 남아 있는 글은 상세를 다시 받지 않고 기존 값을 이어 쓴다(빠르고 안전).
 BASELINE: dict[str, dict] = {}
+# 이전 실행에서 각 항목이 들어 있던 버킷(common 또는 자치구 slug) — 폴백 때 같은 파일로 되돌린다.
+BASELINE_BUCKET: dict[str, str] = {}
+# 이번 실행에서 수집에 실패한 단위(게시판·API 서비스·기관) → (로그용 기관명, 사유).
+# 실패한 단위는 main의 apply_fallback()이 직전 커밋 데이터의 항목으로 채운다.
+FAILED_UNITS: dict[str, tuple[str, str]] = {}
 
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -174,11 +179,15 @@ def window_cutoff() -> str:
 def load_baseline(data_dir: Path) -> dict[str, dict]:
     """기존 docs/data(단일 파일·공통·자치구별)에서 공지 항목을 id로 모아 둔다."""
     items: dict[str, dict] = {}
-    paths: list[Path] = [data_dir / "notices.json", data_dir / "common.json"]
+    BASELINE_BUCKET.clear()
+    sources: list[tuple[Path, str]] = [
+        (data_dir / "notices.json", "gangnam"),  # 옛 단일 파일(강남 전용 시절)은 강남 버킷
+        (data_dir / "common.json", "common"),
+    ]
     ddir = data_dir / "districts"
     if ddir.is_dir():
-        paths += sorted(ddir.glob("*.json"))
-    for p in paths:
+        sources += [(p, p.stem) for p in sorted(ddir.glob("*.json"))]
+    for p, bucket in sources:
         if not p.exists():
             continue
         try:
@@ -188,6 +197,7 @@ def load_baseline(data_dir: Path) -> dict[str, dict]:
         for n in obj.get("notices", []) or []:
             if isinstance(n, dict) and n.get("id"):
                 items[n["id"]] = n
+                BASELINE_BUCKET[n["id"]] = bucket
     return items
 
 
@@ -201,6 +211,119 @@ def base_for(item_id: str, title: str | None = None, date: str | None = None) ->
     if date is not None and not (base.get("publishedAt") == date or base.get("hideDate")):
         return None
     return base
+
+
+# --------------------------------------------------------------------------
+# 수집 실패 시 직전 데이터 유지(폴백)
+# --------------------------------------------------------------------------
+def mark_failed(unit: str, label: str, reason: str = "") -> None:
+    """수집에 실패한 단위(게시판·API 서비스·기관)를 기록한다."""
+    if unit in FAILED_UNITS:
+        if not FAILED_UNITS[unit][1] and reason:
+            FAILED_UNITS[unit] = (label, reason)
+    else:
+        FAILED_UNITS[unit] = (label, reason)
+
+
+def reset_failed() -> None:
+    """실패 기록을 비운다(단위 테스트·재실행용)."""
+    FAILED_UNITS.clear()
+
+
+def _seoul_service_names() -> list[str]:
+    try:
+        cfg = json.loads(SEOUL_OPENAPI_CFG_PATH.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return []
+    names = [str(s.get("service") or "") for s in cfg.get("services", []) if s.get("service")]
+    return sorted(set(names), key=len, reverse=True)
+
+
+def fallback_unit_of(item: dict) -> str:
+    """기존 항목이 어느 수집 단위(게시판·API 서비스·기관)에서 온 것인지 id·source로 판별한다.
+
+    이전 실행 데이터에는 내부 표시가 없으므로 id 접두사로 되짚는다.
+    """
+    iid = str(item.get("id") or "")
+    src = str(item.get("source") or "")
+    m = re.match(r"^sl-([a-z]+)-(gu|hc)-", iid)
+    if m:
+        return f"board:{m.group(1)}:{m.group(2)}"
+    if iid.startswith("seoulapi-"):
+        rest = iid[len("seoulapi-"):].lower()
+        for name in _seoul_service_names():
+            if rest.startswith(name.lower() + "-"):
+                return f"seoulapi:{name}"
+        return f"seoulapi:{src}"
+    if iid.startswith("gov24-"):
+        return "gov24"
+    if iid.startswith("gnn-"):
+        return "gangnam:notice"
+    if iid.startswith("gne-"):
+        return "gangnam:event"
+    if iid.startswith("hc-"):
+        return "gangnam:health"
+    m = re.match(r"^(gp\d+)-", iid)
+    if m:
+        return f"center:{m.group(1)}"
+    if iid.startswith("fam-n-"):
+        return "family:notice"
+    if iid.startswith("fam-p-"):
+        return "family:program"
+    if iid.startswith("gaepo-lib-"):
+        return "library:gaepo"
+    if iid.startswith("gncare-") or iid.startswith("care-"):
+        return "childcare"
+    if iid.startswith("umppa-biz-"):
+        return "umppa:programs"
+    if iid.startswith("umppa-"):
+        return "umppa:notices"
+    if iid.startswith("seoul-"):
+        return "seoul"
+    return f"source:{src}"
+
+
+def apply_fallback(all_items: list[dict], baseline: dict[str, dict], baseline_bucket: dict[str, str],
+                   failed_units: dict[str, tuple[str, str]], cutoff_s: str = "") -> dict[str, int]:
+    """수집에 실패한 단위는 직전 데이터의 항목을 그대로 되살려 all_items에 합친다.
+
+    - 이번 실행에서 이미 들어온 id는 건드리지 않는다(부분 수집분은 유지).
+    - 180일 창(cutoff_s)을 지난 이전 항목은 되살리지 않는다.
+    - 실패 표시가 없는 단위는 정상 결과(180일 초과 제외 포함)를 그대로 반영한다.
+    """
+    if not failed_units:
+        return {}
+    current_ids = {it.get("id") for it in all_items}
+    counts: dict[str, int] = {unit: 0 for unit in failed_units}
+    restored: set[str] = set()
+    for pid, base in baseline.items():
+        if pid in current_ids or pid in restored:
+            continue
+        unit = fallback_unit_of(base)
+        if unit not in failed_units:
+            continue
+        if cutoff_s and str(base.get("publishedAt") or "") < cutoff_s:
+            continue
+        item = dict(base)
+        bucket = baseline_bucket.get(pid, "gangnam")
+        if bucket == "common":
+            item["_bucket"] = "common"
+        else:
+            item["_district"] = bucket
+        all_items.append(item)
+        restored.add(pid)
+        counts[unit] = counts.get(unit, 0) + 1
+    for unit, (label, reason) in failed_units.items():
+        n = counts.get(unit, 0)
+        tail = f" ({reason})" if reason else ""
+        print(f"    [fallback] {label}: 직전 {n}건 유지{tail}")
+    return counts
+
+
+def filter_window(items: list[dict], cutoff_s: str) -> tuple[list[dict], int]:
+    """publishedAt이 cutoff_s보다 오래된 항목을 제외하고 (남은 항목, 제외 건수)를 돌려준다."""
+    kept = [it for it in items if str(it.get("publishedAt") or "") >= cutoff_s]
+    return kept, len(items) - len(kept)
 
 
 def source_rank(s: str) -> int:
@@ -618,6 +741,8 @@ def collect_gangnam_board(board: str, mid: str, sub_source: str, pages: int = 1,
         if base:
             item["_reused"] = True
         out.append(item)
+    if not out:
+        raise RuntimeError("강남구청 게시판 목록 파싱 0건(비정상 응답 의심)")
     return out
 
 
@@ -684,6 +809,8 @@ def collect_health_center(pages: int = 2, skip_detail: bool = False) -> list[dic
         it["category"] = classify(it["title"], it["source"], it["subSource"], it["summary"])
         if it["category"] == "":
             it["category"] = "육아·보건"
+    if not out:
+        raise RuntimeError("강남구 보건소 목록 파싱 0건(비정상 응답 의심)")
     return out
 
 
@@ -736,6 +863,8 @@ def collect_center(dong: str, office: str, mid: str, pages: int = 2) -> list[dic
                 "summary": "",
                 "office": f"{dong} 주민센터",
             })
+    if not out:
+        raise RuntimeError(f"{dong} 주민센터 목록 파싱 0건(비정상 응답 의심)")
     return out
 
 
@@ -937,15 +1066,16 @@ def _parse_board_items(soup: BeautifulSoup, base_url: str, board: dict,
     return out
 
 
-def _collect_board_rss(board: dict, district_slug: str) -> list[dict]:
+def _collect_board_rss(board: dict, district_slug: str) -> list[dict] | None:
+    """RSS 목록을 읽는다. 요청·파싱 실패는 None(수집 실패)으로 알린다."""
     r = _board_get(board["listUrl"], board, 1)
     if r is None:
-        return []
+        return None
     try:
         root = ET.fromstring(r.content)
     except ET.ParseError:
         print(f"    [warn] {board.get('source')} RSS 파싱 실패")
-        return []
+        return None
     out: list[dict] = []
     for it in root.findall("./channel/item"):
         title = clean(html_unescape(it.findtext("title") or ""))
@@ -967,21 +1097,42 @@ def _collect_board_rss(board: dict, district_slug: str) -> list[dict]:
     return out
 
 
+def _board_unit_key(district_slug: str, kind: str) -> str:
+    return f"board:{district_slug}:{'gu' if kind == 'office' else 'hc'}"
+
+
 def _collect_one_board(board: dict, district_slug: str, kind: str,
-                       cutoff: str, max_items: int, pages: int) -> list[dict]:
+                       cutoff: str, max_items: int, pages: int) -> tuple[list[dict], bool]:
+    """게시판 하나를 수집해 (항목, 실패 여부)를 돌려준다.
+
+    실패(요청 오류·타임아웃·비정상 응답)는 failed=True로 알려 main에서 직전 데이터로 폴백하게 한다.
+    목록은 정상적으로 읽혔는데 최근 WINDOW_DAYS일 글이 없어 0건이 되는 경우는 실패가 아니다.
+    """
     items: list[dict] = []
+    failed = False
     if board.get("kind") == "rss":
-        items = _collect_board_rss(board, district_slug)
+        got = _collect_board_rss(board, district_slug)
+        if got is None:
+            return [], True
+        items = got
     else:
+        parsed_rows = 0
         for pg in range(1, pages + 1):
             r = _board_get(board["listUrl"], board, pg)
             if r is None:
+                failed = True
                 break
             soup = _board_soup(r)
-            items.extend(_parse_board_items(soup, r.url, board, district_slug, kind))
+            rows = _parse_board_items(soup, r.url, board, district_slug, kind)
+            parsed_rows += len(rows)
+            items.extend(rows)
             fresh_n = len({i["id"] for i in items if i["publishedAt"] >= cutoff})
             if fresh_n >= max_items:
                 break
+        if parsed_rows == 0 and not failed:
+            # 목록 요청은 200이지만 글을 하나도 못 읽은 경우(차단·개편 등 비정상 응답)
+            print(f"    [warn] {board.get('source')} 목록에서 글을 찾지 못했습니다(비정상 응답 의심)")
+            failed = True
     uniq: dict[str, dict] = {}
     for it in items:
         uniq.setdefault(it["id"], it)
@@ -990,7 +1141,7 @@ def _collect_one_board(board: dict, district_slug: str, kind: str,
     fresh = fresh[:max_items]
     for it in fresh:
         it["category"] = classify(it["title"], it["source"], it["subSource"], it.get("summary", ""))
-    return fresh
+    return fresh, failed
 
 
 def collect_seoul_district_boards() -> list[dict]:
@@ -1012,11 +1163,17 @@ def collect_seoul_district_boards() -> list[dict]:
                 continue
             ok_n += 1
             label = "보건소" if kind == "health" else "구청"
+            unit = _board_unit_key(slug, kind)
+            name = board.get("source") or f"{d['name']} {label}"
             try:
-                got = _collect_one_board(board, slug, kind, cutoff, max_items, pages)
+                got, failed = _collect_one_board(board, slug, kind, cutoff, max_items, pages)
                 out.extend(got)
-                print(f"    · {d['name']} {label}: {len(got)}건")
+                tail = " [실패 → 직전 데이터 유지]" if failed else ""
+                print(f"    · {d['name']} {label}: {len(got)}건{tail}")
+                if failed:
+                    mark_failed(unit, name, "수집 실패")
             except Exception as e:  # noqa: BLE001
+                mark_failed(unit, name, type(e).__name__)
                 print(f"    [error] {d['name']} {label}({board.get('source')}): {type(e).__name__}")
             time.sleep(BOARD_DELAY)
     print(f"    서울 자치구 게시판: 수집 {ok_n}곳 · 차단 {blocked_n}곳 → {len(out)}건")
@@ -1093,6 +1250,7 @@ def collect_seoul(max_pages: int = 4, skip_detail: bool = False) -> list[dict]:
             r = fetch(url, params=params)
         except Exception as e:  # noqa: BLE001
             print(f"    [warn] 서울시 {page + 1}페이지 실패: {e}")
+            mark_failed("seoul", "서울시", "일부 페이지 조회 실패")
             break
 
     # 상세 페이지에서 담당부서(dd.dept)와 본문에 명시된 신청 정보를 확인한다(최근 180일 글만).
@@ -1118,6 +1276,8 @@ def collect_seoul(max_pages: int = 4, skip_detail: bool = False) -> list[dict]:
                     it["summary"] = make_summary(body)
         except Exception as e:  # noqa: BLE001
             print(f"    [warn] 서울시 상세 실패: {it['url']} ({e})")
+    if not out:
+        raise RuntimeError("서울시 분야별새소식 목록 파싱 0건(비정상 응답 의심)")
     return out
 
 
@@ -1134,6 +1294,7 @@ def collect_family_center(skip_detail: bool = False) -> list[dict]:
     cutoff = window_cutoff()
     out: list[dict] = []
     seen: set[str] = set()
+    raw_rows = 0
     for board, sub_source, prefix, max_pages in FAMILY_BOARDS:
         list_url = f"{FAMILY_BOARD_BASE}/{board}/list.do"
         board_seen: set[str] = set()
@@ -1164,6 +1325,7 @@ def collect_family_center(skip_detail: bool = False) -> list[dict]:
                     "date": date, "writer": writer, "url": href,
                 })
             fresh = [it for it in page_rows if it["id"] not in seen]
+            raw_rows += len(fresh)
             if not fresh:
                 break
             # 고정 공지(오래된 날짜)가 매 페이지 반복되므로 새 글만 보고 기준일보다 오래되면 멈춘다.
@@ -1210,6 +1372,8 @@ def collect_family_center(skip_detail: bool = False) -> list[dict]:
                 if base:
                     item["_reused"] = True
                 out.append(item)
+    if raw_rows == 0:
+        raise RuntimeError("강남구 가족센터 목록 파싱 0건(비정상 응답 의심)")
     return out
 
 
@@ -1232,6 +1396,7 @@ def collect_gaepo_library(skip_detail: bool = False) -> list[dict]:
     soup = soup_of(r)
     out: list[dict] = []
     seen: set[str] = set()
+    candidates = 0
     for tr in soup.select("#board_tbody tr"):
         a = tr.find("a", attrs={"keyvalue": True})
         if not a:
@@ -1242,7 +1407,10 @@ def collect_gaepo_library(skip_detail: bool = False) -> list[dict]:
         seen.add(idx)
         title = clean(a.get_text(" ", strip=True))
         date = find_date(tr.get_text(" ", strip=True))
-        if not title or not date or date < cutoff:
+        if not title or not date:
+            continue
+        candidates += 1
+        if date < cutoff:
             continue
         url = f"{LIBRARY_BASE}/board/view.do?board_idx={idx}&manage_idx=145&menu_idx=25"
         item_id = f"gaepo-lib-{idx}"
@@ -1280,6 +1448,8 @@ def collect_gaepo_library(skip_detail: bool = False) -> list[dict]:
         if base:
             item["_reused"] = True
         out.append(item)
+    if candidates == 0:
+        raise RuntimeError("개포도서관 목록 파싱 0건(비정상 응답 의심)")
     return out
 
 
@@ -1413,9 +1583,12 @@ def collect_childcare_centers(skip_detail: bool = False) -> list[dict]:
     seen: set[str] = set()
     fail_streak = 0
     detail_disabled = False
+    district_matches = 0
     for page in range(1, 12):
         recs = _umppa_post_list("kium/cult", "13", page)
         if not recs:
+            if page == 1:
+                raise RuntimeError("육아종합지원센터 통합 게시판 목록 파싱 0건(비정상 응답 의심)")
             break
         fresh = [rec for rec in recs if rec["pst"] not in seen]
         for rec in recs:
@@ -1425,10 +1598,11 @@ def collect_childcare_centers(skip_detail: bool = False) -> list[dict]:
         if max(rec["date"] for rec in fresh if rec["date"]) < cutoff:
             break
         for rec in fresh:
-            if not rec["date"] or rec["date"] < cutoff:
-                continue
             district = _district_for_childcare(rec)
             if not district:
+                continue
+            district_matches += 1
+            if not rec["date"] or rec["date"] < cutoff:
                 continue
             slug, gun = district["slug"], district["name"]
             is_gangnam = slug == "gangnam"
@@ -1487,16 +1661,20 @@ def collect_childcare_centers(skip_detail: bool = False) -> list[dict]:
             if base:
                 item["_reused"] = True
             out.append(item)
+    if district_matches == 0:
+        raise RuntimeError("육아종합지원센터 통합 게시판에서 자치구 글을 찾지 못했습니다(비정상 응답 의심)")
     return out
 
 
 def collect_umppa_notices(skip_detail: bool = False) -> list[dict]:
     cutoff = window_cutoff()
     out: list[dict] = []
+    saw_recs = False
     for page in range(1, 8):
         recs = _umppa_post_list("info/noti", "1", page)
         if not recs:
             break
+        saw_recs = True
         if max(rec["date"] for rec in recs if rec["date"]) < cutoff:
             break
         for rec in recs:
@@ -1530,6 +1708,8 @@ def collect_umppa_notices(skip_detail: bool = False) -> list[dict]:
             if base:
                 item["_reused"] = True
             out.append(item)
+    if not saw_recs:
+        raise RuntimeError("탄생육아 몽땅정보통 공지 목록 파싱 0건(비정상 응답 의심)")
     return out
 
 
@@ -1621,6 +1801,8 @@ def collect_umppa_programs(skip_detail: bool = False) -> list[dict]:
             if base_for(item["id"], title):
                 item["_reused"] = True
         out.append(item)
+    if not out:
+        raise RuntimeError("탄생육아 몽땅정보통 지원사업 목록 파싱 0건(비정상 응답 의심)")
     return out
 
 
@@ -1781,14 +1963,17 @@ def collect_datagokr_benefits() -> list[dict]:
     key = os.environ.get("DATA_GO_KR_KEY", "").strip()
     if not key:
         print("  [info] DATA_GO_KR_KEY 없음 — 보조금24 API 건너뜀")
+        mark_failed("gov24", GOV24_SOURCE, "인증키 없음")
         return []
 
     rows: list[dict] = []
     total = 0
     page = 1
+    page_failed = False
     while page <= GOV24_MAX_PAGES:
         payload = _gov24_page(key, page)
         if payload is None:
+            page_failed = True
             break
         data = payload.get("data") or []
         rows.extend(data)
@@ -1801,7 +1986,11 @@ def collect_datagokr_benefits() -> list[dict]:
         page += 1
     if not rows:
         print("    [warn] 보조금24 응답이 비어 있습니다.")
+        mark_failed("gov24", GOV24_SOURCE, "응답 없음")
         return []
+    if page_failed:
+        print(f"    [warn] 보조금24 {page}쪽 조회 실패 — 부분 수집 {len(rows)}건")
+        mark_failed("gov24", GOV24_SOURCE, "일부 쪽 조회 실패")
     print(f"    보조금24 원본 {len(rows)}건 조회 (전체 {total or len(rows)}건)")
 
     today = datetime.now(KST).strftime("%Y-%m-%d")
@@ -1975,15 +2164,35 @@ def _seoul_api_rows(payload: dict, service: str) -> tuple[list[dict], int, str]:
     return rows, total, str(res.get("CODE") or "")
 
 
+def _mark_seoul_services_failed(only: list[str] | None, reason: str) -> None:
+    """서울 Open API를 호출하지 못했을 때(인증키 없음 등) 대상 서비스를 실패로 표시한다."""
+    try:
+        cfg = json.loads(SEOUL_OPENAPI_CFG_PATH.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return
+    for svc in cfg.get("services", []):
+        name = svc.get("service") or ""
+        if not name:
+            continue
+        if only is not None:
+            if name not in only:
+                continue
+        elif not svc.get("collect"):
+            continue
+        mark_failed(f"seoulapi:{name}", f"{svc.get('source')}({name})", reason)
+
+
 def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
     """서울 열린데이터광장 Open API — scripts/seoul_openapi.json에 전수 조사·등록한 서비스.
 
-    SEOUL_DATA_KEY 환경변수가 있을 때만 호출한다(없으면 조용히 건너뜀).
+    SEOUL_DATA_KEY 환경변수가 있을 때만 호출한다(없으면 조용히 건너뛰고 직전 데이터를 유지한다).
     기본은 collect=true(샘플 응답으로 최신 글이 확인된 서비스)만 돌고, 180일 필터·중복 제거는 main에서 한다.
+    요청 실패·오류 코드·예상 밖 응답이면 그 서비스를 실패로 표시해 main에서 직전 데이터로 폴백한다.
     """
     key = os.environ.get("SEOUL_DATA_KEY", "").strip()
     if not key:
         print("  [info] SEOUL_DATA_KEY 없음 — 서울 열린데이터광장 Open API 건너뜀")
+        _mark_seoul_services_failed(only, "인증키 없음")
         return []
     cfg = json.loads(SEOUL_OPENAPI_CFG_PATH.read_text(encoding="utf-8"))
     page_size = int(cfg.get("pageSize") or 30)
@@ -2008,15 +2217,22 @@ def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
             continue
         called += 1
         got = 0
+        failed = False
+        fail_reason = ""
         for page in range(max_pages):
             start = page * page_size + 1
             payload = _seoul_api_get(key, name, start, start + page_size - 1)
             if payload is None:
+                failed = True
+                fail_reason = "요청 실패"
                 break
             rows, total, code = _seoul_api_rows(payload, name)
             if not rows:
-                if page == 0 and code and code not in ("INFO-000", "INFO-200"):
-                    print(f"    [warn] 서울 열린데이터광장 {svc.get('source')}({name}): {code}")
+                if page == 0 and code not in ("INFO-000", "INFO-200"):
+                    # INFO-000/INFO-200(데이터 없음)은 정상 0건, 그 외 코드·빈 코드는 비정상 응답
+                    print(f"    [warn] 서울 열린데이터광장 {svc.get('source')}({name}): {code or 'NO_DATA'}")
+                    failed = True
+                    fail_reason = f"응답 {code or 'NO_DATA'}"
                 break
             oldest = "9999-99-99"
             for row in rows:
@@ -2071,7 +2287,10 @@ def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
                 got += 1
             if oldest < cutoff or (total and start + page_size - 1 >= total):
                 break
-        print(f"    · {svc.get('source')} {svc.get('subSource')} ({name}): {got}건")
+        if failed:
+            mark_failed(f"seoulapi:{name}", f"{svc.get('source')}({name})", fail_reason)
+        tail = " [실패 → 직전 데이터 유지]" if failed else ""
+        print(f"    · {svc.get('source')} {svc.get('subSource')} ({name}): {got}건{tail}")
     print(f"    서울 열린데이터광장: 서비스 {called}개 호출 → 최근 {WINDOW_DAYS}일 {len(out)}건")
     return out
 
@@ -2296,9 +2515,11 @@ def main() -> int:
     data_dir.mkdir(parents=True, exist_ok=True)
 
     global BASELINE
+    reset_failed()
     BASELINE = load_baseline(data_dir)
     if args.refresh_detail:
         BASELINE = {}
+        BASELINE_BUCKET.clear()
     print(f"[collect] 기존 항목 {len(BASELINE)}건을 기준선으로 불러왔습니다")
 
     started = datetime.now(KST)
@@ -2318,18 +2539,21 @@ def main() -> int:
     try:
         add(collect_gangnam_board("B_000001", "ID05_040101", "공지사항", pages=1, skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
+        mark_failed("gangnam:notice", "강남구청 공지사항", type(e).__name__)
         print(f"    [error] 강남구청 공지사항: {e}")
 
     print("  · 강남구청 행사 (RSS + 게시판)")
     try:
         add(collect_gangnam_board("B_000045", "ID05_040103", "행사안내", pages=1, skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
+        mark_failed("gangnam:event", "강남구청 행사", type(e).__name__)
         print(f"    [error] 강남구청 행사: {e}")
 
     print("  · 강남구 보건소 공지사항")
     try:
         add(collect_health_center(pages=2, skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
+        mark_failed("gangnam:health", "강남구 보건소", type(e).__name__)
         print(f"    [error] 강남구 보건소: {e}")
 
     print("  · 개포1~4동 주민센터 새소식")
@@ -2337,18 +2561,22 @@ def main() -> int:
         try:
             add(collect_center(dong, office, mid, pages=2), "gangnam")
         except Exception as e:  # noqa: BLE001
+            gp = "gp" + re.sub(r"\D", "", dong)
+            mark_failed(f"center:{gp}", f"{dong} 주민센터", type(e).__name__)
             print(f"    [error] {dong}: {e}")
 
     print("  · 서울시 분야별새소식")
     try:
         add(collect_seoul(max_pages=4, skip_detail=args.skip_detail), "common")
     except Exception as e:  # noqa: BLE001
+        mark_failed("seoul", "서울시", type(e).__name__)
         print(f"    [error] 서울시: {e}")
 
     print("  · 서울 24개 자치구 구청·보건소 공식 게시판")
     try:
         add(collect_seoul_district_boards())
     except Exception as e:  # noqa: BLE001
+        # 게시판별 실패는 collect_seoul_district_boards 안에서 이미 표시된다.
         print(f"    [error] 자치구 게시판: {type(e).__name__}: {e}")
 
     print("  · 서울 열린데이터광장 Open API (은평·영등포·용산·양천·관악·노원 등)")
@@ -2357,6 +2585,7 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         # 예외 원문에는 요청 URL(인증키 포함)이 들어갈 수 있어 형식 이름만 남긴다.
         print(f"    [error] 서울 열린데이터광장: {type(e).__name__}")
+        _mark_seoul_services_failed(None, type(e).__name__)
 
     print("  · 은평구청 data.go.kr 15128306 연계 (EminwonPblanc)")
     try:
@@ -2368,28 +2597,34 @@ def main() -> int:
     try:
         add(collect_family_center(skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
+        mark_failed("family:notice", "강남구 가족센터 공지사항", type(e).__name__)
+        mark_failed("family:program", "강남구 가족센터 프로그램", type(e).__name__)
         print(f"    [error] 강남구 가족센터: {e}")
 
     print("  · 개포도서관 공지사항")
     try:
         add(collect_gaepo_library(skip_detail=args.skip_detail), "gangnam")
     except Exception as e:  # noqa: BLE001
+        mark_failed("library:gaepo", "개포도서관", type(e).__name__)
         print(f"    [error] 개포도서관: {e}")
 
     print("  · 서울시 육아종합지원센터 문화행사 통합 게시판 (25개 자치구 전체)")
     try:
         add(collect_childcare_centers(skip_detail=args.skip_detail))
     except Exception as e:  # noqa: BLE001
+        mark_failed("childcare", "육아종합지원센터", type(e).__name__)
         print(f"    [error] 육아종합지원센터: {e}")
 
     print("  · 탄생육아 몽땅정보통 (공지사항·지원사업)")
     try:
         add(collect_umppa_notices(skip_detail=args.skip_detail), "common")
     except Exception as e:  # noqa: BLE001
+        mark_failed("umppa:notices", "탄생육아 몽땅정보통 공지사항", type(e).__name__)
         print(f"    [error] 몽땅정보통 공지: {e}")
     try:
         add(collect_umppa_programs(skip_detail=args.skip_detail), "common")
     except Exception as e:  # noqa: BLE001
+        mark_failed("umppa:programs", "탄생육아 몽땅정보통 지원사업", type(e).__name__)
         print(f"    [error] 몽땅정보통 지원사업: {e}")
 
     print("  · 보조금24 Open API (서울 25개 자치구·서울시·전국)")
@@ -2397,14 +2632,17 @@ def main() -> int:
         add(collect_datagokr_benefits())
     except Exception as e:  # noqa: BLE001
         # 예외 원문에는 요청 URL(인증키 포함)이 들어갈 수 있어 형식 이름만 남긴다.
+        mark_failed("gov24", "보조금24", type(e).__name__)
         print(f"    [error] 보조금24: {type(e).__name__}")
 
-    # 1) 최근 WINDOW_DAYS일 이내 게시물만 남긴다(오래된 행사·공지 제외)
+    # 0) 수집에 실패한 기관·게시판·API 서비스는 직전 커밋 데이터(기준선)의 항목을 그대로 되살린다.
+    #    실패 표시가 없는 소스는 정상 수집 결과(180일 초과 제외 포함)를 그대로 반영한다.
     cutoff = datetime.now(KST) - timedelta(days=WINDOW_DAYS)
     cutoff_s = cutoff.strftime("%Y-%m-%d")
-    before_window = len(all_items)
-    all_items = [it for it in all_items if it.get("publishedAt", "") >= cutoff_s]
-    dropped_old = before_window - len(all_items)
+    apply_fallback(all_items, BASELINE, BASELINE_BUCKET, FAILED_UNITS, cutoff_s)
+
+    # 1) 최근 WINDOW_DAYS일 이내 게시물만 남긴다(오래된 행사·공지 제외)
+    all_items, dropped_old = filter_window(all_items, cutoff_s)
 
     # 2) 같은 글이 구청 공지와 보건소 공지에 함께 올라오는 경우
     #    제목이 같으면 '{구} 보건소' 표기 1건만 남긴다(강남구 포함 모든 자치구).
