@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25T08:29:00+09:00",
+ "generatedAt": "2026-12-25T11:41:17+09:00",
  "scope": "nowon",
  "name": "노원구",
  "code": "11350",
- "total": 134,
+ "total": 133,
  "sources": [
   "노원구청",
   "노원구 보건소",
@@ -17,7 +17,7 @@
  ],
  "counts": {
   "노원구청": 20,
-  "노원구 보건소": 93,
+  "노원구 보건소": 92,
   "보조금24": 21
  },
  "latest": {
@@ -28,7 +28,7 @@
  "categoryCounts": {
   "공지": 15,
   "행사·이벤트": 13,
-  "혜택·지원": 33,
+  "혜택·지원": 32,
   "육아·보건": 73
  },
  "windowDays": 180,
@@ -1397,18 +1397,6 @@
    "url": "http://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=21&q_bbscttSn=20260706101332056",
    "summary": "안녕하세요 노원구보건소입니다. - 참여기간: 2026.7.6(월) ~ 2026.7.12(일) 23:30 - 대 상: 노원구민 누구나 - 참여방법: 유튜브 시청 후, 네이버폼 설문 접속하여 퀴즈 및 인증사진 제출 - 당첨자발표: 2026.7.16(목) *랜덤추첨…",
    "office": "노원구 보건소 건강증진과",
-   "agencyId": "nowon-health-center"
-  },
-  {
-   "id": "seoulapi-nowonhealthnoticelist-2.026062914160757e+16",
-   "title": "노원어르신일자리지원센터 <7월 무료 취업훈련교육> 안내",
-   "source": "노원구 보건소",
-   "subSource": "공지사항",
-   "category": "혜택·지원",
-   "publishedAt": "2026-06-29",
-   "url": "http://www.nowon.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=21&q_bbscttSn=20260629141607570",
-   "summary": "내 일 (My job) 이 있는 노후 , 내일 (Tomorrow) 이 기대되는 사회참여를 위한 노원어르신일자리지원센터 < 7 월 무료 취업교육 > 을 안내드립니다 . 많은 분들의 새로운 시작을 기다립니다 ! ■ 대 상 : 노원구 거주 만 60 세이상 미취업 구직등록자…",
-   "office": "노원구 보건소 고령사회정책과",
    "agencyId": "nowon-health-center"
   },
   {
