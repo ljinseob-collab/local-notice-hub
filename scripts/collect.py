@@ -2645,11 +2645,17 @@ def benefit_how(item: dict) -> str:
 
 
 def _norm_benefit_title(title: str) -> str:
+    """'서울시 … 지원/사업' 같은 앞뒤 수식어를 걷어낸 비교용 제목.
+
+    '서울형 가사서비스'의 '서울'은 이름의 일부이므로 떼지 않는다.
+    """
     s = re.sub(r"[\s\W_]+", "", str(title or ""))
-    for pre in ("서울특별시", "서울시", "서울"):
-        if s.startswith(pre) and len(s) - len(pre) >= 4:
-            s = s[len(pre):]
-            break
+    if s.startswith("서울특별시") and len(s) - 5 >= 4:
+        s = s[5:]
+    elif s.startswith("서울시") and len(s) - 3 >= 4:
+        s = s[3:]
+    elif s.startswith("서울") and not s.startswith("서울형") and len(s) - 2 >= 4:
+        s = s[2:]
     changed = True
     while changed:
         changed = False
@@ -2661,12 +2667,11 @@ def _norm_benefit_title(title: str) -> str:
 
 
 def _benefit_titles_same(a: str, b: str) -> bool:
-    if not a or not b:
-        return False
-    if a == b:
-        return True
-    short, long_ = (a, b) if len(a) <= len(b) else (b, a)
-    return len(short) >= 6 and long_.startswith(short)
+    """정규화한 제목이 같은 사업인지. 부분 문자열(접두)만 좋은 제목은 다른 사업으로 본다.
+
+    (예: '산모·신생아건강관리지원'과 '산모·신생아 건강관리 본인부담금'은 다른 사업)
+    """
+    return bool(a) and bool(b) and a == b
 
 
 def _load_benefit_tags(path: Path) -> tuple[dict, dict, set[str]]:

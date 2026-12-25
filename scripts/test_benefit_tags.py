@@ -229,6 +229,25 @@ class BenefitMetadataTest(unittest.TestCase):
         self.assertNotIn("benefit", notices[5])
         self.assertNotIn("benefit", notices[6])
 
+    def test_similar_prefixed_title_is_not_treated_as_duplicate(self) -> None:
+        """'산모·신생아건강관리지원'은 '산모·신생아 건강관리 본인부담금'(수동 큐레이션)과 다른 사업이라 남는다."""
+        notices = [
+            dict(_notice("umppa-9", "산모·신생아 건강관리 본인부담금", source="탄생육아 몽땅정보통", sub="출산"),
+                 _bucket_final="common", summary="본인부담금 90% 지원", apply_method="온라인 신청"),
+            dict(_notice("gov24-C9", "산모·신생아건강관리지원", sub="서울시 · 임신·출산"),
+                 _bucket_final="common", 지원내용="산모신생아 건강관리 이용권", 지원대상="출산가정", apply_method="온라인 신청"),
+            dict(_notice("gov24-C10", "서울시 한의약 난임치료 지원 사업", sub="서울시 · 임신·출산"),
+                 _bucket_final="common", 지원내용="난임치료", 지원대상="난임부부", apply_method="온라인 신청"),
+            dict(_notice("umppa-8", "서울시 한의약 난임치료 지원 사업", source="탄생육아 몽땅정보통", sub="임신준비"),
+                 _bucket_final="common", summary="한의약 난임치료", apply_method="온라인 신청"),
+        ]
+        with contextlib.redirect_stdout(io.StringIO()):
+            collect.apply_benefit_metadata(notices, self.data_dir)
+        self.assertIn("benefit", notices[0])
+        self.assertIn("benefit", notices[1])   # 다른 사업 → 남김
+        self.assertIn("benefit", notices[2])   # 제목이 같은 몽땅정보통 항목이 있으면 보조금24 쪽만 남김(오버라이드 없음)
+        self.assertNotIn("benefit", notices[3])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
