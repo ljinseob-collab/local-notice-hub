@@ -181,3 +181,13 @@ LD_LIBRARY_PATH=/workspace/pwlibs/usr/lib/x86_64-linux-gnu python3 scripts/verif
 
 - GitHub Pages: `main` 브랜치의 `docs/` 폴더를 소스로 배포
 - 빌드 과정 없는 정적 파일(HTML/CSS/JS/JSON)
+
+## v2 1단계 — 💸 놓치면 아까운 혜택 탭 (2026-12-25)
+
+- 화면은 두 탭입니다: **💸 놓치면 아까운 혜택**(기본) / **📢 동네 소식·행사**(기존 지도 핀·기관 칩·분류 칩·검색·공지 카드 화면을 그대로 이관). 탭·필터 선택은 `localStorage`(`notice-v2-filters-v1`)에만 저장됩니다.
+- 혜택 탭 칩 3줄: 생애주기(`전체`·임신/출산·영유아·청년·중장년·어르신) / 조건·가구(`전체`·누구나·신혼/다자녀·무주택·소상공인·취약계층) / 신청 방식(`전체`·온라인 가능·방문 필요). 기본값과 달라지면 `↺ 조건 초기화`가 나타나고, 상단 `내가 놓친 혜택 N건`은 조건에 맞는 혜택 수(목록은 30건씩 더 보기)입니다.
+- 혜택 카드 = `gov24-*`(보조금24) 전체 + 탄생육아 몽땅정보통 지원사업(`subSource ≠ 공지사항`). 각 항목의 `benefit` 객체에 카드 문구·태그가 들어갑니다: `benefitBadge`(혜택값 배지) · `qualBadge`(자격·소득 배지) · `headline` · `apply`(online/visit/auto/phone) · `life` · `cond` · `who` · `how` · `region` · `sourceLabel` · `order`(수동 오버라이드가 있으면 정렬 우선) · `manual`.
+- `docs/data/benefit-tags.json` — 수동 오버라이드(자동 추출보다 우선). `items`는 `gov24-<서비스ID>`, `umppa`는 몽땅정보통 지원사업 제목 포함 문자열, `skip`은 중복이라 카드에서 뺄 몽땅정보통 제목. 강남구 18건 + 서울·전국 16건 + 몽땅정보통 11건 = 45건을 시안 문구로 큐레이션했습니다.
+- `docs/data/gov24-detail.json` — 보조금24 `serviceDetail` 응답 증분 캐시(공개 데이터, **인증키 없음**). `attach_gov24_details()`가 신규 서비스ID·`수정일시` 변경분만 단건 조회(6스레드, 하루 1회면 신규·변경분만)하고, 조회 실패 시 예전 캐시를 그대로 씁니다. 붙는 필드: `지원내용`·`지원대상`·`선정기준`·`구비서류`·`문의처`·`접수기관명`·`온라인신청사이트URL`·`지원유형`·`신청방법상세`.
+- 자동 정리 규칙: `benefit_money_badge()`(최대·월·범위·% 할인/감면·무료·금액), `benefit_qual_badge()`(나이·중위소득·거주기간·무주택·기초수급 등, '제외' 문구 무시), `benefit_life_tags()` / `benefit_cond_tags()` / `benefit_apply_tags()`. 금액이 없으면 `지원유형`으로 보완합니다.
+- 검증: `python3 scripts/test_fallback.py`(18개) · `python3 scripts/test_benefit_tags.py`(8개) · `python3 scripts/screenshot.py`(1280/336 넘침 0, 필터·localStorage 유지·상세 토글, 소식 탭 지도 핀 10·필터·검색·더 보기).

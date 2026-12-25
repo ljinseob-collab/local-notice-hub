@@ -59,6 +59,53 @@
 </header>
 
 <main class="wrap" id="main">
+  <div class="view-tabs" role="tablist" aria-label="화면 전환">
+    <button type="button" class="view-tab active" role="tab" id="tabBenefit" data-view="benefit" aria-selected="true" aria-controls="benefitView">💸 놓치면 아까운 혜택</button>
+    <button type="button" class="view-tab" role="tab" id="tabNews" data-view="news" aria-selected="false" aria-controls="newsView">📢 동네 소식·행사</button>
+  </div>
+
+  <section id="benefitView" role="tabpanel" aria-labelledby="tabBenefit">
+    <div class="missed-bar">
+      <div>
+        <p class="missed-title">내가 놓친 혜택 <strong id="missedCount">–</strong>건</p>
+        <p class="missed-sub" id="missedSub">혜택을 불러오는 중…</p>
+      </div>
+      <button type="button" id="benefitReset" class="reset-link" hidden>↺ 조건 초기화</button>
+    </div>
+
+    <div class="bfilters" aria-label="원클릭 조건 필터">
+      <div class="bf-row">
+        <span class="bf-label" id="lifeLabel">생애주기</span>
+        <div class="bf-chips" role="group" aria-labelledby="lifeLabel" id="lifeChips"></div>
+      </div>
+      <div class="bf-row">
+        <span class="bf-label" id="condLabel">조건·가구</span>
+        <div class="bf-chips" role="group" aria-labelledby="condLabel" id="condChips"></div>
+      </div>
+      <div class="bf-row">
+        <span class="bf-label" id="applyLabel">신청 방식</span>
+        <div class="bf-chips" role="group" aria-labelledby="applyLabel" id="applyChips"></div>
+      </div>
+      <p class="bf-hint">칩을 누르면 바로 걸러져요 · 고른 조건은 이 브라우저에 저장됩니다<span class="hint-extra"> · <b>누구나</b>=별도 자격 없이 신청 가능한 혜택, <b>방문 필요</b>=온라인 신청이 안 되는 혜택</span></p>
+    </div>
+
+    <ul class="bcards" id="benefitList" aria-live="polite"></ul>
+
+    <div class="state-box" id="benefitEmpty" hidden>
+      <p class="state-emoji" aria-hidden="true">🔍</p>
+      <p class="state-title">조건에 맞는 혜택이 없어요.</p>
+      <p class="state-desc">다른 조건 칩을 눌러 보거나 <b>↺ 조건 초기화</b>를 눌러 주세요.</p>
+      <button type="button" class="btn" id="benefitEmptyReset">전체 혜택 보기</button>
+    </div>
+
+    <div class="load-more-wrap">
+      <button type="button" class="btn ghost" id="benefitMore" hidden>더 보기</button>
+    </div>
+
+    <p class="benefit-disclaimer">혜택 배지·요약은 자동 정리한 값이에요. 조건·금액·기간은 꼭 원문에서 확인해 주세요.</p>
+  </section>
+
+  <section id="newsView" role="tabpanel" aria-labelledby="tabNews" hidden>
   <div class="app-layout" id="appLayout">
 
     <aside class="map-col" aria-label="주변 관공서 지도">
@@ -175,6 +222,7 @@
       </div>
     </section>
   </div>
+  </section>
 </main>
 
 <footer class="site-foot">

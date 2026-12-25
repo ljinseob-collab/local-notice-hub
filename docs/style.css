@@ -878,3 +878,146 @@ main { padding-bottom: 28px; }
   .district-select { flex: 1 1 150px; font-size: 13.5px; height: 34px; }
   .district-hint { flex: 1 0 100%; }
 }
+
+/* ============================================================
+   2026-12-25: v2 1단계 — 💸 놓치면 아까운 혜택 탭 (원클릭 필터 + 혜택 카드)
+   ============================================================ */
+main { padding-top: 12px; }
+
+.view-tabs { display: flex; gap: 8px; margin: 0 0 10px; }
+.view-tab {
+  flex: 1 1 0; min-width: 0;
+  border: 1px solid var(--line); background: #fff; color: var(--sub);
+  border-radius: 12px; padding: 10px 6px;
+  font-weight: 800; font-size: clamp(12px, 3.5vw, 15px); line-height: 1.2;
+  display: flex; align-items: center; justify-content: center; gap: 5px;
+  white-space: nowrap;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.view-tab:hover { border-color: #c9d3e3; color: var(--text); }
+.view-tab.active {
+  background: var(--accent); border-color: var(--accent); color: #fff;
+  box-shadow: 0 2px 8px rgba(31, 111, 235, 0.25);
+}
+
+.missed-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+  background: linear-gradient(135deg, #eef5ff 0%, #e6f6ec 100%);
+  border: 1px solid #d3e2fb; border-radius: var(--radius); padding: 11px 13px;
+}
+.missed-title { margin: 0; font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; }
+.missed-title strong { font-size: 22px; line-height: 1; color: var(--accent-dark); margin: 0 2px; font-variant-numeric: tabular-nums; }
+.missed-sub { margin: 3px 0 0; font-size: 11.5px; color: var(--sub); line-height: 1.4; }
+.reset-link {
+  border: 1px solid #bcd0f2; background: #fff; color: var(--accent-dark);
+  border-radius: 999px; padding: 5px 10px; font-size: 11.5px; font-weight: 700; white-space: nowrap;
+}
+.reset-link:hover { background: var(--accent-soft); }
+
+.bfilters {
+  margin: 10px 0 0; background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 11px 12px;
+}
+.bf-row { display: flex; align-items: flex-start; gap: 8px; }
+.bf-row + .bf-row { margin-top: 7px; padding-top: 7px; border-top: 1px dashed var(--line-soft); }
+.bf-label {
+  flex: 0 0 58px; padding-top: 6px;
+  font-size: 11px; font-weight: 800; color: var(--muted); letter-spacing: 0.02em; white-space: nowrap;
+}
+.bf-chips { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; min-width: 0; }
+.bf-chip {
+  border: 1px solid var(--line); background: #fff; color: var(--sub); border-radius: 999px;
+  padding: 5px 10px; font-size: 12px; font-weight: 700; line-height: 1.25; white-space: nowrap;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.bf-chip:hover { border-color: #c9d3e3; color: var(--text); }
+.bf-chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.bf-chip[data-value="전체"].active,
+.bf-chip[data-value="누구나"].active { background: var(--accent-dark); border-color: var(--accent-dark); }
+.bf-hint { margin: 8px 0 0; font-size: 11px; color: var(--muted); line-height: 1.45; }
+.bf-hint b { color: #44506a; font-weight: 700; }
+
+/* 혜택 카드 */
+.bcards {
+  list-style: none; margin: 10px 0 0; padding: 0;
+  display: grid; gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+  align-items: start;
+}
+.bcard {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 12px 13px;
+  display: flex; flex-direction: column; gap: 7px; min-width: 0;
+}
+.bcard-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.bbadges { display: flex; flex-wrap: wrap; gap: 5px; min-width: 0; }
+.b { display: inline-block; border-radius: 999px; padding: 3px 8px; font-size: 11px; font-weight: 800; line-height: 1.3; }
+.b.money { background: #fff2cc; color: #7a4b00; border: 1px solid #efd08a; white-space: nowrap; }
+.b.qual { background: #eef2f7; color: #44506a; white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
+.b.ap { flex: 0 0 auto; white-space: nowrap; margin-left: auto; }
+.b.ap.online { background: #e8f2ff; color: #1558c0; }
+.b.ap.both { background: #e7edff; color: #1d4ed8; }
+.b.ap.visit { background: #f1eeff; color: #5b3cc4; }
+.b.ap.auto { background: #e9f6ee; color: #17663a; }
+.b.ap.phone { background: #fdf1e6; color: #8a4b10; }
+.btitle { margin: 0; font-size: 17px; line-height: 1.32; font-weight: 800; letter-spacing: -0.015em; color: #0f172a; overflow-wrap: anywhere; }
+.bregsub { margin-left: 5px; font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0; white-space: nowrap; }
+.bhl {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  background: linear-gradient(135deg, #fff9ea 0%, #fff0c8 100%);
+  border: 1px solid #edcd85; border-radius: 10px; padding: 8px 10px;
+}
+.bhl .b.money { flex: 0 0 auto; background: #7a4b00; border-color: #7a4b00; color: #fff; font-size: 11.5px; }
+.bhltext { flex: 1 1 200px; min-width: 0; font-size: 14px; font-weight: 800; line-height: 1.38; letter-spacing: -0.01em; color: #5c3a00; overflow-wrap: anywhere; }
+.blines { list-style: none; margin: 2px 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.blines li { display: grid; grid-template-columns: 15px 1fr; gap: 6px; font-size: 12.5px; line-height: 1.45; color: #273142; min-width: 0; }
+.blines li > span:last-child { min-width: 0; }
+.bnum {
+  width: 15px; height: 15px; margin-top: 2px; border-radius: 50%;
+  background: #eef2f7; color: #44506a; font-size: 10px; font-weight: 800;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.bkey { display: inline-block; margin-right: 4px; font-size: 10.5px; font-weight: 800; color: #44506a; background: #f2f5f9; border-radius: 4px; padding: 0 4px; vertical-align: 1px; }
+.bmore { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 1px; flex-wrap: wrap; }
+.detail-btn { border: 1px solid var(--line); background: #fff; color: var(--accent-dark); border-radius: 9px; padding: 6px 10px; font-size: 12px; font-weight: 700; }
+.detail-btn:hover { background: var(--accent-soft); }
+.bregion { font-size: 11px; color: var(--muted); white-space: nowrap; }
+.bdetail { border-top: 1px dashed var(--line); padding-top: 9px; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.bdetail .dl { display: grid; grid-template-columns: 56px 1fr; gap: 5px 8px; margin: 0; font-size: 12px; line-height: 1.5; }
+.bdetail .dl dt { color: var(--muted); font-weight: 800; font-size: 11px; padding-top: 1px; }
+.bdetail .dl dd { margin: 0; color: #273142; white-space: pre-line; min-width: 0; overflow-wrap: anywhere; }
+.bdetail .dl dd a { font-weight: 700; overflow-wrap: anywhere; }
+.dsrc { margin: 0; font-size: 10.5px; color: var(--muted); line-height: 1.45; }
+.dorig {
+  display: inline-block; align-self: flex-start; border: 1px solid #c9dcfb; background: var(--accent-soft);
+  color: var(--accent-dark); border-radius: 9px; padding: 6px 10px; font-size: 12px; font-weight: 700;
+}
+.dorig:hover { background: #dce9ff; text-decoration: none; }
+.benefit-disclaimer { margin: 14px 0 0; font-size: 11px; color: var(--muted); line-height: 1.5; text-align: center; }
+
+@media (max-width: 520px) {
+  .view-tabs { gap: 6px; margin-bottom: 8px; }
+  .view-tab { padding: 9px 4px; gap: 4px; font-size: 12.5px; }
+  .missed-bar { padding: 8px 11px; }
+  .missed-title { font-size: 13.5px; }
+  .missed-title strong { font-size: 20px; }
+  .missed-sub { font-size: 11px; }
+  .bfilters { padding: 9px 10px; margin-top: 8px; }
+  .bf-row { gap: 6px; }
+  .bf-row + .bf-row { margin-top: 6px; padding-top: 6px; }
+  .bf-label { flex: 0 0 52px; padding-top: 4px; font-size: 10.5px; }
+  .bf-chips { gap: 5px; }
+  .bf-chip { padding: 4px 9px; font-size: 11.5px; }
+  .bf-hint { font-size: 10.5px; margin-top: 6px; }
+  .hint-extra { display: none; }
+  .bcards { margin-top: 8px; gap: 8px; }
+  .bcard { padding: 11px 12px; }
+  .btitle { font-size: 16px; }
+  .bhl { padding: 7px 9px; gap: 5px; }
+  .bhltext { font-size: 13.5px; }
+  .bdetail .dl { grid-template-columns: 50px 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .view-tab, .bf-chip, .detail-btn, .dorig { transition: none !important; }
+}

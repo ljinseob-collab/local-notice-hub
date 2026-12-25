@@ -6,8 +6,16 @@
   var COMMON_URL = "data/common.json";
   var DISTRICT_URL_PREFIX = "data/districts/";
   var PAGE_SIZE = 30;
+  var BENEFIT_PAGE = 30;
   var MOBILE_QUERY = "(max-width: 999px)";
   var DEFAULT_DISTRICT = "gangnam";
+
+  // v2 1단계 — 혜택 탭 필터(원클릭 칩 3줄). 고른 조건은 localStorage에 저장한다.
+  var VIEW_STORE_KEY = "notice-v2-filters-v1";
+  var LIFES = ["전체", "임신/출산", "영유아", "청년", "중장년", "어르신"];
+  var CONDS = ["전체", "누구나", "신혼/다자녀", "무주택", "소상공인", "취약계층"];
+  var APPLYS = ["전체", "온라인 가능", "방문 필요"];
+  var B_DEFAULT = { view: "benefit", life: "전체", cond: "전체", apply: "전체" };
 
   // 위치 권한이 없거나 실패했을 때 지도의 기본 중심 (개포동 일대)
   var DEFAULT_CENTER = [37.4955, 127.0585];
@@ -27,6 +35,11 @@
     category: "전체",
     query: "",
     shown: PAGE_SIZE,
+    benefitShown: BENEFIT_PAGE,
+    view: B_DEFAULT.view,   // "benefit"(기본, 놓치면 아까운 혜택) | "news"(동네 소식·행사)
+    life: B_DEFAULT.life,
+    cond: B_DEFAULT.cond,
+    apply: B_DEFAULT.apply,
     user: null,            // { lat, lng, accuracy }
     counts: {},
     mapReady: false
@@ -70,7 +83,22 @@
     emptyReset: document.getElementById("emptyReset"),
     errorState: document.getElementById("errorState"),
     retryLoad: document.getElementById("retryLoad"),
-    loadMore: document.getElementById("loadMore")
+    loadMore: document.getElementById("loadMore"),
+    // v2 탭·혜택
+    tabBenefit: document.getElementById("tabBenefit"),
+    tabNews: document.getElementById("tabNews"),
+    benefitView: document.getElementById("benefitView"),
+    newsView: document.getElementById("newsView"),
+    missedCount: document.getElementById("missedCount"),
+    missedSub: document.getElementById("missedSub"),
+    benefitReset: document.getElementById("benefitReset"),
+    lifeChips: document.getElementById("lifeChips"),
+    condChips: document.getElementById("condChips"),
+    applyChips: document.getElementById("applyChips"),
+    benefitList: document.getElementById("benefitList"),
+    benefitEmpty: document.getElementById("benefitEmpty"),
+    benefitEmptyReset: document.getElementById("benefitEmptyReset"),
+    benefitMore: document.getElementById("benefitMore")
   };
 
   var CAT_CLASS = {
@@ -396,6 +424,208 @@
         '</article>' +
       '</li>'
     );
+  }
+
+  // ---------- v2: 놓치면 아까운 혜택 탭 ----------
+  function loadViewState() {
+    try {
+      var s = JSON.parse(localStorage.getItem(VIEW_STORE_KEY) || "null");
+      if (!s) return;
+      if (LIFES.indexOf(s.life) >= 0) state.life = s.life;
+      if (CONDS.indexOf(s.cond) >= 0) state.cond = s.cond;
+      if (APPLYS.indexOf(s.apply) >= 0) state.apply = s.apply;
+      if (s.view === "news" || s.view === "benefit") state.view = s.view;
+    } catch (e) { /* 저장된 값 없음·손상 */ }
+  }
+
+  function saveViewState() {
+    try {
+      localStorage.setItem(VIEW_STORE_KEY, JSON.stringify({
+        view: state.view, life: state.life, cond: state.cond, apply: state.apply
+      }));
+    } catch (e) { /* 저장 불가 시 생략 */ }
+  }
+
+  function benefitMatches(b) {
+    if (state.life !== "전체" && b.life.indexOf("전체") === -1 && b.life.indexOf(state.life) === -1) return false;
+    if (state.cond !== "전체" && b.cond.indexOf(state.cond) === -1) return false;
+    if (state.apply === "온라인 가능" && b.apply.indexOf("online") === -1) return false;
+    if (state.apply === "방문 필요" && !(b.apply.indexOf("visit") !== -1 && b.apply.indexOf("online") === -1)) return false;
+    return true;
+  }
+
+  function benefitList() {
+    if (!state.data) return [];
+    return state.data.notices.filter(function (n) { return n.benefit && benefitMatches(n.benefit); })
+      .sort(function (a, b) {
+        var oa = a.benefit.order != null ? a.benefit.order : 1e6;
+        var ob = b.benefit.order != null ? b.benefit.order : 1e6;
+        if (oa !== ob) return oa - ob;
+        var ra = a.rank || 0, rb = b.rank || 0;
+        if (ra !== rb) return rb - ra;
+        return a.id < b.id ? -1 : (a.id > b.id ? 1 : 0);
+      });
+  }
+
+  function applyBadgeHtml(ap) {
+    ap = ap || [];
+    if (ap.indexOf("online") >= 0 && ap.indexOf("visit") >= 0) return '<span class="b ap both">온라인·방문</span>';
+    if (ap.indexOf("online") >= 0) return '<span class="b ap online">온라인</span>';
+    if (ap.indexOf("visit") >= 0) return '<span class="b ap visit">방문</span>';
+    if (ap.indexOf("auto") >= 0) return '<span class="b ap auto">신청 불필요</span>';
+    if (ap.indexOf("phone") >= 0) return '<span class="b ap phone">전화 신청</span>';
+    return "";
+  }
+
+  function benefitDetailHtml(n) {
+    var rows = [];
+    function row(k, v) { if (v) rows.push("<dt>" + escapeHtml(k) + "</dt><dd>" + escapeHtml(v) + "</dd>"); }
+    var hasApi = !!(n["지원내용"] || n["지원대상"]);
+    if (hasApi) {
+      row("지원내용", n["지원내용"]);
+      var targetTxt = n["지원대상"] || n.target || "";
+      row("지원대상", targetTxt);
+      if (n["선정기준"] && n["선정기준"] !== targetTxt) row("선정기준", n["선정기준"]);
+      row("구비서류", n["구비서류"]);
+      row("신청방법", n["신청방법상세"] || n.apply_method);
+      row("신청기한", n.period);
+      row("문의처", n["문의처"]);
+      row("접수기관", n["접수기관명"]);
+      if (n["지원유형"]) row("지원유형", String(n["지원유형"]).replace(/\|\|/g, " · "));
+    } else {
+      row("요약", n.summary);
+      row("지원대상", n.target);
+      row("신청", n.apply_method);
+      row("신청기한", n.period);
+      row("문의", n.office);
+    }
+    var url = n["온라인신청사이트URL"];
+    if (url && /^https?:\/\//i.test(url)) {
+      rows.push('<dt>온라인 신청</dt><dd><a href="' + escapeHtml(url) + '" target="_blank" rel="noopener">' + escapeHtml(url) + " ↗</a></dd>");
+    }
+    var src = hasApi
+      ? "보조금24 Open API serviceDetail 실제 값 (지원내용·지원대상·구비서류·문의처)"
+      : (n.source === "보조금24"
+        ? "보조금24 목록 요약 기반 — 상세·구비서류는 원문에서 확인"
+        : "탄생육아 몽땅정보통 원문 요약 기반 — 상세는 원문에서 확인");
+    return '<div class="bdetail" hidden>' +
+      '<dl class="dl">' + rows.join("") + "</dl>" +
+      '<p class="dsrc">' + escapeHtml(src) + "</p>" +
+      '<a class="dorig" href="' + escapeHtml(n.url) + '" target="_blank" rel="noopener">원문에서 확인 ↗</a>' +
+      "</div>";
+  }
+
+  function benefitCardHtml(n) {
+    var b = n.benefit;
+    var money = b.benefitBadge ? '<span class="b money">' + escapeHtml(b.benefitBadge) + "</span>" : "";
+    var qual = b.qualBadge ? '<span class="b qual">' + escapeHtml(b.qualBadge) + "</span>" : "";
+    var headline = b.headline || b.benefitBadge || "";
+    return '<li class="bcard" data-id="' + escapeHtml(n.id) + '">' +
+      '<div class="bcard-top">' +
+        '<div class="bbadges">' + qual + "</div>" +
+        applyBadgeHtml(b.apply) +
+      "</div>" +
+      '<h3 class="btitle">' + escapeHtml(n.title) + '<span class="bregsub">· ' + escapeHtml(b.region || "") + "</span></h3>" +
+      '<div class="bhl">' + money + '<span class="bhltext">' + escapeHtml(headline) + "</span></div>" +
+      '<ol class="blines">' +
+        '<li><span class="bnum">1</span><span><span class="bkey">되는 사람</span>' + escapeHtml(b.who || "") + "</span></li>" +
+        '<li><span class="bnum">2</span><span><span class="bkey">신청</span>' + escapeHtml(b.how || "") + "</span></li>" +
+      "</ol>" +
+      '<div class="bmore"><button type="button" class="detail-btn" aria-expanded="false">상세·원문 보기 ▾</button>' +
+        '<span class="bregion">' + escapeHtml(b.sourceLabel || "") + "</span></div>" +
+      benefitDetailHtml(n) +
+      "</li>";
+  }
+
+  function chipValuesHtml(values, current, rowId) {
+    return values.map(function (v) {
+      var on = v === current;
+      return '<button type="button" class="bf-chip' + (on ? " active" : "") + '" data-row="' + rowId +
+        '" data-value="' + escapeHtml(v) + '" aria-pressed="' + (on ? "true" : "false") + '">' + escapeHtml(v) + "</button>";
+    }).join("");
+  }
+
+  function renderBenefitChips() {
+    if (els.lifeChips) els.lifeChips.innerHTML = chipValuesHtml(LIFES, state.life, "life");
+    if (els.condChips) els.condChips.innerHTML = chipValuesHtml(CONDS, state.cond, "cond");
+    if (els.applyChips) els.applyChips.innerHTML = chipValuesHtml(APPLYS, state.apply, "apply");
+  }
+
+  function renderBenefits() {
+    if (!els.benefitList || !state.data) return;
+    renderBenefitChips();
+    var list = benefitList();
+    els.missedCount.textContent = String(list.length);
+    if (els.missedSub) {
+      els.missedSub.textContent = "지금 고른 조건: 생애주기 " + state.life + " · 조건 " + state.cond + " · 신청 " + state.apply +
+        " — 선택한 조건은 이 브라우저에 저장돼요";
+    }
+    var isDefault = state.life === B_DEFAULT.life && state.cond === B_DEFAULT.cond && state.apply === B_DEFAULT.apply;
+    if (els.benefitReset) els.benefitReset.hidden = isDefault;
+
+    var slice = list.slice(0, state.benefitShown);
+    els.benefitList.innerHTML = slice.map(benefitCardHtml).join("");
+    if (els.benefitEmpty) els.benefitEmpty.hidden = list.length > 0;
+    if (els.benefitMore) {
+      var remaining = list.length - slice.length;
+      if (remaining > 0) {
+        els.benefitMore.hidden = false;
+        els.benefitMore.textContent = "더 보기 (" + Math.min(BENEFIT_PAGE, remaining) + "건 · 남은 " + remaining + "건)";
+      } else {
+        els.benefitMore.hidden = true;
+      }
+    }
+  }
+
+  // 지도는 소식 탭을 처음 열 때 만든다(숨겨진 상태에서 Leaflet 크기가 0이 되는 문제 방지).
+  function ensureMap() {
+    if (state.mapReady) {
+      if (map) { try { map.invalidateSize(); } catch (e) { /* 무시 */ } }
+      return true;
+    }
+    var ok = initMap();
+    if (ok) {
+      rebuildMarkers();
+      updateMarkerStates(state.counts);
+      applyDefaultView();
+    }
+    return ok;
+  }
+
+  function renderView() {
+    var isBenefit = state.view !== "news";
+    if (els.tabBenefit) {
+      els.tabBenefit.classList.toggle("active", isBenefit);
+      els.tabBenefit.setAttribute("aria-selected", isBenefit ? "true" : "false");
+    }
+    if (els.tabNews) {
+      els.tabNews.classList.toggle("active", !isBenefit);
+      els.tabNews.setAttribute("aria-selected", isBenefit ? "false" : "true");
+    }
+    if (els.benefitView) els.benefitView.hidden = !isBenefit;
+    if (els.newsView) els.newsView.hidden = isBenefit;
+    if (isBenefit) {
+      renderBenefits();
+    } else if (ensureMap()) {
+      render(true);
+    }
+  }
+
+  function setView(view) {
+    if (view !== "benefit" && view !== "news") return;
+    if (state.view === view) return;
+    state.view = view;
+    saveViewState();
+    renderView();
+  }
+
+  function resetBenefitFilters() {
+    state.life = B_DEFAULT.life;
+    state.cond = B_DEFAULT.cond;
+    state.apply = B_DEFAULT.apply;
+    state.benefitShown = BENEFIT_PAGE;
+    saveViewState();
+    renderBenefits();
   }
 
   // ---------- 관공서 배너 ----------
@@ -1144,6 +1374,7 @@
     updateHeader();
     if (state.mapReady) rebuildMarkers();
     updateChipStates();
+    renderBenefits();
   }
 
   function loadDistrictData(slug) {
@@ -1228,6 +1459,7 @@
         els.searchInput.value = "";
       }
       state.shown = PAGE_SIZE;
+      state.benefitShown = BENEFIT_PAGE;
       if (els.districtSelect) {
         els.districtSelect.value = slug;
         els.districtSelect.disabled = false;
@@ -1257,7 +1489,7 @@
       if (!state.common || !Array.isArray(state.common.notices)) throw new Error("잘못된 공통 데이터 형식");
 
       populateDistrictSelect();
-      initMap();
+      loadViewState();
 
       var init = initialDistrictFromUrl();
       var slug = init.slug;
@@ -1267,11 +1499,8 @@
       return loadDistrictData(slug).then(function (data) {
         state.districtData = data;
         applyDataset();
-        if (state.mapReady) {
-          rebuildMarkers();
-          applyDefaultView();
-        }
         render(true);
+        renderView();
         updateUrl(slug);
         autoLocateIfGranted();
       });
@@ -1443,6 +1672,44 @@
   });
 
   els.retryLoad.addEventListener("click", load);
+
+  // ---------- v2: 탭·혜택 필터 이벤트 ----------
+  if (els.tabBenefit) els.tabBenefit.addEventListener("click", function () { setView("benefit"); });
+  if (els.tabNews) els.tabNews.addEventListener("click", function () { setView("news"); });
+
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest) return;
+    var chip = e.target.closest(".bf-chip");
+    if (chip) {
+      var row = chip.getAttribute("data-row");
+      var val = chip.getAttribute("data-value");
+      if (row && val != null && (row === "life" || row === "cond" || row === "apply")) {
+        state[row] = val;
+        state.benefitShown = BENEFIT_PAGE;
+        saveViewState();
+        renderBenefits();
+      }
+      return;
+    }
+    var btn = e.target.closest(".detail-btn");
+    if (btn) {
+      var card = btn.closest(".bcard");
+      if (!card) return;
+      var det = card.querySelector(".bdetail");
+      if (!det) return;
+      var open = det.hidden;
+      det.hidden = !open;
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "접기 ▴" : "상세·원문 보기 ▾";
+    }
+  });
+
+  if (els.benefitReset) els.benefitReset.addEventListener("click", resetBenefitFilters);
+  if (els.benefitEmptyReset) els.benefitEmptyReset.addEventListener("click", resetBenefitFilters);
+  if (els.benefitMore) els.benefitMore.addEventListener("click", function () {
+    state.benefitShown += BENEFIT_PAGE;
+    renderBenefits();
+  });
 
   // 화면 폭이 바뀌면(예: 폴드8 커버↔펼침) 핀 라벨 방향과 지도 크기를 다시 맞춘다.
   if (mobileMq) {

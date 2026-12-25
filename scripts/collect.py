@@ -40,6 +40,7 @@ import re
 import sys
 import time
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from html import unescape as html_unescape
 from pathlib import Path
@@ -2069,6 +2070,7 @@ def collect_datagokr_benefits() -> list[dict]:
             "_bucket": bucket,
             # 같은 날짜(hideDate) 안에서 자치구 → 서울시 → 전국, 각 단계는 조회수 높은 순.
             "rank": rank_base * 1_000_000_000 + min(_gov24_views(r.get("조회수")), 999_999_999),
+            "_gov24mod": _gov24_clean(r.get("수정일시")),
         }
         if method:
             item["apply_method"] = method
@@ -2088,6 +2090,702 @@ def collect_datagokr_benefits() -> list[dict]:
         f"서울시 {common_counts['서울시']}건 · 전국 {common_counts['전국']}건)"
     )
     return out
+
+
+# --------------------------------------------------------------------------
+# 보조금24 serviceDetail 상세 캐시 + 혜택 카드 메타(배지·태그)
+#   - serviceDetail(단건)을 매일 전수 호출하면 느리므로 docs/data/gov24-detail.json 캐시에 담아 두고
+#     신규 서비스ID·수정일시(mod)가 바뀐 항목만 다시 조회한다.
+#   - 캐시 파일에는 공개 API 응답 값만 저장한다(인증키 절대 저장·출력 금지).
+#   - 카드 문구·태그는 docs/data/benefit-tags.json 오버라이드가 자동 추출보다 우선한다.
+# --------------------------------------------------------------------------
+GOV24_DETAIL_URL = "https://api.odcloud.kr/api/gov24/v3/serviceDetail"
+GOV24_DETAIL_FILE = "gov24-detail.json"
+GOV24_DETAIL_WORKERS = 6
+BENEFIT_TAGS_FILE = "benefit-tags.json"
+GOV24_DETAIL_FIELDS = [
+    "지원내용", "지원대상", "선정기준", "구비서류", "신청방법", "문의처", "접수기관명", "온라인신청사이트URL", "지원유형",
+]
+GOV24_DETAIL_LIMITS = {
+    "지원내용": 450, "지원대상": 350, "선정기준": 250, "구비서류": 200,
+    "신청방법": 220, "문의처": 90, "접수기관명": 60, "온라인신청사이트URL": 200, "지원유형": 30,
+}
+_BENEFIT_BULLETS = "○●◯□■◇◆•·ㅇ▶▷>⦁ㆍ-–"
+_BENEFIT_NUM = r"\d[\d,]*(?:\.\d+)?"
+_BENEFIT_TOPICS = "지원|지급|제공|할인|감면|면제|무료|매칭|적립|보조"
+
+
+def _norm_mod(value) -> str:
+    """수정일시 표기를 YYYYMMDD 8자리로 맞춘다(목록 '20261110202941' / 상세 '2026-11-10')."""
+    return re.sub(r"\D", "", str(value or ""))[:8]
+
+
+def _gov24_block(value) -> str:
+    """상세 본문(줄바꿈·○ 불릿)을 줄 단위로 정리한다."""
+    s = str(value if value is not None else "").replace("\r\n", "\n").replace("\r", "\n").replace("\u3000", " ")
+    out: list[str] = []
+    for line in s.split("\n"):
+        line = re.sub(r"\s+", " ", line).strip()
+        line = re.sub(rf"^(?:[{re.escape(_BENEFIT_BULLETS)}]+\s*|[-–]\s+)*", "", line).strip()
+        line = re.sub(rf"^(?:[{re.escape(_BENEFIT_BULLETS)}]+\s*)+$", "", line).strip()
+        if line:
+            out.append(line)
+    text = "\n".join(out)
+    if text.strip().lower() in ("none", "null", "nan"):
+        return ""
+    return text
+
+
+def _clip_block(text: str, limit: int) -> str:
+    s = (text or "").strip()
+    if len(s) <= limit:
+        return s
+    cut = s[:limit]
+    pos = max(cut.rfind("\n"), cut.rfind(" "))
+    if pos > limit * 0.6:
+        cut = cut[:pos]
+    return cut.rstrip(" ,.;·…\n-") + "…"
+
+
+def _format_contact(value) -> str:
+    """'부서/번호||부서/번호' 형태의 문의처를 '부서 번호, 부서 번호'로 정리한다."""
+    s = str(value or "").strip()
+    if not s:
+        return ""
+    groups: list[tuple[str, list[str]]] = []
+    for tok in s.split("||"):
+        tok = tok.strip()
+        if not tok:
+            continue
+        if "/" in tok:
+            dept, num = tok.split("/", 1)
+            dept, num = dept.strip(), num.strip()
+            for g in groups:
+                if g[0] == dept:
+                    if num and num not in g[1]:
+                        g[1].append(num)
+                    break
+            else:
+                groups.append((dept, [num] if num else []))
+        else:
+            groups.append(("", [tok]))
+    parts: list[str] = []
+    for dept, nums in groups:
+        if dept and nums:
+            parts.append(dept + " " + " / ".join(nums))
+        elif dept:
+            parts.append(dept)
+        elif nums:
+            parts.append(" / ".join(nums))
+    return _gov24_clip(clean(", ".join(parts)), 90)
+
+
+def _gov24_detail_fields(row: dict) -> dict:
+    fields: dict = {}
+    for k in GOV24_DETAIL_FIELDS:
+        raw = row.get(k)
+        if raw is None:
+            continue
+        if k == "문의처":
+            v = _format_contact(raw)
+        else:
+            v = _clip_block(_gov24_block(raw), GOV24_DETAIL_LIMITS.get(k, 200))
+        if v and v.strip().lower() not in ("none", "null", "nan"):
+            fields[k] = v
+    return fields
+
+
+def _gov24_detail(key: str, sid: str) -> dict | None:
+    """보조금24 serviceDetail 단건 조회. 요청 실패는 None, 상세 없음은 {}.
+
+    인증키가 URL·예외에 섞일 수 있으므로 예외 원문은 출력하지 않는다.
+    """
+    for attempt in range(2):
+        try:
+            r = requests.get(
+                GOV24_DETAIL_URL,
+                params={"serviceKey": key, "page": 1, "perPage": 5, "returnType": "JSON",
+                        "cond[서비스ID::EQ]": sid},
+                timeout=30,
+            )
+            if r.status_code == 200:
+                payload = r.json()
+                rows = payload.get("data") if isinstance(payload, dict) else None
+                if isinstance(rows, list):
+                    return rows[0] if rows else {}
+                return {}
+        except Exception:  # noqa: BLE001
+            pass
+        if attempt == 0:
+            time.sleep(0.6)
+    return None
+
+
+def _load_gov24_detail_cache(path: Path) -> tuple[dict, str]:
+    """returns (items, updatedAt)."""
+    if not path.exists():
+        return {}, ""
+    try:
+        obj = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return {}, ""
+    if not isinstance(obj, dict):
+        return {}, ""
+    items = obj.get("items")
+    return (items if isinstance(items, dict) else {}), str(obj.get("updatedAt") or "")
+
+
+def attach_gov24_details(items: list[dict], data_dir: Path, *, key: str | None = None,
+                         fetch_limit: int | None = None) -> dict:
+    """보조금24 매핑 항목(gov24-*)에 serviceDetail 상세를 붙인다(증분 캐시).
+
+    - 캐시(docs/data/gov24-detail.json)를 재사용하고 신규 ID·수정일시(mod) 변경분만 단건 조회한다.
+    - 조회 실패 시 예전 캐시가 있으면 그대로 쓴다.
+    """
+    stats = {"total": 0, "cached": 0, "fetched": 0, "failed": 0, "kept_stale": 0, "no_data": 0}
+    gov = [it for it in items if str(it.get("id", "")).startswith("gov24-")]
+    stats["total"] = len(gov)
+    if not gov:
+        return stats
+
+    path = data_dir / GOV24_DETAIL_FILE
+    old_items, old_updated = _load_gov24_detail_cache(path)
+    key = (key if key is not None else os.environ.get("DATA_GO_KR_KEY", "")).strip()
+    today = datetime.now(KST).strftime("%Y-%m-%d")
+
+    new_cache: dict[str, dict] = {}
+    pending: list[tuple[dict, str, str, dict | None]] = []
+    for it in gov:
+        sid = it["id"][len("gov24-"):]
+        mod = _norm_mod(it.get("_gov24mod"))
+        ent = old_items.get(sid)
+        if isinstance(ent, dict) and isinstance(ent.get("fields"), dict) and (
+            not mod or ent.get("mod") == mod or ent.get("mod") is None
+        ):
+            # mod 미기록 시드(시안에서 가져온 캐시)는 현재 목록의 mod를 채택한다.
+            if ent.get("mod") is None and mod:
+                ent = dict(ent, mod=mod)
+            new_cache[sid] = ent
+            stats["cached"] += 1
+            continue
+        prev = ent if isinstance(ent, dict) and isinstance(ent.get("fields"), dict) else None
+        pending.append((it, sid, mod, prev))
+
+    fetched_any = False
+    remaining = pending
+    if pending and key:
+        todo = pending if fetch_limit is None else pending[:fetch_limit]
+        remaining = pending[len(todo):]
+
+        def _work(args: tuple[dict, str, str, dict | None]):
+            _it, sid, mod, prev = args
+            return args, _gov24_detail(key, sid)
+
+        with ThreadPoolExecutor(max_workers=GOV24_DETAIL_WORKERS) as ex:
+            results = list(ex.map(_work, todo))
+        for (it, sid, mod, prev), row in results:
+            if row is None:
+                stats["failed"] += 1
+                if prev:
+                    new_cache[sid] = prev
+                    stats["kept_stale"] += 1
+                continue
+            fields = _gov24_detail_fields(row)
+            if not fields:
+                stats["no_data"] += 1
+            new_cache[sid] = {"mod": mod, "fetchedAt": today, "fields": fields}
+            stats["fetched"] += 1
+            fetched_any = True
+
+    for _it, sid, _mod, prev in remaining:
+        if prev:
+            new_cache[sid] = prev
+            stats["kept_stale"] += 1
+
+    # 항목에 상세 필드 붙이기(내부 캐시에는 발췌된 필드만 들어 있다)
+    for it in gov:
+        sid = it["id"][len("gov24-"):]
+        ent = new_cache.get(sid)
+        if not ent:
+            continue
+        for k, v in (ent.get("fields") or {}).items():
+            if not v:
+                continue
+            if k == "신청방법":
+                it["신청방법상세"] = v
+            else:
+                it[k] = v
+
+    payload = {
+        "updatedAt": today if (fetched_any or not old_updated) else old_updated,
+        "note": ("보조금24 serviceDetail 상세 응답 캐시(공개 데이터). 신규 서비스ID·수정일시 변경분만 다시 조회합니다. "
+                 "인증키는 저장하지 않습니다."),
+        "count": len(new_cache),
+        "items": dict(sorted(new_cache.items())),
+    }
+    text = json.dumps(payload, ensure_ascii=False, indent=1)
+    old_text = path.read_text(encoding="utf-8") if path.exists() else None
+    if text != old_text:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+    if stats["total"]:
+        print(
+            f"    보조금24 상세: {stats['total']}건 · 캐시 재사용 {stats['cached']} · 신규 조회 {stats['fetched']} · "
+            f"실패 {stats['failed']} · 상세 없음 {stats['no_data']}"
+            + ("" if key else " (DATA_GO_KR_KEY 없음 — 상세 조회 건너뜀)")
+        )
+    return stats
+
+
+# ---------- 혜택 카드 문구·태그 자동 추출 ----------
+_BENEFIT_TYPE_FALLBACK = [
+    ("서비스(의료)", "의료비 지원"),
+    ("서비스(돌봄)", "돌봄 서비스"),
+    ("서비스(일자리)", "일자리 지원"),
+    ("현금(감면)", "요금 감면"),
+    ("현금(보험)", "보험 지원"),
+    ("현금(융자)", "융자 지원"),
+    ("현금(장학금)", "장학금 지원"),
+    ("기타(상담)", "상담 지원"),
+    ("기타(교육)", "교육 지원"),
+    ("시설이용", "시설 이용"),
+    ("이용권", "이용권 지원"),
+    ("현물", "물품 지원"),
+    ("현금", "현금 지원"),
+]
+
+_BENEFIT_LIFE_RULES = [
+    ("임신/출산", re.compile(r"임신|임산부|출산|산후|산모|난임|난자|수유|해산|태아|출생아|배우자\s*출산|임신준비")),
+    ("영유아", re.compile(r"영유아|영아|유아|신생아|영·유아|아동수당|어린이집|유치원|보육료|가정양육|첫만남|기저귀|조제분유|육아휴직|육아기|아이돌봄|초등학생|양육수당|어린이|장난감|다둥이|손주")),
+    ("청년", re.compile(r"청년|청소년|대학생|사회초년생|19\s*[~∼\-]\s*39|18\s*[~∼\-]\s*34|만\s*19\s*세|만\s*34\s*세|만\s*39\s*세|34세\s*이하|39세\s*이하|20대|30대")),
+    ("중장년", re.compile(r"중장년|중년|신중년|장년|40\s*[~∼\-]\s*6[0-4]|만\s*40\s*세|만\s*50\s*세|3040|40세\s*이상|50세\s*이상")),
+    ("어르신", re.compile(r"어르신|노인|경로|고령|노년|만\s*65\s*세\s*이상|65세\s*이상|장기요양")),
+]
+
+_BENEFIT_COND_RULES = [
+    ("취약계층", re.compile(r"기초생활\s*수급|기초\s*수급|기초생계|기초의료|수급자|수급권자|생계급여|주거급여|교육급여|의료급여\s*수급|차상위|저소득|한부모|조손|장애인|장애의\s*정도|국가유공|보훈|취약계층")),
+    ("무주택", re.compile(r"무주택")),
+    ("소상공인", re.compile(r"소상공인|자영업자|프리랜서|중소기업|소기업|야간근로자|노무제공자|특수형태근로|소상인")),
+    ("신혼/다자녀", re.compile(r"신혼|다자녀|다둥이|세쌍둥이|쌍둥이|둘째|셋째|출산|임신|난임|산모|신생아|영아|입양")),
+]
+
+_RE_RESIDENCE_DUR = re.compile(
+    r"(?:(서울(?:특별시|시)?|[가-힣]{2,4}구))?\s*(?:에\s*)?(?:주민등록(?:상|을)?\s*)?"
+    r"(\d+)\s*(일|개월|년)\s*이상"
+)
+_RE_INCOME = re.compile(r"(?:기준\s*)?중위\s*소득\s*(\d+)\s*%\s*이하|중위\s*(\d+)\s*%\s*이하")
+_RE_AGE_RANGE = re.compile(r"(?:만\s*)?(\d{1,2})\s*세\s*(?:에서|부터|[~∼～\-])\s*(\d{1,2})\s*세")
+_RE_AGE_BOUND = re.compile(r"만?\s*(\d{1,2})\s*세\s*(이상|미만|이하)")
+_RE_MONTH_RANGE = re.compile(r"(\d{1,2})\s*(?:개월)?\s*[~∼～]\s*(\d{2,3})\s*개월")
+
+
+def _wtxt(value) -> str:
+    return re.sub(r"\s+", " ", str(value if value is not None else "")).strip()
+
+
+def _clip_line(text: str, limit: int) -> str:
+    s = _wtxt(text)
+    if len(s) <= limit:
+        return s
+    cut = s[:limit]
+    sp = cut.rfind(" ")
+    if sp > limit * 0.55:
+        cut = cut[:sp]
+    return cut.rstrip(" ,.;·…-") + "…"
+
+
+def _strip_exclusion(t: str) -> str:
+    """'수급자·차상위 제외' 처럼 대상에서 빼는 문구는 태그 판정에서 뺀다."""
+    s = re.sub(r"(?m)^\s*[※*]?\s*제외[^\n]*", " ", t)
+    s = re.sub(r"\([^()\n]{0,40}제외[^()\n]{0,10}\)", " ", s)
+    s = re.sub(r"[^.\n]{0,30}(?:제외|제한|불가)", " ", s)
+    return s
+
+
+def benefit_type_badge(kind: str) -> str:
+    k = _wtxt(kind)
+    for key, label in _BENEFIT_TYPE_FALLBACK:
+        if k.startswith(key):
+            return label
+    return ""
+
+
+def benefit_money_badge(text: str) -> str:
+    """지원내용에서 대표 금액을 뽑아 '최대 100만 원'·'월 30만 원'·'5% 할인' 같은 짧은 배지로 만든다."""
+    t = _wtxt(text)
+    if not t:
+        return ""
+    m = re.search(rf"(?:최대|최고)\s*({_BENEFIT_NUM})\s*만\s*원", t)
+    if m:
+        return f"최대 {m.group(1)}만 원"
+    m = re.search(rf"(?:월|매달|매월)\s*(?:최대\s*)?({_BENEFIT_NUM})\s*만\s*원", t)
+    if m:
+        return f"월 {m.group(1)}만 원"
+    m = re.search(rf"({_BENEFIT_NUM})\s*[~∼～]\s*({_BENEFIT_NUM})\s*만\s*원", t)
+    if m:
+        return f"{m.group(1)}~{m.group(2)}만 원"
+    m = re.search(rf"({_BENEFIT_NUM})\s*만\s*원", t)
+    if m:
+        return f"{m.group(1)}만 원"
+    for pm in re.finditer(rf"({_BENEFIT_NUM})\s*%", t):
+        pre = t[max(0, pm.start() - 14):pm.start()]
+        post = t[pm.end():pm.end() + 10]
+        if re.search(r"중위|소득|재산|금리|이율|이자|할증|이내", pre):
+            continue
+        if "할인" in post:
+            return f"{pm.group(1)}% 할인"
+        if "감면" in post or "경감" in post:
+            return f"{pm.group(1)}% 감면"
+        if re.search(r"지원|적립|매칭|보조|면제", post):
+            return f"{pm.group(1)}% 지원"
+    if re.search(r"전액\s*(?:지원|면제|감면)", t):
+        return "전액 지원"
+    if "무료" in t:
+        return "무료"
+    m = re.search(rf"({_BENEFIT_NUM})\s*원", t)
+    if m:
+        try:
+            won = float(m.group(1).replace(",", ""))
+            if won >= 10000:
+                man = won / 10000
+                s = f"{man:.1f}".rstrip("0").rstrip(".")
+                return f"{s}만 원"
+            return f"{int(won):,}원"
+        except ValueError:
+            pass
+    return ""
+
+
+def benefit_qual_badge(text: str, region: str = "") -> str:
+    """지원대상 문구에서 소득·나이·거주기간 같은 자격 컷을 짧은 배지로 뽑는다."""
+    t = _strip_exclusion(_wtxt(text))
+    if not t:
+        return ""
+    parts: list[str] = []
+
+    m = _RE_RESIDENCE_DUR.search(t)
+    if m and ("거주" in t[m.end():m.end() + 14] or "주민등록" in m.group(0)):
+        area = (m.group(1) or "").strip()
+        if area.endswith("특별시"):
+            area = "서울"
+        if not area:
+            area = region if region and region not in ("전국",) else "서울"
+        unit = {"일": "일", "개월": "개월", "년": "년"}[m.group(3)]
+        parts.append(f"{area} {m.group(2)}{unit} 이상 거주")
+    elif re.search(r"서울[^ .]{0,6}(?:거주|주민등록)|서울시에\s*거주", t):
+        parts.append("서울 거주")
+    elif region and region not in ("서울시", "전국") and re.search(
+        rf"{re.escape(region)}[^ .]{{0,6}}거주|{re.escape(region)}에\s*주민등록", t
+    ):
+        parts.append(f"{region} 거주")
+
+    m = _RE_INCOME.search(t)
+    if m:
+        pct = m.group(1) or m.group(2)
+        parts.append(f"중위 {pct}% 이하")
+
+    m = _RE_AGE_RANGE.search(t)
+    if m:
+        parts.append(f"만 {m.group(1)}~{m.group(2)}세")
+    else:
+        m = _RE_AGE_BOUND.search(t)
+        if m:
+            parts.append(f"만 {m.group(1)}세 {m.group(2)}")
+        else:
+            m = _RE_MONTH_RANGE.search(t)
+            if m:
+                parts.append(f"{m.group(1)}~{m.group(2)}개월")
+
+    if "무주택" in t:
+        parts.append("무주택")
+    if re.search(r"소득\s*(?:기준\s*)?(?:이?\s*)?(?:없|무관|관계\s*없)|소득수준에\s*관계\s*없", t):
+        parts.append("소득 무관")
+    _low = r"기초생활\s*수급|기초\s*수급|기초생계|기초의료|수급자|수급권자|생계급여|주거급여|교육급여|의료급여\s*수급"
+    if re.search(_low, t) and re.search(r"차상위", t):
+        parts.append("기초·차상위")
+    elif "차상위" in t:
+        parts.append("차상위")
+    elif re.search(_low, t):
+        parts.append("기초수급")
+    if "한부모" in t:
+        parts.append("한부모")
+    if re.search(r"장애인|장애의 정도|등록 장애|중증장애", t):
+        parts.append("장애인")
+    if re.search(r"신혼", t):
+        parts.append("신혼부부")
+    if re.search(r"다자녀|다둥이|세쌍둥이|쌍둥이|2자녀\s*이상|셋째", t):
+        parts.append("다자녀")
+    if re.search(r"초등학생|초등\s*학생|초등\s*1~6|초등\s*저학년|초등학교\s*\d", t):
+        parts.append("초등학생")
+    elif re.search(r"중\s*•?\s*고등학생|중학생|고등학생|청소년", t):
+        parts.append("청소년")
+    if re.search(r"대학생", t):
+        parts.append("대학생")
+    if re.search(r"입학생|신입생|신입", t):
+        parts.append("입학생")
+    if re.search(r"임산부", t):
+        parts.append("임산부")
+    if re.search(r"여성", t) and "여성가족" not in t:
+        parts.append("여성")
+    if re.search(r"남성", t):
+        parts.append("남성")
+    if re.search(r"구민\s*전체|모든\s*구민|구민이면|주민등록을\s*둔\s*모든\s*주민|모든\s*주민", t):
+        parts.append(f"{region} 주민" if region and region not in ("전국",) else "주민")
+
+    out: list[str] = []
+    for p in parts:
+        if p not in out:
+            out.append(p)
+    if not out:
+        return ""
+    return _clip_line(" · ".join(out[:3]), 26)
+
+
+def _benefit_qual_fallback(target_block: str, target: str) -> str:
+    """규칙으로 컷을 못 뽑았으면 지원대상 첫 문장을 짧은 배지로 쓴다."""
+    src = str(target_block or "").strip() or _wtxt(target)
+    if not src:
+        return ""
+    first = src.split("\n")[0].strip()
+    if re.match(r"^(?:기\s*간|제\s*\d+\s*조|사업\s*기간)", first):
+        return ""
+    first = re.split(r"[※*]| - |\. |。", first)[0].strip()
+    first = re.sub(r"^(?:지원\s*대상|대상|신청\s*대상|지원\s*자격|신청\s*자격)\s*[:：]?\s*", "", first)
+    if len(first) < 2:
+        return ""
+    return _clip_line(first, 18)
+
+
+def benefit_life_tags(text: str) -> list[str]:
+    out = [name for name, rx in _BENEFIT_LIFE_RULES if rx.search(text)]
+    return out or ["전체"]
+
+
+def benefit_cond_tags(text: str) -> list[str]:
+    t = _strip_exclusion(text)
+    out = [name for name, rx in _BENEFIT_COND_RULES if rx.search(t)]
+    if "취약계층" not in out and "무주택" not in out:
+        out.insert(0, "누구나")
+    return out or ["누구나"]
+
+
+def benefit_apply_tags(item: dict) -> list[str]:
+    m = _wtxt(item.get("apply_method"))
+    d = _wtxt(item.get("신청방법상세"))
+    both = m + " " + d
+    if "신청 불필요" in m or "신청불필요" in m.replace(" ", ""):
+        return ["auto"]
+    online = "온라인" in m
+    visit = "방문" in m
+    if not m:
+        online = "온라인" in d or bool(item.get("온라인신청사이트URL"))
+        visit = "방문" in d
+    if online and visit:
+        return ["online", "visit"]
+    if online:
+        return ["online"]
+    if visit:
+        return ["visit"]
+    if "전화" in both:
+        return ["phone"]
+    if item.get("온라인신청사이트URL"):
+        return ["online"]
+    return ["visit"]
+
+
+def benefit_headline(content_block: str, summary: str) -> str:
+    lines = [ln.strip() for ln in str(content_block or "").split("\n") if ln.strip()]
+    label_only_rx = re.compile(
+        r"^(?:지원|사업|신청|대상|내용|기간|방법|장소|문의|접수|기타|지원\s*자격|신청\s*자격|자격)\s*"
+        r"(?:내용|대상|기간|방법|장소|문의|접수|기타|방식|절차|요건)?$"
+    )
+    meta_rx = re.compile(
+        r"^(?:사업|신청|접수|지원|모집|운영|문의|접수처|사업\s*기간|사업기간|신청기간|지원기간|"
+        r"지원\s*대상|대상|내용|장소|방법|주관|담당|기관|서비스\s*대상|사업\s*내용|지원\s*자격|신청\s*자격|"
+        r"선정\s*기준|자격\s*요건)\s*(?:기간|대상|장소|문의|내용|일시|조건|요건)?\s*[:：]"
+    )
+    amount_rx = re.compile(rf"{_BENEFIT_NUM}\s*(?:만\s*원|원|%)")
+    core_rx = re.compile(_BENEFIT_TOPICS)
+    amount_line = ""
+    core_line = ""
+    first_plain = ""
+    for ln in lines[:6]:
+        if label_only_rx.match(ln):
+            continue
+        if meta_rx.match(ln) and not amount_rx.search(ln):
+            continue
+        if not first_plain:
+            first_plain = ln
+        if not amount_line and amount_rx.search(ln):
+            amount_line = ln
+        if not core_line and core_rx.search(ln):
+            core_line = ln
+    src = amount_line or core_line or first_plain or _wtxt(summary)
+    src = re.sub(r"^[가-힣\s·]{1,10}[:：]\s*", "", src)
+    src = re.sub(r"^(?:지원\s*내용|사업\s*내용|사업목적|지원\s*금액|지원금액|지원\s*대상)\s*[:：]?\s*", "", src)
+    return _clip_line(src, 64)
+
+
+def benefit_who(target_block: str, target: str) -> str:
+    src = str(target_block or "").strip() or _wtxt(target)
+    s = " ".join(p.strip() for p in src.split("\n") if p.strip())
+    s = re.sub(r"^(?:지원\s*대상|대상)\s*[:：]?\s*", "", s)
+    return _clip_line(s, 80) or "지원대상 원문 확인"
+
+
+def benefit_how(item: dict) -> str:
+    parts: list[str] = []
+    m = _wtxt(item.get("apply_method"))
+    if m:
+        parts.append(m)
+    period = _wtxt(item.get("period"))
+    if period:
+        parts.append(period)
+    return _clip_line(" · ".join(parts), 60) or "원문에서 확인"
+
+
+def _norm_benefit_title(title: str) -> str:
+    s = re.sub(r"[\s\W_]+", "", str(title or ""))
+    for pre in ("서울특별시", "서울시", "서울"):
+        if s.startswith(pre) and len(s) - len(pre) >= 4:
+            s = s[len(pre):]
+            break
+    changed = True
+    while changed:
+        changed = False
+        for suf in ("지원사업", "지원", "사업"):
+            if s.endswith(suf) and len(s) - len(suf) >= 4:
+                s = s[:-len(suf)]
+                changed = True
+    return s
+
+
+def _benefit_titles_same(a: str, b: str) -> bool:
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    short, long_ = (a, b) if len(a) <= len(b) else (b, a)
+    return len(short) >= 6 and long_.startswith(short)
+
+
+def _load_benefit_tags(path: Path) -> tuple[dict, dict, set[str]]:
+    """docs/data/benefit-tags.json — 혜택 카드 문구·태그 수동 오버라이드."""
+    if not path.exists():
+        return {}, {}, set()
+    try:
+        obj = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return {}, {}, set()
+    if not isinstance(obj, dict):
+        return {}, {}, set()
+    items = obj.get("items") if isinstance(obj.get("items"), dict) else {}
+    umppa = obj.get("umppa") if isinstance(obj.get("umppa"), dict) else {}
+    skip = {str(x) for x in (obj.get("skip") or []) if x}
+    return items, umppa, skip
+
+
+def _umppa_override(title: str, umppa_cfg: dict) -> dict | None:
+    best_k, best_v = "", None
+    for k, v in umppa_cfg.items():
+        if k and k in title and len(k) > len(best_k) and isinstance(v, dict):
+            best_k, best_v = k, v
+    return best_v
+
+
+def _merge_override(auto: dict, override: dict | None) -> dict:
+    if not override:
+        return auto
+    out = dict(auto)
+    for k, v in override.items():
+        if v not in (None, "", []):
+            out[k] = v
+    out["manual"] = True
+    return out
+
+
+def apply_benefit_metadata(notices: list[dict], data_dir: Path) -> int:
+    """혜택 카드(gov24 전체 + 탄생육아 몽땅정보통 지원사업)에 benefit 메타를 붙인다."""
+    items_cfg, umppa_cfg, skip = _load_benefit_tags(data_dir / BENEFIT_TAGS_FILE)
+    umppa_source = "탄생육아 몽땅정보통"
+
+    common_gov24 = [n for n in notices if n["source"] == GOV24_SOURCE and n.get("_bucket_final") == "common"]
+    common_norms = [_norm_benefit_title(n["title"]) for n in common_gov24]
+    # 수동 큐레이션된 몽땅정보통 항목과 제목이 겹치는 보조금24 공통 항목은 카드 중복이므로 숨긴다.
+    curated_umppa_norms = {
+        _norm_benefit_title(n["title"]) for n in notices
+        if n["source"] == umppa_source and (n.get("subSource") or "") != "공지사항"
+        and _umppa_override(n["title"], umppa_cfg)
+    }
+
+    count = 0
+    for it in notices:
+        iid = str(it.get("id") or "")
+        src = it.get("source") or ""
+        meta: dict | None = None
+
+        if src == GOV24_SOURCE:
+            region = (it.get("subSource") or "").split(" · ")[0] or "전국"
+            if it.get("_bucket_final") == "common" and any(
+                _benefit_titles_same(_norm_benefit_title(it["title"]), cn) for cn in curated_umppa_norms
+            ):
+                meta = None
+            else:
+                content_block = it.get("지원내용") or ""
+                target_block = it.get("지원대상") or ""
+                short_target = it.get("target") or ""
+                text_all = " ".join([
+                    it.get("title") or "", it.get("summary") or "",
+                    content_block.replace("\n", " "), target_block.replace("\n", " "), it.get("지원유형") or "",
+                ])
+                auto = {
+                    "benefitBadge": benefit_money_badge(content_block + " " + (it.get("summary") or ""))
+                    or benefit_type_badge(it.get("지원유형") or ""),
+                    "qualBadge": benefit_qual_badge(target_block or short_target, region)
+                    or _benefit_qual_fallback(target_block, short_target),
+                    "headline": benefit_headline(content_block, it.get("summary") or "") or (it.get("summary") or ""),
+                    "apply": benefit_apply_tags(it),
+                    "life": benefit_life_tags(text_all),
+                    "cond": benefit_cond_tags(text_all),
+                    "who": benefit_who(target_block, short_target),
+                    "how": benefit_how(it),
+                    "region": region,
+                    "sourceLabel": f"보조금24 · {region}",
+                }
+                meta = _merge_override(auto, items_cfg.get(iid))
+
+        elif src == umppa_source and (it.get("subSource") or "") != "공지사항":
+            title = it.get("title") or ""
+            override = _umppa_override(title, umppa_cfg)
+            norm = _norm_benefit_title(title)
+            if title in skip:
+                meta = None
+            elif not override and any(_benefit_titles_same(norm, cn) for cn in common_norms):
+                meta = None  # 보조금24 공통 항목과 같은 사업이면 보조금24(상세 API 있음) 쪽만 보여준다
+            else:
+                target_block = it.get("target") or ""
+                content = it.get("summary") or ""
+                text_all = " ".join([title, content, target_block])
+                auto = {
+                    "benefitBadge": benefit_money_badge(content + " " + target_block),
+                    "qualBadge": benefit_qual_badge(target_block, "서울시") or _benefit_qual_fallback(target_block, ""),
+                    "headline": benefit_headline("", content) or title,
+                    "apply": benefit_apply_tags(it),
+                    "life": benefit_life_tags(text_all),
+                    "cond": benefit_cond_tags(text_all),
+                    "who": benefit_who(target_block, ""),
+                    "how": benefit_how(it),
+                    "region": "서울시",
+                    "sourceLabel": "탄생육아 몽땅정보통",
+                }
+                meta = _merge_override(auto, override)
+
+        if meta:
+            it["benefit"] = meta
+            count += 1
+        else:
+            it.pop("benefit", None)
+    return count
 
 
 # --------------------------------------------------------------------------
@@ -2342,7 +3040,11 @@ AGENCY_GROUP_BY_ID = {
     "umppa-portal": "탄생육아 몽땅정보통",
     "gov24-portal": "보조금24",
 }
-DETAIL_FIELDS = ["summary", "office", "apply_place", "apply_url", "apply_method", "target", "period"]
+DETAIL_FIELDS = [
+    "summary", "office", "apply_place", "apply_url", "apply_method", "target", "period",
+    "지원내용", "지원대상", "선정기준", "구비서류", "문의처", "접수기관명", "온라인신청사이트URL", "지원유형",
+    "신청방법상세", "benefit",
+]
 
 
 def _assign_pin_layout(agencies: list[dict], center: dict | None) -> None:
@@ -2629,7 +3331,14 @@ def main() -> int:
 
     print("  · 보조금24 Open API (서울 25개 자치구·서울시·전국)")
     try:
-        add(collect_datagokr_benefits())
+        gov24_items = collect_datagokr_benefits()
+        if gov24_items:
+            # serviceDetail 상세(지원내용·구비서류·문의처 등)를 증분 캐시로 보강한다(실패해도 수집은 계속).
+            try:
+                attach_gov24_details(gov24_items, data_dir)
+            except Exception as e:  # noqa: BLE001
+                print(f"    [warn] 보조금24 상세 보강 오류: {type(e).__name__}")
+        add(gov24_items)
     except Exception as e:  # noqa: BLE001
         # 예외 원문에는 요청 URL(인증키 포함)이 들어갈 수 있어 형식 이름만 남긴다.
         mark_failed("gov24", "보조금24", type(e).__name__)
@@ -2725,12 +3434,21 @@ def main() -> int:
                         it[k] = base[k]
         it.pop("_reused", None)
         it.pop("_via", None)
+        it.pop("_gov24mod", None)
         bucket = it.pop("_bucket", None)
         district = it.pop("_district", None)
         it["_bucket_final"] = bucket or district or "gangnam"
         unique[it["id"]] = it
 
     notices = list(unique.values())
+
+    # 3-b) 혜택 카드 메타(배지·핵심 문구·필터 태그) — benefit-tags.json 오버라이드 우선, 없으면 자동 추출.
+    #      보조금24 전체와 탄생육아 몽땅정보통 지원사업만 대상(다른 게시판 공지는 benefit 없음).
+    try:
+        benefit_count = apply_benefit_metadata(notices, data_dir)
+        print(f"    혜택 카드 메타 {benefit_count}건")
+    except Exception as e:  # noqa: BLE001
+        print(f"    [warn] 혜택 카드 메타 생성 오류: {type(e).__name__}")
 
     # 자치구/common 버킷 분리
     common_items: list[dict] = []
