@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:58:27+09:00",
+ "generatedAt": "2026-12-26T07:51:00+09:00",
  "scope": "yongsan",
  "name": "용산구",
  "code": "11170",
@@ -20,7 +20,7 @@
  },
  "latest": {
   "용산구육아종합지원센터": "2026-12-22",
-  "보조금24": "2026-12-25"
+  "보조금24": "2026-12-26"
  },
  "categoryCounts": {
   "공지": 0,
@@ -103,7 +103,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 25
+   "rank": 33
   },
   {
    "id": "seoulapi-yschldcrnotice-25793",
@@ -116,7 +116,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 24
+   "rank": 30
   },
   {
    "id": "seoulapi-yschldcrnotice-25789",
@@ -129,7 +129,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 129
+   "rank": 149
   },
   {
    "id": "seoulapi-yschldcrnotice-25766",
@@ -142,7 +142,7 @@
    "summary": "용산구육아종합지원센터 이용약관이 아래의 내용으로 변경되어 알려드립니다 . ∎ 시행일 : 본 약관은 2027 년 1 월 1 일부터 시행함 ∎ 신구대비표",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 129
+   "rank": 138
   },
   {
    "id": "seoulapi-yschldcrnotice-25758",
@@ -155,7 +155,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 189
+   "rank": 195
   },
   {
    "id": "seoulapi-yschldcrnotice-25744",
@@ -168,7 +168,7 @@
    "summary": "서울 용산구육아종합지원센터는 2026년 진행된 사업에 대한 평가를 통해 향후 사업 운영에 효율적으로 반영하고자 이용자 만족도 및 요구도 조사를 실시하였으며, 그 결과를 다음과 안내해드립니다. ○ 조사대상 : 서울 용산구육아종합지원센터 이용자 ○ 조사내용 : 2026년…",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 243
+   "rank": 247
   },
   {
    "id": "seoulapi-yschldcrnotice-25743",
@@ -181,7 +181,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 253
+   "rank": 255
   },
   {
    "id": "seoulapi-yschldcrnotice-25742",
@@ -194,7 +194,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 206
+   "rank": 207
   },
   {
    "id": "seoulapi-yschldcrnotice-25741",
@@ -207,7 +207,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 159
+   "rank": 160
   },
   {
    "id": "seoulapi-yschldcrnotice-25735",
@@ -220,7 +220,7 @@
    "summary": "★ 신청기간 : 12 월 14 일 (월 ) 10:00 ~ 마감 시 ( 선착순마감 ) ★ 신청기간 : 12 월 14 일 (월 ) 10:00 ~ 마감 시 ( 선착순마감 )",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 1765
+   "rank": 1781
   },
   {
    "id": "seoulapi-yschldcrnotice-25736",
@@ -233,7 +233,7 @@
    "summary": "신청페이지 바로 가기 : http://www.ysccic.or.kr/sub/center/open_cafe.htm *신청 페이지 내 신청 버튼은 신청 기간 시작 후 활성화됩니다. *2027년 사업안내 일정: 2027/1/23(토) -> 2027/1/30(토) 변경…",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 350
+   "rank": 354
   },
   {
    "id": "seoulapi-yschldcrnotice-25724",
@@ -246,7 +246,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 232
+   "rank": 234
   },
   {
    "id": "seoulapi-yschldcrnotice-25725",
@@ -298,7 +298,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 141
+   "rank": 142
   },
   {
    "id": "seoulapi-yschldcrnotice-25703",
@@ -337,7 +337,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 177
+   "rank": 178
   },
   {
    "id": "seoulapi-yschldcrnotice-25702",
@@ -402,7 +402,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 515
+   "rank": 516
   },
   {
    "id": "seoulapi-yschldcrnotice-25670",
@@ -467,7 +467,7 @@
    "summary": "※ 본 조사는 서울 용산구육아종합지원센터 사업에 관한 설문입니다. 서울 용산구육아종합지원센터 사업은 청소년문화의집(음악,체육,요리 등 프로그램), 꿈나무도서관, 장난감 나라, 원어민교실, 용산서당 등 운영과는 무관하며 해당 내용은 포함되어 있지 않습니다. 영유아…",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 664
+   "rank": 665
   },
   {
    "id": "seoulapi-yschldcrnotice-25653",
@@ -532,7 +532,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 331
+   "rank": 333
   },
   {
    "id": "seoulapi-yschldcrnotice-25641",
@@ -610,7 +610,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 143
+   "rank": 144
   },
   {
    "id": "seoulapi-yschldcrnotice-25607",
@@ -987,7 +987,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 33
+   "rank": 34
   },
   {
    "id": "seoulapi-yschldcrnotice-25350",
@@ -1000,7 +1000,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 51
+   "rank": 52
   },
   {
    "id": "seoulapi-yschldcrnotice-25348",
@@ -1013,7 +1013,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 40
+   "rank": 41
   },
   {
    "id": "seoulapi-yschldcrnotice-25346",
@@ -1026,7 +1026,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 54
+   "rank": 55
   },
   {
    "id": "seoulapi-yschldcrnotice-25345",
@@ -1039,7 +1039,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 51
+   "rank": 52
   },
   {
    "id": "seoulapi-yschldcrnotice-25343",
@@ -1052,7 +1052,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 77
+   "rank": 78
   },
   {
    "id": "seoulapi-yschldcrnotice-25340",
@@ -1065,7 +1065,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 48
+   "rank": 49
   },
   {
    "id": "seoulapi-yschldcrnotice-25324",
@@ -1078,7 +1078,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 69
+   "rank": 70
   },
   {
    "id": "seoulapi-yschldcrnotice-25287",
@@ -1104,7 +1104,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 99
+   "rank": 100
   },
   {
    "id": "seoulapi-yschldcrnotice-25286",
@@ -1250,8 +1250,8 @@
    "rank": 47
   },
   {
-   "id": "seoulapi-yschldcrnotice-25236",
-   "title": "서울 용산구육아종합지원센터 보육전문요원(출산휴가 및 육아휴직 대체자) 채용공고",
+   "id": "seoulapi-yschldcrnotice-25235",
+   "title": "[서울 용산구육아종합지원센터] 직원(대체조리원) 채용 공고",
    "source": "용산구육아종합지원센터",
    "subSource": "공지사항",
    "category": "육아·보건",
@@ -1260,7 +1260,7 @@
    "summary": "",
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
-   "rank": 101
+   "rank": 36
   },
   {
    "id": "gov24-302000000106",
@@ -1268,7 +1268,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001462&bnefType=all&svcId=302000000106",
    "summary": "소비자에게 할인 및 소득공제 혜택, 가맹점에 수수료 절감 혜택 등 제공",
@@ -1309,7 +1309,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005996&bnefType=all&svcId=302000000115",
    "summary": "기초생계·의료급여 수급가구에 설, 추석 명절 위문금 지원",
@@ -1351,7 +1351,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 임신·출산",
    "category": "육아·보건",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004945&bnefType=all&svcId=302000000113",
    "summary": "셋째아 이상을 출산한 부모에게 출산지원금 지급",
@@ -1395,7 +1395,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000683&bnefType=all&svcId=302000000102",
    "summary": "100세 도래 어르신에게 장수축하금 지급",
@@ -1437,7 +1437,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 임신·출산",
    "category": "육아·보건",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001800&bnefType=all&svcId=302000000109",
    "summary": "임산부 등록, 모성검사, 태아기형아 검사, 임신성 당뇨 검사 등 제공",
@@ -1480,7 +1480,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000042&bnefType=all&svcId=302000000101",
    "summary": "만 65세 이상 홀몸어르신에게 건강음료 제공",
@@ -1522,7 +1522,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 생활안정",
    "category": "육아·보건",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004938&bnefType=all&svcId=302000000112",
    "summary": "출산 장애인 가정에 출산지원금 지급",
@@ -1567,7 +1567,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 보육·교육",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001459&bnefType=all&svcId=302000000103",
    "summary": "가정위탁보호 아동 등을 대상으로 양육비, 위문금 등 지원",
@@ -1609,7 +1609,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001798&bnefType=all&svcId=302000000107",
    "summary": "국가보훈대상자 사망위로금 지급신청서 : 용산구에 1년이상 거주하고 사망하신 국가보훈대",
@@ -1652,7 +1652,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003182&bnefType=all&svcId=302000000110",
    "summary": "장애인을 대상으로 휠체어 수리 지원",
@@ -1694,7 +1694,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001461&bnefType=all&svcId=302000000105",
    "summary": "최중증 독거장애, 성인 발달장애인 등을 대상으로 활동지원 서비스 시비 및 구비 추가 지원",
@@ -1736,7 +1736,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2152318&bnefType=all&svcId=302000000124",
    "summary": "국가보훈대상자에게 예우수당 지원(월10만원)",
@@ -1779,7 +1779,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 임신·출산",
    "category": "육아·보건",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2152520&bnefType=all&svcId=302000000125",
    "summary": "산모신생아 건강관리 서비스 이용 후 본인부담금 지원",
@@ -1824,7 +1824,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128728&bnefType=all&svcId=302000000120",
    "summary": "각종 재난이나 사고로 사망, 후유장해, 부상을 입은 구민에게 보험사를 통하여 보험금을지급",
@@ -1866,7 +1866,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 보건·의료",
    "category": "육아·보건",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2175820&bnefType=all&svcId=302000000126",
    "summary": "임신부 및 배우자 백일해 예방접종 지원",
@@ -1910,7 +1910,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149517&bnefType=all&svcId=302000000121",
    "summary": "구민생활 밀접분야에 대해 전문가 무료 상담 서비스 제공",
@@ -1954,7 +1954,7 @@
    "source": "보조금24",
    "subSource": "용산구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-25",
+   "publishedAt": "2026-12-26",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150431&bnefType=all&svcId=302000000122",
    "summary": "저소득층 건강보험료 지원(보험료 20,160원 이하)",
