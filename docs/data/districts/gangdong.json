@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-27T10:34:12+09:00",
+ "generatedAt": "2026-12-28T07:53:23+09:00",
  "scope": "gangdong",
  "name": "강동구",
  "code": "11740",
- "total": 41,
+ "total": 49,
  "sources": [
   "강동구청",
   "강동구 보건소",
@@ -18,17 +18,17 @@
  "counts": {
   "강동구청": 20,
   "강동구 보건소": 14,
-  "보조금24": 7
+  "보조금24": 15
  },
  "latest": {
   "강동구청": "2026-12-24",
   "강동구 보건소": "2026-12-21",
-  "보조금24": "2026-12-27"
+  "보조금24": "2026-12-28"
  },
  "categoryCounts": {
   "공지": 11,
   "행사·이벤트": 7,
-  "혜택·지원": 9,
+  "혜택·지원": 17,
   "육아·보건": 14
  },
  "windowDays": 180,
@@ -470,12 +470,95 @@
    "category": "육아·보건"
   },
   {
+   "id": "gov24-324000000101",
+   "title": "지역화폐(강동사랑상품권)",
+   "source": "보조금24",
+   "subSource": "강동구 · 행정·안전",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-28",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000838&bnefType=all&svcId=324000000101",
+   "summary": "소비자에게 할인 및 소득공제 혜택, 가맹점에 수수료 절감 혜택 등 제공",
+   "office": "서울특별시 강동구 지역경제과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000003621,
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000838&bnefType=all&svcId=324000000101",
+   "target": "만 14세 이상의 은행과 금융거래가 가능한 본인 명의의 스마트폰 소지자",
+   "period": "상품권 할인발행시 구매 가능(명절 전)",
+   "지원내용": "소비자\n구입 충전 시 할인 5%, 연말정산 시 소득공제 30%\n가맹점\n가맹점 결제수수료 0%, 가맹점 매출증대",
+   "지원대상": "만 14세 이상의 은행과 금융거래가 가능한 본인 명의의 스마트폰 소지자",
+   "구비서류": "해당없음",
+   "신청방법상세": "상품권 전용앱(서울페이플러스) 을 설치하여 최초 실행 시 본인인증 및 상품권 결제계좌를 등록하여 구매\n상품권 구매 등 앱 사용 문의: 서울페이플러스 고객센터 1600-6120",
+   "문의처": "지역경제과 02-3425-8724",
+   "지원유형": "이용권",
+   "benefit": {
+    "benefitBadge": "이용권 지원",
+    "qualBadge": "만 14세 이상",
+    "headline": "구입 충전 시 할인 5%, 연말정산 시 소득공제 30%",
+    "apply": [
+     "visit"
+    ],
+    "life": [
+     "전체"
+    ],
+    "cond": [
+     "누구나"
+    ],
+    "who": "만 14세 이상의 은행과 금융거래가 가능한 본인 명의의 스마트폰 소지자",
+    "how": "상품권 할인발행시 구매 가능(명절 전)",
+    "region": "강동구",
+    "sourceLabel": "보조금24 · 강동구"
+   }
+  },
+  {
+   "id": "gov24-324000000102",
+   "title": "명절맞이 위문물품 지원(경로당)",
+   "source": "보조금24",
+   "subSource": "강동구 · 보호·돌봄",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-28",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001025&bnefType=all&svcId=324000000102",
+   "summary": "경로당 이용 어르신에게 명절맞이 위문금 지원",
+   "office": "서울특별시 강동구 어르신복지과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000003175,
+   "apply_method": "신청 불필요",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001025&bnefType=all&svcId=324000000102",
+   "target": "경로당 이용 어르신",
+   "period": "상시 신청",
+   "지원내용": "명절맞이 경로당 위문금(위문품) 지원\n10만원 상당 / 연 2회",
+   "지원대상": "경로당 이용 어르신",
+   "구비서류": "해당없음",
+   "신청방법상세": "개인 신청절차 없음\n신청 불필요",
+   "문의처": "어르신복지과 02-3425-5717",
+   "지원유형": "현금||현물",
+   "benefit": {
+    "benefitBadge": "10만 원",
+    "qualBadge": "경로당 이용 어르신",
+    "headline": "10만원 상당 / 연 2회",
+    "apply": [
+     "auto"
+    ],
+    "life": [
+     "어르신"
+    ],
+    "cond": [
+     "누구나"
+    ],
+    "who": "경로당 이용 어르신",
+    "how": "신청 불필요 · 상시 신청",
+    "region": "강동구",
+    "sourceLabel": "보조금24 · 강동구"
+   }
+  },
+  {
    "id": "gov24-324000000107",
    "title": "다자녀특별장려금 지원",
    "source": "보조금24",
    "subSource": "강동구 · 임신·출산",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-27",
+   "publishedAt": "2026-12-28",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001558&bnefType=all&svcId=324000000107",
    "summary": "강동구 거주하는 세자녀이상 가정에 지속적인 양육지원",
@@ -513,12 +596,54 @@
    }
   },
   {
+   "id": "gov24-324000000116",
+   "title": "효행장려금 지급",
+   "source": "보조금24",
+   "subSource": "강동구 · 보호·돌봄",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-28",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005825&bnefType=all&svcId=324000000116",
+   "summary": "100세 이상 직계존속과 함께 거주하는 가정에 효행장려금(연1회, 20만원) 지원",
+   "office": "서울특별시 강동구 어르신복지과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000001890,
+   "apply_method": "방문 신청",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005825&bnefType=all&svcId=324000000116",
+   "target": "관내 100세 이상 직계존속 어르신과 주민등록상 한 가구를 구성하고 실제 함께 생활하는 가정 - 100세 이상의 부모 또는 조부모 등 직계존속과 함께 생활하며 실질적으로 부양 - 신청일 기준 현재…",
+   "period": "2026.09.22.(화) ~ 2026.10.9.(금)",
+   "지원내용": "지급내용: 효행장려금 지급\n지급금액: 20만원(연1회)",
+   "지원대상": "관내 100세 이상 직계존속 어르신과 주민등록상 한 가구를 구성하고 실제 함께 생활하는 가정\n100세 이상의 부모 또는 조부모 등 직계존속과 함께 생활하며 실질적으로 부양\n신청일 기준 현재 서울특별시 강동구에 1년이상 연속하여 주민등록 상 주소를 두고 계속 거주한 자",
+   "구비서류": "효행장려금 지급신청서\n신청인 통장 사본\n가족관계확인서류(행정정보 공동이용 사전동의 시, 제출제외)\n가족관계등록부(가족관계정보) 또는 주민등록등본(가족관계정보)",
+   "신청방법상세": "신청방법: 방문 신청\n신청장소: 주민등록 주소지 관할 동 주민센터\n접수시기: 매년 9월 중순 ~ 10월 초\n지급시기: 매년 10월 말 지급\n지급방법: 지급신청서를 제출한 신청인 계좌에 입금",
+   "문의처": "어르신복지과 02-3425-8754",
+   "지원유형": "현금",
+   "benefit": {
+    "benefitBadge": "20만 원",
+    "qualBadge": "만 00세 이상",
+    "headline": "20만원(연1회)",
+    "apply": [
+     "visit"
+    ],
+    "life": [
+     "어르신"
+    ],
+    "cond": [
+     "누구나"
+    ],
+    "who": "관내 100세 이상 직계존속 어르신과 주민등록상 한 가구를 구성하고 실제 함께 생활하는 가정 100세 이상의 부모 또는 조부모 등 직계존속과…",
+    "how": "방문 신청 · 2026.09.22.(화) ~ 2026.10.9.(금)",
+    "region": "강동구",
+    "sourceLabel": "보조금24 · 강동구"
+   }
+  },
+  {
    "id": "gov24-324000000319",
    "title": "강동구 구민안전보험",
    "source": "보조금24",
    "subSource": "강동구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-27",
+   "publishedAt": "2026-12-28",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128742&bnefType=all&svcId=324000000319",
    "summary": "재난이나 그밖의 각종 사고로 피해가 발생한 경우 그 피해를 보상",
@@ -559,7 +684,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-27",
+   "publishedAt": "2026-12-28",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001532&bnefType=all&svcId=324000000103",
    "summary": "취약계층에게 인플루엔자, 대상포진 무료예방접종 지원",
@@ -601,7 +726,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 보육·교육",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-27",
+   "publishedAt": "2026-12-28",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001535&bnefType=all&svcId=324000000106",
    "summary": "넷째 이상 자녀가 초·중·고 입학시 입학축하금 50만원 지원",
@@ -639,12 +764,54 @@
    }
   },
   {
+   "id": "gov24-324000000110",
+   "title": "명절맞이 위문물품 지원(양로시설)",
+   "source": "보조금24",
+   "subSource": "강동구 · 보호·돌봄",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-28",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004269&bnefType=all&svcId=324000000110",
+   "summary": "양로시설 입소 어르신에게 명절맞이 위문물품 지원",
+   "office": "서울특별시 강동구 어르신복지과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000001451,
+   "apply_method": "신청 불필요",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004269&bnefType=all&svcId=324000000110",
+   "target": "양로시설 입소어르신",
+   "period": "별도 신청절차 없음(설/추석 명절 지원)",
+   "지원내용": "양로시설 입소 어르신에게 명절맞이 위문물품 지원\n70만원 / 연 2회",
+   "지원대상": "양로시설 입소어르신",
+   "구비서류": "해당없음",
+   "신청방법상세": "개인 신청절차 없음",
+   "문의처": "어르신복지과 02-3425-5743",
+   "지원유형": "현물",
+   "benefit": {
+    "benefitBadge": "70만 원",
+    "qualBadge": "양로시설 입소어르신",
+    "headline": "70만원 / 연 2회",
+    "apply": [
+     "auto"
+    ],
+    "life": [
+     "어르신"
+    ],
+    "cond": [
+     "누구나"
+    ],
+    "who": "양로시설 입소어르신",
+    "how": "신청 불필요 · 별도 신청절차 없음(설/추석 명절 지원)",
+    "region": "강동구",
+    "sourceLabel": "보조금24 · 강동구"
+   }
+  },
+  {
    "id": "gov24-324000000105",
    "title": "배움나눔사업",
    "source": "보조금24",
    "subSource": "강동구 · 보육·교육",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-27",
+   "publishedAt": "2026-12-28",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001534&bnefType=all&svcId=324000000105",
    "summary": "저소득가정 청소년에게 학원 수강권 및 교재비 지원",
@@ -686,7 +853,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-27",
+   "publishedAt": "2026-12-28",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005708&bnefType=all&svcId=324000000115",
    "summary": "국가보훈대상자에게 정기적인 보훈수당 및 위문금 지급",
@@ -728,7 +895,7 @@
    "source": "보조금24",
    "subSource": "강동구 · 임신·출산",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-27",
+   "publishedAt": "2026-12-28",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004270&bnefType=all&svcId=324000000111",
    "summary": "아동입양자에게 입양축하금 지급",
@@ -761,6 +928,172 @@
     ],
     "who": "국내입양에 관한 특별법에 따라 만18세 미만의 아동을 입양한 가정 입양 신고일 기준 6개월 이상 계속 우리구에 주민등록을 두고 실제 거주하고…",
     "how": "방문 신청 · 상시 신청",
+    "region": "강동구",
+    "sourceLabel": "보조금24 · 강동구"
+   }
+  },
+  {
+   "id": "gov24-324000000109",
+   "title": "노인 성인용 보행기 지원",
+   "source": "보조금24",
+   "subSource": "강동구 · 보건·의료",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-28",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003353&bnefType=all&svcId=324000000109",
+   "summary": "장기요양 등급외 판정을 받은 저소득 어르신에게 보행기 지원",
+   "office": "서울특별시 강동구 어르신복지과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000001000,
+   "apply_method": "방문 신청",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003353&bnefType=all&svcId=324000000109",
+   "target": "장기요양등급 외 A, B 판정자 중 기초생활수급자, 차상위계층 기초생활수급자, 그 밖에 노인장기요양보험법에 따라 장기요양인정 신청을 하지 않았으나, 신체활동이 불편하여 성인용 보행기가 필요하다고…",
+   "period": "상반기:2~3월 / 하반기:8~9월",
+   "지원내용": "노인장기요양급여 사각지대 어르신의 보행불편 해소 및 편의 증진을 위해 예산 범위내에서 노인 성인용 보행기 지원",
+   "지원대상": "장기요양등급 외 A, B 판정자 중 기초생활수급자, 차상위계층 기초생활수급자,\n그 밖에 노인장기요양보험법에 따라 장기요양인정 신청을 하지 않았으나, 신체활동이 불편하여 성인용 보행기가 필요하다고 인정하는 어르신",
+   "구비서류": "1. 성인용 보행기 지원 신청서 (서울특별시 강동구 노인 성인용 보행기 지원조례 별표 서식)\n2. 증빙서류 [장기요양인정 신청결과 통보서 또는 의사 진단서(소견서)] 등",
+   "신청방법상세": "방문 신청\n신청서 및 필요서류를 구비하여 주소지 관할 동 주민센터 제출",
+   "문의처": "어르신복지과 02-3425-5715",
+   "지원유형": "현물",
+   "benefit": {
+    "benefitBadge": "물품 지원",
+    "qualBadge": "기초·차상위",
+    "headline": "노인장기요양급여 사각지대 어르신의 보행불편 해소 및 편의 증진을 위해 예산 범위내에서 노인 성인용 보행기 지원",
+    "apply": [
+     "visit"
+    ],
+    "life": [
+     "어르신"
+    ],
+    "cond": [
+     "취약계층"
+    ],
+    "who": "장기요양등급 외 A, B 판정자 중 기초생활수급자, 차상위계층 기초생활수급자, 그 밖에 노인장기요양보험법에 따라 장기요양인정 신청을 하지…",
+    "how": "방문 신청 · 상반기:2~3월 / 하반기:8~9월",
+    "region": "강동구",
+    "sourceLabel": "보조금24 · 강동구"
+   }
+  },
+  {
+   "id": "gov24-324000000118",
+   "title": "유기질비료 지원",
+   "source": "보조금24",
+   "subSource": "강동구 · 농림축산어업",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-28",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006648&bnefType=all&svcId=324000000118",
+   "summary": "농업경영체 등록 농업인에게 유기질비료 5종 지원",
+   "office": "서울특별시 강동구 푸른도시과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000000919,
+   "apply_method": "방문 신청",
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006648&bnefType=all&svcId=324000000118",
+   "target": "관내 농지 농업경영체 등록 농업인",
+   "period": "2025.06.01~2026.07.31",
+   "지원내용": "농업경영체 등록 농지를 대상으로 유기질비료 5종 지원",
+   "지원대상": "관내 농지 농업경영체 등록 농업인",
+   "구비서류": "신청인 제출서류\n유기질비료 신청서\n(본인이 아닌 경우) 위임장 및 대리인 주민등록증 등",
+   "신청방법상세": "방문 신청(농지소재지 내 처리기관)\n푸른도시과 혹은 주민센터: 사업 신청 기한 내 신청서 작성하여 제출",
+   "문의처": "푸른도시과 02-3425-6554",
+   "지원유형": "현물",
+   "benefit": {
+    "benefitBadge": "물품 지원",
+    "qualBadge": "관내 농지 농업경영체 등록 농업인",
+    "headline": "농업경영체 등록 농지를 대상으로 유기질비료 5종 지원",
+    "apply": [
+     "visit"
+    ],
+    "life": [
+     "전체"
+    ],
+    "cond": [
+     "누구나"
+    ],
+    "who": "관내 농지 농업경영체 등록 농업인",
+    "how": "방문 신청 · 2025.06.01~2026.07.31",
+    "region": "강동구",
+    "sourceLabel": "보조금24 · 강동구"
+   }
+  },
+  {
+   "id": "gov24-324000000104",
+   "title": "반려식물 보급",
+   "source": "보조금24",
+   "subSource": "강동구 · 보호·돌봄",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-28",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001533&bnefType=all&svcId=324000000104",
+   "summary": "노인맞춤돌봄서비스 대상 구민 반려식물 보급 및 원예치유프로그램 진행, 전시회 개최 등",
+   "office": "서울특별시 강동구 푸른도시과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000000917,
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001533&bnefType=all&svcId=324000000104",
+   "target": "노인맞춤돌봄서비스 지원 대상 구민",
+   "period": "접수기관 별 상이",
+   "지원내용": "노인맞춤돌봄서비스 대상 구민 반려식물 보급 및 원예치유 프로그램 운영, 전시회 개최 등",
+   "지원대상": "노인맞춤돌봄서비스 지원 대상 구민",
+   "구비서류": "해당없음",
+   "신청방법상세": "대상자 임의 선정",
+   "문의처": "푸른도시과 02-3425-6554",
+   "지원유형": "현물",
+   "benefit": {
+    "benefitBadge": "물품 지원",
+    "qualBadge": "노인맞춤돌봄서비스 지원 대상 구민",
+    "headline": "노인맞춤돌봄서비스 대상 구민 반려식물 보급 및 원예치유 프로그램 운영, 전시회 개최 등",
+    "apply": [
+     "visit"
+    ],
+    "life": [
+     "어르신"
+    ],
+    "cond": [
+     "누구나"
+    ],
+    "who": "노인맞춤돌봄서비스 지원 대상 구민",
+    "how": "접수기관 별 상이",
+    "region": "강동구",
+    "sourceLabel": "보조금24 · 강동구"
+   }
+  },
+  {
+   "id": "gov24-324000000121",
+   "title": "강동야간학교 운영 지원",
+   "source": "보조금24",
+   "subSource": "강동구 · 보육·교육",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-28",
+   "hideDate": true,
+   "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2102007&bnefType=all&svcId=324000000121",
+   "summary": "배움의 기회를 놓친 구민에게 기초학습권 보장과 평등한 배움의 기회 제공",
+   "office": "서울특별시 강동구 가족정책과",
+   "agencyId": "gangdong-gu-office",
+   "rank": 3000000382,
+   "apply_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2102007&bnefType=all&svcId=324000000121",
+   "target": "문해교육 및 기초학습이 필요한 강동구민",
+   "period": "상시 신청",
+   "지원내용": "운영목적: 배움의 기회를 놓친 구민에게 기초학습권 보장과 평등한 배움의 기회 제공하여, 지역공동체 강화에 기여할 수 있는 주민으로 성장\n운영기간: 1년 (2025. 11. 24. ~ 2026. 11. 23.)\n교육내용: 3개 과목(한글,한문,영어) 3개반\n과목별 수업일정\n한글기초: (월) 17:30~19:00\n생활한자: (월) 15:30~17:00\n생활영어: (수) 15:00~16:30",
+   "지원대상": "문해교육 및 기초학습이 필요한 강동구민",
+   "구비서류": "해당없음",
+   "신청방법상세": "유선 신청 (☎ 02-3425-5766)",
+   "문의처": "서울특별시 강동구 02-3425-5765",
+   "지원유형": "기타(교육)",
+   "benefit": {
+    "benefitBadge": "교육 지원",
+    "qualBadge": "문해교육 및 기초학습이 필요한…",
+    "headline": "배움의 기회를 놓친 구민에게 기초학습권 보장과 평등한 배움의 기회 제공하여, 지역공동체 강화에 기여할 수 있는…",
+    "apply": [
+     "visit"
+    ],
+    "life": [
+     "전체"
+    ],
+    "cond": [
+     "누구나"
+    ],
+    "who": "문해교육 및 기초학습이 필요한 강동구민",
+    "how": "상시 신청",
     "region": "강동구",
     "sourceLabel": "보조금24 · 강동구"
    }
