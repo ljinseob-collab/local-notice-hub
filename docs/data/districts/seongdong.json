@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:50:28+09:00",
+ "generatedAt": "2026-12-27T10:34:12+09:00",
  "scope": "seongdong",
  "name": "성동구",
  "code": "11200",
@@ -21,13 +21,13 @@
   "보조금24": 40
  },
  "latest": {
-  "성동구청": "2026-12-24",
+  "성동구청": "2026-12-27",
   "성동구 보건소": "2026-12-24",
   "보조금24": "2026-12-27"
  },
  "categoryCounts": {
-  "공지": 11,
-  "행사·이벤트": 11,
+  "공지": 12,
+  "행사·이벤트": 10,
   "혜택·지원": 39,
   "육아·보건": 19
  },
@@ -94,6 +94,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seongdong-gu-364551",
+   "title": "[성동 푸르미 재활용정거장 미운영 안내 （2026. 12. 27. 일요일）]",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-27",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364551&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "공지"
+  },
   {
    "id": "sl-seongdong-hc-364530",
    "title": "한방진료사업 기간제근로자（간호사） 채용 합격자 공고",
@@ -243,7 +254,7 @@
    "source": "성동구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-18",
-   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364390&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364390&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
    "summary": "",
    "office": "성동구청",
    "category": "공지"
@@ -357,17 +368,6 @@
    "summary": "",
    "office": "성동구 보건소",
    "category": "육아·보건"
-  },
-  {
-   "id": "sl-seongdong-gu-364305",
-   "title": "독서당 인문아카데미센터 재개관",
-   "source": "성동구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364305&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
-   "summary": "",
-   "office": "성동구청",
-   "category": "행사·이벤트"
   },
   {
    "id": "sl-seongdong-hc-364287",
