@@ -126,6 +126,21 @@
   var mobileMq = window.matchMedia ? window.matchMedia(MOBILE_QUERY) : null;
 
   // ---------- 유틸 ----------
+  // GA4 커스텀 이벤트 — gtag가 없으면(광고 차단 등) 조용히 넘어간다.
+  function trackEvent(name, params) {
+    if (typeof window.gtag === "function") {
+      try { window.gtag("event", name, params || {}); } catch (e) { /* 무시 */ }
+    }
+  }
+
+  function noticeById(id) {
+    if (!state.data || !state.data.notices) return null;
+    for (var i = 0; i < state.data.notices.length; i++) {
+      if (state.data.notices[i].id === id) return state.data.notices[i];
+    }
+    return null;
+  }
+
   function escapeHtml(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;")
@@ -406,7 +421,7 @@
 
     return (
       '<li class="card-item">' +
-        '<article class="notice-card">' +
+        '<article class="notice-card" data-id="' + escapeHtml(n.id) + '">' +
           '<div class="card-top">' +
             '<span class="badge ' + srcCls + '">' + escapeHtml(n.source) + '</span>' +
             '<span class="badge ' + catCls + '">' + escapeHtml(n.category) + '</span>' +
@@ -616,6 +631,7 @@
     if (state.view === view) return;
     state.view = view;
     saveViewState();
+    trackEvent("notice_tab_switch", { tab: view, district: state.district });
     renderView();
   }
 
@@ -766,6 +782,7 @@
       zIndexOffset: 100
     });
     marker.on("click", function () {
+      trackEvent("notice_map_pin_click", { agency: ag.name, district: state.district });
       selectAgency(ag.id, { scroll: true, fromMap: true });
     });
     marker.addTo(map);
@@ -1446,8 +1463,10 @@
 
     els.resultSummary.textContent = "공지를 불러오는 중…";
     if (els.districtSelect) els.districtSelect.disabled = true;
+    var fromSlug = state.district;
     state.district = slug;
     state.explicitDistrict = true;   // 콤보박스에서 고른 구는 제목·canonical 도 그 구 기준으로
+    trackEvent("notice_district_change", { district: slug, from_district: fromSlug || "" });
 
     loadDistrictData(slug).then(function (data) {
       state.districtData = data;
@@ -1684,6 +1703,7 @@
       var row = chip.getAttribute("data-row");
       var val = chip.getAttribute("data-value");
       if (row && val != null && (row === "life" || row === "cond" || row === "apply")) {
+        trackEvent("notice_filter_click", { group: row, value: val, district: state.district });
         state[row] = val;
         state.benefitShown = BENEFIT_PAGE;
         saveViewState();
@@ -1701,7 +1721,41 @@
       det.hidden = !open;
       btn.setAttribute("aria-expanded", open ? "true" : "false");
       btn.textContent = open ? "접기 ▴" : "상세·원문 보기 ▾";
+      if (open) {
+        var exNotice = noticeById(card.getAttribute("data-id"));
+        if (exNotice) {
+          trackEvent("notice_card_expand", {
+            title: exNotice.title, source: exNotice.source, district: state.district
+          });
+        }
+      }
     }
+  });
+
+  // 링크 클릭: 의견 배너(notice_feedback_click)와 외부 원문·신청 링크(notice_outbound_click)
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest) return;
+    var a = e.target.closest("a[href]");
+    if (!a) return;
+    if (a.hasAttribute("data-feedback")) {
+      trackEvent("notice_feedback_click", {
+        district: state.district,
+        placement: a.getAttribute("data-placement") || "footer_banner"
+      });
+      return;
+    }
+    var host = a.closest(".bcard, .notice-card");
+    if (!host) return;
+    var href = a.getAttribute("href") || "";
+    if (!/^https?:\/\//i.test(href)) return;
+    var n2 = noticeById(host.getAttribute("data-id"));
+    trackEvent("notice_outbound_click", {
+      title: n2 ? n2.title : "",
+      source: n2 ? n2.source : "",
+      district: state.district,
+      tab: host.classList.contains("bcard") ? "benefit" : "news",
+      url: a.href || href
+    });
   });
 
   if (els.benefitReset) els.benefitReset.addEventListener("click", resetBenefitFilters);

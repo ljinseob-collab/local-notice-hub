@@ -995,6 +995,25 @@ main { padding-top: 12px; }
 .dorig:hover { background: #dce9ff; text-decoration: none; }
 .benefit-disclaimer { margin: 14px 0 0; font-size: 11px; color: var(--muted); line-height: 1.5; text-align: center; }
 
+/* 10초 의견 남기기 배너 (목록 하단 + 빈 결과) */
+.feedback-banner { margin: 16px 0 0; }
+.feedback-link {
+  display: flex; align-items: center; justify-content: space-between; gap: 6px 12px; flex-wrap: wrap;
+  background: linear-gradient(135deg, #f7faff 0%, #eef6ff 100%);
+  border: 1px solid #d3e2fb; border-radius: var(--radius);
+  padding: 11px 14px; color: var(--sub);
+  font-size: 13px; line-height: 1.4;
+  transition: background 0.12s, border-color 0.12s;
+}
+.feedback-link:hover { border-color: #9fc0f5; background: #eaf2ff; text-decoration: none; }
+.fb-text { font-weight: 600; color: var(--sub); min-width: 0; }
+.fb-cta { font-weight: 800; color: var(--accent-dark); white-space: nowrap; }
+.feedback-empty-link {
+  display: inline-block; margin-top: 12px; font-size: 12.5px; font-weight: 700;
+  color: var(--accent-dark); border-bottom: 1px dashed #9fc0f5; line-height: 1.45;
+}
+.feedback-empty-link:hover { text-decoration: none; border-bottom-style: solid; }
+
 @media (max-width: 520px) {
   .view-tabs { gap: 6px; margin-bottom: 8px; }
   .view-tab { padding: 9px 4px; gap: 4px; font-size: 12.5px; }
@@ -1016,8 +1035,11 @@ main { padding-top: 12px; }
   .bhl { padding: 7px 9px; gap: 5px; }
   .bhltext { font-size: 13.5px; }
   .bdetail .dl { grid-template-columns: 50px 1fr; }
+  .feedback-banner { margin-top: 12px; }
+  .feedback-link { padding: 10px 12px; font-size: 12.5px; }
+  .feedback-empty-link { font-size: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .view-tab, .bf-chip, .detail-btn, .dorig { transition: none !important; }
+  .view-tab, .bf-chip, .detail-btn, .dorig, .feedback-link { transition: none !important; }
 }

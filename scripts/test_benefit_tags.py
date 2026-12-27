@@ -249,5 +249,43 @@ class BenefitMetadataTest(unittest.TestCase):
         self.assertNotIn("benefit", notices[3])
 
 
+class SongpaSeochoOverrideTest(unittest.TestCase):
+    """송파·서초 수동 오버라이드 — 핵심 항목 10~15건씩, 구버전 출산축하금은 대상 연도를 명시."""
+
+    def setUp(self) -> None:
+        self.data_dir = HERE.parent / "docs" / "data"
+        self.tags = json.loads((self.data_dir / collect.BENEFIT_TAGS_FILE).read_text(encoding="utf-8"))["items"]
+
+    def _district_override_ids(self, slug: str) -> list[str]:
+        data = json.loads((self.data_dir / "districts" / f"{slug}.json").read_text(encoding="utf-8"))
+        gov_ids = {n["id"] for n in data["notices"] if n["source"] == collect.GOV24_SOURCE}
+        return sorted(i for i in gov_ids if i in self.tags)
+
+    def test_override_counts(self) -> None:
+        songpa = self._district_override_ids("songpa")
+        seocho = self._district_override_ids("seocho")
+        self.assertGreaterEqual(len(songpa), 10)
+        self.assertLessEqual(len(songpa), 15)
+        self.assertGreaterEqual(len(seocho), 10)
+        self.assertLessEqual(len(seocho), 15)
+
+    def test_songpa_birth_grant_marks_legacy_eligibility(self) -> None:
+        ov = self.tags["gov24-323000000117"]
+        self.assertIn("2021.12.31 이전 출생가정", ov["qualBadge"])
+        self.assertIn("2021.12.31 이전 출생가정", ov["headline"])
+        self.assertIn("이전", ov["who"])
+
+    def test_overrides_applied_to_real_songpa_seocho_data(self) -> None:
+        for slug in ("songpa", "seocho"):
+            data = json.loads((self.data_dir / "districts" / f"{slug}.json").read_text(encoding="utf-8"))
+            with contextlib.redirect_stdout(io.StringIO()):
+                collect.apply_benefit_metadata(data["notices"], self.data_dir)
+            by_id = {n["id"]: n for n in data["notices"]}
+            for iid in self._district_override_ids(slug):
+                with self.subTest(id=iid):
+                    self.assertTrue(by_id[iid]["benefit"].get("manual"))
+                    self.assertEqual(by_id[iid]["benefit"]["headline"], self.tags[iid]["headline"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
