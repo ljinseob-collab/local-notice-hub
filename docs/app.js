@@ -22,7 +22,7 @@
   var DEADLINE_WINDOW_DAYS = 7;  // 오늘(KST) 기준 D-0 ~ D-7
   var MAX_CARD_BADGES = 3;       // 336px 모바일 줄바꿈 보호
   var TODAY_CACHE = null;
-  // 위치 권한이 없거나 실패했을 때 지도의 기본 중심 (개포동 일대)
+  // 위치 권한이 없거나 실패했을 때 지도의 기본 중심 (강남구 중심)
   var DEFAULT_CENTER = [37.4955, 127.0585];
 
   var state = {
@@ -269,7 +269,7 @@
     if (source.indexOf("보건소") !== -1) return "보건소";
     if (source.indexOf("육아종합지원센터") !== -1) return "육아지원센터";
     if (source.indexOf("가족센터") !== -1) return "가족센터";
-    if (source.indexOf("주민센터") !== -1) return "개포동";
+    if (source.indexOf("주민센터") !== -1) return "주민센터";
     if (source.indexOf("도서관") !== -1) return "도서관";
     if (source.indexOf("구청") !== -1) return source;
     return source;
@@ -286,6 +286,33 @@
     if (source === "탄생육아 몽땅정보통") return "src-umppa";
     if (source === "보조금24") return "src-gov24";
     return "src-gangnam";
+  }
+
+  // 카드 배지에 쓰는 출처 표기 — 동 이름이 붙은 주민센터 게시판은 중립 이름으로 보여준다
+  function sourceBadgeName(source) {
+    if (source.indexOf("주민센터") !== -1) return "주민센터";
+    return source;
+  }
+
+  // 선택한 자치구가 실제로 수집하는 게시판 종류만 골라 중립 안내 문구를 만든다
+  function districtBoardSummary(d) {
+    if (!d) return "";
+    var srcs = (d.sources && d.sources.length) ? d.sources : Object.keys((d.counts && d.counts.bySource) || {});
+    var joined = " " + srcs.join(" ") + " ";
+    var parts = [];
+    if (joined.indexOf("구청") !== -1) parts.push("구청");
+    if (joined.indexOf("보건소") !== -1) parts.push("보건소");
+    if (joined.indexOf("주민센터") !== -1) parts.push("주민센터");
+    if (joined.indexOf("육아종합지원센터") !== -1) parts.push("육아종합지원센터");
+    if (joined.indexOf("가족센터") !== -1) parts.push("가족센터");
+    if (joined.indexOf("도서관") !== -1) parts.push("도서관");
+    return parts.join("·");
+  }
+
+  function districtHintText(slug, dmeta) {
+    if (slug === "all" || !dmeta) return "서울 25개 자치구 전체 · 구청·보건소·육아종합지원센터";
+    var boards = districtBoardSummary(dmeta);
+    return dmeta.name + (boards ? " · " + boards : "");
   }
 
   // ---------- 관공서 매칭 ----------
@@ -501,7 +528,7 @@
         '<article class="notice-card" data-id="' + escapeHtml(n.id) + '">' +
           '<div class="card-top">' +
             evHtml +
-            '<span class="badge ' + srcCls + '">' + escapeHtml(n.source) + '</span>' +
+            '<span class="badge ' + srcCls + '">' + escapeHtml(sourceBadgeName(n.source)) + '</span>' +
             '<span class="badge ' + catCls + '">' + escapeHtml(n.category) + '</span>' +
             dateHtml +
           '</div>' +
@@ -1428,14 +1455,12 @@
       metaDesc = "신청 안 하면 못 받는 서울 25개 구의 지원금·혜택·행사를 한 곳에서 모아 봅니다. 구청·보건소·육아종합지원센터·서울시·탄생육아 몽땅정보통·보조금24의 지원금·혜택·행사를 담당 기관·신청처·대상·기간과 함께 확인하세요.";
       if (slug === "all") {
         els.scopeNote.textContent = "서울 전체 " + total + "건";
-        if (els.districtHint) els.districtHint.textContent = "서울 25개 자치구 전체 보기 · 지도를 확대하면 핀 이름이 보여요";
       } else {
-        // 루트 기본 화면: 보여주는 데이터는 강남구(기본 지역)이지만 제목은 서울 전체 서비스명
+        // 루트 기본 화면: 보여주는 데이터는 선택된 기본 지역(강남구)이지만 제목은 서울 전체 서비스명
         var ownDefault = state.districtData && state.districtData.total != null ? state.districtData.total : 0;
         var commonDefault = (state.commonIncluded && state.common && state.common.total != null) ? state.common.total : 0;
         els.scopeNote.textContent = "강남구 " + ownDefault + "건" +
           (state.commonIncluded ? (" + 공통 " + commonDefault + "건") : " · 공통 제외");
-        if (els.districtHint) els.districtHint.textContent = "기본 화면 · 강남구 · 구청·보건소·육아종합지원센터 · 개포동";
       }
     } else if (dmeta) {
       heading = dmeta.name + " 지원금·혜택·행사";
@@ -1446,12 +1471,9 @@
       var commonCount = (state.commonIncluded && state.common && state.common.total != null) ? state.common.total : 0;
       els.scopeNote.textContent = dmeta.name + " " + own + "건" +
         (state.commonIncluded ? (" + 공통 " + commonCount + "건") : " · 공통 제외");
-      if (els.districtHint) {
-        els.districtHint.textContent = dmeta.name + " · 구청·보건소·육아종합지원센터" +
-          (slug === "gangnam" ? " · 개포동" : "");
-      }
     }
     if (!heading) return;
+    if (els.districtHint) els.districtHint.textContent = districtHintText(slug, dmeta);
     els.pageHeading.textContent = heading;
     els.headEyebrow.textContent = eyebrow;
     document.title = title;
