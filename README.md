@@ -1,8 +1,8 @@
-# 서울 동네 공지·혜택 모음 (서울 25개 자치구 · 기본 화면: 강남구)
+# 우리 동네 지원금·혜택·행사 (서울 25개 구 · 기본 화면: 강남구)
 
 **서울시 25개 자치구**의 구청 · 보건소 · 육아종합지원센터와 서울시 · 탄생육아 몽땅정보통의 공식 게시판, **보조금24 Open API**(서울 25개 자치구·서울시 본청·중앙부처 혜택)를 한 곳에서 모아 보는 정적 웹사이트입니다. 기본 화면은 **강남구**이며(강남구청 · 보건소 · 개포1~4동 주민센터 · 가족센터 · 개포도서관 세부 핀 유지), 상단 **지역 선택**에서 다른 자치구나 서울 전체를 고를 수 있습니다(`?district=songpa` URL 쿼리 지원).
 
-- **제목·`canonical` 동적 갱신**: 루트 `/`와 `서울 전체`(`?district=all`)는 **`서울 동네 공지·혜택 모음`**, `?district={slug}`로 직접 열거나 콤보박스에서 특정 구를 고르면 **`{구이름} 공지·혜택 모음`**(예: `송파구 공지·혜택 모음`)이 `<h1>`·`document.title`·`og:title`에 적용됩니다. `<link rel="canonical">`·`og:url`도 루트는 `https://notice.mohading.com/`, 특정 구는 `https://notice.mohading.com/?district={slug}`로 함께 바뀝니다.
+- **제목·`canonical` 동적 갱신**: 루트 `/`와 `서울 전체`(`?district=all`)는 **`우리 동네 지원금·혜택·행사`**, `?district={slug}`로 직접 열거나 콤보박스에서 특정 구를 고르면 **`{구이름} 지원금·혜택·행사`**(예: `송파구 지원금·혜택·행사`)이 `<h1>`·`document.title`·`og:title`에 적용됩니다. `<link rel="canonical">`·`og:url`도 루트는 `https://notice.mohading.com/`, 특정 구는 `https://notice.mohading.com/?district={slug}`로 함께 바뀝니다.
 공지, 행사·이벤트, 혜택·지원, 육아·보건을 기관·분류 칩과 검색어로 거를 수 있습니다.
 카드에는 원문·게시판 메타데이터에서 확인되는 **담당 관공서(부서) · 신청처/방법 · 대상 · 기간**을 표시하고(없는 항목은 숨김), **📍 지도에서 보기**로 해당 관공서 핀으로 이동합니다.
 구를 고르면 그 구의 JSON만 불러와 지도 `flyTo`·기관 핀·카드 목록을 바꾸고, 서울시청·몽땅정보통·보조금24의 서울시/전국 혜택은 **서울시·전국 공통 포함** 토글로 함께 보거나 끌 수 있습니다.
@@ -191,3 +191,13 @@ LD_LIBRARY_PATH=/workspace/pwlibs/usr/lib/x86_64-linux-gnu python3 scripts/verif
 - `docs/data/gov24-detail.json` — 보조금24 `serviceDetail` 응답 증분 캐시(공개 데이터, **인증키 없음**). `attach_gov24_details()`가 신규 서비스ID·`수정일시` 변경분만 단건 조회(6스레드, 하루 1회면 신규·변경분만)하고, 조회 실패 시 예전 캐시를 그대로 씁니다. 붙는 필드: `지원내용`·`지원대상`·`선정기준`·`구비서류`·`문의처`·`접수기관명`·`온라인신청사이트URL`·`지원유형`·`신청방법상세`.
 - 자동 정리 규칙: `benefit_money_badge()`(최대·월·범위·% 할인/감면·무료·금액), `benefit_qual_badge()`(나이·중위소득·거주기간·무주택·기초수급 등, '제외' 문구 무시), `benefit_life_tags()` / `benefit_cond_tags()` / `benefit_apply_tags()`. 금액이 없으면 `지원유형`으로 보완합니다.
 - 검증: `python3 scripts/test_fallback.py`(18개) · `python3 scripts/test_benefit_tags.py`(8개) · `python3 scripts/screenshot.py`(1280/336 넘침 0, 필터·localStorage 유지·상세 토글, 소식 탭 지도 핀 10·필터·검색·더 보기).
+
+## v3 — 이름·탭 개편 + 7일 `NEW` · `마감 D-7` 배지 (2026-12-28)
+
+- **이름·부제·탭**: 사이트 제목·OG·히어로 `<h1>`을 **`우리 동네 지원금·혜택·행사`**로, 부제(`#headDesc`)는 **`신청 안 하면 못 받는 서울 25개 구`** + 서울 25개 구 전체 라이브 건수(`#subtitleCount`, 자치구 자체 합 + 공통, 현재 `2,698건`)로 바꿨습니다. 탭 라벨은 **`💸 지원금·혜택`** / **`📢 동네소식·행사`**(id·`data-view`·GA4 이벤트 7개는 그대로).
+- **`NEW` (7일)**: 일반 소식은 `publishedAt`, `hideDate: true`(보조금24·몽땅정보통 상시) 항목은 `firstSeenAt` 기준 오늘(KST)까지 7일 이내면 표시. `docs/data/first-seen.json`(id → 최초 발견일, `baselineDate`)을 영속 보관하고, `collect.py`의 `apply_first_seen()`이 매일 새로 등장한 hideDate 항목만 오늘 날짜로 기록합니다. 최초 배포 때(2026-12-28) 기존 1,016건은 `baselineDate`로 백필해 전부 NEW로 뜨지 않습니다(`firstSeenAt <= baselineDate`는 제외, `districts-index.json`의 `firstSeenBaseline` 사용).
+- **`마감 D-7`**: `period`에서 확실히 읽히는 종료 날짜만 `parse_deadline()`이 `deadline`(YYYY-MM-DD)으로 추출(범위 끝·해 넘김·`~ 날짜까지`, `YYYY-MM-DD`·`YYYY.MM.DD`·`YYYY년 M월 D일`·`'26.M.D`). `상시 신청`·`예산 소진 시까지`·월 단위·연도 없는 단독 날짜는 추정하지 않음. 화면은 오늘 기준 D-0(`마감 D-Day`, 진한 빨강) ~ D-7(`마감 D-3` 등)만 표시.
+- **한 카드 최대 3개 배지**: 혜택 카드 우선순위 `마감 D-N → NEW → 금액 → 신청 방식 → 자격`, 소식 카드 `마감 → NEW 중 1개 → 기관 → 분류`.
+- **재적용 CLI**: `python3 scripts/collect.py --reapply-meta` — 크롤링 없이 저장된 `docs/data` JSON에 `deadline`·`firstSeenAt`·`benefit-tags.json` 오버라이드만 다시 적용합니다.
+- **송파·서초 문구 4건 압축**(`benefit-tags.json`): `gov24-O00087000001` `저소득 고등 100만·대학 200만 원, 특기생 초 30·중 50·고 100만 원, 성적우수 고등 100만 원` / `gov24-323000000115` `장애인활동지원 월 60·100·150시간형 추가` / `gov24-321000000111` `미취학아동 충치예방 불소도포` / `gov24-321000000110` `서초구 내 이사 시 이사비 최대 20만 원`.
+- 검증: `python3 scripts/test_badges.py`(6개) · `test_benefit_tags.py`(12개) · `test_fallback.py`(18개), 라이브 PC 1280×900·모바일 336×740.

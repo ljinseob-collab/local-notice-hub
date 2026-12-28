@@ -140,7 +140,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         st = await state_snapshot(page)
         print("[PC] 기본(강남구):", st)
         assert st["district"] == "gangnam"
-        assert st["heading"].strip() == "서울 동네 공지·혜택 모음", f"루트 기본 제목이 서울 동네 공지·혜택 모음이어야 함: {st['heading']}"
+        assert st["heading"].strip() == "우리 동네 지원금·혜택·행사", f"루트 기본 제목이 우리 동네 지원금·혜택·행사여야 함: {st['heading']}"
         assert st["canonical"] == "https://notice.mohading.com/" and st["ogUrl"] == "https://notice.mohading.com/"
         assert st["total"] == "492", f"강남구 기본 총 건수가 492여야 함: {st['total']}"
         assert len(st["markers"]) == 10, f"강남구 지도 핀 10곳이어야 함: {len(st['markers'])}"
@@ -163,7 +163,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         st_songpa = await state_snapshot(page)
         print("[PC] 송파구 전환:", st_songpa)
         assert st_songpa["total"] == "295", f"송파구 총 건수 295 기대: {st_songpa['total']}"
-        assert st_songpa["heading"].strip() == "송파구 공지·혜택 모음", st_songpa["heading"]
+        assert st_songpa["heading"].strip() == "송파구 지원금·혜택·행사", st_songpa["heading"]
         assert st_songpa["canonical"] == "https://notice.mohading.com/?district=songpa" and st_songpa["ogUrl"] == "https://notice.mohading.com/?district=songpa"
         assert "songpa-gu-office" in st_songpa["markers"] and "songpa-health-center" in st_songpa["markers"]
         assert center_close(st_songpa["center"], 37.51458, 127.10592), f"지도 중심이 송파구청으로 이동해야 함: {st_songpa['center']}"
@@ -181,7 +181,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         st_mapo = await state_snapshot(page)
         print("[PC] 마포구 전환:", st_mapo)
         assert st_mapo["total"] == "309", f"마포구 총 건수 309 기대: {st_mapo['total']}"
-        assert st_mapo["heading"].strip() == "마포구 공지·혜택 모음", st_mapo["heading"]
+        assert st_mapo["heading"].strip() == "마포구 지원금·혜택·행사", st_mapo["heading"]
         assert st_mapo["canonical"] == "https://notice.mohading.com/?district=mapo"
         assert center_close(st_mapo["center"], 37.56621, 126.90196), f"지도 중심이 마포구청이어야 함: {st_mapo['center']}"
         assert "mapo-gu-office" in st_mapo["markers"]
@@ -230,7 +230,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         st_all = await state_snapshot(page)
         print("[PC] 서울 전체:", {k: st_all[k] for k in ("heading","total","cards","zoom","compact","scope","url")} | {"markers": len(st_all["markers"])})
         assert st_all["total"] == "2177", f"서울 전체 2177건 기대: {st_all['total']}"
-        assert st_all["heading"].strip() == "서울 동네 공지·혜택 모음", st_all["heading"]
+        assert st_all["heading"].strip() == "우리 동네 지원금·혜택·행사", st_all["heading"]
         assert st_all["canonical"] == "https://notice.mohading.com/?district=all"
         assert len(st_all["markers"]) == 82, f"서울 전체 지도 핀 82곳 기대: {len(st_all['markers'])}"
         assert "district=all" in st_all["url"]

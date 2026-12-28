@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-강남·개포 동네 공지·혜택 모음 — 공식 사이트 수집 스크립트
+우리 동네 지원금·혜택·행사 — 공식 사이트 수집 스크립트
 
 수집 출처 (1~8은 공개된 공식 게시판/새소식 페이지 — 로그인·키 불필요, 9는 공공데이터포털 인증키 필요)
   1. 강남구청 공지사항 / 행사  — gangnam.go.kr 공식 RSS + 게시판 목록
@@ -2794,6 +2794,218 @@ def apply_benefit_metadata(notices: list[dict], data_dir: Path) -> int:
 
 
 # --------------------------------------------------------------------------
+# 7일 배지용 파생 메타 (2026-12-28)
+#   · deadline    : period(신청기간) 문자열에서 확실히 파싱되는 "종료 날짜"만 YYYY-MM-DD로 추출.
+#                   화면은 오늘(KST) 기준 D-0 ~ D-7 인 항목에만 `마감 D-N` 배지를 붙인다.
+#                   상시 신청·예산 소진 시까지·"~" 뒤 날짜 없음·월 단위/반복 표현은 추정하지 않는다.
+#   · firstSeenAt : hideDate(보조금24·몽땅정보통 상시) 항목의 최초 발견일. docs/data/first-seen.json에
+#                   id → YYYY-MM-DD로 영속 보관하고, 화면은 baselineDate 이후·7일 이내 항목만 NEW로 표시한다.
+# --------------------------------------------------------------------------
+FIRST_SEEN_FILE = "first-seen.json"
+FIRST_SEEN_RETENTION_DAYS = 30   # 현재 데이터에 없는(사라진) 항목의 기록은 30일 뒤 정리
+FIRST_SEEN_NOTE = (
+    "hideDate(보조금24·몽땅정보통 상시) 항목의 최초 발견일(id → YYYY-MM-DD). "
+    "baselineDate와 같은 날짜는 최초 배포 때 기존 항목을 백필한 초기 스냅샷이라 NEW로 표시하지 않는다."
+)
+
+_D_Y4 = re.compile(r"(?<![\d.])(20\d{2})\s*[.\-/]\s*(\d{1,2})\s*[.\-/]\s*(\d{1,2})(?!\d)\s*\.?")
+_D_KO_Y = re.compile(r"(20\d{2})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일")
+_D_Y2 = re.compile(r"(?<![\d.])['’]?(\d{2})\s*\.\s*(\d{1,2})\s*\.\s*(\d{1,2})(?!\d)\s*\.?")
+_D_KO = re.compile(r"(\d{1,2})\s*월\s*(\d{1,2})\s*일")
+_D_MD_DOT = re.compile(r"(?<![\d.])(\d{1,2})\s*\.\s*(\d{1,2})(?!\d)\s*\.?")
+_D_MD_SLASH = re.compile(r"(?<![\d/])(\d{1,2})\s*/\s*(\d{1,2})(?![\d/])")
+_D_CLAUSE_SPLIT = re.compile(r"[/\n]|\d\s*차|[①②③④]")
+
+
+def _d_valid(y: int, m: int, d: int) -> bool:
+    if not (1 <= m <= 12 and 1 <= d <= 31):
+        return False
+    try:
+        datetime(y, m, d)
+        return True
+    except ValueError:
+        return False
+
+
+def _d_find_dates(text: str) -> list[tuple[int, int, tuple[int, int, int]]]:
+    """연도가 명시된 날짜(2026-01-01 · 2026. 1. 1. · 2026년 1월 1일 · '26. 1. 1.)만 찾는다."""
+    out: list[tuple[int, int, tuple[int, int, int]]] = []
+    i, n = 0, len(text)
+    while i < n:
+        hit = False
+        for pat, two_digit in ((_D_Y4, False), (_D_KO_Y, False), (_D_Y2, True)):
+            m = pat.match(text, i)
+            if not m:
+                continue
+            y, mo, d = int(m.group(1)) + (2000 if two_digit else 0), int(m.group(2)), int(m.group(3))
+            if _d_valid(y, mo, d):
+                out.append((i, m.end(), (y, mo, d)))
+                i = m.end()
+                hit = True
+                break
+        if not hit:
+            i += 1
+    return out
+
+
+def _d_parse_at(text: str, default_year: int | None) -> tuple[int, int, int, int] | None:
+    """text 맨 앞(공백 허용)에서 날짜 하나를 읽는다. 연도 없는 날짜는 default_year로 채운다."""
+    s = text.lstrip(" \t,·")
+    lead = len(text) - len(s)
+    for pat, two_digit in ((_D_Y4, False), (_D_KO_Y, False), (_D_Y2, True)):
+        m = pat.match(s)
+        if m:
+            y, mo, d = int(m.group(1)) + (2000 if two_digit else 0), int(m.group(2)), int(m.group(3))
+            return (y, mo, d, lead + m.end()) if _d_valid(y, mo, d) else None
+    if default_year is None:
+        return None
+    for pat in (_D_KO, _D_MD_SLASH, _D_MD_DOT):
+        m = pat.match(s)
+        if m:
+            mo, d = int(m.group(1)), int(m.group(2))
+            return (default_year, mo, d, lead + m.end()) if _d_valid(default_year, mo, d) else None
+    return None
+
+
+def parse_deadline(period: str, default_year: int) -> str:
+    """신청기간 문자열에서 종료 날짜(YYYY-MM-DD)를 보수적으로 뽑는다. 애매하면 빈 문자열."""
+    if not period or not re.search(r"\d", str(period)):
+        return ""
+    s = str(period).replace("∼", "~").replace("〜", "~")
+    cands: list[datetime] = []
+    for m in re.finditer("~", s):
+        left_chunk = _D_CLAUSE_SPLIT.split(s[:m.start()])[-1]
+        right_chunk = _D_CLAUSE_SPLIT.split(s[m.end():])[0]
+        left_dates = _d_find_dates(left_chunk)
+        if not left_dates:
+            continue  # 시작 날짜를 확정할 수 없으면(공고일 등) 추정하지 않는다
+        ly, lm, ld = left_dates[-1][2]
+        parsed = _d_parse_at(right_chunk, ly)
+        if not parsed:
+            continue  # '~ 예산 소진 시까지'처럼 종료 날짜가 없는 범위
+        y, mo, d, _end = parsed
+        has_year = bool(re.match(
+            r"[ \t,·]*(?:20\d{2}\s*년|20\d{2}\s*[.\-/]|['’]?\d{2}\s*\.\s*\d{1,2}\s*\.\s*\d{1,2})",
+            right_chunk,
+        ))
+        if not has_year and (mo, d) < (lm, ld):
+            y += 1  # 12월 ~ 1월처럼 해를 넘는 범위
+        if _d_valid(y, mo, d):
+            cands.append(datetime(y, mo, d))
+    if not cands and "~" not in s and "까지" in s:
+        for ks in [m.start() for m in re.finditer("까지", s)]:
+            ds = _d_find_dates(s[:ks])
+            if ds:
+                y, mo, d = ds[-1][2]
+                if _d_valid(y, mo, d):
+                    cands.append(datetime(y, mo, d))
+    return max(cands).strftime("%Y-%m-%d") if cands else ""
+
+
+def apply_deadlines(notices: list[dict], default_year: int | None = None) -> int:
+    """period가 있는 모든 항목에 deadline(명확한 종료 날짜)을 붙인다. 없으면 키를 지운다."""
+    year = default_year or datetime.now(KST).year
+    count = 0
+    for n in notices:
+        dl = parse_deadline(n.get("period") or "", year)
+        if dl:
+            n["deadline"] = dl
+            count += 1
+        else:
+            n.pop("deadline", None)
+    return count
+
+
+def _read_first_seen(path: Path) -> dict:
+    if path.exists():
+        try:
+            obj = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(obj, dict):
+                return obj
+        except Exception:  # noqa: BLE001
+            pass
+    return {}
+
+
+def apply_first_seen(notices: list[dict], path: Path, today: str) -> dict:
+    """hideDate 항목의 최초 발견일을 영속 파일에 기록하고 각 항목에 firstSeenAt을 붙인다.
+
+    파일이 없으면 오늘을 baselineDate로 두고 현재 hideDate 항목 전부를 백필한다(→ 전부 NEW로 뜨지 않음).
+    """
+    payload = _read_first_seen(path)
+    seen = {str(k): str(v) for k, v in (payload.get("seen") or {}).items() if k and v}
+    baseline = str(payload.get("baselineDate") or today)
+    added = 0
+    present: set[str] = set()
+    for n in notices:
+        if not n.get("hideDate"):
+            n.pop("firstSeenAt", None)
+            continue
+        iid = str(n.get("id") or "")
+        if not iid:
+            continue
+        present.add(iid)
+        d = seen.get(iid)
+        if not d:
+            d = today
+            seen[iid] = d
+            added += 1
+        n["firstSeenAt"] = d
+    cutoff = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=FIRST_SEEN_RETENTION_DAYS)).strftime("%Y-%m-%d")
+    seen = {k: v for k, v in seen.items() if k in present or v >= cutoff}
+    out = {
+        "updatedAt": today,
+        "baselineDate": baseline,
+        "note": FIRST_SEEN_NOTE,
+        "seen": dict(sorted(seen.items())),
+    }
+    _write_json(path, out)
+    return {"added": added, "total": len(seen), "baselineDate": baseline}
+
+
+def reapply_saved_metadata(data_dir: Path, today: str | None = None) -> dict:
+    """크롤링 없이 저장된 docs/data JSON에 파생 메타(마감일·최초발견일·수동 문구)만 다시 적용한다."""
+    today = today or datetime.now(KST).strftime("%Y-%m-%d")
+    items_cfg, umppa_cfg, _skip = _load_benefit_tags(data_dir / BENEFIT_TAGS_FILE)
+    targets: list[tuple[Path, dict]] = []
+    common_path = data_dir / "common.json"
+    if common_path.exists():
+        targets.append((common_path, json.loads(common_path.read_text(encoding="utf-8"))))
+    districts_dir = data_dir / "districts"
+    for p in sorted(districts_dir.glob("*.json")):
+        targets.append((p, json.loads(p.read_text(encoding="utf-8"))))
+    all_notices: list[dict] = []
+    for _p, payload in targets:
+        all_notices.extend(payload.get("notices") or [])
+    deadline_count = apply_deadlines(all_notices)
+    fs = apply_first_seen(all_notices, data_dir / FIRST_SEEN_FILE, today)
+    override_count = 0
+    for n in all_notices:
+        if not isinstance(n.get("benefit"), dict):
+            continue
+        if n.get("source") == GOV24_SOURCE:
+            ov = items_cfg.get(str(n.get("id") or ""))
+        elif n.get("source") == "탄생육아 몽땅정보통":
+            ov = _umppa_override(n.get("title") or "", umppa_cfg)
+        else:
+            ov = None
+        if ov:
+            n["benefit"] = _merge_override(n["benefit"], ov)
+            override_count += 1
+    for p, payload in targets:
+        _write_json(p, payload)
+    index_path = data_dir / "districts-index.json"
+    if index_path.exists():
+        idx = json.loads(index_path.read_text(encoding="utf-8"))
+        idx["firstSeenBaseline"] = fs["baselineDate"]
+        _write_json(index_path, idx)
+    return {
+        "notices": len(all_notices), "deadline": deadline_count, "overrides": override_count,
+        "firstSeenAdded": fs["added"], "firstSeenTotal": fs["total"], "baselineDate": fs["baselineDate"],
+    }
+
+
+# --------------------------------------------------------------------------
 # 서울 열린데이터광장 Open API (자치구 구청·보건소·육아종합지원센터)
 # --------------------------------------------------------------------------
 SEOUL_OPENAPI_CFG_PATH = Path(__file__).resolve().parent / "seoul_openapi.json"
@@ -3212,14 +3424,21 @@ def write_sitemap(path: Path, lastmod: str, districts: list[dict]) -> int:
 # 메인
 # --------------------------------------------------------------------------
 def main() -> int:
-    ap = argparse.ArgumentParser(description="서울 25개 자치구 동네 공지·혜택 모음 데이터 수집")
+    ap = argparse.ArgumentParser(description="서울 25개 구 우리 동네 지원금·혜택·행사 데이터 수집")
     ap.add_argument("--data-dir", default=str(DATA_DIR), help="출력 docs/data 디렉터리")
     ap.add_argument("--skip-detail", action="store_true", help="상세 본문 요약 생략")
     ap.add_argument("--refresh-detail", action="store_true", help="기존 항목도 상세 본문을 다시 조회")
+    ap.add_argument("--reapply-meta", action="store_true",
+                    help="크롤링 없이 저장된 docs/data JSON에 마감일·최초발견일·수동 문구만 다시 적용")
     args = ap.parse_args()
 
     data_dir = Path(args.data_dir)
     data_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.reapply_meta:
+        res = reapply_saved_metadata(data_dir)
+        print("[reapply-meta] " + json.dumps(res, ensure_ascii=False))
+        return 0
 
     global BASELINE
     reset_failed()
@@ -3455,6 +3674,21 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         print(f"    [warn] 혜택 카드 메타 생성 오류: {type(e).__name__}")
 
+    # 3-c) 7일 배지용 파생 메타 — 마감일(period → deadline) · 상시 항목 최초 발견일(first-seen.json → firstSeenAt)
+    first_seen_baseline = ""
+    try:
+        deadline_count = apply_deadlines(notices)
+        print(f"    마감일 파싱 {deadline_count}건")
+    except Exception as e:  # noqa: BLE001
+        print(f"    [warn] 마감일 파싱 오류: {type(e).__name__}")
+    try:
+        today_s = datetime.now(KST).strftime("%Y-%m-%d")
+        fs = apply_first_seen(notices, data_dir / FIRST_SEEN_FILE, today_s)
+        first_seen_baseline = fs["baselineDate"]
+        print(f"    최초 발견일 {fs['total']}건 (신규 {fs['added']}건 · 기준일 {fs['baselineDate']})")
+    except Exception as e:  # noqa: BLE001
+        print(f"    [warn] 최초 발견일 기록 오류: {type(e).__name__}")
+
     # 자치구/common 버킷 분리
     common_items: list[dict] = []
     district_items: dict[str, list[dict]] = {d["slug"]: [] for d in SEOUL_DISTRICTS}
@@ -3565,6 +3799,7 @@ def main() -> int:
         "updatedAt": updated_at,
         "windowDays": WINDOW_DAYS,
         "districtCount": len(SEOUL_DISTRICTS),
+        "firstSeenBaseline": first_seen_baseline,
         "common": {
             "total": len(common_items),
             "counts": common_summary["counts"],

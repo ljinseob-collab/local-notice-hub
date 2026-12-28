@@ -575,7 +575,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 35,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000117",
@@ -622,7 +623,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 46,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000110",
@@ -664,7 +666,8 @@
     "how": "방문 신청 · 상시 신청",
     "region": "송파구",
     "sourceLabel": "보조금24 · 송파구"
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000119",
@@ -706,7 +709,8 @@
     "how": "신청 불필요 · 개인 신청절차 없음",
     "region": "송파구",
     "sourceLabel": "보조금24 · 송파구"
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000111",
@@ -750,7 +754,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 40,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000106",
@@ -794,7 +799,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 3,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-O00087000001",
@@ -822,7 +828,7 @@
    "benefit": {
     "benefitBadge": "30~200만 원",
     "qualBadge": "송파구 3년 이상 거주 초·중·고·대학생",
-    "headline": "저소득 고등 100만·대학 200만 원, 특기생 30~100만 원, 성적우수 고등 100만 원",
+    "headline": "저소득 고등 100만·대학 200만 원, 특기생 초 30·중 50·고 100만 원, 성적우수 고등 100만 원",
     "apply": [
      "visit"
     ],
@@ -838,7 +844,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 41,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000103",
@@ -882,7 +889,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 44,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-O00023700003",
@@ -929,7 +937,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 10,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000116",
@@ -973,7 +982,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 37,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000107",
@@ -1015,7 +1025,8 @@
     "how": "방문 신청 · 상시 신청",
     "region": "송파구",
     "sourceLabel": "보조금24 · 송파구"
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000115",
@@ -1043,7 +1054,7 @@
    "benefit": {
     "benefitBadge": "월 60~150시간 추가",
     "qualBadge": "활동지원 수급 · 기능제한 380점+",
-    "headline": "장애인활동지원 시간을 60·100·150시간형으로 추가 지원",
+    "headline": "장애인활동지원 월 60·100·150시간형 추가",
     "apply": [
      "visit"
     ],
@@ -1059,7 +1070,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 42,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000114",
@@ -1103,7 +1115,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 36,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000113",
@@ -1149,7 +1162,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 17,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000108",
@@ -1193,7 +1207,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 38,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000109",
@@ -1237,7 +1252,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 39,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000122",
@@ -1281,7 +1297,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 43,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   },
   {
    "id": "gov24-323000000135",
@@ -1326,7 +1343,8 @@
     "sourceLabel": "보조금24 · 송파구",
     "order": 12,
     "manual": true
-   }
+   },
+   "firstSeenAt": "2026-12-28"
   }
  ]
 }

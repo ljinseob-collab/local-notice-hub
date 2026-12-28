@@ -97,6 +97,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   margin: 8px 0 0;
   font-size: 12.5px; color: var(--muted);
 }
+.head-desc strong { color: var(--accent-dark); font-weight: 800; font-variant-numeric: tabular-nums; }
 
 /* ---------- 필터·검색 ---------- */
 main { padding-bottom: 28px; }
@@ -960,6 +961,11 @@ main { padding-top: 12px; }
 .b.ap.visit { background: #f1eeff; color: #5b3cc4; }
 .b.ap.auto { background: #e9f6ee; color: #17663a; }
 .b.ap.phone { background: #fdf1e6; color: #8a4b10; }
+
+/* 7일 배지: NEW · 마감 D-N (2026-12-28) — 뉴스 카드(.badge)와 혜택 카드(.b) 공통 색 */
+.badge.ev-new, .b.ev-new { background: #e6f6ec; color: #0f7a3d; box-shadow: inset 0 0 0 1px #bfe3cc; white-space: nowrap; }
+.badge.ev-dl, .b.ev-dl { background: #fdecec; color: #c81e1e; box-shadow: inset 0 0 0 1px #f3c1c1; white-space: nowrap; }
+.badge.ev-dl.d0, .b.ev-dl.d0 { background: #c81e1e; color: #ffffff; box-shadow: none; }
 .btitle { margin: 0; font-size: 17px; line-height: 1.32; font-weight: 800; letter-spacing: -0.015em; color: #0f172a; overflow-wrap: anywhere; }
 .bregsub { margin-left: 5px; font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0; white-space: nowrap; }
 .bhl {

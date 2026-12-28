@@ -1,4 +1,4 @@
-/* 서울 25개 자치구 동네 공지·혜택 모음 — 프론트엔드 (자치구 전환 + 지도 연동) */
+/* 우리 동네 지원금·혜택·행사 (notice.mohading.com) — 프론트엔드 (자치구 전환 + 지도 연동) */
 (function () {
   "use strict";
 
@@ -17,6 +17,11 @@
   var APPLYS = ["전체", "온라인 가능", "방문 필요"];
   var B_DEFAULT = { view: "benefit", life: "전체", cond: "전체", apply: "전체" };
 
+  // 7일 배지 (2026-12-28) — NEW · 마감 D-N · 한 카드 최대 3개
+  var NEW_WINDOW_DAYS = 7;       // publishedAt(일반)·firstSeenAt(상시) 기준 7일 이내
+  var DEADLINE_WINDOW_DAYS = 7;  // 오늘(KST) 기준 D-0 ~ D-7
+  var MAX_CARD_BADGES = 3;       // 336px 모바일 줄바꿈 보호
+  var TODAY_CACHE = null;
   // 위치 권한이 없거나 실패했을 때 지도의 기본 중심 (개포동 일대)
   var DEFAULT_CENTER = [37.4955, 127.0585];
 
@@ -36,7 +41,7 @@
     query: "",
     shown: PAGE_SIZE,
     benefitShown: BENEFIT_PAGE,
-    view: B_DEFAULT.view,   // "benefit"(기본, 놓치면 아까운 혜택) | "news"(동네 소식·행사)
+    view: B_DEFAULT.view,   // "benefit"(기본, 지원금·혜택) | "news"(동네소식·행사)
     life: B_DEFAULT.life,
     cond: B_DEFAULT.cond,
     apply: B_DEFAULT.apply,
@@ -56,6 +61,7 @@
     pageHeading: document.getElementById("pageHeading"),
     headEyebrow: document.getElementById("headEyebrow"),
     headDesc: document.getElementById("headDesc"),
+    subtitleCount: document.getElementById("subtitleCount"),
     scopeNote: document.getElementById("scopeNote"),
     districtSelect: document.getElementById("districtSelect"),
     districtHint: document.getElementById("districtHint"),
@@ -376,6 +382,71 @@
   }
 
   // ---------- 카드 ----------
+  // 7일 배지: 오늘은 Asia/Seoul 기준 YYYY-MM-DD, 날짜 차이는 UTC 자정 기준 정수 일수
+  function kstTodayStr() {
+    var now = new Date();
+    try {
+      var parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit"
+      }).formatToParts(now);
+      var map = {};
+      parts.forEach(function (p) { map[p.type] = p.value; });
+      if (map.year && map.month && map.day) return map.year + "-" + map.month + "-" + map.day;
+    } catch (e) { /* Intl 미지원 → UTC+9 계산 */ }
+    var kst = new Date(now.getTime() + 9 * 3600 * 1000);
+    function p2(x) { return (x < 10 ? "0" : "") + x; }
+    return kst.getUTCFullYear() + "-" + p2(kst.getUTCMonth() + 1) + "-" + p2(kst.getUTCDate());
+  }
+
+  function todayStr() {
+    if (!TODAY_CACHE) TODAY_CACHE = kstTodayStr();
+    return TODAY_CACHE;
+  }
+
+  function ymdToUtc(ymd) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(ymd || ""));
+    if (!m) return null;
+    return Date.UTC(+m[1], +m[2] - 1, +m[3]);
+  }
+
+  function daysBetween(fromYmd, toYmd) {
+    var a = ymdToUtc(fromYmd), b = ymdToUtc(toYmd);
+    if (a == null || b == null) return null;
+    return Math.round((b - a) / 86400000);
+  }
+
+  // deadline(명확한 종료 날짜)까지 남은 일수 — 오늘(D-0)부터 D-7까지만
+  function deadlineInfo(n) {
+    if (!n || !n.deadline) return null;
+    var d = daysBetween(todayStr(), n.deadline);
+    if (d == null || d < 0 || d > DEADLINE_WINDOW_DAYS) return null;
+    return { days: d, text: d === 0 ? "마감 D-Day" : "마감 D-" + d };
+  }
+
+  // 일반 소식은 게시일(publishedAt), hideDate(상시 사업)는 firstSeenAt — 초기 스냅샷(baselineDate 이하)은 제외
+  function isNewNotice(n) {
+    if (!n) return false;
+    var d;
+    if (n.hideDate) {
+      var baseline = (state.index && state.index.firstSeenBaseline) || "";
+      if (!n.firstSeenAt || !baseline || n.firstSeenAt <= baseline) return false;
+      d = daysBetween(n.firstSeenAt, todayStr());
+    } else {
+      if (!n.publishedAt) return false;
+      d = daysBetween(n.publishedAt, todayStr());
+    }
+    return d != null && d >= 0 && d <= NEW_WINDOW_DAYS;
+  }
+
+  // 우선순위: 마감 D-N → NEW
+  function eventBadges(n) {
+    var out = [];
+    var dl = deadlineInfo(n);
+    if (dl) out.push({ kind: "dl", text: dl.text, d0: dl.days === 0 });
+    if (isNewNotice(n)) out.push({ kind: "new", text: "NEW" });
+    return out;
+  }
+
   function infoRow(label, valueHtml) {
     return '<div class="info-row"><dt class="info-k">' + label + '</dt>' +
       '<dd class="info-v">' + valueHtml + '</dd></div>';
@@ -419,10 +490,17 @@
       ? ""
       : '<time class="date" datetime="' + escapeHtml(n.publishedAt) + '">' + escapeHtml(formatDate(n.publishedAt)) + '</time>';
 
+    // 한 카드 최대 3개 배지: 이벤트 배지(마감 → NEW 중 1개) + 기관 + 분류
+    var ev = eventBadges(n)[0];
+    var evHtml = ev
+      ? '<span class="badge ev-' + ev.kind + (ev.d0 ? " d0" : "") + '">' + escapeHtml(ev.text) + '</span>'
+      : "";
+
     return (
       '<li class="card-item">' +
         '<article class="notice-card" data-id="' + escapeHtml(n.id) + '">' +
           '<div class="card-top">' +
+            evHtml +
             '<span class="badge ' + srcCls + '">' + escapeHtml(n.source) + '</span>' +
             '<span class="badge ' + catCls + '">' + escapeHtml(n.category) + '</span>' +
             dateHtml +
@@ -441,7 +519,7 @@
     );
   }
 
-  // ---------- v2: 놓치면 아까운 혜택 탭 ----------
+  // ---------- v2: 지원금·혜택 탭 ----------
   function loadViewState() {
     try {
       var s = JSON.parse(localStorage.getItem(VIEW_STORE_KEY) || "null");
@@ -532,16 +610,29 @@
 
   function benefitCardHtml(n) {
     var b = n.benefit;
-    var money = b.benefitBadge ? '<span class="b money">' + escapeHtml(b.benefitBadge) + "</span>" : "";
-    var qual = b.qualBadge ? '<span class="b qual">' + escapeHtml(b.qualBadge) + "</span>" : "";
+    // 한 카드 최대 3개 배지 — 우선순위: 마감 D-N → NEW → 금액 → 신청 방식 → 자격
+    var slots = [];
+    eventBadges(n).forEach(function (e) {
+      slots.push({ type: "ev", html: '<span class="b ev-' + e.kind + (e.d0 ? " d0" : "") + '">' + escapeHtml(e.text) + "</span>" });
+    });
+    if (b.benefitBadge) slots.push({ type: "money", html: '<span class="b money">' + escapeHtml(b.benefitBadge) + "</span>" });
+    var applyHtml = applyBadgeHtml(b.apply);
+    if (applyHtml) slots.push({ type: "apply", html: applyHtml });
+    if (b.qualBadge) slots.push({ type: "qual", html: '<span class="b qual">' + escapeHtml(b.qualBadge) + "</span>" });
+    var leftHtml = "", moneyHtml = "", applyUsed = "";
+    slots.slice(0, MAX_CARD_BADGES).forEach(function (s) {
+      if (s.type === "money") moneyHtml += s.html;
+      else if (s.type === "apply") applyUsed += s.html;
+      else leftHtml += s.html;
+    });
     var headline = b.headline || b.benefitBadge || "";
     return '<li class="bcard" data-id="' + escapeHtml(n.id) + '">' +
       '<div class="bcard-top">' +
-        '<div class="bbadges">' + qual + "</div>" +
-        applyBadgeHtml(b.apply) +
+        '<div class="bbadges">' + leftHtml + "</div>" +
+        applyUsed +
       "</div>" +
       '<h3 class="btitle">' + escapeHtml(n.title) + '<span class="bregsub">· ' + escapeHtml(b.region || "") + "</span></h3>" +
-      '<div class="bhl">' + money + '<span class="bhltext">' + escapeHtml(headline) + "</span></div>" +
+      '<div class="bhl">' + moneyHtml + '<span class="bhltext">' + escapeHtml(headline) + "</span></div>" +
       '<ol class="blines">' +
         '<li><span class="bnum">1</span><span><span class="bkey">되는 사람</span>' + escapeHtml(b.who || "") + "</span></li>" +
         '<li><span class="bnum">2</span><span><span class="bkey">신청</span>' + escapeHtml(b.how || "") + "</span></li>" +
@@ -1318,16 +1409,23 @@
     els.updatedAt.textContent = formatGeneratedAt(state.data.generatedAt || state.index.generatedAt);
     els.totalCount.textContent = String(total);
 
-    // 제목: 기본 '/'·서울 전체 = '서울 동네 공지·혜택 모음', 특정 구 직접 선택 = '{구이름} 공지·혜택 모음'
-    var seoulHeading = "서울 동네 공지·혜택 모음";
-    var seoulDesc = "서울 25개 자치구 공지·행사·육아·보조금24 혜택을 한곳에서 찾고 지도로 확인하세요.";
-    var heading, eyebrow, desc, title, metaDesc;
+    // 부제: '신청 안 하면 못 받는 서울 25개 구' + 서울 25개 구 전체 라이브 건수(자치구 자체 합 + 공통)
+    if (els.subtitleCount && state.index) {
+      var siteTotal = (state.index.common && state.index.common.total != null ? state.index.common.total : 0);
+      state.index.districts.forEach(function (d) {
+        siteTotal += (d.counts && d.counts.own != null) ? d.counts.own : 0;
+      });
+      els.subtitleCount.textContent = siteTotal.toLocaleString("ko-KR") + "건";
+    }
+
+    // 제목: 기본 '/'·서울 전체 = '우리 동네 지원금·혜택·행사', 특정 구 직접 선택 = '{구이름} 지원금·혜택·행사'
+    var siteHeading = "우리 동네 지원금·혜택·행사";
+    var heading, eyebrow, title, metaDesc;
     if (slug === "all" || !explicit) {
-      heading = seoulHeading;
+      heading = siteHeading;
       eyebrow = "SEOUL 25 DISTRICTS";
-      title = seoulHeading + " — 서울 25개 자치구 구청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
-      metaDesc = "서울 25개 자치구의 구청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공지·행사·육아·혜택을 한 곳에서 모아 봅니다.";
-      desc = seoulDesc;
+      title = siteHeading + " — 서울 25개 구 구청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
+      metaDesc = "신청 안 하면 못 받는 서울 25개 구의 지원금·혜택·행사를 한 곳에서 모아 봅니다. 구청·보건소·육아종합지원센터·서울시·탄생육아 몽땅정보통·보조금24의 지원금·혜택·행사를 담당 기관·신청처·대상·기간과 함께 확인하세요.";
       if (slug === "all") {
         els.scopeNote.textContent = "서울 전체 " + total + "건";
         if (els.districtHint) els.districtHint.textContent = "서울 25개 자치구 전체 보기 · 지도를 확대하면 핀 이름이 보여요";
@@ -1340,11 +1438,10 @@
         if (els.districtHint) els.districtHint.textContent = "기본 화면 · 강남구 · 구청·보건소·육아종합지원센터 · 개포동";
       }
     } else if (dmeta) {
-      heading = dmeta.name + " 공지·혜택 모음";
+      heading = dmeta.name + " 지원금·혜택·행사";
       eyebrow = "SEOUL 25 DISTRICTS · " + dmeta.name;
-      desc = dmeta.name + " 공지·행사·육아·보조금24 혜택을 한곳에서 찾고 지도로 확인하세요.";
       title = heading + " — " + dmeta.name + "청·보건소·육아지원센터·서울시·보조금24 | notice.mohading.com";
-      metaDesc = dmeta.name + "청·보건소·육아종합지원센터와 서울시·탄생육아 몽땅정보통·보조금24의 공지·행사·육아·혜택을 한 곳에서 모아 봅니다.";
+      metaDesc = "신청 안 하면 못 받는 " + dmeta.name + " 지원금·혜택·행사와 " + dmeta.name + "청·보건소·육아종합지원센터·서울시·탄생육아 몽땅정보통·보조금24 혜택을 한 곳에서 모아 봅니다.";
       var own = state.districtData && state.districtData.total != null ? state.districtData.total : 0;
       var commonCount = (state.commonIncluded && state.common && state.common.total != null) ? state.common.total : 0;
       els.scopeNote.textContent = dmeta.name + " " + own + "건" +
@@ -1357,7 +1454,6 @@
     if (!heading) return;
     els.pageHeading.textContent = heading;
     els.headEyebrow.textContent = eyebrow;
-    els.headDesc.textContent = desc;
     document.title = title;
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute("content", metaDesc);
