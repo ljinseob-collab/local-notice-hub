@@ -64,11 +64,6 @@
   </div>
 
   <section id="benefitView" role="tabpanel" aria-labelledby="tabBenefit">
-    <div class="missed-bar">
-      <p class="missed-title" aria-label="조건에 맞는 혜택 건수"><strong id="missedCount">–</strong>건</p>
-      <button type="button" id="benefitReset" class="reset-link" hidden>↺ 조건 초기화</button>
-    </div>
-
     <div class="bfilters" aria-label="원클릭 조건 필터">
       <div class="bf-row">
         <span class="bf-label" id="lifeLabel">생애주기</span>
@@ -81,6 +76,10 @@
       <div class="bf-row">
         <span class="bf-label" id="applyLabel">신청 방식</span>
         <div class="bf-chips" role="group" aria-labelledby="applyLabel" id="applyChips"></div>
+      </div>
+      <div class="bf-foot">
+        <p class="missed-title" aria-label="조건에 맞는 혜택 건수"><strong id="missedCount">–</strong>건</p>
+        <button type="button" id="benefitReset" class="reset-link" hidden>↺ 조건 초기화</button>
       </div>
     </div>
 
