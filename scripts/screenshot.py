@@ -215,7 +215,7 @@ async def run(url: str | None) -> None:
         health = await page.evaluate(
             """() => ({
               summary: document.getElementById('resultSummary').textContent,
-              allHealth: [...document.querySelectorAll('.notice-card .badge:first-child')].every(b => b.textContent === '강남구 보건소'),
+              allHealth: [...document.querySelectorAll('.notice-card')].every(c => { const bs = [...c.querySelectorAll('.card-top .badge')].filter(b => !/ev-(dl|new)/.test(b.className)); return bs[0] && bs[0].textContent === '강남구 보건소'; }),
               cards: document.querySelectorAll('.notice-card').length
             })"""
         )
@@ -228,7 +228,7 @@ async def run(url: str | None) -> None:
         fam = await page.evaluate(
             """() => ({
               summary: document.getElementById('resultSummary').textContent,
-              allFamily: [...document.querySelectorAll('.notice-card .badge:first-child')].every(b => b.textContent === '강남구 가족센터'),
+              allFamily: [...document.querySelectorAll('.notice-card')].every(c => { const bs = [...c.querySelectorAll('.card-top .badge')].filter(b => !/ev-(dl|new)/.test(b.className)); return bs[0] && bs[0].textContent === '강남구 가족센터'; }),
               banner: document.getElementById('bannerName').textContent,
               cards: document.querySelectorAll('.notice-card').length
             })"""
@@ -278,7 +278,7 @@ async def run(url: str | None) -> None:
         care = await page.evaluate(
             """() => ({
               summary: document.getElementById('resultSummary').textContent,
-              allCare: [...document.querySelectorAll('.notice-card .badge:nth-child(2)')].every(b => b.textContent === '육아·보건')
+              allCare: [...document.querySelectorAll('.notice-card')].every(c => { const bs = [...c.querySelectorAll('.card-top .badge')].filter(b => !/ev-(dl|new)/.test(b.className)); return bs[1] && bs[1].textContent === '육아·보건'; })
             })"""
         )
         print("[PC] 육아·보건 필터:", care)

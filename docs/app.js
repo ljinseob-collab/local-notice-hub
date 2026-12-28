@@ -60,8 +60,6 @@
     locateBtn: document.getElementById("locateBtn"),
     pageHeading: document.getElementById("pageHeading"),
     headEyebrow: document.getElementById("headEyebrow"),
-    headDesc: document.getElementById("headDesc"),
-    subtitleCount: document.getElementById("subtitleCount"),
     scopeNote: document.getElementById("scopeNote"),
     districtSelect: document.getElementById("districtSelect"),
     districtHint: document.getElementById("districtHint"),
@@ -96,7 +94,6 @@
     benefitView: document.getElementById("benefitView"),
     newsView: document.getElementById("newsView"),
     missedCount: document.getElementById("missedCount"),
-    missedSub: document.getElementById("missedSub"),
     benefitReset: document.getElementById("benefitReset"),
     lifeChips: document.getElementById("lifeChips"),
     condChips: document.getElementById("condChips"),
@@ -294,11 +291,9 @@
     return source;
   }
 
-  // 선택한 자치구가 실제로 수집하는 게시판 종류만 골라 중립 안내 문구를 만든다
-  function districtBoardSummary(d) {
-    if (!d) return "";
-    var srcs = (d.sources && d.sources.length) ? d.sources : Object.keys((d.counts && d.counts.bySource) || {});
-    var joined = " " + srcs.join(" ") + " ";
+  // 출처 이름 목록에서 실제로 수집된 게시판 종류만 골라 중립 이름으로 묶는다(동 이름은 노출하지 않는다)
+  function districtBoardKinds(srcs) {
+    var joined = " " + (srcs || []).join(" ") + " ";
     var parts = [];
     if (joined.indexOf("구청") !== -1) parts.push("구청");
     if (joined.indexOf("보건소") !== -1) parts.push("보건소");
@@ -306,11 +301,34 @@
     if (joined.indexOf("육아종합지원센터") !== -1) parts.push("육아종합지원센터");
     if (joined.indexOf("가족센터") !== -1) parts.push("가족센터");
     if (joined.indexOf("도서관") !== -1) parts.push("도서관");
-    return parts.join("·");
+    return parts;
+  }
+
+  function districtSourceNames(d) {
+    if (!d) return [];
+    return (d.sources && d.sources.length) ? d.sources : Object.keys((d.counts && d.counts.bySource) || {});
+  }
+
+  // 선택한 자치구가 실제로 수집하는 게시판 종류만 골라 안내 문구를 만든다
+  function districtBoardSummary(d) {
+    if (!d) return "";
+    return districtBoardKinds(districtSourceNames(d)).join("·");
+  }
+
+  // 서울 전체: 25개 구 색인에 실제로 잡힌 게시판 종류의 합집합
+  function allDistrictsBoardSummary() {
+    var srcs = [];
+    ((state.index && state.index.districts) || []).forEach(function (d) {
+      districtSourceNames(d).forEach(function (s) { srcs.push(s); });
+    });
+    return districtBoardKinds(srcs).join("·");
   }
 
   function districtHintText(slug, dmeta) {
-    if (slug === "all" || !dmeta) return "서울 25개 자치구 전체 · 구청·보건소·육아종합지원센터";
+    if (slug === "all" || !dmeta) {
+      var allBoards = allDistrictsBoardSummary();
+      return "서울 25개 자치구 전체" + (allBoards ? " · " + allBoards : "");
+    }
     var boards = districtBoardSummary(dmeta);
     return dmeta.name + (boards ? " · " + boards : "");
   }
@@ -637,21 +655,17 @@
 
   function benefitCardHtml(n) {
     var b = n.benefit;
-    // 한 카드 최대 3개 배지 — 우선순위: 마감 D-N → NEW → 금액 → 신청 방식 → 자격
-    var slots = [];
+    // 배지 자리(2026-12-28) — 왼쪽 묶음: 자격 배지 + 7일 배지(NEW·마감 D-N)를 오른쪽에 나란히, 최대 3개
+    // (기존에는 7일 배지가 3개 한도를 먼저 차지해 자격 배지가 사라졌다 → 자격 배지를 먼저 채우고 7일 배지를 뒤에 붙인다)
+    // 오른쪽: 신청 방식 배지 / 금색 박스: 금액 배지(자격·금액·신청 방식은 7일 배지와 무관하게 항상 표시)
+    var leftParts = [];
+    if (b.qualBadge) leftParts.push('<span class="b qual">' + escapeHtml(b.qualBadge) + "</span>");
     eventBadges(n).forEach(function (e) {
-      slots.push({ type: "ev", html: '<span class="b ev-' + e.kind + (e.d0 ? " d0" : "") + '">' + escapeHtml(e.text) + "</span>" });
+      leftParts.push('<span class="b ev-' + e.kind + (e.d0 ? " d0" : "") + '">' + escapeHtml(e.text) + "</span>");
     });
-    if (b.benefitBadge) slots.push({ type: "money", html: '<span class="b money">' + escapeHtml(b.benefitBadge) + "</span>" });
-    var applyHtml = applyBadgeHtml(b.apply);
-    if (applyHtml) slots.push({ type: "apply", html: applyHtml });
-    if (b.qualBadge) slots.push({ type: "qual", html: '<span class="b qual">' + escapeHtml(b.qualBadge) + "</span>" });
-    var leftHtml = "", moneyHtml = "", applyUsed = "";
-    slots.slice(0, MAX_CARD_BADGES).forEach(function (s) {
-      if (s.type === "money") moneyHtml += s.html;
-      else if (s.type === "apply") applyUsed += s.html;
-      else leftHtml += s.html;
-    });
+    var leftHtml = leftParts.slice(0, MAX_CARD_BADGES).join("");
+    var moneyHtml = b.benefitBadge ? '<span class="b money">' + escapeHtml(b.benefitBadge) + "</span>" : "";
+    var applyUsed = applyBadgeHtml(b.apply);
     var headline = b.headline || b.benefitBadge || "";
     return '<li class="bcard" data-id="' + escapeHtml(n.id) + '">' +
       '<div class="bcard-top">' +
@@ -689,10 +703,6 @@
     renderBenefitChips();
     var list = benefitList();
     els.missedCount.textContent = String(list.length);
-    if (els.missedSub) {
-      els.missedSub.textContent = "지금 고른 조건: 생애주기 " + state.life + " · 조건 " + state.cond + " · 신청 " + state.apply +
-        " — 선택한 조건은 이 브라우저에 저장돼요";
-    }
     var isDefault = state.life === B_DEFAULT.life && state.cond === B_DEFAULT.cond && state.apply === B_DEFAULT.apply;
     if (els.benefitReset) els.benefitReset.hidden = isDefault;
 
@@ -1435,15 +1445,6 @@
     var total = state.data.notices.length;
     els.updatedAt.textContent = formatGeneratedAt(state.data.generatedAt || state.index.generatedAt);
     els.totalCount.textContent = String(total);
-
-    // 부제: '신청 안 하면 못 받는 서울 25개 구' + 서울 25개 구 전체 라이브 건수(자치구 자체 합 + 공통)
-    if (els.subtitleCount && state.index) {
-      var siteTotal = (state.index.common && state.index.common.total != null ? state.index.common.total : 0);
-      state.index.districts.forEach(function (d) {
-        siteTotal += (d.counts && d.counts.own != null) ? d.counts.own : 0;
-      });
-      els.subtitleCount.textContent = siteTotal.toLocaleString("ko-KR") + "건";
-    }
 
     // 제목: 기본 '/'·서울 전체 = '우리 동네 지원금·혜택·행사', 특정 구 직접 선택 = '{구이름} 지원금·혜택·행사'
     var siteHeading = "우리 동네 지원금·혜택·행사";

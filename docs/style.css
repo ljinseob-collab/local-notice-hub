@@ -908,7 +908,6 @@ main { padding-top: 12px; }
 }
 .missed-title { margin: 0; font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; }
 .missed-title strong { font-size: 22px; line-height: 1; color: var(--accent-dark); margin: 0 2px; font-variant-numeric: tabular-nums; }
-.missed-sub { margin: 3px 0 0; font-size: 11.5px; color: var(--sub); line-height: 1.4; }
 .reset-link {
   border: 1px solid #bcd0f2; background: #fff; color: var(--accent-dark);
   border-radius: 999px; padding: 5px 10px; font-size: 11.5px; font-weight: 700; white-space: nowrap;
@@ -935,8 +934,6 @@ main { padding-top: 12px; }
 .bf-chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
 .bf-chip[data-value="전체"].active,
 .bf-chip[data-value="누구나"].active { background: var(--accent-dark); border-color: var(--accent-dark); }
-.bf-hint { margin: 8px 0 0; font-size: 11px; color: var(--muted); line-height: 1.45; }
-.bf-hint b { color: #44506a; font-weight: 700; }
 
 /* 혜택 카드 */
 .bcards {
@@ -951,7 +948,8 @@ main { padding-top: 12px; }
   display: flex; flex-direction: column; gap: 7px; min-width: 0;
 }
 .bcard-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
-.bbadges { display: flex; flex-wrap: wrap; gap: 5px; min-width: 0; }
+/* 자격 배지 + 7일 배지(NEW·마감 D-N)를 나란히 — 넘치면 다음 줄로 줄바꿈 */
+.bbadges { display: flex; flex: 1 1 auto; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
 .b { display: inline-block; border-radius: 999px; padding: 3px 8px; font-size: 11px; font-weight: 800; line-height: 1.3; }
 .b.money { background: #fff2cc; color: #7a4b00; border: 1px solid #efd08a; white-space: nowrap; }
 .b.qual { background: #eef2f7; color: #44506a; white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
@@ -1026,15 +1024,12 @@ main { padding-top: 12px; }
   .missed-bar { padding: 8px 11px; }
   .missed-title { font-size: 13.5px; }
   .missed-title strong { font-size: 20px; }
-  .missed-sub { font-size: 11px; }
   .bfilters { padding: 9px 10px; margin-top: 8px; }
   .bf-row { gap: 6px; }
   .bf-row + .bf-row { margin-top: 6px; padding-top: 6px; }
   .bf-label { flex: 0 0 52px; padding-top: 4px; font-size: 10.5px; }
   .bf-chips { gap: 5px; }
   .bf-chip { padding: 4px 9px; font-size: 11.5px; }
-  .bf-hint { font-size: 10.5px; margin-top: 6px; }
-  .hint-extra { display: none; }
   .bcards { margin-top: 8px; gap: 8px; }
   .bcard { padding: 11px 12px; }
   .btitle { font-size: 16px; }

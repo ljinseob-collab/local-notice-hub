@@ -194,7 +194,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
             """() => ({
               summary: document.getElementById('resultSummary').textContent,
               cards: document.querySelectorAll('.notice-card').length,
-              allGov: [...document.querySelectorAll('.notice-card .badge:first-child')].every(b => b.textContent === '보조금24'),
+              allGov: [...document.querySelectorAll('.notice-card')].every(c => { const bs = [...c.querySelectorAll('.card-top .badge')].filter(b => !/ev-(dl|new)/.test(b.className)); return bs[0] && bs[0].textContent === '보조금24'; }),
               banner: document.getElementById('bannerName').textContent,
               bannerHidden: document.getElementById('agencyBanner').hidden
             })"""
