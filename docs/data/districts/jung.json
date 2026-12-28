@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:53:23+09:00",
+ "generatedAt": "2026-12-28T11:14:47+09:00",
  "scope": "jung",
  "name": "중구",
  "code": "11140",
@@ -21,8 +21,8 @@
   "보조금24": 26
  },
  "latest": {
-  "중구청": "2026-12-24",
-  "중구 보건소": "2026-12-23",
+  "중구청": "2026-12-28",
+  "중구 보건소": "2026-12-28",
   "보조금24": "2026-12-28"
  },
  "categoryCounts": {
@@ -89,6 +89,39 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-jung-hc-149999",
+   "title": "2027년 금연상담사(기간제근로자) 채용 공고",
+   "source": "중구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149999",
+   "summary": "",
+   "office": "중구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-jung-gu-1499996330",
+   "title": "2027년 금연상담사(기간제근로자) 채용 공고",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1499996330",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-jung-gu-1499984041",
+   "title": "장애인전용주차구역 위반차량 과태료 통지서 및 고지서 공시송달 공고",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1499984041",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
   {
    "id": "sl-jung-gu-1499807118",
    "title": "2027년 중구광장 발간업체 선정을 위한 제안서 평가위원회 개최결과 공개",
@@ -343,28 +376,6 @@
    "category": "육아·보건"
   },
   {
-   "id": "sl-jung-gu-1497969305",
-   "title": "2026년도 사회복지법인 및 사회복지시설 예산서 공개",
-   "source": "중구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-17",
-   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1497969305",
-   "summary": "",
-   "office": "중구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-jung-gu-1497828521",
-   "title": "2026년도 국민권익위원회 주관 공공기관 종합청렴도 평가 결과 공개",
-   "source": "중구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-17",
-   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1497828521",
-   "summary": "",
-   "office": "중구청",
-   "category": "공지"
-  },
-  {
    "id": "sl-jung-hc-149698",
    "title": "건강증진프로그램(근력운동) 참여자 모집합니다.",
    "source": "중구 보건소",
@@ -414,7 +425,7 @@
    "source": "중구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-12-01",
-   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=&cid=149350",
+   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=149350",
    "summary": "",
    "office": "중구 보건소",
    "category": "육아·보건"
@@ -514,17 +525,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-11-13",
    "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=148948",
-   "summary": "",
-   "office": "중구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-jung-hc-148744",
-   "title": "[2026 건강나눔 릴레이 특강] 네 번째이자 마지막, 건강한 노화 이야기",
-   "source": "중구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-05",
-   "url": "https://www.junggu.seoul.kr/health/content.do?cmsid=15750&sf_dept=30101590000&so_dept=OR&mode=view&page=2&cid=148744",
    "summary": "",
    "office": "중구 보건소",
    "category": "육아·보건"

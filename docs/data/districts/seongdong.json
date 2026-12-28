@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:53:23+09:00",
+ "generatedAt": "2026-12-28T11:14:47+09:00",
  "scope": "seongdong",
  "name": "성동구",
  "code": "11200",
@@ -22,14 +22,14 @@
  },
  "latest": {
   "성동구청": "2026-12-27",
-  "성동구 보건소": "2026-12-24",
+  "성동구 보건소": "2026-12-28",
   "보조금24": "2026-12-28"
  },
  "categoryCounts": {
   "공지": 12,
-  "행사·이벤트": 10,
+  "행사·이벤트": 9,
   "혜택·지원": 39,
-  "육아·보건": 19
+  "육아·보건": 20
  },
  "windowDays": 180,
  "agencies": [
@@ -94,6 +94,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seongdong-hc-364561",
+   "title": "성동구보건소 재택의료센터 기간제근로자(물리·작업치료사) 채용 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364561&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-hc-364560",
+   "title": "성동구보건소 재택의료센터 기간제근로자(간호사) 채용 공고",
+   "source": "성동구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364560&&pageUnit=10&key=2422&pageIndex=1",
+   "summary": "",
+   "office": "성동구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "sl-seongdong-gu-364551",
    "title": "[성동 푸르미 재활용정거장 미운영 안내 （2026. 12. 27. 일요일）]",
@@ -408,7 +430,7 @@
    "source": "성동구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-12-14",
-   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364221&&pageUnit=10&key=2422&pageIndex=1",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364221&&pageUnit=10&key=2422&pageIndex=2",
    "summary": "",
    "office": "성동구 보건소",
    "category": "육아·보건"
@@ -419,7 +441,7 @@
    "source": "성동구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-12-10",
-   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364029&&pageUnit=10&key=2422&pageIndex=1",
+   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=364029&&pageUnit=10&key=2422&pageIndex=2",
    "summary": "",
    "office": "성동구 보건소",
    "category": "육아·보건"
@@ -508,28 +530,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-11-27",
    "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363568&&pageUnit=10&key=2422&pageIndex=2",
-   "summary": "",
-   "office": "성동구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-seongdong-hc-363471",
-   "title": "2026년 세계에이즈의 날 기념 에이즈 예방 캠페인 실시 안내",
-   "source": "성동구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-25",
-   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363471&&pageUnit=10&key=2422&pageIndex=2",
-   "summary": "",
-   "office": "성동구 보건소",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-seongdong-hc-363414",
-   "title": "서울특별시 성동구 지방시간선택제임기제공무원 마급(영양사) 최종합격자 공고",
-   "source": "성동구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-24",
-   "url": "https://www.sd.go.kr/health/selectBbsNttView.do?bbsNo=256&nttNo=363414&&pageUnit=10&key=2422&pageIndex=2",
    "summary": "",
    "office": "성동구 보건소",
    "category": "육아·보건"

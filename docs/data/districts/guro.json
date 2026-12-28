@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:53:23+09:00",
+ "generatedAt": "2026-12-28T11:14:47+09:00",
  "scope": "guro",
  "name": "구로구",
  "code": "11530",
@@ -23,7 +23,7 @@
   "보조금24": 45
  },
  "latest": {
-  "구로구청": "2026-12-24",
+  "구로구청": "2026-12-28",
   "구로구 보건소": "2026-12-17",
   "구로구육아종합지원센터": "2026-11-16",
   "보조금24": "2026-12-28"
@@ -95,6 +95,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-guro-gu-243208",
+   "title": "구로종합사회복지관 직원(조리사) 채용 긴급공고",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243208&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243207",
+   "title": "환경영향평가대상사업 준공통보서 게시(구로동 584-12, 대륭포스트9차)",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243207&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
   {
    "id": "sl-guro-gu-243191",
    "title": "[직장인 레슬링(남)] 2027년 1분기(1~3월) 생활체육교실 수강생 추가 모집 (선착순 모집)",
@@ -189,7 +211,7 @@
    "source": "구로구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-22",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243106&&pageUnit=10&key=1790&pageIndex=1",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243106&&pageUnit=10&key=1790&pageIndex=2",
    "summary": "",
    "office": "구로구청",
    "category": "혜택·지원"
@@ -200,7 +222,7 @@
    "source": "구로구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-22",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243105&&pageUnit=10&key=1790&pageIndex=1",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243105&&pageUnit=10&key=1790&pageIndex=2",
    "summary": "",
    "office": "구로구청",
    "category": "공지"
@@ -313,28 +335,6 @@
    "url": "https://www.guro.go.kr/health/selectBbsNttView.do?bbsNo=578&nttNo=242966&&pageUnit=10&key=1304&pageIndex=1",
    "summary": "",
    "office": "구로구 보건소",
-   "category": "공지"
-  },
-  {
-   "id": "sl-guro-gu-242975",
-   "title": "난방에너지 절감 시민 실천 안내",
-   "source": "구로구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=242975&&pageUnit=10&key=1790&pageIndex=2",
-   "summary": "",
-   "office": "구로구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-guro-gu-242972",
-   "title": "제안서 평가 결과 공개(2027년 구로구 정보화교육 운영)",
-   "source": "구로구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=242972&&pageUnit=10&key=1790&pageIndex=2",
-   "summary": "",
-   "office": "구로구청",
    "category": "공지"
   },
   {

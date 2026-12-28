@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:53:23+09:00",
+ "generatedAt": "2026-12-28T11:14:47+09:00",
  "scope": "dongjak",
  "name": "동작구",
  "code": "11590",
@@ -21,7 +21,7 @@
   "보조금24": 51
  },
  "latest": {
-  "동작구청": "2026-12-24",
+  "동작구청": "2026-12-28",
   "동작구 보건소": "2026-12-24",
   "보조금24": "2026-12-28"
  },
@@ -92,6 +92,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-dongjak-gu-10759625",
+   "title": "서울시 전역 아파트 토지거래허가구역 재지정 공고",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759625&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dongjak-gu-10759624",
+   "title": "토지거래허가구역 재지정 및 해제 공고(흑석동, 상도동, 사당동)",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759624&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "공지"
+  },
   {
    "id": "sl-dongjak-hc-10759589",
    "title": "동작구 금연구역 현황(2026.12.24.기준)",
@@ -208,7 +230,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-17",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759076&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759076&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "혜택·지원"
@@ -230,7 +252,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-16",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759062&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759062&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "공지"
@@ -330,28 +352,6 @@
    "subSource": "새소식",
    "publishedAt": "2026-12-11",
    "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10758578&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongjak-gu-10758557",
-   "title": "2027. 1~2월 노량진 축구장 추첨단체 당첨 현황 안내",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10758557&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongjak-gu-10758556",
-   "title": "크리스마스 전날(12.24. 목요일) 생활폐기물 수거 중지 안내",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10758556&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "공지"

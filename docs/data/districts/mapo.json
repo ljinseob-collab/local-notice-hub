@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:53:23+09:00",
+ "generatedAt": "2026-12-28T11:14:47+09:00",
  "scope": "mapo",
  "name": "마포구",
  "code": "11440",
@@ -22,7 +22,7 @@
  },
  "latest": {
   "마포구청": "2026-12-24",
-  "마포구 보건소": "2026-12-24",
+  "마포구 보건소": "2026-12-28",
   "보조금24": "2026-12-28"
  },
  "categoryCounts": {
@@ -94,6 +94,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-mapo-hc-8366",
+   "title": "2027년 건강돌봄센터 기간제근로자 채용 최종 합격자 발표",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8366?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "sl-mapo-hc-8364",
    "title": "2027년 마포건강관리센터 기간제근로자 채용 계획 재공고",
@@ -353,7 +364,7 @@
    "source": "마포구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-12-11",
-   "url": "https://www.mapo.go.kr/site/health/board/notice/8352?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8352?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
    "summary": "",
    "office": "마포구 보건소",
    "category": "육아·보건"
@@ -511,17 +522,6 @@
    "summary": "",
    "office": "마포구청",
    "category": "공지"
-  },
-  {
-   "id": "sl-mapo-hc-8340",
-   "title": "2027년 국가예방접종사업 기간제근로자(간호사) 채용 공고",
-   "source": "마포구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-02",
-   "url": "https://www.mapo.go.kr/site/health/board/notice/8340?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
-   "summary": "",
-   "office": "마포구 보건소",
-   "category": "육아·보건"
   },
   {
    "id": "sl-mapo-gu-279512",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:53:23+09:00",
+ "generatedAt": "2026-12-28T11:14:47+09:00",
  "scope": "gwanak",
  "name": "관악구",
  "code": "11620",
@@ -23,7 +23,7 @@
   "보조금24": 30
  },
  "latest": {
-  "관악구청": "2026-12-24",
+  "관악구청": "2026-12-28",
   "관악구 보건소": "2026-12-23",
   "관악구육아종합지원센터": "2026-12-24",
   "보조금24": "2026-12-28"
@@ -98,6 +98,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gwanak-gu-219776",
+   "title": "토지거래허가구역 재지정 공고문 게시",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=219776",
+   "summary": "",
+   "office": "관악구청",
+   "category": "공지"
+  },
   {
    "id": "sl-gwanak-gu-219716",
    "title": "『관악S밸리 특정개발진흥지구 지정 및 지구단위계획 수립 용역』제안서 평가결과",
@@ -1138,17 +1149,6 @@
    "summary": "걱정에서 안심으로, 믿고 맡기는 시간제보육 출처: 한국보육진흥원",
    "office": "관악구육아종합지원센터",
    "agencyId": "gwanak-childcare-center"
-  },
-  {
-   "id": "sl-gwanak-gu-212722",
-   "title": "2026년 성범죄 경력자 취업 점검.확인결과 공개(문화유통업소)",
-   "source": "관악구청",
-   "subSource": "관악소식",
-   "publishedAt": "2026-11-03",
-   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=212722",
-   "summary": "",
-   "office": "관악구청",
-   "category": "공지"
   },
   {
    "id": "seoulapi-gwanakedunewslist-212620",

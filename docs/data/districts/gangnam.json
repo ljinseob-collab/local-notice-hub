@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:53:23+09:00",
+ "generatedAt": "2026-12-28T11:14:47+09:00",
  "scope": "gangnam",
  "name": "강남구",
  "code": "11680",
@@ -29,19 +29,19 @@
   "보조금24": 18
  },
  "latest": {
-  "강남구청": "2026-12-24",
-  "강남구 보건소": "2026-12-23",
-  "개포동 주민센터": "2026-12-25",
+  "강남구청": "2026-12-28",
+  "강남구 보건소": "2026-12-28",
+  "개포동 주민센터": "2026-12-28",
   "강남구육아종합지원센터": "2026-10-22",
   "강남구 가족센터": "2026-12-22",
   "개포도서관": "2026-12-27",
   "보조금24": "2026-12-28"
  },
  "categoryCounts": {
-  "공지": 66,
+  "공지": 65,
   "행사·이벤트": 50,
   "혜택·지원": 60,
-  "육아·보건": 78
+  "육아·보건": 79
  },
  "windowDays": 180,
  "agencies": [
@@ -232,6 +232,52 @@
  ],
  "notices": [
   {
+   "id": "hc-1076774",
+   "title": "마약류 의약품 DUR 확인 의무화 제도 시행 안내(2026. 12. 24. 시행)",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-28",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076774/view.do?pgno=1",
+   "summary": "의료용 마약류의 오남용을 예방하고 환자의 안전한 의약품 사용을 지원하기 위해 「의료법」 제18조의2에 따라 2026. 12. 24.(목)부터 「마약류 의약품 DUR 확인 의무화 제도」가 시행되었습니다. 관내 의료기관의 의사·치과의사께서는 마약 또는 향정신성의약품을…",
+   "office": "강남구 보건소",
+   "target": "의약품: 마약 및 향정신성의약품 (경구제, 주사제, 패취제 등 모든 제형)"
+  },
+  {
+   "id": "gp3-1110860",
+   "title": "2027 강남구 해맞이 축제",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110860/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
+   "id": "gp3-1110859",
+   "title": "일시적 2주택 처분기한 안내 (부동산 취득세)",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110859/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
+   "id": "gnn-1076774",
+   "title": "마약류 의약품 DUR 확인 의무화 제도 시행 안내(2026. 12. 24. 시행)",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "육아·보건",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076774/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "의료용 마약류의 오남용을 예방하고 환자의 안전한 의약품 사용을 지원하기 위해 「의료법」 제18조의2에 따라 2026. 12. 24.(목)부터 「마약류 의약품 DUR 확인 의무화 제도」가 시행되었습니다. 관내 의료기관의 의사·치과의사께서는 마약 또는 향정신성의약품을…",
+   "office": "강남구청 의약과",
+   "target": "의약품: 마약 및 향정신성의약품 (경구제, 주사제, 패취제 등 모든 제형)"
+  },
+  {
    "id": "gaepo-lib-1763429",
    "title": "2026년 개포도서관 온라인 소식지 겨울호(Vol.59) 발간 안내 새글",
    "source": "개포도서관",
@@ -307,6 +353,17 @@
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110817/view.do?office=3220057&mid=MC011301&pgno=1",
    "summary": "",
    "office": "개포1동 주민센터"
+  },
+  {
+   "id": "gnn-1076775",
+   "title": "2026년 제6회 강남구 도시·건축공동위원회 분과위원회 개최결과",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076775/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "○ 도시·건축공동위원회 분과위원회 개최 결과 - 일 시: 2026. 12. 17.(목) - 안 건: 7건(심의 6, 자문 1) - 개 최 결 과: 붙임 파일 참조",
+   "office": "강남구청 도시계획과"
   },
   {
    "id": "gnn-1076773",
@@ -982,7 +1039,7 @@
    "subSource": "보건소 공지",
    "category": "육아·보건",
    "publishedAt": "2026-12-02",
-   "url": "https://health.gangnam.go.kr/web/community/notice/1076749/view.do?pgno=1",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076749/view.do?pgno=2",
    "summary": "[비만치료제, 전문의약품입니다] GLP-1 계열 비만치료제는 다이어트 보조제가 아닌 전문의약품으로, 반드시 의사의 처방을 받아 사용해야 합니다. [비만치료제, 누가 사용할 수 있나요?] - 성인: 초기 체질량지수(BMI)가 30 kg/㎡ 이상이거나, BMI 27…",
    "office": "강남구 보건소"
   },
@@ -1402,26 +1459,6 @@
    "office": "개포4동 주민센터"
   },
   {
-   "id": "gnn-1076738",
-   "title": "폐배터리 수거함 관리방법 안내",
-   "source": "강남구청",
-   "subSource": "공지사항",
-   "category": "공지",
-   "publishedAt": "2026-11-20",
-   "url": "https://www.gangnam.go.kr/board/B_000001/1076738/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "office": "강남구청 자원순환과"
-  },
-  {
-   "id": "gnn-1076737",
-   "title": "2차전지는 폐배터리 수거함에 안전하게 버려요!!",
-   "source": "강남구청",
-   "subSource": "공지사항",
-   "category": "공지",
-   "publishedAt": "2026-11-20",
-   "url": "https://www.gangnam.go.kr/board/B_000001/1076737/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "office": "강남구청 자원순환과"
-  },
-  {
    "id": "fam-p-1495",
    "title": "[공동육아나눔터 개포점] 12월 상시프로그램 모모요리-크리스마스 머핀만들기",
    "source": "강남구 가족센터",
@@ -1615,7 +1652,7 @@
    "subSource": "개포3동",
    "category": "공지",
    "publishedAt": "2026-11-16",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110353/view.do?office=3220272&mid=MC211301&pgno=1",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110353/view.do?office=3220272&mid=MC211301&pgno=2",
    "summary": "",
    "office": "개포3동 주민센터"
   },
@@ -1626,7 +1663,7 @@
    "subSource": "개포3동",
    "category": "혜택·지원",
    "publishedAt": "2026-11-16",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110352/view.do?office=3220272&mid=MC211301&pgno=1",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110352/view.do?office=3220272&mid=MC211301&pgno=2",
    "summary": "",
    "office": "개포3동 주민센터"
   },
@@ -1989,17 +2026,6 @@
    "summary": "추운 겨울 바람이 드는 11월, 가족과 함께 맛있는 간식을 만들면서 가족사랑을 실천할 강남구 거주 및 생활권 가족들을 모집합니다! ★ 신청링크 : https://forms.gle/fqWn2ahLtEo47be9A ★ 문의. 070-7458-2243 가족교육팀",
    "office": "강남구 가족센터 가족교육팀",
    "apply_url": "https://forms.gle/fqWn2ahLtEo47be9A"
-  },
-  {
-   "id": "hc-1076706",
-   "title": "2026년 의원급 의료기관(의원,치과의원,한의원) 감염관리 실태조사 실시 안내",
-   "source": "강남구 보건소",
-   "subSource": "보건소 공지",
-   "category": "육아·보건",
-   "publishedAt": "2026-10-27",
-   "url": "https://health.gangnam.go.kr/web/community/notice/1076706/view.do?pgno=2",
-   "summary": "* 질병관리청에서 '2026 년 의원급 의료기관 ( 의원 , 치과의원 , 한의원 ) 감염관리 실태조사 ' 를 다음과 같이 실시할 예정이오니 참고하시기 바랍니다 . □ 목적 ○ 의원급 의료기관의 감염관리 현황 및 장애요인을 파악하여 의료관련감염 예방 · 관리와 감염관리…",
-   "office": "강남구 보건소"
   },
   {
    "id": "fam-p-1482",
@@ -2427,17 +2453,6 @@
    "office": "개포도서관 정보자료과"
   },
   {
-   "id": "gp3-1109448",
-   "title": "추석명절 재활용품 분리배출 생활실천 이벤트 안내",
-   "source": "개포동 주민센터",
-   "subSource": "개포3동",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-09-21",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1109448/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": "",
-   "office": "개포3동 주민센터"
-  },
-  {
    "id": "fam-n-3301",
    "title": "강남구가족센터 놀이치료사(비상근) 채용공고 최종합격자 발표",
    "source": "강남구 가족센터",
@@ -2458,17 +2473,6 @@
    "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3300/view.do?mid=gngfamily_notice&pgno=2",
    "summary": "강남구가족센터 공동육아나눔터 보조인력 긴급 채용 최종 합격자 발표 강남구가족센터 공동육아나눔터 보조직원 채용에 관심을 가져주시고 , 참여해 주신 모든 분들께 진심으로 감사드리며 아래와 같이 최종합격자를 발표합니다 . [ 채용결과 ] 최종합격자명 ( 휴대전화 뒷번호 )…",
    "office": "강남구 가족센터"
-  },
-  {
-   "id": "gp3-1110682",
-   "title": "10월 자전거 이동수리센터 순회일정 알림",
-   "source": "개포동 주민센터",
-   "subSource": "개포3동",
-   "category": "공지",
-   "publishedAt": "2026-09-17",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110682/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": "",
-   "office": "개포3동 주민센터"
   },
   {
    "id": "gncare-5BA78E3411BF2015E063A6022162F568",
