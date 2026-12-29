@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:26:12+09:00",
+ "generatedAt": "2026-12-29T10:36:14+09:00",
  "scope": "gwanak",
  "name": "관악구",
  "code": "11620",
@@ -25,15 +25,15 @@
   "보조금24": 30
  },
  "latest": {
-  "관악구청": "2026-12-28",
+  "관악구청": "2026-12-29",
   "관악구 보건소": "2026-12-23",
   "관악구 주민센터": "2026-12-24",
   "관악구육아종합지원센터": "2026-12-24",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 42,
-  "행사·이벤트": 27,
+  "공지": 41,
+  "행사·이벤트": 28,
   "혜택·지원": 34,
   "육아·보건": 91
  },
@@ -101,6 +101,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gwanak-gu-219802",
+   "title": "탄소중립 녹색생활 실천 이벤트 지급 완료 안내",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=219802",
+   "summary": "",
+   "office": "관악구청",
+   "category": "행사·이벤트"
+  },
   {
    "id": "sl-gwanak-gu-219777",
    "title": "토지거래허가구역 재지정 공고문 게시",
@@ -1477,17 +1488,6 @@
    "summary": "1 관악구육아종합지원센터 직원 [ 서울형 키즈카페 돌봄요원 , 서울형 키즈카페 안전관리요원 , 운영요원 ] 모집 공고 관악구육아종합지원센터에서는 보육정책의 전달체계로서 영유아보육에 대한 제반 정보 제공과 다양한 보육사업을 추진하기 위해 직원 ( 서울형 키즈카페…",
    "office": "관악구육아종합지원센터",
    "agencyId": "gwanak-childcare-center"
-  },
-  {
-   "id": "sl-gwanak-gu-212970",
-   "title": "2026. 10월 관악구 인구 및 세대 현황",
-   "source": "관악구청",
-   "subSource": "관악소식",
-   "publishedAt": "2026-11-06",
-   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=212970",
-   "summary": "",
-   "office": "관악구청",
-   "category": "공지"
   },
   {
    "id": "seoulapi-gwanakedunewslist-213408",
