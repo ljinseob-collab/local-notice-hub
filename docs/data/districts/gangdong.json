@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "gangdong",
  "name": "강동구",
  "code": "11740",
@@ -139,7 +139,6 @@
    "category": "공지",
    "publishedAt": "2026-12-28",
    "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1763499&manage_idx=52&menu_idx=25",
-   "summary": "",
    "office": "강동도서관"
   },
   {
@@ -384,8 +383,8 @@
    "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1761366&manage_idx=52&menu_idx=25",
    "summary": "2027년도 서울특별시교육청강동도서관 열람실 운영지원 인력 채용 공고 서울특별시교육청강동도서관의 2027년 도서관 열람실 운영지원 인력을 채용하고자 아래와 같이 공고합니다. 1. 채용인원: 총 1명 2. 계약기간: 2027. 1. 1. ~ 2027. 6. 30. ※…",
    "office": "강동도서관 행정지원과",
-   "period": "2026. 11.30.(월) ∼ 2026.12. 4.(금) 24:00까지 도착분에 한함 [5일 간]",
    "apply_method": "전자메일로 제출 서류 발송",
+   "period": "2026. 11.30.(월) ∼ 2026.12. 4.(금) 24:00까지 도착분에 한함 [5일 간]",
    "deadline": "2026-12-04"
   },
   {
@@ -429,7 +428,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-24",
    "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1761100&manage_idx=52&menu_idx=25",
-   "summary": "",
    "office": "강동도서관 문헌정보실"
   },
   {

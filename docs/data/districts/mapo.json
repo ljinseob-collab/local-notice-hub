@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "mapo",
  "name": "마포구",
  "code": "11440",
@@ -682,7 +682,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-12-02",
    "url": "https://ahyon.sen.go.kr/ahyon/board/view.do?board_idx=1761903&manage_idx=656&menu_idx=25",
-   "summary": "",
    "office": "마포아현분관 어린이실"
   },
   {
@@ -704,7 +703,6 @@
    "category": "공지",
    "publishedAt": "2026-11-30",
    "url": "https://ahyon.sen.go.kr/ahyon/board/view.do?board_idx=1761456&manage_idx=656&menu_idx=25",
-   "summary": "",
    "office": "마포아현분관 안내실"
   },
   {
@@ -715,7 +713,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-25",
    "url": "https://ahyon.sen.go.kr/ahyon/board/view.do?board_idx=1761184&manage_idx=656&menu_idx=25",
-   "summary": "",
    "office": "마포아현분관 사무실"
   },
   {
@@ -737,7 +734,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-20",
    "url": "https://ahyon.sen.go.kr/ahyon/board/view.do?board_idx=1760940&manage_idx=656&menu_idx=25",
-   "summary": "",
    "office": "마포아현분관 문헌정보실"
   },
   {
@@ -748,7 +744,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-20",
    "url": "https://ahyon.sen.go.kr/ahyon/board/view.do?board_idx=1760927&manage_idx=656&menu_idx=25",
-   "summary": "",
    "office": "마포아현분관 사무실"
   },
   {

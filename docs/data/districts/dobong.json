@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "dobong",
  "name": "도봉구",
  "code": "11320",
@@ -224,7 +224,6 @@
    "category": "공지",
    "publishedAt": "2026-12-21",
    "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1763050&manage_idx=530&menu_idx=25",
-   "summary": "",
    "office": "도봉도서관 종합자료실"
   },
   {
@@ -235,7 +234,6 @@
    "category": "공지",
    "publishedAt": "2026-12-18",
    "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1763011&manage_idx=530&menu_idx=25",
-   "summary": "",
    "office": "도봉도서관 정보자료과"
   },
   {
@@ -246,7 +244,6 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-18",
    "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1762994&manage_idx=530&menu_idx=25",
-   "summary": "",
    "office": "도봉도서관 정보자료과"
   },
   {
@@ -279,7 +276,6 @@
    "category": "공지",
    "publishedAt": "2026-12-17",
    "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1762742&manage_idx=530&menu_idx=25",
-   "summary": "",
    "office": "도봉도서관 종합자료실"
   },
   {
@@ -411,7 +407,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-12-08",
    "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1762197&manage_idx=530&menu_idx=25",
-   "summary": "",
    "office": "도봉도서관"
   },
   {
@@ -466,7 +461,6 @@
    "category": "공지",
    "publishedAt": "2026-12-01",
    "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1761848&manage_idx=530&menu_idx=25",
-   "summary": "",
    "office": "도봉도서관 종합자료실"
   },
   {

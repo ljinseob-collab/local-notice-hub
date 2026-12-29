@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "seongdong",
  "name": "성동구",
  "code": "11200",
- "total": 350,
+ "total": 311,
  "sources": [
   "성동구청",
   "성동구 보건소",
@@ -19,17 +19,17 @@
  "counts": {
   "성동구청": 20,
   "성동구 보건소": 20,
-  "성동구 주민센터": 270,
+  "성동구 주민센터": 231,
   "보조금24": 40
  },
  "latest": {
   "성동구청": "2026-12-28",
   "성동구 보건소": "2026-12-29",
-  "성동구 주민센터": "2026-12-28",
+  "성동구 주민센터": "2026-12-21",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 193,
+  "공지": 154,
   "행사·이벤트": 60,
   "혜택·지원": 70,
   "육아·보건": 27
@@ -142,18 +142,6 @@
    "category": "혜택·지원"
   },
   {
-   "id": "seoulapi-seongdongnewslist16-364574",
-   "title": "행당제1동 주민자치회 사무국 사무원 최종합격자 선정 공고",
-   "source": "성동구 주민센터",
-   "subSource": "행당제1동",
-   "category": "공지",
-   "publishedAt": "2026-12-28",
-   "url": "https://www.sd.go.kr/haengdang1/selectBbsNttView.do?key=2642&bbsNo=286&nttNo=364574",
-   "summary": "행당제1동 주민자치회 사무국 사무원 최종합격자 선정 공고",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "sl-seongdong-gu-364551",
    "title": "[성동 푸르미 재활용정거장 미운영 안내 （2026. 12. 27. 일요일）]",
    "source": "성동구청",
@@ -198,42 +186,6 @@
    "category": "공지"
   },
   {
-   "id": "seoulapi-seongdongnewslist16-364545",
-   "title": "행당제1동 주민자치회 사무국 사무원 채용 서류전형 결과 및 면접전형 안내 공고",
-   "source": "성동구 주민센터",
-   "subSource": "행당제1동",
-   "category": "공지",
-   "publishedAt": "2026-12-24",
-   "url": "https://www.sd.go.kr/haengdang1/selectBbsNttView.do?key=2642&bbsNo=286&nttNo=364545",
-   "summary": "행당제1동 주민자치회 사무국 사무원 채용 서류전형 결과 및 면접전형 안내 공고 게시합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist14-364521",
-   "title": "서울특별시 성동구 왕십리도선동 주민자치회 사무국 사무원 채용 최종합격자 발표",
-   "source": "성동구 주민센터",
-   "subSource": "용답동",
-   "category": "공지",
-   "publishedAt": "2026-12-24",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=364521",
-   "summary": "서울특별시 성동구 왕십리도선동 주민자치회 사무원 채용 최종 합격자를 붙임과 같이 공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist12-364521",
-   "title": "서울특별시 성동구 왕십리도선동 주민자치회 사무국 사무원 채용 최종합격자 발표",
-   "source": "성동구 주민센터",
-   "subSource": "왕십리도선동",
-   "category": "공지",
-   "publishedAt": "2026-12-24",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=364521",
-   "summary": "서울특별시 성동구 왕십리도선동 주민자치회 사무원 채용 최종 합격자를 붙임과 같이 공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "sl-seongdong-gu-364495",
    "title": "동북선 도시철도 101정거장 특별피난계단 공사 관련 ＂성동지하차도~성동경찰서 사이 （행당동 192-40, 지목:도로） 보도 전면 통제＂ 기간 연장(26.12.31. → 27.5.31.)",
    "source": "성동구청",
@@ -254,42 +206,6 @@
    "summary": "",
    "office": "성동구청",
    "category": "혜택·지원"
-  },
-  {
-   "id": "seoulapi-seongdongnewslist15-364497",
-   "title": "2027년 응봉동 주민자치회 사무원 채용 서류전형 합격자 및 면접심사 일정 공고",
-   "source": "성동구 주민센터",
-   "subSource": "응봉동",
-   "category": "공지",
-   "publishedAt": "2026-12-23",
-   "url": "https://www.sd.go.kr/eungbong/selectBbsNttView.do?key=2546&bbsNo=274&nttNo=364497",
-   "summary": "2027년 응봉동 주민자치회 사무원 채용 서류전형 합격자 및 면접심사 일정을 붙임과 같이 공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist11-364505",
-   "title": "서울특별시 성동구 옥수동 주민자치회 사무국 사무원 채용시험 최종합격자 공고",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-12-23",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=364505",
-   "summary": "서울특별시 성동구 옥수동 주민자치회 사무국 사무원 채용시험 최종합격자를 다음과 같이 공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist03-364493",
-   "title": "신규 주민등록증 발급 통지 공고(2009년 12월생)",
-   "source": "성동구 주민센터",
-   "subSource": "금호4가동",
-   "category": "공지",
-   "publishedAt": "2026-12-23",
-   "url": "https://www.sd.go.kr/geumho4ga/selectBbsNttView.do?key=2618&bbsNo=283&nttNo=364493",
-   "summary": "신규 주민등록증 발급대상자에 대하여 발급통지서를 발송해야하나 수취인 불명, 해외체류 등으로 통지 불가 건에 대하여「주민등록법」제24조 및 같은 법 시행령 제36조제1항의 규정에 따라 아래와 같이 공고합니다.○ 공고내용가. 대 상 자: 김0민나. 공고기간: 2026…",
-   "office": "성동구 주민센터",
-   "agencyId": null
   },
   {
    "id": "sl-seongdong-hc-364474",
@@ -358,30 +274,6 @@
    "category": "공지"
   },
   {
-   "id": "seoulapi-seongdongnewslist16-364459",
-   "title": "2027년 행당제1동 주민자치회 사무국 사무원 채용 재공고",
-   "source": "성동구 주민센터",
-   "subSource": "행당제1동",
-   "category": "공지",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.sd.go.kr/haengdang1/selectBbsNttView.do?key=2642&bbsNo=286&nttNo=364459",
-   "summary": "서울특별시 성동구 행당제1동 주민자치회 사무국 사무원 채용하고자 다음과 같이 재공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist04-364455",
-   "title": "마장동 주민자치회 사무국 사무원 채용 재공고",
-   "source": "성동구 주민센터",
-   "subSource": "마장동",
-   "category": "공지",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.sd.go.kr/majang/selectBbsNttView.do?key=2690&bbsNo=292&nttNo=364455",
-   "summary": "서울특별시 성동구 마장동 주민자치회 사무국 사무원 채용 기간에 선발인원의 1배수（1명）로 원서가 접수되었기에 다음과 같이 재공고합니다.（※ 사무국 업무 공백 방지 및 원활한 운영을 위해 재공고 기간을 단축하여 실시함）□ 공고 및 접수○ 채용재공고: 2026. 12…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "sl-seongdong-gu-364414",
    "title": "[마장 글로벌 체험센터] 겨울방학 캠프 프로그램 수강생 모집",
    "source": "성동구청",
@@ -391,18 +283,6 @@
    "summary": "",
    "office": "성동구청",
    "category": "행사·이벤트"
-  },
-  {
-   "id": "seoulapi-seongdongnewslist11-364406",
-   "title": "성동구 옥수동 주민자치회 사무국 사무원 채용시험 서류전형 합격자 공고",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=364406",
-   "summary": "서울특별시 성동구 옥수동 주민자치회 사무국 사무원 채용시험 서류전형 합격자 및 면접시험 일정을 다음과 같이 공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
   },
   {
    "id": "seoulapi-seongdongnewslist05-364428",
@@ -472,18 +352,6 @@
    "category": "행사·이벤트"
   },
   {
-   "id": "seoulapi-seongdongnewslist11-364373",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고(2009년 11월생)",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=364373",
-   "summary": "「주민등록법」제24조에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여 같은 법 시행령 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 대 상 자: 이**외 7명 2. 공고기간:…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "sl-seongdong-gu-364363",
    "title": "2026년 연무장길 「성동형 보행 안전거리」 운영 안내 – 성탄절 기간(12.24.~26.) 추가 운영",
    "source": "성동구청",
@@ -539,18 +407,6 @@
    "category": "행사·이벤트"
   },
   {
-   "id": "seoulapi-seongdongnewslist15-364337",
-   "title": "서울특별시 성동구 응봉동 주민자치회 사무국 사무원 채용 재공고",
-   "source": "성동구 주민센터",
-   "subSource": "응봉동",
-   "category": "공지",
-   "publishedAt": "2026-12-17",
-   "url": "https://www.sd.go.kr/eungbong/selectBbsNttView.do?key=2546&bbsNo=274&nttNo=364337",
-   "summary": "서울특별시 성동구 응봉동 주민자치회 사무국 사무원 채용계획을 다음과 같이재공고하오니 많은 지원 바랍니다.1. 채용분야: 주민자치회 사무국 사무원2. 선발인원: 1명3. 응시자격: 공고문 참조4. 접수기간: 2026. 12. 17.（목） ~ 12. 22.（화） （평일…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "sl-seongdong-hc-364322",
    "title": "서울특별시 성동구보건소 장기요양 재택의료사업 기간제근로자 채용 면접시험 합격자 공고",
    "source": "성동구 보건소",
@@ -560,18 +416,6 @@
    "summary": "",
    "office": "성동구 보건소",
    "category": "육아·보건"
-  },
-  {
-   "id": "seoulapi-seongdongnewslist17-364306",
-   "title": "2027년 행당제2동 주민자치회 사무국 사무원 채용 재공고",
-   "source": "성동구 주민센터",
-   "subSource": "행당제2동",
-   "category": "공지",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.sd.go.kr/haengdang2/selectBbsNttView.do?key=2666&bbsNo=289&nttNo=364306",
-   "summary": "서울특별시 성동구 행당제2동 주민자치회 사무국 사무원 채용계획을 다음과 같이 재공고하오니 많은 접수 바랍니다.○ 채용분야: 행당제2동 주민자치회 사무국 사무원○ 선발인원: 1명○ 계약기간: 2027. 1. 1. ~ 12. 31.○ 원서접수: 2026. 12…",
-   "office": "성동구 주민센터",
-   "agencyId": null
   },
   {
    "id": "sl-seongdong-hc-364287",
@@ -596,54 +440,6 @@
    "category": "육아·보건"
   },
   {
-   "id": "seoulapi-seongdongnewslist16-364250",
-   "title": "행당제1동 주민자치회 사무국 사무원 채용 공고",
-   "source": "성동구 주민센터",
-   "subSource": "행당제1동",
-   "category": "공지",
-   "publishedAt": "2026-12-15",
-   "url": "https://www.sd.go.kr/haengdang1/selectBbsNttView.do?key=2642&bbsNo=286&nttNo=364250",
-   "summary": "서울특별시 성동구 행당제1동 주민자치회 사무국 사무원 채용하고자 다음과 같이 공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist14-364254",
-   "title": "2027년 왕십리도선동 주민자치회 사무국 사무원 채용 재공고",
-   "source": "성동구 주민센터",
-   "subSource": "용답동",
-   "category": "공지",
-   "publishedAt": "2026-12-15",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=364254",
-   "summary": "서울특별시 성동구 왕십리도선동 주민자치회 사무국 사무원 채용계획을 다음과 같이 재공고하오니 많은 접수 바랍니다.○ 채용분야: 왕십리도선동 주민자치회 사무국 사무원○ 선발인원: 1명○ 원서접수: 2026. 12. 16.（수） ~ 2026. 12. 21.（월）…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist12-364254",
-   "title": "2027년 왕십리도선동 주민자치회 사무국 사무원 채용 재공고",
-   "source": "성동구 주민센터",
-   "subSource": "왕십리도선동",
-   "category": "공지",
-   "publishedAt": "2026-12-15",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=364254",
-   "summary": "서울특별시 성동구 왕십리도선동 주민자치회 사무국 사무원 채용계획을 다음과 같이 재공고하오니 많은 접수 바랍니다.○ 채용분야: 왕십리도선동 주민자치회 사무국 사무원○ 선발인원: 1명○ 원서접수: 2026. 12. 16.（수） ~ 2026. 12. 21.（월）…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist11-364246",
-   "title": "성동구 옥수동 주민자치회 사무국 사무원 채용 재공고",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-12-15",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=364246",
-   "summary": "서울특별시 성동구 옥수동 주민자치회 사무국 사무원을 채용하고자 다음과 같이 공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "seoulapi-seongdongnewslist05-364251",
    "title": "2027년 사근동 주민자치회 사무원 채용 재공고",
    "source": "성동구 주민센터",
@@ -652,18 +448,6 @@
    "publishedAt": "2026-12-15",
    "url": "https://www.sd.go.kr/sageun/selectBbsNttView.do?key=2738&bbsNo=298&nttNo=364251",
    "summary": "○ 공고내용1. 공고명: 사근동 주민자치회 사무원 모집 재공고2. 모집대상: 사근동 주민자치회 사무원 1명3. 활동기간: 2027. 1.1. ~ 2027. 12. 31.4. 공고기간: 2026. 12. 14 ~ 2026. 12.18（5일간）5. 방문접수: 2026…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist04-364249",
-   "title": "마장동 주민자치회 사무국 사무원 채용 공고",
-   "source": "성동구 주민센터",
-   "subSource": "마장동",
-   "category": "공지",
-   "publishedAt": "2026-12-15",
-   "url": "https://www.sd.go.kr/majang/selectBbsNttView.do?key=2690&bbsNo=292&nttNo=364249",
-   "summary": "「서울특별시 성동구 주민자치회 설치 및 운영에 관한 조례」 제15조 및 「마장동 주민자치회 운영세칙」 제10조에 따라 마장동 주민자치회 사무국 사무원을 채용하고자 다음과 같이 공고합니다.□ 채용일정○ 공고 및 원서접수: 2026. 12. 9.（수） ~ 12…",
    "office": "성동구 주민센터",
    "agencyId": null
   },
@@ -714,18 +498,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist06-364161",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 11월생）",
-   "source": "성동구 주민센터",
-   "subSource": "성수1가제1동",
-   "category": "공지",
-   "publishedAt": "2026-12-11",
-   "url": "https://www.sd.go.kr/seongsu1ga1/selectBbsNttView.do?key=2762&bbsNo=301&nttNo=364161",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다.1. 발급대상: 김*리 등 2명2…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "sl-seongdong-hc-364029",
    "title": "성동구보건소 장기요양 재택의료사업 기간제근로자(간호, 사회복지 분야) 서류전형 합격자 및 면접시험 일정 공고",
    "source": "성동구 보건소",
@@ -772,18 +544,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist10-363945",
-   "title": "성동 푸르미 재활용정거장 자원관리사 합격자 공고",
-   "source": "성동구 주민센터",
-   "subSource": "송정동",
-   "category": "공지",
-   "publishedAt": "2026-12-09",
-   "url": "https://www.sd.go.kr/songjeong/selectBbsNttView.do?key=2858&bbsNo=313&nttNo=363945",
-   "summary": "붙임과 같이 공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "sl-seongdong-hc-363874",
    "title": "보건지소 한시임기제공무원（6호） 한의사 서류전형 합격자 및 면접일정 공고",
    "source": "성동구 보건소",
@@ -803,18 +563,6 @@
    "publishedAt": "2026-12-07",
    "url": "https://www.sd.go.kr/songjeong/selectBbsNttView.do?key=2858&bbsNo=313&nttNo=363872",
    "summary": "＇26/27년 제설종합대책 성동구 민간제설기동반 모집 안내",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist03-363861",
-   "title": "금호4가동 주민자치회 사무국 사무원 채용 공고",
-   "source": "성동구 주민센터",
-   "subSource": "금호4가동",
-   "category": "공지",
-   "publishedAt": "2026-12-07",
-   "url": "https://www.sd.go.kr/geumho4ga/selectBbsNttView.do?key=2618&bbsNo=283&nttNo=363861",
-   "summary": "서울특별시 성동구 금호4가동 주민자치회 사무국 사무원을 다음과 같이 공개 채용하오니 많은 지원 바랍니다. ○ 채용분야: 금호4가동 주민자치회 사무국 사무원 ○ 선발인원: 1명 ○ 원서접수: 2026. 12. 7.(월) ~ 2026. 12. 14.(월) 18시까지 ○…",
    "office": "성동구 주민센터",
    "agencyId": null
   },
@@ -1402,18 +1150,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist11-363313",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고(2009년 10월생)",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-11-20",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=363313",
-   "summary": "「주민등록법」제24조에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여 같은 법 시행령 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 대 상 자: 함**외 3명 2. 공고기간:…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "seoulapi-seongdongnewslist16-363256",
    "title": "12월은 자동차세 납부의 달입니다",
    "source": "성동구 주민센터",
@@ -1746,42 +1482,6 @@
    "publishedAt": "2026-11-13",
    "url": "https://www.sd.go.kr/eungbong/selectBbsNttView.do?key=2546&bbsNo=274&nttNo=363068",
    "summary": "응봉동주민센터에는 주민들이 자유롭게 이용할 수 있도록 팩스, 복사기, 파쇄기, 고속충전기를 비치하고 있으니 이용에 참고해주시기 바랍니다.* 단, 민원인용 PC , 출력（인쇄）이 필요한 경우 성동구청 1층 민원실 이용 가능",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist10-363036",
-   "title": "성동 푸르미 재활용정거장 예비 자원관리사 합격자 공고",
-   "source": "성동구 주민센터",
-   "subSource": "송정동",
-   "category": "공지",
-   "publishedAt": "2026-11-12",
-   "url": "https://www.sd.go.kr/songjeong/selectBbsNttView.do?key=2858&bbsNo=313&nttNo=363036",
-   "summary": "붙임과 같이 공고합니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist14-363010",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 10월생）",
-   "source": "성동구 주민센터",
-   "subSource": "용답동",
-   "category": "공지",
-   "publishedAt": "2026-11-11",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=363010",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다.1. 발급대상: 반○○ 등 1명2…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist12-363010",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 10월생）",
-   "source": "성동구 주민센터",
-   "subSource": "왕십리도선동",
-   "category": "공지",
-   "publishedAt": "2026-11-11",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=363010",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다.1. 발급대상: 반○○ 등 1명2…",
    "office": "성동구 주민센터",
    "agencyId": null
   },
@@ -2170,18 +1870,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist11-362524",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고(2009년 9월생)",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-10-28",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=362524",
-   "summary": "「주민등록법」제24조에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여 같은 법 시행령 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 대 상 자: 장**외 1명 2. 공고기간:…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "seoulapi-seongdongnewslist11-362499",
    "title": "옥수동 방문 민원인을 위한 편의시설 안내",
    "source": "성동구 주민센터",
@@ -2262,18 +1950,6 @@
    "publishedAt": "2026-10-23",
    "url": "https://www.sd.go.kr/geumho23ga/selectBbsNttView.do?key=2594&bbsNo=280&nttNo=362429",
    "summary": "○ 지원시기: 연중 ○ 지원대상: 만 65세 이상 어르신 중 거동이 불편하여 재택의료·방문진료 서비스가 필요하다고 의사가 판단한 자 （마비, 수술직후, 말기 질환, 신경퇴행성질환, 욕창, 인지장애 등） ○ 주요내용 ·재택의료: 의사（월 1회）·간호사（월…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist10-362411",
-   "title": "성동 푸르미 재활용정거장 자원관리사 합격자 공고",
-   "source": "성동구 주민센터",
-   "subSource": "송정동",
-   "category": "공지",
-   "publishedAt": "2026-10-22",
-   "url": "https://www.sd.go.kr/songjeong/selectBbsNttView.do?key=2858&bbsNo=313&nttNo=362411",
-   "summary": "붙임과 같이 공고합니다.",
    "office": "성동구 주민센터",
    "agencyId": null
   },
@@ -2418,18 +2094,6 @@
    "publishedAt": "2026-10-16",
    "url": "https://www.sd.go.kr/geumho23ga/selectBbsNttView.do?key=2594&bbsNo=280&nttNo=362212",
    "summary": "성동구청에서는 불법주정차 단속시 휴대폰으로 차량이동을 안내하는 문자서비스를 실시하여 예고 단속을 통한 행정의 신뢰성을 확보하고 차량단속으로 인한 주민 여러분의 불편사항을 해소하고자 합니다.□ 서비스 명칭: 주정차 단속 문자알림 서비스□ 서비스 개시: 2016년…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist06-362158",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 9월생）",
-   "source": "성동구 주민센터",
-   "subSource": "성수1가제1동",
-   "category": "공지",
-   "publishedAt": "2026-10-14",
-   "url": "https://www.sd.go.kr/seongsu1ga1/selectBbsNttView.do?key=2762&bbsNo=301&nttNo=362158",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다.1. 발급대상: 이*헌2. 공고기간:…",
    "office": "성동구 주민센터",
    "agencyId": null
   },
@@ -2986,18 +2650,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist11-361301",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고(2009년 8월생)",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-09-10",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=361301",
-   "summary": "「주민등록법」제24조에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여 같은 법 시행령 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 대 상 자: 채*외 1명 2. 공고기간:…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "seoulapi-seongdongnewslist11-361223",
    "title": "2026년 추석맞이 이웃사랑 생활용품 나눔박스 운영",
    "source": "성동구 주민센터",
@@ -3046,18 +2698,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist14-361032",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 8월생）",
-   "source": "성동구 주민센터",
-   "subSource": "용답동",
-   "category": "공지",
-   "publishedAt": "2026-09-02",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=361032",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 발급대상: 최○○ 등 2명…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "seoulapi-seongdongnewslist14-361017",
    "title": "2026년 9월 관내 저소득 어르신을 위한 무료 이미용 봉사 안내",
    "source": "성동구 주민센터",
@@ -3078,18 +2718,6 @@
    "publishedAt": "2026-09-02",
    "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=361016",
    "summary": "2026년 4분기 자치회관 프로그램 운영 안내입니다. ○ 총 프로그램수: 15개（헬스포함） ○ 운영기간: 2026년 10월 ~ 2026년 12월（3개월） ○ 운영내용: 안내문 참조 ○ 접수장소: 왕십리도선동 주민자치회 사무실（동 주민센터 2층 화장실 맞은편） ○…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist12-361032",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 8월생）",
-   "source": "성동구 주민센터",
-   "subSource": "왕십리도선동",
-   "category": "공지",
-   "publishedAt": "2026-09-02",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=361032",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 발급대상: 최○○ 등 2명…",
    "office": "성동구 주민센터",
    "agencyId": null
   },
@@ -3250,30 +2878,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist03-360725",
-   "title": "신규 주민등록증 발급 대상자 통지 공고(2009년 9월생)",
-   "source": "성동구 주민센터",
-   "subSource": "금호4가동",
-   "category": "공지",
-   "publishedAt": "2026-08-21",
-   "url": "https://www.sd.go.kr/geumho4ga/selectBbsNttView.do?key=2618&bbsNo=283&nttNo=360725",
-   "summary": "신규 주민등록증 미발급자에 대하여 발급통지서를 발송해야하나 거주불명 등으로 통지 불가 건에 대하여「주민등록법」제24조 및 같은 법 시행령 제36조제1항의 규정에 따라 아래와 같이 공고합니다. ○ 공고내용 가. 대 상 자: 이0000진 나. 공고기간: 2026. 8…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist06-360667",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 7월생）",
-   "source": "성동구 주민센터",
-   "subSource": "성수1가제1동",
-   "category": "공지",
-   "publishedAt": "2026-08-19",
-   "url": "https://www.sd.go.kr/seongsu1ga1/selectBbsNttView.do?key=2762&bbsNo=301&nttNo=360667",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 발급대상: 김*빈2…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "seoulapi-seongdongnewslist03-360650",
    "title": "금호4가동 주민자치 지역특화사업 『별 헤는 밤』모집 공고",
    "source": "성동구 주민센터",
@@ -3310,18 +2914,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist11-360529",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고(2009년 7월생)",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-08-12",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=360529",
-   "summary": "「주민등록법」제24조에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여 같은 법 시행령 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 대 상 자: 강**외 1명 2. 공고기간:…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "seoulapi-seongdongnewslist14-360497",
    "title": "2026. 8. 20. (목) 민방위 훈련 전국 동시 실시",
    "source": "성동구 주민센터",
@@ -3342,18 +2934,6 @@
    "publishedAt": "2026-08-11",
    "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=360497",
    "summary": "2026. 8. 20. (목) 민방위 훈련이 전국단위로 동시 실시 됩니다.",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist06-360506",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 7월생）",
-   "source": "성동구 주민센터",
-   "subSource": "성수1가제1동",
-   "category": "공지",
-   "publishedAt": "2026-08-11",
-   "url": "https://www.sd.go.kr/seongsu1ga1/selectBbsNttView.do?key=2762&bbsNo=301&nttNo=360506",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 발급대상: 양*혁 2…",
    "office": "성동구 주민센터",
    "agencyId": null
   },
@@ -3382,18 +2962,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist11-360421",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고(2009년 7월생)",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-08-07",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=360421",
-   "summary": "「주민등록법」제24조에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여 동법 시행령 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 대 상 자: 이** 2. 공고기간: 2026…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "seoulapi-seongdongnewslist15-360357",
    "title": "폭염 6대 행동요령",
    "source": "성동구 주민센터",
@@ -3414,30 +2982,6 @@
    "publishedAt": "2026-08-03",
    "url": "https://www.sd.go.kr/eungbong/selectBbsNttView.do?key=2546&bbsNo=274&nttNo=360286",
    "summary": "「서울특별시 성동구 주민자치회 설치 및 운영에 관한 조례」 제19조에 따라 2026년 제7회 응봉동 주민총회 개최를 아래와 같이 공고합니다.□ 2026년 제7회 응봉동 주민총회 개최 가. 일 시: 2026. 9. 3.（목）, 16:00 나. 장 소: 응봉동 주민센터…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist14-360288",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 7월생）",
-   "source": "성동구 주민센터",
-   "subSource": "용답동",
-   "category": "공지",
-   "publishedAt": "2026-08-03",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=360288",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 발급대상: 이○○ 등 2명…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist12-360288",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고（2009년 7월생）",
-   "source": "성동구 주민센터",
-   "subSource": "왕십리도선동",
-   "category": "공지",
-   "publishedAt": "2026-08-03",
-   "url": "https://www.sd.go.kr/wangsimnidoseon/selectBbsNttView.do?key=2906&bbsNo=319&nttNo=360288",
-   "summary": "「주민등록법」 제24조 제1항에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여「주민등록법 시행령」 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 발급대상: 이○○ 등 2명…",
    "office": "성동구 주민센터",
    "agencyId": null
   },
@@ -3522,18 +3066,6 @@
    "publishedAt": "2026-07-24",
    "url": "https://www.sd.go.kr/seongsu2ga3/selectBbsNttView.do?key=2834&bbsNo=310&nttNo=360055",
    "summary": "이용시 주의사항 ▫ 1인당 3개 이내의 칼․가위 등과 2개 이내의 우산만 접수 가능합니다. ▫ 고가의 우산, 수입우산, 골프우산 등 특정부품이 필요한 우산은 수리불가 ▫ 영업용으로 사용하는 칼, 고가의 칼은 서비스 불가합니다. ▫ 보관의 어려움으로 수리된 물품은…",
-   "office": "성동구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-seongdongnewslist11-359943",
-   "title": "신규 주민등록증 발급통지 불능에 따른 공고(2009년 6월생)",
-   "source": "성동구 주민센터",
-   "subSource": "옥수동",
-   "category": "공지",
-   "publishedAt": "2026-07-21",
-   "url": "https://www.sd.go.kr/oksu/selectBbsNttView.do?key=2714&bbsNo=295&nttNo=359943",
-   "summary": "「주민등록법」제24조에 따라 신규 주민등록증 발급 신청 안내문을 발급 대상자에게 등기 우편으로 통지하였으나, 통지문이 송달되지 않은 대상자에 대하여 동법 시행령 제36조 제1항에 의거 다음과 같이 공고하고자 합니다. 1. 대 상 자: 최** 2. 공고기간: 2026…",
    "office": "성동구 주민센터",
    "agencyId": null
   },

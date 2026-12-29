@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "gangseo",
  "name": "강서구",
  "code": "11500",
@@ -318,7 +318,6 @@
    "category": "공지",
    "publishedAt": "2026-12-08",
    "url": "https://gslib.sen.go.kr/gslib/board/view.do?board_idx=1762199&manage_idx=96&menu_idx=25",
-   "summary": "",
    "office": "강서도서관 정보자료과"
   },
   {
@@ -483,7 +482,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-30",
    "url": "https://gslib.sen.go.kr/gslib/board/view.do?board_idx=1761562&manage_idx=96&menu_idx=25",
-   "summary": "",
    "office": "강서도서관 디지털자료실"
   },
   {
@@ -505,7 +503,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-27",
    "url": "https://gylib.sen.go.kr/gylib/board/view.do?board_idx=1761353&manage_idx=2438&menu_idx=23",
-   "summary": "",
    "office": "가양도서관"
   },
   {
@@ -516,7 +513,6 @@
    "category": "공지",
    "publishedAt": "2026-11-27",
    "url": "https://gylib.sen.go.kr/gylib/board/view.do?board_idx=1761352&manage_idx=2438&menu_idx=23",
-   "summary": "",
    "office": "가양도서관"
   },
   {
@@ -560,7 +556,6 @@
    "category": "공지",
    "publishedAt": "2026-11-23",
    "url": "https://gslib.sen.go.kr/gslib/board/view.do?board_idx=1761088&manage_idx=96&menu_idx=25",
-   "summary": "",
    "office": "강서도서관 정보자료과"
   },
   {
@@ -582,7 +577,6 @@
    "category": "공지",
    "publishedAt": "2026-11-19",
    "url": "https://gylib.sen.go.kr/gylib/board/view.do?board_idx=1760893&manage_idx=2438&menu_idx=23",
-   "summary": "",
    "office": "가양도서관"
   },
   {
@@ -628,9 +622,9 @@
    "url": "https://gslib.sen.go.kr/gslib/board/view.do?board_idx=1760311&manage_idx=96&menu_idx=25",
    "summary": "※ 강서도서관에서 초등수학지도사(고학년) 과정 학습자를 모집합니다. 아이의 수학 공부를 어떻게 도와줘야 할지 지도해야 할지 고민하시는 분을 위한 과정이며 초등수학 지도사(1급, 2급) 자격 취득까지 가능한 프로그램입니다. [과정 안내] * 운영기간: 2026. 12…",
    "office": "강서도서관",
-   "period": "2026. 12. 14.~2027. 3. 15. 매주(월) 10:00~13:00 (총12회)",
-   "apply_method": "(클릭)에버러닝",
    "apply_url": "https://everlearning.sen.go.kr/",
+   "apply_method": "(클릭)에버러닝",
+   "period": "2026. 12. 14.~2027. 3. 15. 매주(월) 10:00~13:00 (총12회)",
    "deadline": "2027-03-15"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "seodaemun",
  "name": "서대문구",
  "code": "11410",
@@ -347,7 +347,6 @@
    "category": "공지",
    "publishedAt": "2026-12-17",
    "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762856&manage_idx=749&menu_idx=25",
-   "summary": "",
    "office": "서대문도서관"
   },
   {
@@ -405,8 +404,8 @@
    "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762309&manage_idx=749&menu_idx=25",
    "summary": "다가오는 겨울방학을 맞이하여 초등학생 친구들이 그림책과 함께 우리 역사를 쉽고 재미있게 이해할 수 있는 「2027년 겨울 독서교실」 을 운영합니다. 역사 속 인물들의 마음을 만나고 다양한 만들기 체험도 함께하는 뜻깊은 겨울방학 프로그램에 어린이 여러분의 많은 관심과…",
    "office": "서대문도서관",
-   "target": "초등 3학년 어린이, 15명",
-   "apply_method": "에버러닝 바로가기"
+   "apply_method": "에버러닝 바로가기",
+   "target": "초등 3학년 어린이, 15명"
   },
   {
    "id": "lib-sdmlib-1762241",
@@ -418,8 +417,8 @@
    "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762241&manage_idx=749&menu_idx=25",
    "summary": "​ 🎄🎅개관40주년 기념 이벤트 페이지 바로가기 🎁🧣 : https://sdmlib40th.netlify.app/ 1986년 12월 18일 문을 연 서대문도서관이 올해로 개관 40주년을 맞았습니다. 그동안 도서관을 아껴 주신 이용자 여러분께 감사드리며, 기념주간 동안…",
    "office": "서대문도서관",
-   "target": "초등 저학년 자녀를 둔 가족 15팀",
-   "apply_url": "https://sdmlib40th.netlify.app/"
+   "apply_url": "https://sdmlib40th.netlify.app/",
+   "target": "초등 저학년 자녀를 둔 가족 15팀"
   },
   {
    "id": "lib-sdmlib-1762176",
@@ -429,7 +428,6 @@
    "category": "공지",
    "publishedAt": "2026-12-07",
    "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762176&manage_idx=749&menu_idx=25",
-   "summary": "",
    "office": "서대문도서관"
   },
   {
@@ -440,7 +438,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-12-04",
    "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762111&manage_idx=749&menu_idx=25",
-   "summary": "",
    "office": "서대문도서관"
   },
   {

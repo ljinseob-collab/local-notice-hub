@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "jongno",
  "name": "종로구",
  "code": "11110",
@@ -244,7 +244,6 @@
    "category": "공지",
    "publishedAt": "2026-12-21",
    "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1763043&manage_idx=1092&menu_idx=25",
-   "summary": "",
    "office": "종로도서관"
   },
   {
@@ -277,7 +276,6 @@
    "category": "공지",
    "publishedAt": "2026-12-15",
    "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1762479&manage_idx=1092&menu_idx=25",
-   "summary": "",
    "office": "종로도서관"
   },
   {
@@ -387,7 +385,6 @@
    "category": "공지",
    "publishedAt": "2026-12-07",
    "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1762152&manage_idx=1092&menu_idx=25",
-   "summary": "",
    "office": "종로도서관"
   },
   {
@@ -431,7 +428,6 @@
    "category": "공지",
    "publishedAt": "2026-12-04",
    "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1762093&manage_idx=1092&menu_idx=25",
-   "summary": "",
    "office": "종로도서관"
   },
   {
@@ -476,7 +472,6 @@
    "category": "공지",
    "publishedAt": "2026-12-01",
    "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1761889&manage_idx=893&menu_idx=25",
-   "summary": "",
    "office": "어린이도서관"
   },
   {

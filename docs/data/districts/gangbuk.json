@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "gangbuk",
  "name": "강북구",
  "code": "11305",
@@ -21,7 +21,7 @@
   "보조금24": 21
  },
  "latest": {
-  "강북구청": "2026-12-28",
+  "강북구청": "2026-12-29",
   "강북구 보건소": "2026-12-27",
   "보조금24": "2026-12-29"
  },
@@ -95,6 +95,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gangbuk-gu-188201",
+   "title": "2026년 강북구 고향사랑기부제 기부 이벤트 당첨 결과 발표",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188201",
+   "summary": "",
+   "office": "강북구청",
+   "category": "행사·이벤트"
+  },
   {
    "id": "sl-gangbuk-gu-188172",
    "title": "지역일자리 공시제 민선9기 강북구 일자리대책 종합계획(2027~2030)",
@@ -501,17 +512,6 @@
    "summary": "",
    "office": "강북구청",
    "category": "공지"
-  },
-  {
-   "id": "sl-gangbuk-gu-187666",
-   "title": "「2026년 강북 미래교육 겨울방학 과학캠프」 참가자 추첨 결과 및 등록 안내",
-   "source": "강북구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187666",
-   "summary": "",
-   "office": "강북구청",
-   "category": "행사·이벤트"
   },
   {
    "id": "sl-gangbuk-hc-185041",

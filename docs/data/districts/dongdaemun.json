@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "dongdaemun",
  "name": "동대문구",
  "code": "11230",
@@ -464,8 +464,8 @@
    "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1762090&manage_idx=577&menu_idx=25",
    "summary": "2026년 한 해 동안 운영한 DDM 인문 아카데미 강의 중 여러분의 마음에 남은 강의는 무엇인가요? 올해 수강하지 못하셨더라도 괜찮습니다! 관심 있는 강의에 투표하고, 내년에 듣고 싶은 강의 주제도 자유롭게 남겨 주세요. 보내주신 의견은 차년도 프로그램 운영에…",
    "office": "동대문도서관 독서문화진흥과",
-   "target": "2026년 DDM 인문 아카데미 수강생 및 인문학 강의에 관심 있는 이용자",
-   "apply_method": "아래 참여 링크에서 강의에 투표하고 의견 제출"
+   "apply_method": "아래 참여 링크에서 강의에 투표하고 의견 제출",
+   "target": "2026년 DDM 인문 아카데미 수강생 및 인문학 강의에 관심 있는 이용자"
   },
   {
    "id": "lib-ddmlib-1761998",
@@ -552,7 +552,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-20",
    "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1760961&manage_idx=577&menu_idx=25",
-   "summary": "",
    "office": "동대문도서관 독서문화진흥과"
   },
   {
@@ -618,7 +617,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-11-11",
    "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1760305&manage_idx=577&menu_idx=25",
-   "summary": "",
    "office": "동대문도서관 정보자료과"
   },
   {

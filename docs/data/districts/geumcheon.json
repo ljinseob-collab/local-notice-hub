@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "geumcheon",
  "name": "금천구",
  "code": "11545",
@@ -22,7 +22,7 @@
  },
  "latest": {
   "금천구청": "2026-12-29",
-  "금천구 보건소": "2026-12-24",
+  "금천구 보건소": "2026-12-29",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
@@ -97,6 +97,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-geumcheon-hc-272390",
+   "title": "2027년 1월 상설 심폐소생술 교육 신청안내",
+   "source": "금천구 보건소",
+   "subSource": "보건소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=272390&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-gu-272391",
+   "title": "2027년 1월 상설 심폐소생술 교육 신청 안내",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272391&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
+  },
   {
    "id": "sl-geumcheon-gu-272387",
    "title": "(지역일자리공시제) 금천구 민선9기 일자리 종합계획 공시",
@@ -213,7 +235,7 @@
    "source": "금천구청",
    "subSource": "금천소식",
    "publishedAt": "2026-12-17",
-   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272274&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272274&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
    "summary": "",
    "office": "금천구청",
    "category": "행사·이벤트"
@@ -318,17 +340,6 @@
    "category": "공지"
   },
   {
-   "id": "sl-geumcheon-gu-272173",
-   "title": "「2026 금천 분리배출 능력고사」 3차 결과발표",
-   "source": "금천구청",
-   "subSource": "금천소식",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272173&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
-   "summary": "",
-   "office": "금천구청",
-   "category": "공지"
-  },
-  {
    "id": "sl-geumcheon-hc-271882",
    "title": "식중독 주의 정보 알림(2026년 12월)",
    "source": "금천구 보건소",
@@ -422,7 +433,7 @@
    "source": "금천구 보건소",
    "subSource": "보건소식",
    "publishedAt": "2026-10-16",
-   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271396&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271396&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
    "summary": "",
    "office": "금천구 보건소",
    "category": "육아·보건"
@@ -522,17 +533,6 @@
    "subSource": "보건소식",
    "publishedAt": "2026-10-02",
    "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271192&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
-   "summary": "",
-   "office": "금천구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-geumcheon-hc-271111",
-   "title": "식중독 주의 정보 알림(2026년 10월)",
-   "source": "금천구 보건소",
-   "subSource": "보건소식",
-   "publishedAt": "2026-09-28",
-   "url": "https://www.geumcheon.go.kr/health/selectBbsNttView.do?key=2281&id=&bbsNo=310&nttNo=271111&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
    "summary": "",
    "office": "금천구 보건소",
    "category": "육아·보건"

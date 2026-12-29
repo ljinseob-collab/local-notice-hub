@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29T10:10:39+09:00",
+ "generatedAt": "2026-12-29T10:26:12+09:00",
  "scope": "gwanak",
  "name": "관악구",
  "code": "11620",
- "total": 197,
+ "total": 194,
  "sources": [
   "관악구청",
   "관악구 보건소",
@@ -20,7 +20,7 @@
  "counts": {
   "관악구청": 20,
   "관악구 보건소": 20,
-  "관악구 주민센터": 37,
+  "관악구 주민센터": 34,
   "관악구육아종합지원센터": 90,
   "보조금24": 30
  },
@@ -32,7 +32,7 @@
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 45,
+  "공지": 42,
   "행사·이벤트": 27,
   "혜택·지원": 34,
   "육아·보건": 91
@@ -497,30 +497,6 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-gwanakdongnewslist-218732",
-   "title": "신규 주민등록증 발급 통지 공고(2009년 12월생)",
-   "source": "관악구 주민센터",
-   "subSource": "주민센터 소식",
-   "category": "공지",
-   "publishedAt": "2026-12-16",
-   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218732&parentSeq=218732",
-   "summary": "「주민등록법」제24조제1항 및 같은 법 시행령 제36조제1항에 의거, 만 17세가 된 신규 주민등록증 발급대상자 중 폐문부재 등의 사유로 주민등록증 발급통지서를 교부할 수 없는 대상자에 대하여 붙임과 같이 공고하고자 합니다.",
-   "office": "관악구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-gwanakdongnewslist-218731",
-   "title": "신규 주민등록증 발급 통지 공고(2009년 11월생)",
-   "source": "관악구 주민센터",
-   "subSource": "주민센터 소식",
-   "category": "공지",
-   "publishedAt": "2026-12-16",
-   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218731&parentSeq=218731",
-   "summary": "「주민등록법」제24조제1항 및 같은 법 시행령 제36조제1항에 의거, 만 17세가 된 신규 주민등록증 발급대상자 중 폐문부재 등의 사유로 주민등록증 발급통지서를 교부할 수 없는 대상자에 대하여 붙임과 같이 공고하고자 합니다.",
-   "office": "관악구 주민센터",
-   "agencyId": null
-  },
-  {
    "id": "seoulapi-gwanakdongnewslist-218686",
    "title": "주방용 오물분쇄기 불법 사용 근절",
    "source": "관악구 주민센터",
@@ -657,18 +633,6 @@
    "publishedAt": "2026-12-14",
    "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218614&parentSeq=218614",
    "summary": "",
-   "office": "관악구 주민센터",
-   "agencyId": null
-  },
-  {
-   "id": "seoulapi-gwanakdongnewslist-218573",
-   "title": "신규 주민등록증 발급통지 공고(2009년 12월생)",
-   "source": "관악구 주민센터",
-   "subSource": "주민센터 소식",
-   "category": "공지",
-   "publishedAt": "2026-12-14",
-   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218573&parentSeq=218573",
-   "summary": "서울특별시 관악구 중앙동 제 2026-55 호 신규 주민등록증 발급통지 공고 「 주민등록법 」 제 24 조제 1 항 및 같은 법 시행령 제 36 조제 1 항 규정에 따라 다음과 같이 신규주민등록증 발급대상자임을 공고합니다 . 2026. 12. 14 . 서울특별시…",
    "office": "관악구 주민센터",
    "agencyId": null
   },
