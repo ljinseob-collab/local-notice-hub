@@ -57,6 +57,7 @@ DATA_DIR = DEFAULT_OUT.parent
 SEOUL_CFG_PATH = Path(__file__).resolve().parent / "seoul_agencies.json"
 SEOUL_CFG = json.loads(SEOUL_CFG_PATH.read_text(encoding="utf-8"))
 SEOUL_BOARDS_PATH = Path(__file__).resolve().parent / "seoul_boards.json"
+SEOUL_LIBRARIES_PATH = Path(__file__).resolve().parent / "seoul_libraries.json"
 SEOUL_DISTRICTS: list[dict] = SEOUL_CFG["districts"]
 DISTRICT_BY_NAME = {d["name"]: d for d in SEOUL_DISTRICTS}
 DISTRICT_BY_SLUG = {d["slug"]: d for d in SEOUL_DISTRICTS}
@@ -112,6 +113,15 @@ SESSION.headers.update(
 # --------------------------------------------------------------------------
 def clean(text: str | None) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
+
+
+def strip_new_mark(title: str | None) -> str:
+    """목록 제목 끝에 붙는 '새글'·'NEW' 표시를 뗀다.
+
+    사이트가 며칠 만에 붙였다 떼기 때문에 그대로 두면 같은 글의 제목이 바뀌어
+    상세 본문을 매번 다시 받게 된다(기존 항목 이어쓰기 기준이 제목이다).
+    """
+    return re.sub(r"\s*(?:NEW|new|새글)\s*$", "", title or "").strip()
 
 
 def find_date(text: str | None) -> str:
@@ -273,6 +283,9 @@ def fallback_unit_of(item: dict) -> str:
         return "family:program"
     if iid.startswith("gaepo-lib-"):
         return "library:gaepo"
+    m = re.match(r"^lib-([a-z0-9]+)-", iid)
+    if m:
+        return f"library:{m.group(1)}"
     if iid.startswith("gncare-") or iid.startswith("care-"):
         return "childcare"
     if iid.startswith("umppa-biz-"):
@@ -338,7 +351,7 @@ def source_rank(s: str) -> int:
         return 3
     if "가족센터" in s:
         return 4
-    if "도서관" in s:
+    if "도서관" in s or "평생학습관" in s or "분관" in s:
         return 5
     if s == "서울시":
         return 6
@@ -594,7 +607,7 @@ def classify(title: str, source: str, sub_source: str, summary: str = "", seoul_
         scores["육아·보건"] += 1.2
     elif source == "강남구 가족센터":
         scores["육아·보건"] += 0.6
-    elif source == "개포도서관":
+    elif source.endswith("도서관") or "평생학습관" in source or "분관" in source:
         scores["행사·이벤트"] += 0.3
     elif source == "탄생육아 몽땅정보통":
         scores["혜택·지원"] += 1.5
@@ -1121,6 +1134,11 @@ def _collect_one_board(board: dict, district_slug: str, kind: str,
         for pg in range(1, pages + 1):
             r = _board_get(board["listUrl"], board, pg)
             if r is None:
+                if pg > 1 and parsed_rows > 0:
+                    # 2페이지 이상만 실패한 경우 — 이미 받은 앞 페이지(가장 최신 글)를 버리지 않는다.
+                    # 1페이지부터 실패했을 때만 게시판 전체 실패로 보고 직전 데이터로 폴백한다.
+                    print(f"    [warn] {board.get('source')} {pg}페이지 실패 — 앞 페이지 {parsed_rows}행만 반영")
+                    break
                 failed = True
                 break
             soup = _board_soup(r)
@@ -1406,7 +1424,7 @@ def collect_gaepo_library(skip_detail: bool = False) -> list[dict]:
         if not idx or idx in seen:
             continue
         seen.add(idx)
-        title = clean(a.get_text(" ", strip=True))
+        title = strip_new_mark(clean(a.get_text(" ", strip=True)))
         date = find_date(tr.get_text(" ", strip=True))
         if not title or not date:
             continue
@@ -1451,6 +1469,116 @@ def collect_gaepo_library(skip_detail: bool = False) -> list[dict]:
         out.append(item)
     if candidates == 0:
         raise RuntimeError("개포도서관 목록 파싱 0건(비정상 응답 의심)")
+    return out
+
+
+# --------------------------------------------------------------------------
+# 6-b. 서울시교육청 도서관·평생학습관 23곳 (개포도서관과 같은 CMS)
+#   host마다 공지사항 게시판 번호(manage_idx·menu_idx)만 다르므로 목록·상세 구조는 같다.
+#   scripts/seoul_libraries.json 참고. 게시판 한 곳이 실패하면 그 곳만 실패로 표시해
+#   직전 데이터(같은 id 접두사)를 유지하고 나머지 도서관은 계속 수집한다.
+# --------------------------------------------------------------------------
+def load_seoul_libraries() -> list[dict]:
+    cfg = json.loads(SEOUL_LIBRARIES_PATH.read_text(encoding="utf-8"))
+    max_items = int(cfg.get("maxItemsPerLibrary") or 10)
+    libs: list[dict] = []
+    for lib in cfg.get("libraries", []):
+        if not lib.get("host") or not lib.get("manage_idx") or not lib.get("name"):
+            continue
+        row = dict(lib)
+        row.setdefault("menu_idx", 25)
+        row.setdefault("district", "")
+        row["maxItems"] = max_items
+        libs.append(row)
+    return libs
+
+
+def _library_unit(lib: dict) -> str:
+    """폴백 단위 — 도서관 한 곳 단위로 직전 데이터를 되살린다."""
+    return lib.get("unit") or f"library:{lib['host']}"
+
+
+def _library_row_date(tr, anchor) -> str:
+    """목록 행에서 작성일 칸의 날짜를 찾는다(제목 안의 날짜를 작성일로 보지 않는다)."""
+    for td in tr.find_all("td"):
+        if td.find("a", attrs={"keyvalue": True}):
+            continue
+        d = find_date(td.get_text(" ", strip=True))
+        if d:
+            return d
+    rest = tr.get_text(" ", strip=True).replace(anchor.get_text(" ", strip=True), "", 1)
+    return find_date(rest)
+
+
+def collect_library(lib: dict, skip_detail: bool = False) -> list[dict]:
+    """도서관·평생학습관 공지사항 한 곳의 최신 글을 읽는다(개포도서관과 같은 CMS)."""
+    host = lib["host"]
+    base_url = f"https://{host}.sen.go.kr/{host}"
+    manage = str(lib["manage_idx"])
+    menu = str(lib.get("menu_idx") or 25)
+    cutoff = window_cutoff()
+    max_items = int(lib.get("maxItems") or 10)
+    r = fetch(f"{base_url}/board/index.do", params={"manage_idx": manage, "menu_idx": menu})
+    soup = soup_of(r)
+    rows: list[dict] = []
+    seen: set[str] = set()
+    for tr in soup.select("#board_tbody tr"):
+        a = tr.find("a", attrs={"keyvalue": True})
+        if not a:
+            continue
+        idx = clean(a.get("keyvalue"))
+        if not idx or idx in seen:
+            continue
+        seen.add(idx)
+        title = strip_new_mark(clean(a.get_text(" ", strip=True)))
+        date = _library_row_date(tr, a)
+        if not title or not date:
+            continue
+        rows.append({"idx": idx, "title": title, "date": date})
+    if not rows:
+        raise RuntimeError(f"{lib['name']} 목록 파싱 0건(비정상 응답 의심)")
+    fresh = [row for row in rows if row["date"] >= cutoff]
+    fresh.sort(key=lambda x: (x["date"], x["idx"]), reverse=True)
+    fresh = fresh[:max_items]
+    prefix = lib.get("idPrefix") or f"lib-{host}-"
+    out: list[dict] = []
+    for row in fresh:
+        idx, title, date = row["idx"], row["title"], row["date"]
+        url = f"{base_url}/board/view.do?board_idx={idx}&manage_idx={manage}&menu_idx={menu}"
+        item_id = f"{prefix}{idx}"
+        base = base_for(item_id, title, date)
+        body, summary, writer = "", "", ""
+        if not skip_detail and not base:
+            try:
+                sd = soup_of(fetch(url))
+                hdr = sd.select_one(".bbs-view-header .panel-left")
+                if hdr:
+                    hm = re.search(r"작성자\s*(\S+)", clean(hdr.get_text(" ", strip=True)))
+                    if hm:
+                        writer = clean(hm.group(1))
+                b = sd.select_one(".bbs-view-body")
+                if b:
+                    body = b.get_text("\n", strip=True)
+                    summary = make_summary(body)
+            except Exception as e:  # noqa: BLE001
+                print(f"    [warn] {lib['name']} 상세 실패: {url} ({type(e).__name__})")
+        unit = _library_office_unit(writer)
+        item = {
+            "id": item_id,
+            "title": title,
+            "source": lib["name"],
+            "subSource": "공지사항",
+            "category": classify(title, lib["name"], "공지사항", summary),
+            "publishedAt": date,
+            "url": url,
+            "summary": summary,
+            "office": f"{lib['name']} {unit}" if unit else lib["name"],
+        }
+        if not skip_detail and not base and body:
+            add_meta(item, metadata_from_body(body))
+        if base:
+            item["_reused"] = True
+        out.append(item)
     return out
 
 
@@ -3097,6 +3225,42 @@ def _mark_seoul_services_failed(only: list[str] | None, reason: str) -> None:
         mark_failed(f"seoulapi:{name}", f"{svc.get('source')}({name})", reason)
 
 
+_DONG_RE = re.compile(r"([가-힣]{1,4}\d?(?:가)?동)(?![가-힣])")
+_EXCLUDE_CACHE: dict[tuple[str, ...], list[re.Pattern]] = {}
+
+
+def _dong_name(text: str) -> str:
+    """'권경미, 목1동' · '목3동주민센터, 목3동' 같은 부서 표기에서 동 이름만 뽑는다(사람 이름은 쓰지 않는다)."""
+    s = clean(text)
+    if not s:
+        return ""
+    tail = s.split(",")[-1].strip()
+    m = _DONG_RE.search(tail) or _DONG_RE.search(s)
+    return m.group(1) if m else ""
+
+
+def _exclude_patterns(patterns) -> list[re.Pattern]:
+    key = tuple(p for p in (patterns or []) if p)
+    if key not in _EXCLUDE_CACHE:
+        _EXCLUDE_CACHE[key] = [re.compile(p) for p in key]
+    return _EXCLUDE_CACHE[key]
+
+
+def _api_excluded(title: str, patterns) -> bool:
+    return any(p.search(title) for p in _exclude_patterns(patterns))
+
+
+def _api_period(row: dict, spec: dict | None) -> str:
+    """강좌·행사처럼 시작·종료 날짜 필드가 따로 있으면 'YYYY-MM-DD ~ YYYY-MM-DD'로 묶는다."""
+    if not spec:
+        return ""
+    start = _api_date(row.get(spec.get("start") or ""))
+    end = _api_date(row.get(spec.get("end") or ""))
+    if start and end and start != end:
+        return f"{start} ~ {end}"
+    return start or end
+
+
 def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
     """서울 열린데이터광장 Open API — scripts/seoul_openapi.json에 전수 조사·등록한 서비스.
 
@@ -3115,6 +3279,7 @@ def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
     cutoff = window_cutoff()
     out: list[dict] = []
     called = 0
+    skipped_noise = 0
     for svc in cfg.get("services", []):
         name = svc.get("service") or ""
         if not name:
@@ -3128,7 +3293,7 @@ def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
         district = svc.get("district") or ""
         if not fmap.get("title") or not fmap.get("date") or district not in DISTRICT_BY_SLUG:
             continue
-        if not (fmap.get("url") or svc.get("urlTemplate") or svc.get("fallbackUrl")):
+        if not (fmap.get("url") or svc.get("urlTemplate") or svc.get("fallbackUrl") or svc.get("dongUrls")):
             continue
         called += 1
         got = 0
@@ -3157,10 +3322,17 @@ def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
                 date = _api_date(row.get(fmap["date"]))
                 if not title or not date:
                     continue
+                if _api_excluded(title, svc.get("excludePatterns")):
+                    # 동 주민센터 피드의 통장 모집·주민등록 최고공고 같은 행정 공고만 걸러낸다.
+                    skipped_noise += 1
+                    continue
                 if date < oldest:
                     oldest = date
                 if date < cutoff:
                     continue
+                dong = clean(str(svc.get("dong") or ""))
+                if svc.get("dongField"):
+                    dong = _dong_name(str(row.get(svc["dongField"]) or "")) or dong
                 raw_id = _api_raw_id(row.get(fmap.get("id"))) if fmap.get("id") else ""
                 if not raw_id:
                     raw_id = hashlib.sha1(f"{title}|{date}".encode()).hexdigest()[:10]
@@ -3172,27 +3344,31 @@ def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
                 if not url and svc.get("urlTemplate"):
                     url = svc["urlTemplate"].format(id=raw_id)
                 if not url:
-                    url = svc.get("fallbackUrl") or ""
+                    url = (svc.get("dongUrls") or {}).get(dong, "") or svc.get("fallbackUrl") or ""
                 if not url.startswith("http"):
                     continue
                 body_text = _strip_html(row.get(fmap["body"])) if fmap.get("body") else ""
                 summary = make_summary(body_text) if body_text else ""
+                sub_source = dong or svc.get("subSource") or "공지사항"
                 item: dict = {
                     "id": f"seoulapi-{name.lower()}-{raw_id}",
                     "title": title,
                     "source": svc["source"],
-                    "subSource": svc.get("subSource") or "공지사항",
-                    "category": classify(title, svc["source"], svc.get("subSource") or "공지사항", summary),
+                    "subSource": sub_source,
+                    "category": classify(title, svc["source"], sub_source, summary),
                     "publishedAt": date,
                     "url": url,
                     "summary": summary,
                     "office": svc["source"],
-                    "agencyId": svc["agencyId"],
+                    "agencyId": svc.get("agencyId"),
                     "_district": district,
                     "_via": "seoulapi",
                 }
+                period = _api_period(row, svc.get("periodFields"))
+                if period:
+                    item["period"] = period
                 dept = clean(str(row.get(fmap.get("dept")) or "")) if fmap.get("dept") else ""
-                if dept and dept not in svc["source"]:
+                if dept and dept not in svc["source"] and svc.get("target") != "dong":
                     item["office"] = f"{svc['source']} {dept}"
                 if fmap.get("views"):
                     v = _gov24_views(row.get(fmap.get("views")))
@@ -3205,8 +3381,10 @@ def collect_seoul_openapi(only: list[str] | None = None) -> list[dict]:
         if failed:
             mark_failed(f"seoulapi:{name}", f"{svc.get('source')}({name})", fail_reason)
         tail = " [실패 → 직전 데이터 유지]" if failed else ""
-        print(f"    · {svc.get('source')} {svc.get('subSource')} ({name}): {got}건{tail}")
-    print(f"    서울 열린데이터광장: 서비스 {called}개 호출 → 최근 {WINDOW_DAYS}일 {len(out)}건")
+        label = " ".join(x for x in (svc.get("source"), svc.get("dong") or svc.get("subSource")) if x)
+        print(f"    · {label} ({name}): {got}건{tail}")
+    print(f"    서울 열린데이터광장: 서비스 {called}개 호출 → 최근 {WINDOW_DAYS}일 {len(out)}건"
+          + (f" (동 주민센터 행정 공고 {skipped_noise}건 제외)" if skipped_noise else ""))
     return out
 
 
@@ -3527,12 +3705,22 @@ def main() -> int:
         mark_failed("family:program", "강남구 가족센터 프로그램", type(e).__name__)
         print(f"    [error] 강남구 가족센터: {e}")
 
-    print("  · 개포도서관 공지사항")
-    try:
-        add(collect_gaepo_library(skip_detail=args.skip_detail), "gangnam")
-    except Exception as e:  # noqa: BLE001
-        mark_failed("library:gaepo", "개포도서관", type(e).__name__)
-        print(f"    [error] 개포도서관: {e}")
+    libraries = load_seoul_libraries()
+    print(f"  · 서울시교육청 도서관·평생학습관 공지사항 {len(libraries)}곳")
+    for lib in libraries:
+        unit = _library_unit(lib)
+        try:
+            if lib["host"] == "gplib":
+                # 개포도서관은 기존 수집 함수·id 규칙(gaepo-lib-)을 그대로 쓴다.
+                got = collect_gaepo_library(skip_detail=args.skip_detail)
+            else:
+                got = collect_library(lib, skip_detail=args.skip_detail)
+        except Exception as e:  # noqa: BLE001
+            mark_failed(unit, lib["name"], type(e).__name__)
+            print(f"    [error] {lib['name']}: {type(e).__name__}")
+            continue
+        add(got, lib.get("district") or None)
+        print(f"    · {lib['name']}: {len(got)}건")
 
     print("  · 서울시 육아종합지원센터 문화행사 통합 게시판 (25개 자치구 전체)")
     try:

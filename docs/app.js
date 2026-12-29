@@ -245,6 +245,12 @@
     return distanceKm(state.user.lat, state.user.lng, ag.lat, ag.lng);
   }
 
+  // 도서관 계열 출처(서울시교육청 도서관·평생학습관·분관)
+  function isLibrarySource(s) {
+    s = String(s || "");
+    return s.indexOf("도서관") !== -1 || s.indexOf("평생학습관") !== -1 || s.indexOf("분관") !== -1;
+  }
+
   // ---------- 출처 표시 ----------
   function sourceRank(s) {
     if (/구청$/.test(s)) return 0;
@@ -252,7 +258,7 @@
     if (s.indexOf("주민센터") !== -1) return 2;
     if (s.indexOf("육아종합지원센터") !== -1) return 3;
     if (s.indexOf("가족센터") !== -1) return 4;
-    if (s.indexOf("도서관") !== -1) return 5;
+    if (isLibrarySource(s)) return 5;
     if (s === "서울시") return 6;
     if (s === "탄생육아 몽땅정보통") return 7;
     if (s === "보조금24") return 8;
@@ -267,7 +273,8 @@
     if (source.indexOf("육아종합지원센터") !== -1) return "육아지원센터";
     if (source.indexOf("가족센터") !== -1) return "가족센터";
     if (source.indexOf("주민센터") !== -1) return "주민센터";
-    if (source.indexOf("도서관") !== -1) return "도서관";
+    // 도서관은 도서관마다 이름이 다르고(강남도서관·개포도서관) 한 구에 여러 곳이 있어 이름을 그대로 쓴다.
+    if (isLibrarySource(source)) return source;
     if (source.indexOf("구청") !== -1) return source;
     return source;
   }
@@ -277,7 +284,7 @@
     if (source.indexOf("보건소") !== -1) return "src-health";
     if (source.indexOf("주민센터") !== -1) return "src-gepo";
     if (source.indexOf("가족센터") !== -1) return "src-family";
-    if (source.indexOf("도서관") !== -1) return "src-library";
+    if (isLibrarySource(source)) return "src-library";
     if (source.indexOf("육아종합지원센터") !== -1) return "src-childcare";
     if (source.indexOf("구청") !== -1) return "src-gangnam";
     if (source === "탄생육아 몽땅정보통") return "src-umppa";
@@ -300,7 +307,7 @@
     if (joined.indexOf("주민센터") !== -1) parts.push("주민센터");
     if (joined.indexOf("육아종합지원센터") !== -1) parts.push("육아종합지원센터");
     if (joined.indexOf("가족센터") !== -1) parts.push("가족센터");
-    if (joined.indexOf("도서관") !== -1) parts.push("도서관");
+    if (joined.indexOf("도서관") !== -1 || joined.indexOf("평생학습관") !== -1) parts.push("도서관");
     return parts;
   }
 

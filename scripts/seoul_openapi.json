@@ -1,15 +1,15 @@
 {
- "note": "서울 열린데이터광장(data.seoul.go.kr) 자치구 공지·보건·육아 Open API 전수 조사(2026-12-23). data.seoul.go.kr 공식 Open API 명세(openApiView.do)의 SERVICE 값과 출력 필드를 직접 확인해 등록했다(추측 서비스명 없음). 샘플 키(sample, 1~5건 제한)로 1~2건 응답을 받아 필드·최신 글 날짜를 확인했다.",
- "checkedAt": "2026-12-23",
+ "note": "서울 열린데이터광장(data.seoul.go.kr) 자치구 공지·보건·육아 Open API 전수 조사(2026-12-23). data.seoul.go.kr 공식 Open API 명세(openApiView.do)의 SERVICE 값과 출력 필드를 직접 확인해 등록했다(추측 서비스명 없음). 샘플 키(sample, 1~5건 제한)로 1~2건 응답을 받아 필드·최신 글 날짜를 확인했다. 2026-12-29: 성동구 동 주민센터 17개·양천·관악 동 주민센터 API를 활성화하고, 양천구청·양천구 보건소·양천구 보건소 강좌 API를 백업 경로로 켰다(필드·URL 재확인).",
+ "checkedAt": "2026-12-29",
  "endpoint": "http://openapi.seoul.go.kr:8088/{KEY}/json/{SERVICE}/{START}/{END}/",
  "keyEnv": "SEOUL_DATA_KEY",
  "keyNote": "서울 열린데이터광장 인증키. sample 키는 1~5건만 조회 가능해 동작·필드 확인용. 키는 환경변수에서만 읽고 코드·JSON·로그에 남기지 않는다.",
  "pageSize": 30,
  "maxPages": 3,
- "collectNote": "collect=true인 서비스만 collect_seoul_openapi()가 호출한다. 180일 필터와 기존 수집분(게시판 HTML·몽땅정보통·보조금24)과의 URL/제목 중복 제거 후 자치구 JSON과 기관 핀에 병합된다.",
+ "collectNote": "collect=true인 서비스만 collect_seoul_openapi()가 호출한다. 180일 필터와 기존 수집분(게시판 HTML·몽땅정보통·보조금24)과의 URL/제목 중복 제거 후 자치구 JSON에 병합된다. 동 주민센터 서비스는 지도 핀 없이 소식 목록에만 노출되고, excludePatterns에 걸린 행정 공고(통장 모집·주민등록 최고공고·공시송달)는 싣지 않는다.",
  "counts": {
   "services": 100,
-  "collect": 8,
+  "collect": 30,
   "byTarget": {
    "childcare": 11,
    "health": 20,
@@ -525,13 +525,15 @@
    "cycle": "일간",
    "fields": {
     "id": "BBS_SEQ",
+    "title": "BBS_TITLE",
     "date": "BBS_REG_DT",
     "body": "BBS_CONTS",
     "dept": "BBS_DEPT_NM",
     "views": "BBS_READ_CNT"
    },
-   "collect": false,
-   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다. [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+   "collect": true,
+   "note": "양천구 보건소 새소식 Open API. 2026-12-29 샘플 확인: BBS_TITLE(제목)·BBS_REG_DT(작성일). 보건소 게시판 HTML 수집이 자주 타임아웃돼 백업 경로로 켠다(중복은 URL로 정리). 최신 글이 웹보다 약 7일 늦다.",
+   "urlTemplate": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx={id}"
   },
   {
    "service": "DongjakHealthNoticeList",
@@ -636,7 +638,7 @@
    "dataset": "서울시 관악구 동주민센터 소식 정보",
    "district": "gwanak",
    "target": "dong",
-   "source": "관악구청",
+   "source": "관악구 주민센터",
    "subSource": "주민센터 소식",
    "cycle": "일간",
    "fields": {
@@ -647,8 +649,17 @@
     "body": "CONTENT",
     "dept": "DEPT_NAME"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "관악구 동 주민센터 소식 통합 API. 2026-12-29 샘플 확인: TITLE(제목)·WRITEDAY(작성일)·EXPANDED_URL(상세 URL)·DEPT_NAME(대부분 빈 값). list_total_count 12,690으로 양이 많아 180일 필터로만 자른다(전체를 다 돌지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "JongnoNewsNoticeList",
@@ -941,9 +952,9 @@
    "dataset": "서울시 성동구 금호2.3가동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -951,8 +962,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "금호2-3가동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "GnNotice",
@@ -981,9 +1002,9 @@
    "dataset": "서울시 성동구 성수2가제1동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -991,8 +1012,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "성수2가제1동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList07",
@@ -1000,9 +1031,9 @@
    "dataset": "서울시 성동구 성수1가제2동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1010,8 +1041,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "성수1가제2동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "EminwonPblanc",
@@ -1155,18 +1196,50 @@
    "dataset": "서울시 양천구 동 주민센터 새소식 정보",
    "district": "yangcheon",
    "target": "dong",
-   "source": "양천구청",
+   "source": "양천구 주민센터",
    "subSource": "주민센터 소식",
    "cycle": "일간",
    "fields": {
     "id": "BBS_SEQ",
+    "title": "BBS_TITLE",
     "date": "BBS_REG_DT",
     "body": "BBS_CONTS",
     "dept": "BBS_DEPT_NM",
     "views": "BBS_READ_CNT"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음) [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+   "collect": true,
+   "note": "양천구 18개 동 주민센터 새소식 통합 API. 2026-12-29 샘플 확인: BBS_TITLE(제목)·BBS_REG_DT(작성일)·BBS_DEPT_NM에 \"권경미, 목1동\"처럼 담당자 이름과 동 이름이 함께 온다 → 동 이름만 subSource로 쓰고 담당자 이름은 싣지 않는다. 글이 올라온 동 게시판(우리동소식) 주소를 dongUrls에 2026-12-29 직접 확인해 넣었고, 동을 알 수 없는 행은 구청 홈페이지로 연결한다. 지도 핀은 붙이지 않는다. 통장 모집·주민등록 최고공고·공시송달 같은 행정 공고만 excludePatterns로 거른다.",
+   "dongField": "BBS_DEPT_NM",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ],
+   "dongUrls": {
+    "목1동": "https://www.yangcheon.go.kr/site/mok01/ex/bbs/List.do?cbIdx=423",
+    "목2동": "https://www.yangcheon.go.kr/site/mok02/ex/bbs/List.do?cbIdx=431",
+    "목3동": "https://www.yangcheon.go.kr/site/mok03/ex/bbs/List.do?cbIdx=438",
+    "목4동": "https://www.yangcheon.go.kr/site/mok04/ex/bbs/List.do?cbIdx=445",
+    "목5동": "https://www.yangcheon.go.kr/site/mok05/ex/bbs/List.do?cbIdx=452",
+    "신월1동": "https://www.yangcheon.go.kr/site/sinwol01/ex/bbs/List.do?cbIdx=508",
+    "신월2동": "https://www.yangcheon.go.kr/site/sinwol02/ex/bbs/List.do?cbIdx=515",
+    "신월3동": "https://www.yangcheon.go.kr/site/sinwol03/ex/bbs/List.do?cbIdx=522",
+    "신월4동": "https://www.yangcheon.go.kr/site/sinwol04/ex/bbs/List.do?cbIdx=529",
+    "신월5동": "https://www.yangcheon.go.kr/site/sinwol05/ex/bbs/List.do?cbIdx=536",
+    "신월6동": "https://www.yangcheon.go.kr/site/sinwol06/ex/bbs/List.do?cbIdx=543",
+    "신월7동": "https://www.yangcheon.go.kr/site/sinwol07/ex/bbs/List.do?cbIdx=550",
+    "신정1동": "https://www.yangcheon.go.kr/site/sinjeong01/ex/bbs/List.do?cbIdx=459",
+    "신정2동": "https://www.yangcheon.go.kr/site/sinjeong02/ex/bbs/List.do?cbIdx=466",
+    "신정3동": "https://www.yangcheon.go.kr/site/sinjeong03/ex/bbs/List.do?cbIdx=473",
+    "신정4동": "https://www.yangcheon.go.kr/site/sinjeong04/ex/bbs/List.do?cbIdx=480",
+    "신정6동": "https://www.yangcheon.go.kr/site/sinjeong06/ex/bbs/List.do?cbIdx=494",
+    "신정7동": "https://www.yangcheon.go.kr/site/sinjeong07/ex/bbs/List.do?cbIdx=501"
+   },
+   "fallbackUrl": "https://www.yangcheon.go.kr/site/yangcheon/main.do"
   },
   {
    "service": "GrOpNtc",
@@ -1518,9 +1591,9 @@
    "dataset": "서울시 성동구 사근동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1528,8 +1601,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "사근동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList04",
@@ -1537,9 +1620,9 @@
    "dataset": "서울시 성동구 마장동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1547,8 +1630,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "마장동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList09",
@@ -1556,9 +1649,9 @@
    "dataset": "서울시 성동구 성수2가제3동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1566,8 +1659,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "성수2가제3동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList16",
@@ -1575,9 +1678,9 @@
    "dataset": "서울시 성동구 행당제1동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1585,8 +1688,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "행당제1동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList17",
@@ -1594,9 +1707,9 @@
    "dataset": "서울시 성동구 행당제2동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1604,8 +1717,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "행당제2동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList01",
@@ -1613,9 +1736,9 @@
    "dataset": "서울시 성동구 금호1가동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1623,8 +1746,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "금호1가동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList03",
@@ -1632,9 +1765,9 @@
    "dataset": "서울시 성동구 금호4가동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1642,8 +1775,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "금호4가동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList13",
@@ -1651,9 +1794,9 @@
    "dataset": "서울시 성동구 왕십리제2동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1661,8 +1804,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "왕십리제2동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList06",
@@ -1670,9 +1823,9 @@
    "dataset": "서울시 성동구 성수1가제1동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1680,8 +1833,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "성수1가제1동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList12",
@@ -1689,9 +1852,9 @@
    "dataset": "서울시 성동구 왕십리도선동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1699,8 +1862,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "왕십리도선동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList15",
@@ -1708,9 +1881,9 @@
    "dataset": "서울시 성동구 응봉동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1718,8 +1891,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "응봉동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "JgNews",
@@ -1745,9 +1928,9 @@
    "dataset": "서울시 성동구 옥수동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1755,8 +1938,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "옥수동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList10",
@@ -1764,9 +1957,9 @@
    "dataset": "서울시 성동구 송정동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1774,8 +1967,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "송정동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "SeongdongNewsList14",
@@ -1783,9 +1986,9 @@
    "dataset": "서울시 성동구 용답동 소식 정보",
    "district": "seongdong",
    "target": "dong",
-   "source": "성동구청",
+   "source": "성동구 주민센터",
    "subSource": "주민센터 소식",
-   "cycle": "주기없음",
+   "cycle": "주기없음(데이터 갱신일 2026-12-29 확인)",
    "fields": {
     "id": "listNo",
     "title": "subject",
@@ -1793,8 +1996,18 @@
     "url": "linkUrl",
     "body": "description"
    },
-   "collect": false,
-   "note": "동 주민센터 게시판 — 지도 핀이 없어 기본 비활성. (강남구 개포1~4동만 기존 정밀 핀·수집이 있음)"
+   "collect": true,
+   "note": "동 주민센터 소식 API. 2026-12-29 샘플 응답에서 제목(subject)·작성일(pubDate)·상세 URL(linkUrl) 확인. 지도 핀은 붙이지 않고 소식 목록에만 노출한다(동 좌표를 추정해 만들지 않음). 통장 모집·주민등록 최고/직권 공고·공시송달처럼 주민 생활과 무관한 행정 공고만 excludePatterns로 걷어낸다(축제·프로그램·주차·쓰레기 안내 등은 남긴다).",
+   "dong": "용답동",
+   "excludePatterns": [
+    "통장.{0,12}(?:모집|선출|위촉)",
+    "주민등록.{0,20}(?:최고|직권|신고의무|사실조사|거주불명|말소|정정|신규발급|반송)",
+    "거주불명",
+    "최고\\s*공고",
+    "공시송달",
+    "직권조치",
+    "관리주소\\s*이전"
+   ]
   },
   {
    "service": "YcNotice",
@@ -1808,13 +2021,15 @@
    "cycle": "일간",
    "fields": {
     "id": "BBS_SEQ",
+    "title": "BBS_TITLE",
     "date": "BBS_REG_DT",
     "body": "BBS_CONTS",
     "dept": "BBS_DEPT_NM",
     "views": "BBS_READ_CNT"
    },
-   "collect": false,
-   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다. [주의] 출력 필드에 제목/날짜가 없어 자동 수집에 부적합."
+   "collect": true,
+   "note": "양천구청 공지사항 Open API. 2026-12-29 샘플 확인: BBS_TITLE(제목)·BBS_REG_DT(작성일). 같은 게시판 HTML 수집이 해외 IP(GitHub Actions)에서 자주 타임아웃돼 백업 경로로 켠다. HTML 수집이 성공하면 상세 URL이 같아 중복 제거되고, 실패하면 이 API 글이 게시된다. 최신 글이 웹 게시판보다 약 7~8일 늦다(예: 12-29 조회 기준 최신 12-21).",
+   "urlTemplate": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx={id}"
   },
   {
    "service": "GdTnBbsCheonho1dong",
@@ -1993,8 +2208,13 @@
     "date": "LC_RECEIVE_SDATE",
     "body": "LECTURE_CONTENTS"
    },
-   "collect": false,
-   "note": "게시판 HTML 수집(collect.py)으로 이미 같은 기관을 수집 중이라 중복 방지를 위해 기본 비활성(collect=false). 필요하면 true로 바꾸면 180일 필터·중복 제거를 거쳐 병합된다."
+   "collect": true,
+   "note": "양천구 보건소 건강교실(임신·출산·육아 강좌) API. 2026-12-29 샘플 확인: LECTURE_NM(강좌명)·LC_RECEIVE_SDATE(접수 시작일, 게시일로 사용)·LECTURE_DT~LECTURE_END_DT(강좌 기간 → period). 게시판 글이 아니라 별도 강좌 목록이라 보건소 소식과 중복되지 않으며, 건별 상세 URL이 없어 구청 통합예약포털 강좌 목록으로 연결한다.",
+   "periodFields": {
+    "start": "LECTURE_DT",
+    "end": "LECTURE_END_DT"
+   },
+   "fallbackUrl": "https://www.yangcheon.go.kr/reservation/reservation/ex/lecture/List.do"
   },
   {
    "service": "YdpNewsHealthList",

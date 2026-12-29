@@ -12,6 +12,7 @@ import argparse
 import asyncio
 import functools
 import http.server
+import json
 import threading
 from pathlib import Path
 
@@ -19,7 +20,33 @@ from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
+DATA = DOCS / "data"
 DEFAULT_OUT = ROOT.parents[1] / "downloads"
+
+
+def _load_json(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def expected_totals() -> tuple[dict[str, int], int]:
+    """수집 데이터에서 자치구별 자체 건수와 공통 건수를 읽는다(하드코딩 대신 실제 데이터 기준)."""
+    index = _load_json(DATA / "districts-index.json")
+    own = {d["slug"]: int(d["counts"]["own"]) for d in index["districts"]}
+    return own, int(index["common"]["total"])
+
+
+def expected_pin_count(slugs: list[str]) -> int:
+    """선택한 자치구(+공통)에서 지도에 실제로 그려지는 기관 핀 수."""
+    agencies: dict[str, dict] = {}
+    for a in _load_json(DATA / "common.json").get("agencies", []):
+        agencies[a["id"]] = a
+    for slug in slugs:
+        for a in _load_json(DATA / "districts" / f"{slug}.json").get("agencies", []):
+            agencies.setdefault(a["id"], a)
+    return sum(
+        1 for a in agencies.values()
+        if a.get("lat") is not None and a.get("lng") is not None and not a.get("online")
+    )
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -122,6 +149,13 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
     if not base:
         srv, base = start_local_server()
     print("대상 URL:", base)
+    own, common_n = expected_totals()
+    slugs_all = list(own.keys())
+    total_all = sum(own.values()) + common_n
+    expect_gangnam = own["gangnam"] + common_n
+    expect_songpa = own["songpa"] + common_n
+    expect_mapo = own["mapo"] + common_n
+    print(f"데이터 기준: 강남 {expect_gangnam} · 송파 {expect_songpa} · 마포 {expect_mapo} · 서울 전체 {total_all} · 핀(강남) {expected_pin_count(['gangnam'])} · 핀(서울 전체) {expected_pin_count(slugs_all)}")
 
     async with async_playwright() as p:
         browser = await p.chromium.launch()
@@ -142,8 +176,8 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         assert st["district"] == "gangnam"
         assert st["heading"].strip() == "우리 동네 지원금·혜택·행사", f"루트 기본 제목이 우리 동네 지원금·혜택·행사여야 함: {st['heading']}"
         assert st["canonical"] == "https://notice.mohading.com/" and st["ogUrl"] == "https://notice.mohading.com/"
-        assert st["total"] == "492", f"강남구 기본 총 건수가 492여야 함: {st['total']}"
-        assert len(st["markers"]) == 10, f"강남구 지도 핀 10곳이어야 함: {len(st['markers'])}"
+        assert st["total"] == str(expect_gangnam), f"강남구 기본 총 건수가 데이터({expect_gangnam})와 달라야 함: {st['total']}"
+        assert len(st["markers"]) == expected_pin_count(["gangnam"]), f"강남구 지도 핀 수 불일치: {len(st['markers'])}"
         assert "gangnam-gu-office" in st["markers"] and "seoul-city-hall" in st["markers"]
         await common_checks(page, "PC-gangnam", errors)
         await page.screenshot(path=str(out_dir / f"{prefix}gangnam-pc.png"))
@@ -162,7 +196,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page.wait_for_timeout(1100)
         st_songpa = await state_snapshot(page)
         print("[PC] 송파구 전환:", st_songpa)
-        assert st_songpa["total"] == "295", f"송파구 총 건수 295 기대: {st_songpa['total']}"
+        assert st_songpa["total"] == str(expect_songpa), f"송파구 총 건수({expect_songpa})와 다름: {st_songpa['total']}"
         assert st_songpa["heading"].strip() == "송파구 지원금·혜택·행사", st_songpa["heading"]
         assert st_songpa["canonical"] == "https://notice.mohading.com/?district=songpa" and st_songpa["ogUrl"] == "https://notice.mohading.com/?district=songpa"
         assert "songpa-gu-office" in st_songpa["markers"] and "songpa-health-center" in st_songpa["markers"]
@@ -180,7 +214,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page.wait_for_timeout(1100)
         st_mapo = await state_snapshot(page)
         print("[PC] 마포구 전환:", st_mapo)
-        assert st_mapo["total"] == "309", f"마포구 총 건수 309 기대: {st_mapo['total']}"
+        assert st_mapo["total"] == str(expect_mapo), f"마포구 총 건수({expect_mapo})와 다름: {st_mapo['total']}"
         assert st_mapo["heading"].strip() == "마포구 지원금·혜택·행사", st_mapo["heading"]
         assert st_mapo["canonical"] == "https://notice.mohading.com/?district=mapo"
         assert center_close(st_mapo["center"], 37.56621, 126.90196), f"지도 중심이 마포구청이어야 함: {st_mapo['center']}"
@@ -210,14 +244,14 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page.wait_for_timeout(300)
         off = await state_snapshot(page)
         print("[PC] 공통 제외:", off["total"], off["scope"], off["summary"])
-        assert off["total"] == "72", f"마포구 자체 72건 기대: {off['total']}"
+        assert off["total"] == str(own["mapo"]), f"마포구 자체 {own['mapo']}건 기대: {off['total']}"
         assert "mapo-gu-office" in off["markers"] and "seoul-city-hall" not in off["markers"]
         await common_checks(page, "PC-mapo-common-off", errors)
         await page.click("#commonToggle")
         await page.wait_for_timeout(300)
         on = await state_snapshot(page)
         print("[PC] 공통 다시 포함:", on["total"], on["scope"])
-        assert on["total"] == "309"
+        assert on["total"] == str(expect_mapo)
         assert "seoul-city-hall" in on["markers"]
 
         # 서울 전체 보기
@@ -229,10 +263,10 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page.wait_for_timeout(1200)
         st_all = await state_snapshot(page)
         print("[PC] 서울 전체:", {k: st_all[k] for k in ("heading","total","cards","zoom","compact","scope","url")} | {"markers": len(st_all["markers"])})
-        assert st_all["total"] == "2177", f"서울 전체 2177건 기대: {st_all['total']}"
+        assert st_all["total"] == str(total_all), f"서울 전체 {total_all}건 기대: {st_all['total']}"
         assert st_all["heading"].strip() == "우리 동네 지원금·혜택·행사", st_all["heading"]
         assert st_all["canonical"] == "https://notice.mohading.com/?district=all"
-        assert len(st_all["markers"]) == 82, f"서울 전체 지도 핀 82곳 기대: {len(st_all['markers'])}"
+        assert len(st_all["markers"]) == expected_pin_count(slugs_all), f"서울 전체 지도 핀 수 불일치: {len(st_all['markers'])}"
         assert "district=all" in st_all["url"]
         await common_checks(page, "PC-all", errors)
         await page.screenshot(path=str(out_dir / f"{prefix}seoul-all-pc.png"))
@@ -247,7 +281,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await page2.wait_for_timeout(1200)
         q = await state_snapshot(page2)
         print("[PC] ?district=songpa 직접 열기:", q["district"], q["heading"], q["total"])
-        assert q["district"] == "songpa" and "송파구" in q["heading"] and q["total"] == "295"
+        assert q["district"] == "songpa" and "송파구" in q["heading"] and q["total"] == str(expect_songpa)
         assert q["canonical"] == "https://notice.mohading.com/?district=songpa"
         await common_checks(page2, "PC-url-songpa", errors2)
         await page2.close()
@@ -268,7 +302,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await pm.wait_for_timeout(1500)
         st_m = await state_snapshot(pm)
         print("[Mobile336] 강남구:", {k: st_m[k] for k in ("district","total","cards","center","zoom")})
-        assert st_m["district"] == "gangnam" and st_m["total"] == "492"
+        assert st_m["district"] == "gangnam" and st_m["total"] == str(expect_gangnam)
         await common_checks(pm, "Mobile336-gangnam", errors_m)
         await pm.screenshot(path=str(out_dir / f"{prefix}mobile-336.png"))
 
@@ -282,7 +316,7 @@ async def run(url: str | None, out_dir: Path, prefix: str) -> None:
         await common_checks(pm, "Mobile336-songpa", errors_m)
         st_m_songpa = await state_snapshot(pm)
         print("[Mobile336] 송파구:", {k: st_m_songpa[k] for k in ("district", "total", "cards")}, {"markers": len(st_m_songpa["markers"])})
-        assert st_m_songpa["total"] == "295"
+        assert st_m_songpa["total"] == str(expect_songpa)
         assert "songpa-health-center" in st_m_songpa["markers"]
         await pm.screenshot(path=str(out_dir / f"{prefix}songpa-mobile-336.png"))
         await pm.click('#categoryChips .chip[data-category="혜택·지원"]')

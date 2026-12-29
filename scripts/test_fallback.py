@@ -10,6 +10,8 @@
   4. 게시판 목록 요청 실패·비정상 응답(파싱 0건)은 실패로 표시되고, 정상 목록은 최신을 반영한다.
   5. 서울 열린데이터광장 Open API 서비스 실패(타임아웃·오류 코드)와 정상 0건(INFO-200)을 구분한다.
   6. 보조금24 API 실패(응답 없음타임아웃·인증키 없음)는 실패로 표시된다.
+  7. 게시판 2페이지 이후만 실패하면 1페이지(최신 글)는 그대로 싣고 게시판 전체 실패로 보지 않는다.
+  8. 도서관 23곳은 도서관 단위로 폴백되고, 동 주민센터 API는 동 이름·강좌 기간을 쓰며 행정 공고 잡음을 거른다.
 """
 from __future__ import annotations
 
@@ -190,6 +192,8 @@ class FallbackMergeTest(unittest.TestCase):
             "fam-n-1": "family:notice",
             "fam-p-1": "family:program",
             "gaepo-lib-1": "library:gaepo",
+            "lib-gnlib-1762339": "library:gnlib",
+            "lib-gdllc-1720413": "library:gdllc",
             "gncare-1": "childcare",
             "care-gangnam-1": "childcare",
             "umppa-1": "umppa:notices",
@@ -256,6 +260,26 @@ class BoardFallbackTest(unittest.TestCase):
             items, failed = collect._collect_one_board(self.board, "dongdaemun", "office", self.cutoff, 20, 2)
         self.assertEqual(items, [])
         self.assertFalse(failed)
+
+    def test_second_page_failure_keeps_first_page(self) -> None:
+        """2페이지 요청만 타임아웃이면 1페이지에서 받은 10건을 버리지 않는다(강북구 보건소 사례)."""
+        page1 = "<html><body><table><tbody>" + "".join(
+            "<tr>"
+            f'<td><a href="/health/bbs/B0000208/view.do?nttId={900 + i}">보건소 새 소식 {i}</a></td>'
+            f"<td>{self.recent}</td>"
+            "</tr>" for i in range(10)
+        ) + "</tbody></table></body></html>"
+
+        def fake_get(url, board, page_no=1):
+            return _FakeResp(page1) if page_no == 1 else None
+
+        with mock.patch.object(collect, "_board_get", side_effect=fake_get):
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                items, failed = collect._collect_one_board(self.board, "gangbuk", "health", self.cutoff, 20, 2)
+        self.assertFalse(failed)
+        self.assertEqual(len(items), 10)
+        self.assertIn("2페이지 실패", buf.getvalue())
 
 
 class SeoulOpenApiFallbackTest(unittest.TestCase):
@@ -399,6 +423,7 @@ class MainFallbackIntegrationTest(unittest.TestCase):
 
             buf = io.StringIO()
             with contextlib.ExitStack() as stack:
+                stack.enter_context(mock.patch.object(collect, "collect_library", empty))
                 stack.enter_context(mock.patch.object(collect, "collect_gangnam_board", empty))
                 stack.enter_context(mock.patch.object(collect, "collect_health_center", empty))
                 stack.enter_context(mock.patch.object(collect, "collect_center", empty))
@@ -432,6 +457,132 @@ class MainFallbackIntegrationTest(unittest.TestCase):
             index = json.loads((data_dir / "districts-index.json").read_text(encoding="utf-8"))
             dd = next(d for d in index["districts"] if d["slug"] == "dongdaemun")
             self.assertEqual(dd["counts"]["own"], 21)
+
+
+class LibraryCollectTest(unittest.TestCase):
+    """도서관·평생학습관 공지사항(개포도서관과 같은 CMS) 목록 파싱."""
+
+    def setUp(self) -> None:
+        self.lib = {"host": "gnlib", "name": "강남도서관", "district": "gangnam",
+                    "menu_idx": 25, "manage_idx": 27, "maxItems": 10}
+
+    def _list_html(self, rows: list[tuple[str, str, str]]) -> str:
+        body = "".join(
+            f'<tr><td><a keyvalue="{idx}">{title}</a></td><td>{date}</td><td>5</td></tr>'
+            for idx, title, date in rows
+        )
+        return f'<html><body><table><tbody id="board_tbody">{body}</tbody></table></body></html>'
+
+    def test_cell_date_wins_over_title_date(self) -> None:
+        """제목에 적힌 날짜(2026.12.31.)를 작성일로 쓰지 않고 작성일 칼의 날짜를 쓴다."""
+        rows = [("1", "2026.12.31. 운영시간 조정 안내", _date(1)), ("2", "오래된 글", _date(400))]
+        resp = _FakeResp(self._list_html(rows))
+        with mock.patch.object(collect, "fetch", return_value=resp):
+            items = collect.collect_library(self.lib, skip_detail=True)
+        self.assertEqual([it["id"] for it in items], ["lib-gnlib-1"])
+        self.assertEqual(items[0]["publishedAt"], _date(1))
+        self.assertEqual(items[0]["source"], "강남도서관")
+        self.assertEqual(
+            items[0]["url"],
+            "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1&manage_idx=27&menu_idx=25",
+        )
+
+    def test_empty_list_raises_so_only_that_library_falls_back(self) -> None:
+        resp = _FakeResp('<html><body><table><tbody id="board_tbody"></tbody></table></body></html>')
+        with mock.patch.object(collect, "fetch", return_value=resp):
+            with self.assertRaises(RuntimeError):
+                collect.collect_library(self.lib, skip_detail=True)
+
+    def test_config_has_23_places_across_15_districts(self) -> None:
+        libs = collect.load_seoul_libraries()
+        self.assertEqual(len(libs), 23)
+        self.assertEqual(len({lib["district"] for lib in libs}), 15)
+        self.assertEqual({lib["host"] for lib in libs if lib["district"] == "gangnam"}, {"gnlib", "gplib"})
+        self.assertEqual(collect._library_unit({"host": "gplib", "unit": "library:gaepo"}), "library:gaepo")
+        self.assertEqual(collect._library_unit({"host": "nwllc"}), "library:nwllc")
+
+
+class DongApiCollectTest(unittest.TestCase):
+    """동 주민센터 API — 동 이름·강좌 기간·행정 공고 잡음 처리."""
+
+    def setUp(self) -> None:
+        collect.reset_failed()
+        self.recent = _date(2)
+        cfg = json.loads((HERE / "seoul_openapi.json").read_text(encoding="utf-8"))
+        self.services = {s["service"]: s for s in cfg["services"]}
+
+    def tearDown(self) -> None:
+        collect.reset_failed()
+
+    def test_dong_name_from_dept_skips_person_name(self) -> None:
+        self.assertEqual(collect._dong_name("권경미, 목1동"), "목1동")
+        self.assertEqual(collect._dong_name("목3동주민센터, 목3동"), "목3동")
+        self.assertEqual(collect._dong_name("신월1동"), "신월1동")
+        self.assertEqual(collect._dong_name("금호1가동"), "금호1가동")
+        self.assertEqual(collect._dong_name("류승문"), "")
+
+    def test_dong_noise_patterns_filter_only_admin_notices(self) -> None:
+        pats = self.services["GwanakDongNewsList"]["excludePatterns"]
+        noise = [
+            "주민등록 무단전출자 최고 공고",
+            "2026년 주민등록 사실조사에 따른 사망의심자 최고 공고",
+            "통장 모집공고(12통)",
+            "2027년 통장 공개모집 공고",
+            "2026년 민방위 사이버교육 통지서 반송에 따른 공시송달 공고",
+            "거주불명등록 행정상 관리주소 이전 직권조치 및 결과 공고",
+        ]
+        keep = [
+            "2027학년도 취학아동명부 열람 공고",
+            "2026년 김장쓰레기 배출방법 안내",
+            "「2027년 희망온돌 따뜻한 겨울나기」안내",
+            "2026년 제17회 성동구 청소년축제 개최",
+            "에코 마일리지 신규가입자 안내",
+        ]
+        for t in noise:
+            with self.subTest(noise=t):
+                self.assertTrue(collect._api_excluded(t, pats))
+        for t in keep:
+            with self.subTest(keep=t):
+                self.assertFalse(collect._api_excluded(t, pats))
+
+    def test_yangcheon_dong_rows_use_dong_and_dong_board_url(self) -> None:
+        rows = [
+            {"BBS_SEQ": 317230, "BBS_TITLE": "청년 AI 성장권 지원사업 안내", "BBS_REG_DT": self.recent,
+             "BBS_DEPT_NM": "권경미, 목1동", "BBS_CONTS": "본문"},
+            {"BBS_SEQ": 316738, "BBS_TITLE": "목1동 통장 공개모집 공고", "BBS_REG_DT": self.recent,
+             "BBS_DEPT_NM": "이유진, 목1동", "BBS_CONTS": "본문"},
+        ]
+        payload = {"YcDongNews": {"list_total_count": 2, "RESULT": {"CODE": "INFO-000"}, "row": rows}}
+        with mock.patch.dict(os.environ, {"SEOUL_DATA_KEY": "dummy"}, clear=False), \
+                mock.patch.object(collect, "_seoul_api_get", return_value=payload):
+            with contextlib.redirect_stdout(io.StringIO()):
+                items = collect.collect_seoul_openapi(only=["YcDongNews"])
+        self.assertEqual(len(items), 1)
+        it = items[0]
+        self.assertEqual(it["subSource"], "목1동")
+        self.assertEqual(it["office"], "양천구 주민센터")
+        self.assertNotIn("권경미", json.dumps(it, ensure_ascii=False))
+        self.assertEqual(it["url"], "https://www.yangcheon.go.kr/site/mok01/ex/bbs/List.do?cbIdx=423")
+        self.assertEqual(it["_district"], "yangcheon")
+
+    def test_health_lecture_uses_lecture_period_and_reservation_url(self) -> None:
+        rows = [{
+            "LECTURE_SEQ": "L00019840", "LECTURE_NM": "1월 슬기로운 출산 준비 교실",
+            "LC_RECEIVE_SDATE": "2026-12-22/0900", "LC_RECEIVE_EDATE": "2027-01-07/1700",
+            "LECTURE_DT": "2027-01-14", "LECTURE_END_DT": "2027-01-28",
+            "LECTURE_CONTENTS": "임신부를 위한 출산 준비 교실",
+        }]
+        payload = {"YcPbhlthHealth": {"list_total_count": 1, "RESULT": {"CODE": "INFO-000"}, "row": rows}}
+        with mock.patch.dict(os.environ, {"SEOUL_DATA_KEY": "dummy"}, clear=False), \
+                mock.patch.object(collect, "_seoul_api_get", return_value=payload):
+            with contextlib.redirect_stdout(io.StringIO()):
+                items = collect.collect_seoul_openapi(only=["YcPbhlthHealth"])
+        self.assertEqual(len(items), 1)
+        it = items[0]
+        self.assertEqual(it["publishedAt"], "2026-12-22")
+        self.assertEqual(it["period"], "2027-01-14 ~ 2027-01-28")
+        self.assertEqual(it["subSource"], "행사·강좌")
+        self.assertTrue(it["url"].startswith("https://www.yangcheon.go.kr/reservation/"))
 
 
 if __name__ == "__main__":

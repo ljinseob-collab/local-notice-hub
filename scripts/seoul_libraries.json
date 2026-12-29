@@ -1,0 +1,33 @@
+{
+ "note": "서울특별시교육청 도서관·평생학습관 공지사항 23곳. 개포도서관(gplib)과 같은 CMS라 host + manage_idx(공지사항 게시판 번호)만 바꾸면 같은 방식으로 읽힌다. 2026-12-29 HTTP 200·목록 행 수·최신 날짜를 직접 확인했다(고덕평생학습관은 최신 글이 2026-02-03, 영등포평생학습관은 2026-12-22).",
+ "checkedAt": "2026-12-29",
+ "listPath": "/{host}/board/index.do",
+ "viewPath": "/{host}/board/view.do",
+ "maxItemsPerLibrary": 10,
+ "noteDetail": "상세 본문은 표준 CMS 구조(.bbs-view-header .panel-left 의 작성자, .bbs-view-body 본문)에서 읽는다. 본문이 이미지뿐인 글은 요약 없이 제목만 싣는다.",
+ "libraries": [
+  {"host": "gnlib", "name": "강남도서관", "district": "gangnam", "menu_idx": 25, "manage_idx": 27},
+  {"host": "gdlib", "name": "강동도서관", "district": "gangdong", "menu_idx": 25, "manage_idx": 52},
+  {"host": "gslib", "name": "강서도서관", "district": "gangseo", "menu_idx": 25, "manage_idx": 96},
+  {"host": "gylib", "name": "가양도서관", "district": "gangseo", "menu_idx": 23, "manage_idx": 2438},
+  {"host": "gplib", "name": "개포도서관", "district": "gangnam", "menu_idx": 25, "manage_idx": 145, "idPrefix": "gaepo-lib-", "unit": "library:gaepo"},
+  {"host": "gclib", "name": "고척도서관", "district": "guro", "menu_idx": 25, "manage_idx": 312},
+  {"host": "grlib", "name": "구로도서관", "district": "guro", "menu_idx": 25, "manage_idx": 388},
+  {"host": "nslib", "name": "남산도서관", "district": "yongsan", "menu_idx": 25, "manage_idx": 428},
+  {"host": "dblib", "name": "도봉도서관", "district": "dobong", "menu_idx": 25, "manage_idx": 530},
+  {"host": "ddmlib", "name": "동대문도서관", "district": "dongdaemun", "menu_idx": 25, "manage_idx": 577},
+  {"host": "djlib", "name": "동작도서관", "district": "dongjak", "menu_idx": 25, "manage_idx": 619},
+  {"host": "sdmlib", "name": "서대문도서관", "district": "seodaemun", "menu_idx": 25, "manage_idx": 749},
+  {"host": "splib", "name": "송파도서관", "district": "songpa", "menu_idx": 25, "manage_idx": 800},
+  {"host": "yclib", "name": "양천도서관", "district": "yangcheon", "menu_idx": 25, "manage_idx": 843},
+  {"host": "childlib", "name": "어린이도서관", "district": "jongno", "menu_idx": 25, "manage_idx": 893},
+  {"host": "yslib", "name": "용산도서관", "district": "yongsan", "menu_idx": 25, "manage_idx": 997},
+  {"host": "jdlib", "name": "정독도서관", "district": "jongno", "menu_idx": 25, "manage_idx": 1039},
+  {"host": "jnlib", "name": "종로도서관", "district": "jongno", "menu_idx": 25, "manage_idx": 1092},
+  {"host": "gdllc", "name": "고덕평생학습관", "district": "gangdong", "menu_idx": 122, "manage_idx": 1319},
+  {"host": "mpllc", "name": "마포평생학습관", "district": "mapo", "menu_idx": 25, "manage_idx": 699},
+  {"host": "ahyon", "name": "마포아현분관", "district": "mapo", "menu_idx": 25, "manage_idx": 656},
+  {"host": "ydpllc", "name": "영등포평생학습관", "district": "yeongdeungpo", "menu_idx": 120, "manage_idx": 1322},
+  {"host": "nwllc", "name": "노원평생학습관", "district": "nowon", "menu_idx": 25, "manage_idx": 471}
+ ]
+}
