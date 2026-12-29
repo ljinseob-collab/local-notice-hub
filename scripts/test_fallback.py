@@ -591,5 +591,37 @@ class DongApiCollectTest(unittest.TestCase):
         self.assertTrue(it["url"].startswith("https://www.yangcheon.go.kr/reservation/"))
 
 
+class SharedDongNoticeTest(unittest.TestCase):
+    """여러 동 게시판에 같은 공지가 올라온 경우 한 건만 남긴다."""
+
+    def test_same_title_and_date_kept_once(self) -> None:
+        rows = [
+            _notice("seoulapi-seongdongnewslist16-1", "성동구 주민센터", date="2026-11-02", sub="행당제1동"),
+            _notice("seoulapi-seongdongnewslist16-2", "성동구 주민센터", date="2026-11-02", sub="행당제2동"),
+            _notice("seoulapi-ycdongnews-3", "양천구 주민센터", date="2026-11-02", sub="목1동"),
+            _notice("sl-dongdaemun-gu-4", "동대문구청", date="2026-11-02"),
+        ]
+        for it in rows:
+            it["_district"] = it["id"].split("-")[1]
+        rows[0]["title"] = rows[1]["title"] = "2027학년도 취학아동명부 열람 공고"
+        rows[2]["title"] = "2027학년도 취학아동명부 열람 공고"
+        rows[3]["title"] = "2027학년도 취학아동명부 열람 공고"
+        kept, dropped = collect.dedupe_shared_dong_notices(rows)
+        self.assertEqual(dropped, 1)
+        self.assertEqual([it["id"] for it in kept], [
+            "seoulapi-seongdongnewslist16-1",
+            "seoulapi-ycdongnews-3",
+            "sl-dongdaemun-gu-4",
+        ])
+
+    def test_different_district_not_deduped(self) -> None:
+        a = _notice("seoulapi-seongdongnewslist01-1", "성동구 주민센터", date="2026-11-02", sub="금호1가동")
+        b = _notice("seoulapi-ycdongnews-1", "양천구 주민센터", date="2026-11-02", sub="목1동")
+        a["_district"], b["_district"] = "seongdong", "yangcheon"
+        kept, dropped = collect.dedupe_shared_dong_notices([a, b])
+        self.assertEqual(dropped, 0)
+        self.assertEqual(len(kept), 2)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

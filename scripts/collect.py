@@ -340,6 +340,26 @@ def filter_window(items: list[dict], cutoff_s: str) -> tuple[list[dict], int]:
     return kept, len(items) - len(kept)
 
 
+def dedupe_shared_dong_notices(items: list[dict]) -> tuple[list[dict], int]:
+    """같은 공지를 여러 동 주민센터 게시판에 함께 올린 경우(제목·날짜·자치구 동일) 한 건만 남긴다."""
+    seen: set[tuple[str, str, str]] = set()
+    out: list[dict] = []
+    dropped = 0
+    for it in items:
+        if "주민센터" in str(it.get("source") or ""):
+            key = (
+                str(it.get("_district") or it.get("_bucket") or ""),
+                re.sub(r"[\s\W_]+", "", str(it.get("title") or "")),
+                str(it.get("publishedAt") or ""),
+            )
+            if key in seen:
+                dropped += 1
+                continue
+            seen.add(key)
+        out.append(it)
+    return out, dropped
+
+
 def source_rank(s: str) -> int:
     if s.endswith("구청"):
         return 0
@@ -3819,6 +3839,9 @@ def main() -> int:
         kept.append(it)
     all_items = kept
 
+    # 2-c) 같은 공지를 여러 동 주민센터 게시판에 함께 올린 경우 제목·날짜가 같으면 한 건만 남긴다.
+    all_items, dropped_dong_dup = dedupe_shared_dong_notices(all_items)
+
     # 3) 기준선을 이어 받아 상세 필드 보완 + 내부 키 정리 + 필수 필드 검증
     unique: dict[str, dict] = {}
     for it in all_items:
@@ -4029,7 +4052,7 @@ def main() -> int:
     hi = max(district_counts_own, key=lambda x: x[1])
     print(f"자치구 자체 건수: 최소 {lo[0]} {lo[1]}건 / 최대 {hi[0]} {hi[1]}건 / 합계 {district_total_sum}건")
     print(f"공통(common): {len(common_items)}건 {common_summary['counts']}")
-    print(f"최근 {WINDOW_DAYS}일 이전 게시물 제외 {dropped_old}건, 보건소↔구청 중복 정리 {dropped_dup}건, 서울 Open API 중복 정리 {dropped_api_dup}건")
+    print(f"최근 {WINDOW_DAYS}일 이전 게시물 제외 {dropped_old}건, 보건소↔구청 중복 정리 {dropped_dup}건, 서울 Open API 중복 정리 {dropped_api_dup}건, 동 주민센터 공유 공고 중복 {dropped_dong_dup}건")
     print(f"기관 {len(all_agencies)}곳 · 파일 {len(index_districts)}개 자치구 + common.json + districts-index.json → {data_dir}")
     print(f"sitemap.xml URL {sitemap_count}개 (홈 1 + 자치구 {len(index_districts)} + sources 1) → {sitemap_path}")
 
