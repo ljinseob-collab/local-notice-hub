@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:36:14+09:00",
+ "generatedAt": "2026-12-29T13:20:32+09:00",
  "scope": "songpa",
  "name": "송파구",
  "code": "11710",
@@ -23,16 +23,16 @@
   "보조금24": 18
  },
  "latest": {
-  "송파구청": "2026-12-27",
+  "송파구청": "2026-12-29",
   "송파구 보건소": "2026-12-24",
   "송파도서관": "2026-12-17",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 27,
+  "공지": 28,
   "행사·이벤트": 5,
   "혜택·지원": 17,
-  "육아·보건": 19
+  "육아·보건": 18
  },
  "windowDays": 180,
  "agencies": [
@@ -97,6 +97,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-songpa-gu-19281342",
+   "title": "토지거래허가구역 재지정 공고(아파트 및 신속통합기획 대상지)",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281342&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-songpa-gu-19281341",
+   "title": "토지거래허가구역 재지정 공고(아파트)",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281341&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
   {
    "id": "sl-songpa-gu-19281301",
    "title": "공군 야간 비행 훈련 안내 (12월 5주)",
@@ -234,7 +256,7 @@
    "source": "송파구청",
    "subSource": "공지사항",
    "publishedAt": "2026-12-10",
-   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281048&&pageUnit=10&key=2775&pageIndex=1",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281048&&pageUnit=10&key=2775&pageIndex=2",
    "summary": "",
    "office": "송파구청",
    "category": "혜택·지원"
@@ -245,7 +267,7 @@
    "source": "송파구청",
    "subSource": "공지사항",
    "publishedAt": "2026-12-08",
-   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280956&&pageUnit=10&key=2775&pageIndex=1",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280956&&pageUnit=10&key=2775&pageIndex=2",
    "summary": "",
    "office": "송파구청",
    "category": "공지"
@@ -425,17 +447,6 @@
    "category": "공지"
   },
   {
-   "id": "sl-songpa-gu-19280419",
-   "title": "＇26/27년 어르신 한파 쉼터 운영",
-   "source": "송파구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-17",
-   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280419&&pageUnit=10&key=2775&pageIndex=2",
-   "summary": "",
-   "office": "송파구청",
-   "category": "공지"
-  },
-  {
    "id": "lib-splib-1760673",
    "title": "주간예약대출 운영 안내",
    "source": "송파도서관",
@@ -489,17 +500,6 @@
    "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19280355&&pageUnit=10&key=4713&pageIndex=1",
    "summary": "",
    "office": "송파구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-songpa-gu-19280369",
-   "title": "2026년 성범죄 경력자 취업 점검 확인 결과 공개(송파구 어린이집)",
-   "source": "송파구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-12",
-   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280369&&pageUnit=10&key=2775&pageIndex=2",
-   "summary": "",
-   "office": "송파구청",
    "category": "육아·보건"
   },
   {

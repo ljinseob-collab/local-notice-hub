@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:36:14+09:00",
+ "generatedAt": "2026-12-29T13:20:32+09:00",
  "scope": "gangbuk",
  "name": "강북구",
  "code": "11305",
@@ -95,6 +95,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gangbuk-gu-188208",
+   "title": "토지거래허가구역 재지정 공고(서울특별시 공고 제2026-3546호)",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188208",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-188206",
+   "title": "토지거래허가구역 재지정 공고(국토교통부 공고 제2026-1691호)",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188206",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
   {
    "id": "sl-gangbuk-gu-188201",
    "title": "2026년 강북구 고향사랑기부제 기부 이벤트 당첨 결과 발표",
@@ -481,17 +503,6 @@
    "category": "공지"
   },
   {
-   "id": "sl-gangbuk-gu-187711",
-   "title": "[미세먼지 계절관리제] 난방에너지 절감 실천 마일리지(녹색실천) 안내",
-   "source": "강북구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-11",
-   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187711",
-   "summary": "",
-   "office": "강북구청",
-   "category": "공지"
-  },
-  {
    "id": "sl-gangbuk-hc-187674",
    "title": "수유보건지소 기간제근로자(청사관리) 채용 1차 서류전형 결과 및 면접시험 안내",
    "source": "강북구 보건소",
@@ -501,17 +512,6 @@
    "summary": "",
    "office": "강북구 보건소",
    "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangbuk-gu-187690",
-   "title": "가축 등에 대한 일시이동중지명령 알림",
-   "source": "강북구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187690",
-   "summary": "",
-   "office": "강북구청",
-   "category": "공지"
   },
   {
    "id": "sl-gangbuk-hc-185041",

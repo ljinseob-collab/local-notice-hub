@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:36:14+09:00",
+ "generatedAt": "2026-12-29T13:20:32+09:00",
  "scope": "dongdaemun",
  "name": "동대문구",
  "code": "11230",
@@ -25,17 +25,17 @@
   "보조금24": 70
  },
  "latest": {
-  "동대문구청": "2026-12-28",
-  "동대문구 보건소": "2026-12-28",
+  "동대문구청": "2026-12-29",
+  "동대문구 보건소": "2026-12-29",
   "동대문구육아종합지원센터": "2026-12-22",
   "동대문도서관": "2026-12-18",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 15,
+  "공지": 14,
   "행사·이벤트": 12,
   "혜택·지원": 67,
-  "육아·보건": 46
+  "육아·보건": 47
  },
  "windowDays": 180,
  "agencies": [
@@ -102,6 +102,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-dongdaemun-hc-198538",
+   "title": "2027년 임산부 및 영유아 영양플러스사업 신규대상자 모집 안내",
+   "source": "동대문구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=198538&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "summary": "",
+   "office": "동대문구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dongdaemun-gu-198539",
+   "title": "2027년 임산부 및 영유아 영양플러스사업 신규대상자 모집 안내",
+   "source": "동대문구청",
+   "subSource": "구정소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198539&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "summary": "",
+   "office": "동대문구청",
+   "category": "육아·보건"
+  },
   {
    "id": "sl-dongdaemun-hc-198512",
    "title": "2026년도 식품 등 생산실적 보고 제출(입력) 방법 안내",
@@ -361,7 +383,7 @@
    "source": "동대문구청",
    "subSource": "구정소식",
    "publishedAt": "2026-12-12",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198111&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198111&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
    "summary": "",
    "office": "동대문구청",
    "category": "공지"
@@ -417,17 +439,6 @@
    "subSource": "구정소식",
    "publishedAt": "2026-12-10",
    "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198053&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198041",
-   "title": "2027년 서울시 마을기업 모집공고",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198041&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
    "summary": "",
    "office": "동대문구청",
    "category": "공지"
@@ -625,7 +636,7 @@
    "source": "동대문구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-11-06",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=196461&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=196461&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
    "summary": "",
    "office": "동대문구 보건소",
    "category": "육아·보건"
@@ -780,17 +791,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-10-19",
    "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195609&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongdaemun-hc-195565",
-   "title": "2026-2027절기 취약계층 인플루엔자(독감) 무료 예방접종 안내(*기간연장)",
-   "source": "동대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-15",
-   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=195565&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
    "summary": "",
    "office": "동대문구 보건소",
    "category": "육아·보건"

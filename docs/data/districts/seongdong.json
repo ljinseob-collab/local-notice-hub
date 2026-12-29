@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:36:14+09:00",
+ "generatedAt": "2026-12-29T13:20:32+09:00",
  "scope": "seongdong",
  "name": "성동구",
  "code": "11200",
@@ -23,15 +23,15 @@
   "보조금24": 40
  },
  "latest": {
-  "성동구청": "2026-12-28",
+  "성동구청": "2026-12-29",
   "성동구 보건소": "2026-12-29",
   "성동구 주민센터": "2026-12-21",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
   "공지": 142,
-  "행사·이벤트": 55,
-  "혜택·지원": 68,
+  "행사·이벤트": 54,
+  "혜택·지원": 69,
   "육아·보건": 26
  },
  "windowDays": 180,
@@ -107,6 +107,17 @@
    "summary": "",
    "office": "성동구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "sl-seongdong-gu-364605",
+   "title": "성동구자원봉사센터 신규 교육강사 전문봉사단 양성과정 모집（기간 연장）",
+   "source": "성동구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364605&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "summary": "",
+   "office": "성동구청",
+   "category": "혜택·지원"
   },
   {
    "id": "sl-seongdong-hc-364561",
@@ -279,7 +290,7 @@
    "source": "성동구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-21",
-   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364414&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=1",
+   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364414&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
    "summary": "",
    "office": "성동구청",
    "category": "행사·이벤트"
@@ -394,17 +405,6 @@
    "summary": "",
    "office": "성동구청",
    "category": "혜택·지원"
-  },
-  {
-   "id": "sl-seongdong-gu-364344",
-   "title": "[성동청소년성상담센터] 2027년 겨울방학 특강안내",
-   "source": "성동구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-17",
-   "url": "https://www.sd.go.kr/main/selectBbsNttView.do?bbsNo=183&nttNo=364344&&pageUnit=10&key=1472&nttShowPd=36&pageIndex=2",
-   "summary": "",
-   "office": "성동구청",
-   "category": "행사·이벤트"
   },
   {
    "id": "sl-seongdong-hc-364322",

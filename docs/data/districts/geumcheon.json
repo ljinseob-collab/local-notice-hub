@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:36:14+09:00",
+ "generatedAt": "2026-12-29T13:20:32+09:00",
  "scope": "geumcheon",
  "name": "금천구",
  "code": "11545",
@@ -107,6 +107,17 @@
    "summary": "",
    "office": "금천구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "sl-geumcheon-gu-272392",
+   "title": "2026년 12월 시흥1동 주민자치회 정기회의 자료 및 회의록 공고",
+   "source": "금천구청",
+   "subSource": "금천소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272392&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "summary": "",
+   "office": "금천구청",
+   "category": "공지"
   },
   {
    "id": "sl-geumcheon-gu-272391",
@@ -224,7 +235,7 @@
    "source": "금천구청",
    "subSource": "금천소식",
    "publishedAt": "2026-12-17",
-   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272275&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272275&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
    "summary": "",
    "office": "금천구청",
    "category": "행사·이벤트"
@@ -324,17 +335,6 @@
    "subSource": "금천소식",
    "publishedAt": "2026-12-10",
    "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272182&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
-   "summary": "",
-   "office": "금천구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-geumcheon-gu-272177",
-   "title": "2026년 11월 시흥2동 주민자치회 재정(수입·지출)현황 공개",
-   "source": "금천구청",
-   "subSource": "금천소식",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272177&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=2&integrDeptCode=&searchDeptCode=",
    "summary": "",
    "office": "금천구청",
    "category": "공지"

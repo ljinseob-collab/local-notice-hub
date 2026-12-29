@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:36:14+09:00",
+ "generatedAt": "2026-12-29T13:20:32+09:00",
  "scope": "guro",
  "name": "구로구",
  "code": "11530",
@@ -102,6 +102,28 @@
  ],
  "notices": [
   {
+   "id": "sl-guro-gu-243272",
+   "title": "화원종합사회복지관 사회복지사(육아휴직 대체직) 채용 공고",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243272&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-guro-gu-243268",
+   "title": "재결서 정본 공시송달 공고문(1차) 게재(부산광역시 사하구청장)",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243268&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "공지"
+  },
+  {
    "id": "sl-guro-gu-243262",
    "title": "청년 AI 성장권 지원사업 신청 안내",
    "source": "구로구청",
@@ -195,7 +217,7 @@
    "source": "구로구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-24",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243188&&pageUnit=10&key=1790&pageIndex=1",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243188&&pageUnit=10&key=1790&pageIndex=2",
    "summary": "",
    "office": "구로구청",
    "category": "행사·이벤트"
@@ -206,7 +228,7 @@
    "source": "구로구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-24",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243179&&pageUnit=10&key=1790&pageIndex=1",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243179&&pageUnit=10&key=1790&pageIndex=2",
    "summary": "",
    "office": "구로구청",
    "category": "행사·이벤트"
@@ -305,28 +327,6 @@
    "subSource": "새소식",
    "publishedAt": "2026-12-22",
    "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243104&&pageUnit=10&key=1790&pageIndex=2",
-   "summary": "",
-   "office": "구로구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-guro-gu-243082",
-   "title": "[부산광역시 영도구]수영재결서 정본 반송분 공시송달 공고 게제",
-   "source": "구로구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243082&&pageUnit=10&key=1790&pageIndex=2",
-   "summary": "",
-   "office": "구로구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-guro-gu-243080",
-   "title": "2026년 생활폐기물 수집 운반 대행업체 평가 결과 공개",
-   "source": "구로구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243080&&pageUnit=10&key=1790&pageIndex=2",
    "summary": "",
    "office": "구로구청",
    "category": "공지"
