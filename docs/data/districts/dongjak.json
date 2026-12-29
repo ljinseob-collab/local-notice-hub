@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "dongjak",
  "name": "동작구",
  "code": "11590",
- "total": 91,
+ "total": 101,
  "sources": [
   "동작구청",
   "동작구 보건소",
+  "동작도서관",
   "보조금24"
  ],
  "categories": [
@@ -18,16 +19,18 @@
  "counts": {
   "동작구청": 20,
   "동작구 보건소": 20,
+  "동작도서관": 10,
   "보조금24": 51
  },
  "latest": {
-  "동작구청": "2026-12-28",
+  "동작구청": "2026-12-29",
   "동작구 보건소": "2026-12-24",
+  "동작도서관": "2026-12-23",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 11,
-  "행사·이벤트": 1,
+  "공지": 16,
+  "행사·이벤트": 6,
   "혜택·지원": 49,
   "육아·보건": 30
  },
@@ -92,6 +95,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-dongjak-gu-10759642",
+   "title": "「2027년 찾아가는 노무·세무 상담」 1월 일정 안내",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759642&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "공지"
+  },
   {
    "id": "sl-dongjak-gu-10759625",
    "title": "서울시 전역 아파트 토지거래허가구역 재지정 공고",
@@ -170,6 +184,17 @@
    "category": "공지"
   },
   {
+   "id": "lib-djlib-1763215",
+   "title": "2027년 1월 이달의 행사달력",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-23",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1763215&manage_idx=619&menu_idx=25",
+   "summary": "",
+   "office": "동작도서관"
+  },
+  {
    "id": "sl-dongjak-hc-10759146",
    "title": "2026년 성범죄 경력자 취업 점검 확인결과 공개(동작구 보건소)",
    "source": "동작구 보건소",
@@ -219,7 +244,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-18",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759094&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759094&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "공지"
@@ -234,6 +259,17 @@
    "summary": "",
    "office": "동작구청",
    "category": "혜택·지원"
+  },
+  {
+   "id": "lib-djlib-1762861",
+   "title": "[12.31.(목)] 동작도서관 운영시간 조정 안내",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-17",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1762861&manage_idx=619&menu_idx=25",
+   "summary": "",
+   "office": "동작도서관"
   },
   {
    "id": "sl-dongjak-hc-10759058",
@@ -324,6 +360,17 @@
    "category": "혜택·지원"
   },
   {
+   "id": "lib-djlib-1762433",
+   "title": "[12.21.(월) 18:00-19:00] 도서관 방화벽 장비 보안 취약점 조치 작업에 따...",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1762433&manage_idx=619&menu_idx=25",
+   "summary": "서울시교육청 도서관·평생학습관 정보화 시스템의 안정적인 운영을 위해 방화벽 장비의 보안 취약점 조치 작업을 시행함에 따라 아래와 같이 서비스가 일시 중단될 예정이오니 이용에 참고하시기 바랍니다. 1. 작업내용: 도서관·평생학습관 방화벽 PHP 보안 취약점 조치 2…",
+   "office": "동작도서관"
+  },
+  {
    "id": "sl-dongjak-hc-10758583",
    "title": "(보안권고) 국내 의료기관을 대상으로 한 NightSpire 랜섬웨어 위협 권고",
    "source": "동작구 보건소",
@@ -341,17 +388,6 @@
    "subSource": "새소식",
    "publishedAt": "2026-12-11",
    "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10758583&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongjak-gu-10758578",
-   "title": "'특정건축물 정리에 관한 특별조치법'(특정건축물 양성화) 시행 안내",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-11",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10758578&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "공지"
@@ -379,6 +415,28 @@
    "category": "육아·보건"
   },
   {
+   "id": "lib-djlib-1762087",
+   "title": "(수정)[이벤트] 2026년 12월 스마트도서관 대출 이벤트 안내(12/1~12/17)",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-04",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1762087&manage_idx=619&menu_idx=25",
+   "summary": "※ 12 .1 ~ 12.17 서울특별시교육청 동작도서관 스마트도서 게시글 건만 인정됩니다. ★이벤트 기간이 12.17까지로 날짜가 변경되었습니다!!! ★ ※ 개인정보 이용 및 활동지 활용에 동의하신 후, 해당 동의서 이미지 파일을 같이 올린 경우에만 추첨 참여가…",
+   "office": "동작도서관"
+  },
+  {
+   "id": "lib-djlib-1761858",
+   "title": "「동작도서관 소식지-나모아래」 2026년 겨울(제59호)",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-01",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1761858&manage_idx=619&menu_idx=25",
+   "summary": "▼ 표지를 클릭하면 동작도서관 소식지로 이동합니다! www.mangoboard.net/publish/56327026",
+   "office": "동작도서관"
+  },
+  {
    "id": "sl-dongjak-hc-10758323",
    "title": "서울시 일반임기제공무원(의료기술요원, 보건요원) 채용 안내",
    "source": "동작구 보건소",
@@ -390,6 +448,28 @@
    "category": "육아·보건"
   },
   {
+   "id": "lib-djlib-1761470",
+   "title": "[마감][채용안내] 2027년 동작도서관 열람실 운영지원 인력 채용 공고(11/30~12/...",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1761470&manage_idx=619&menu_idx=25",
+   "summary": "2027년 동작도서관 열람실 운영지원 인력 채용 공고 1. 채용인원: 1명 2. 근무기간: 2027. 1. 1. ~ 12. 31.(12개월) 3. 담당업무: 자율학습실 열람 지도, 안내실 민원 응대, 기타 도서관장이 지정하는 업무 4. 접수기간: 2026. 11…",
+   "office": "동작도서관"
+  },
+  {
+   "id": "lib-djlib-1761364",
+   "title": "2026년 12월 이달의 행사달력",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-27",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1761364&manage_idx=619&menu_idx=25",
+   "summary": "",
+   "office": "동작도서관"
+  },
+  {
    "id": "sl-dongjak-hc-10758271",
    "title": "에이즈 제대로! 제로로! 매년 12월 1일은 세계 에이즈의 날입니다",
    "source": "동작구 보건소",
@@ -399,6 +479,28 @@
    "summary": "",
    "office": "동작구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "lib-djlib-1761110",
+   "title": "[강사공모제] 2027년 학습자 부담 평생학습 프로그램 강사 공모(11/24~12/1)",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-24",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1761110&manage_idx=619&menu_idx=25",
+   "summary": "서울특별시교육청동작도서관 2027년 학습자 부담 평생학습 프로그램 강사 공모를 아래와 같이 실시하오니 관심 있는 분들의 많은 지원 바랍니다. 붙임파일은 첨부파일을 참고하시어 제출하시기 바랍니다. 기타 문의사항은 동작도서관 정보자료과(02-823-6417…",
+   "office": "동작도서관"
+  },
+  {
+   "id": "lib-djlib-1760916",
+   "title": "[마감][채용안내] 2027년 동작도서관 자료실 단시간 근로자 채용 안내: 11. 25(수...",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-20",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1760916&manage_idx=619&menu_idx=25",
+   "summary": "2027년도 동작도서관 주중·주말 단시간 근로자 채용과 관련하여 변경 사항을 추가하여 수정 공고 올립니다. 자세한 사항은 아래 내용을 참고해주시기 바랍니다. * '취업지원대상자 가점' 사항 추가 그 외 내용은 모두 동일 * 접수기간, 접수방법 등 자세한 사항은 공고문…",
+   "office": "동작도서관"
   },
   {
    "id": "sl-dongjak-hc-10758183",
@@ -421,6 +523,18 @@
    "summary": "",
    "office": "동작구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "lib-djlib-1760730",
+   "title": "★ 책(도서) 나눔 행사 운영 ★",
+   "source": "동작도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-16",
+   "url": "https://djlib.sen.go.kr/djlib/board/view.do?board_idx=1760730&manage_idx=619&menu_idx=25",
+   "summary": "동작도서관에서 함께 읽던 책을 나눔하오니, 많은 관심과 참여 부탁드립니다. * 일시: 11. 25.(수) & 11. 26.(목) 10:00~16:00 * 장소: 동작도서관 1층 로비 '나모아래' * 대상: 도서관 이용자 누구나 * 나눔자료: 제적도서 중 상태가 양호한…",
+   "office": "동작도서관",
+   "target": "도서관 이용자 누구나"
   },
   {
    "id": "sl-dongjak-hc-10758075",

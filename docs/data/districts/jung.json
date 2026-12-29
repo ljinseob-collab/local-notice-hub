@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "jung",
  "name": "중구",
  "code": "11140",
@@ -21,15 +21,15 @@
   "보조금24": 26
  },
  "latest": {
-  "중구청": "2026-12-28",
+  "중구청": "2026-12-29",
   "중구 보건소": "2026-12-28",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 12,
+  "공지": 13,
   "행사·이벤트": 9,
   "혜택·지원": 28,
-  "육아·보건": 17
+  "육아·보건": 16
  },
  "windowDays": 180,
  "agencies": [
@@ -89,6 +89,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-jung-gu-1500305999",
+   "title": "2026년 게임제공업 성범죄 경력자 취업점검 확인 결과 공개",
+   "source": "중구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1500305999",
+   "summary": "",
+   "office": "중구청",
+   "category": "공지"
+  },
   {
    "id": "sl-jung-hc-149999",
    "title": "2027년 금연상담사(기간제근로자) 채용 공고",
@@ -363,17 +374,6 @@
    "summary": "",
    "office": "중구청",
    "category": "공지"
-  },
-  {
-   "id": "sl-jung-gu-1498074736",
-   "title": "2026년도 공중위생서비스 평가 최우수업소 알림",
-   "source": "중구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498074736",
-   "summary": "",
-   "office": "중구청",
-   "category": "육아·보건"
   },
   {
    "id": "sl-jung-hc-149698",

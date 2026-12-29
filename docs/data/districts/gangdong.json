@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "gangdong",
  "name": "강동구",
  "code": "11740",
- "total": 49,
+ "total": 59,
  "sources": [
   "강동구청",
   "강동구 보건소",
+  "강동도서관",
   "보조금24"
  ],
  "categories": [
@@ -18,16 +19,18 @@
  "counts": {
   "강동구청": 20,
   "강동구 보건소": 14,
+  "강동도서관": 10,
   "보조금24": 15
  },
  "latest": {
-  "강동구청": "2026-12-24",
+  "강동구청": "2026-12-28",
   "강동구 보건소": "2026-12-21",
+  "강동도서관": "2026-12-28",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 11,
-  "행사·이벤트": 7,
+  "공지": 14,
+  "행사·이벤트": 14,
   "혜택·지원": 17,
   "육아·보건": 14
  },
@@ -96,6 +99,50 @@
  ],
  "notices": [
   {
+   "id": "sl-gangdong-gu-158872",
+   "title": "2027년 강동시니어문화센터 명사특강 접수 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158872?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangdong-gu-158871",
+   "title": "2027년 강동시니어문화센터 상반기 프로그램 접수 안내",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158871?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gangdong-gu-158869",
+   "title": "제35대 강동구민대상 수상자 선정 결과 알림",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-28",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158869?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "lib-gdlib-1763499",
+   "title": "2027년 희망도서 서비스 신청 안내",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-28",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1763499&manage_idx=52&menu_idx=25",
+   "summary": "",
+   "office": "강동도서관"
+  },
+  {
    "id": "sl-gangdong-gu-158860",
    "title": "📣「AI디지털 배움터」 1월 교육 수강신청 안내",
    "source": "강동구청",
@@ -105,6 +152,28 @@
    "summary": "",
    "office": "강동구청",
    "category": "공지"
+  },
+  {
+   "id": "sl-gangdong-gu-158852",
+   "title": "[강동구소식] 2027년 1월호에서 다양한 구정소식 만나보세요",
+   "source": "강동구청",
+   "subSource": "강동소식",
+   "publishedAt": "2026-12-24",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158852?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+   "summary": "",
+   "office": "강동구청",
+   "category": "공지"
+  },
+  {
+   "id": "lib-gdlib-1763369",
+   "title": "[가족과 함께하는 도서관 DAY] 2027년 출석 이벤트 안내",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-24",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1763369&manage_idx=52&menu_idx=25",
+   "summary": "2027년에도 가족과 함께하는 도서관 DAY는 계속됩니다~! 매주 첫번째 토요일에 도서관을 방문하고 다양한 프로그램과 이벤트를 만나보세요~ 2027년 첫번째 가도데이는 ⭐1월 2일 토요일⭐ 입니다! 출석이벤트는 1월부터 진행됩니다! 데스크에 오셔서 '오늘은 도서관…",
+   "office": "강동도서관 어린이실"
   },
   {
    "id": "sl-gangdong-gu-158847",
@@ -127,6 +196,18 @@
    "summary": "",
    "office": "강동구청",
    "category": "혜택·지원"
+  },
+  {
+   "id": "lib-gdlib-1763183",
+   "title": "(1/6 9시~) 2027년도 강동도서관 성인 상반기·어린이 1기 평생학습교실 수강생 모집",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-22",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1763183&manage_idx=52&menu_idx=25",
+   "summary": "2027년도 강동도서관 성인 상반기·어린이 1기 평생학습교실 수강생을 다음과 같이 모집합니다! ○ 모집강좌: 총 12개 강좌 ○ 운영기간: 2027년 1월~5월 (※각 강좌별 운영기간 상이) ○ 수강신청: 2027. 1. 6.(수) 09:00 부터 ~ / 에버러닝…",
+   "office": "강동도서관 평생학습교실",
+   "period": "2027년 1월~5월 ("
   },
   {
    "id": "sl-gangdong-hc-1761",
@@ -195,15 +276,15 @@
    "category": "공지"
   },
   {
-   "id": "sl-gangdong-gu-158698",
-   "title": "「강동구 미래교육혁신센터 겨울방학 프로그램」 수강생 모집 안내🎉",
-   "source": "강동구청",
-   "subSource": "강동소식",
-   "publishedAt": "2026-12-09",
-   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158698?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
-   "summary": "",
-   "office": "강동구청",
-   "category": "행사·이벤트"
+   "id": "lib-gdlib-1762214",
+   "title": "[가족과 함께하는 도서관 DAY] 2026년 12월 독서퀴즈/출석 이벤트 결과 안내",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-08",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1762214&manage_idx=52&menu_idx=25",
+   "summary": "2026년 가족과 함께하는 도서관DAY 출석 이벤트 당첨자(10인) 및 12월 독서퀴즈 정답과 당첨자(3인)를 발표합니다~! 🎁상품과 안내 문자 당첨자에게 개별 연락 드립니다~! 2026년 가족과 함께하는 도서관 DAY에 참여해 주셔서 감사드리며, 2027년에도 많은…",
+   "office": "강동도서관 어린이실"
   },
   {
    "id": "sl-gangdong-gu-158623",
@@ -239,6 +320,28 @@
    "category": "행사·이벤트"
   },
   {
+   "id": "lib-gdlib-1762007",
+   "title": "[어린이실] 2027년 겨울 독서교실 「세상을 읽는 탐정단」 참여 학생 모집",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-03",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1762007&manage_idx=52&menu_idx=25",
+   "summary": "2027년 강동도서관 겨울 독서교실 「세상을 읽는 탐정단: 영상·정보·게임을 읽는 미디어 문해력 수업」 수업 세부사항은 첨부된 수업계획안 파일을 참조해주시기 바랍니다. 이번 독서교실에도 많은 관심과 참여 부탁드립니다~! 감사합니다.",
+   "office": "강동도서관"
+  },
+  {
+   "id": "lib-gdlib-1761940",
+   "title": "[접수마감][인문학 특강] 그림으로 읽는 논어: 연말연시 마음가짐을 위한 인문학 수강생 모...",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-02",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1761940&manage_idx=52&menu_idx=25",
+   "summary": "- 접수 마감되었습니다. 감사합니다.",
+   "office": "강동도서관 정보자료과"
+  },
+  {
    "id": "sl-gangdong-gu-158593",
    "title": "강동구청 민원실 사칭 전화 주의 안내",
    "source": "강동구청",
@@ -250,15 +353,40 @@
    "category": "공지"
   },
   {
-   "id": "sl-gangdong-gu-158470",
-   "title": "2027년 상반기 청년 행정체험단 모집 안내",
-   "source": "강동구청",
-   "subSource": "강동소식",
-   "publishedAt": "2026-11-30",
-   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158470?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
-   "summary": "",
-   "office": "강동구청",
-   "category": "행사·이벤트"
+   "id": "lib-gdlib-1761410",
+   "title": "(11/30~12/4) 2026년도 서울특별시교육청강동도서관 평생학습교실 강사 공개 모집",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-28",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1761410&manage_idx=52&menu_idx=25",
+   "summary": "★성인 강좌는 상반기 16회/하반기 11회 진행 예정입니다. 상반기 16회 기준 강의계획서 로 작성하시기 바랍니다. (전체 횟수 기준으로 작성하셔도 무방합니다)",
+   "office": "강동도서관 평생학습교실"
+  },
+  {
+   "id": "lib-gdlib-1761392",
+   "title": "[안내] 강동도서관 2026년 12월 독서문화프로그램 일정",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-27",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1761392&manage_idx=52&menu_idx=25",
+   "summary": "강동도서관 2026년 12월 독서문화프로그램 일정 안내드립니다. 많은 참여 바랍니다. 감사합니다.",
+   "office": "강동도서관"
+  },
+  {
+   "id": "lib-gdlib-1761366",
+   "title": "[채용] 2027년도 서울특별시교육청강동도서관 열람실 운영지원 인력 채용 공고",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-27",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1761366&manage_idx=52&menu_idx=25",
+   "summary": "2027년도 서울특별시교육청강동도서관 열람실 운영지원 인력 채용 공고 서울특별시교육청강동도서관의 2027년 도서관 열람실 운영지원 인력을 채용하고자 아래와 같이 공고합니다. 1. 채용인원: 총 1명 2. 계약기간: 2027. 1. 1. ~ 2027. 6. 30. ※…",
+   "office": "강동도서관 행정지원과",
+   "period": "2026. 11.30.(월) ∼ 2026.12. 4.(금) 24:00까지 도착분에 한함 [5일 간]",
+   "apply_method": "전자메일로 제출 서류 발송",
+   "deadline": "2026-12-04"
   },
   {
    "id": "sl-gangdong-gu-158427",
@@ -294,23 +422,23 @@
    "category": "공지"
   },
   {
+   "id": "lib-gdlib-1761100",
+   "title": "스마트도서관 연말 이벤트 「2026 스마트도서관 어워즈 : 올해의 다독왕」 운영 안내",
+   "source": "강동도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-24",
+   "url": "https://gdlib.sen.go.kr/gdlib/board/view.do?board_idx=1761100&manage_idx=52&menu_idx=25",
+   "summary": "",
+   "office": "강동도서관 문헌정보실"
+  },
+  {
    "id": "sl-gangdong-gu-158414",
    "title": "[강동구소식] 12월호에서 다양한 구정소식 만나보세요",
    "source": "강동구청",
    "subSource": "강동소식",
    "publishedAt": "2026-11-23",
    "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158414?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
-   "summary": "",
-   "office": "강동구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-gangdong-gu-158401",
-   "title": "2026년 하반기 서울사랑상품권 부정유통 일제단속 안내 [단속기간 2026.11.23.~12.11.]",
-   "source": "강동구청",
-   "subSource": "강동소식",
-   "publishedAt": "2026-11-20",
-   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158401?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
    "summary": "",
    "office": "강동구청",
    "category": "공지"
@@ -325,17 +453,6 @@
    "summary": "",
    "office": "강동구 보건소",
    "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangdong-gu-158395",
-   "title": "[서울AI디지털배움터] 이마트 명일점 생성형 AI 특강 수강생 모집 안내",
-   "source": "강동구청",
-   "subSource": "강동소식",
-   "publishedAt": "2026-11-19",
-   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158395?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
-   "summary": "",
-   "office": "강동구청",
-   "category": "행사·이벤트"
   },
   {
    "id": "sl-gangdong-hc-1750",

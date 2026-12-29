@@ -1,15 +1,16 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "gangnam",
  "name": "강남구",
  "code": "11680",
- "total": 253,
+ "total": 263,
  "sources": [
   "강남구청",
   "강남구 보건소",
   "개포동 주민센터",
   "강남구육아종합지원센터",
   "강남구 가족센터",
+  "강남도서관",
   "개포도서관",
   "보조금24"
  ],
@@ -25,6 +26,7 @@
   "개포동 주민센터": 80,
   "강남구육아종합지원센터": 14,
   "강남구 가족센터": 66,
+  "강남도서관": 10,
   "개포도서관": 10,
   "보조금24": 18
  },
@@ -33,13 +35,14 @@
   "강남구 보건소": "2026-12-28",
   "개포동 주민센터": "2026-12-28",
   "강남구육아종합지원센터": "2026-10-22",
-  "강남구 가족센터": "2026-12-22",
+  "강남구 가족센터": "2026-12-29",
+  "강남도서관": "2026-12-11",
   "개포도서관": "2026-12-28",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 65,
-  "행사·이벤트": 49,
+  "공지": 70,
+  "행사·이벤트": 54,
   "혜택·지원": 60,
   "육아·보건": 79
  },
@@ -232,6 +235,17 @@
  ],
  "notices": [
   {
+   "id": "fam-p-1500",
+   "title": "[해피락패밀리]1월 신년음악회 클래식 관람가족 모집",
+   "source": "강남구 가족센터",
+   "subSource": "프로그램 안내",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1500/view.do?mid=gngfamily_program&pgno=1",
+   "summary": "2027년 해피락패밀리 1월 <가족과 함께 명품 클래식> 공연에 여러분을 초대합니다! ★'2027 함신익과 심포니 송 오케스트라 시리즈 공연' 으로 하나은행과 함께합니다. ★선착순 접수 / 자리가 많지 않아 빠르게 마감될 수 있음을 미리 안내드리며 이점 양해…",
+   "office": "강남구 가족센터 가족상담팀"
+  },
+  {
    "id": "hc-1076774",
    "title": "마약류 의약품 DUR 확인 의무화 제도 시행 안내(2026. 12. 24. 시행)",
    "source": "강남구 보건소",
@@ -290,7 +304,7 @@
   },
   {
    "id": "gaepo-lib-1763488",
-   "title": "2026 개포도서관 아카이브 소식지 발간📮 새글",
+   "title": "2026 개포도서관 아카이브 소식지 발간📮",
    "source": "개포도서관",
    "subSource": "공지사항",
    "category": "공지",
@@ -736,6 +750,17 @@
    "office": "개포1동 주민센터"
   },
   {
+   "id": "lib-gnlib-1762339",
+   "title": "스마트도서관 두 배 대출 이벤트",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-11",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1762339&manage_idx=27&menu_idx=25",
+   "summary": "",
+   "office": "강남도서관 종합자료실"
+  },
+  {
    "id": "gp1-1110738",
    "title": "검단 서해그랑블 라비에 서울시 장애인 특별공급 기관추천 안내",
    "source": "개포동 주민센터",
@@ -844,6 +869,17 @@
    "deadline": "2027-01-15"
   },
   {
+   "id": "lib-gnlib-1762238",
+   "title": "「도전! 11월의 독서왕」 선정 결과 안내",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-09",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1762238&manage_idx=27&menu_idx=25",
+   "summary": "😀「도전! 10월의 독서왕」에 선정되신 네 분들[일반(성인), 청소년, 어린이, 스마트도서관 이용자]을 안내드립니다. 11월 한달간 열심히 책을 읽어주신 분들께 감사 인사를 드리며, 진심으로 축하드립니다.🎉",
+   "office": "강남도서관 종합자료실"
+  },
+  {
    "id": "gp3-1110712",
    "title": "미술 서비스업 신고",
    "source": "개포동 주민센터",
@@ -855,6 +891,17 @@
    "office": "개포3동 주민센터"
   },
   {
+   "id": "lib-gnlib-1762194",
+   "title": "2026년 강남도서관 「더읽기」 완주자 발표",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-08",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1762194&manage_idx=27&menu_idx=25",
+   "summary": "2026년 더읽기 완주자 명단을 다음과 같이 게시합니다. 내년에도 강남도서관과 함께 더읽기(더불어 읽고 기부하기) 해요!",
+   "office": "강남도서관 정보자료과"
+  },
+  {
    "id": "fam-n-3291",
    "title": "강남구가족센터 놀이치료사(비상근) 채용공고(상시모집)",
    "source": "강남구 가족센터",
@@ -864,6 +911,28 @@
    "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3291/view.do?mid=gngfamily_notice&pgno=1",
    "summary": "강남구가족센터 놀이치료사(비상근) 채용공고(2027년 1월부터 근무 시작) 1) 모집인원 : 1명 (2027년 1월부터 근무시작/화, 수, 목, 금요일 중 주 1일 이상 활동 가능자) 2) 응시자격 : 놀이치료 관련 자격증 소지자, 관련학과 대학교 졸업 혹은 대학원…",
    "office": "강남구 가족센터"
+  },
+  {
+   "id": "lib-gnlib-1762168",
+   "title": "12월 「패밀리 시네마」 상영 안내",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1762168&manage_idx=27&menu_idx=25",
+   "summary": "○ 상영작: 아기공룡 둘리 - 얼음별 대모헙 - 상영일시: 2026. 12. 13.(일) 오후 2시 - 상영장소: 어울림터(지하 1층) ○ 상영작: 빌리와 용감한 녀석들 - 스노우 베어 구조대 - 상영일시: 2026. 12. 27.(일) 오후 2시 - 상영장소:…",
+   "office": "강남도서관 디지털자료실"
+  },
+  {
+   "id": "lib-gnlib-1762160",
+   "title": "겨울독서교실 <지구를 위한 친절한 의식주 생활> 운영",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-07",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1762160&manage_idx=27&menu_idx=25",
+   "summary": "다가오는 겨울방학을 맞이하여 (예비) 초등 2~3학년을 대상으로 겨울독서교실을 운영하오니, 많은 참여 부탁드립니다.",
+   "office": "강남도서관 어린이실"
   },
   {
    "id": "hc-1076755",
@@ -943,6 +1012,17 @@
    "office": "강남구청 일자리정책과"
   },
   {
+   "id": "lib-gnlib-1762127",
+   "title": "2026년 12월 행사 달력",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-05",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1762127&manage_idx=27&menu_idx=25",
+   "summary": "",
+   "office": "강남도서관"
+  },
+  {
    "id": "hc-1076753",
    "title": "2027년 세곡보건지소 【건강수명플러스아카데미】 1기 참여자 모집",
    "source": "강남구 보건소",
@@ -989,6 +1069,17 @@
    "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3313/view.do?mid=gngfamily_notice&pgno=1",
    "summary": "강남구가족센터 업무추진비 사용내역 (2026.11.1.~2026.11.30.) 계정명 적요 일자 금액 기관운영비 팀장 전략회의 운영비 2026.11.3 80,100 원 합계 80,100 원",
    "office": "강남구 가족센터"
+  },
+  {
+   "id": "lib-gnlib-1762009",
+   "title": "NEW! 스마트도서관 무인예약대출 서비스 도입",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-03",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1762009&manage_idx=27&menu_idx=25",
+   "summary": "스마트도서관 새롭게 도입된 무인예약대출 서비스 강남도서관 정문 옆으로 이전한 스마트도서관에 무인예약대출 서비스 가 새롭게 도입되었습니다. 이제 강남도서관 소장 도서도 홈페이지에서 미리 예약하고 스마트도서관에서 편리하게 받아보세요. - 신청 권수: 1인 1회…",
+   "office": "강남도서관 종합자료실"
   },
   {
    "id": "hc-1076752",
@@ -1220,6 +1311,28 @@
    "office": "강남구 가족센터 가족교육팀"
   },
   {
+   "id": "lib-gnlib-1761683",
+   "title": "12월 연말 맞이 두배 대출 이벤트",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-30",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1761683&manage_idx=27&menu_idx=25",
+   "summary": "",
+   "office": "강남도서관 종합자료실"
+  },
+  {
+   "id": "lib-gnlib-1761536",
+   "title": "2027년 강남도서관 열람실 운영지원 인력 채용 공고",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1761536&manage_idx=27&menu_idx=25",
+   "summary": "서울특별시교육청강남도서관 공고 제 2026-13 호 2027 년 강남도서관 열람실 운영지원 인력 채용 공고 서울특별시교육청강남도서관의 2027 년 상반기 열람실 운영지원 인력을 채용하고자 아래와 같이 공고합니다 . 2026 년 11 월 30 일…",
+   "office": "강남도서관 행정지원과"
+  },
+  {
    "id": "gnn-1076747",
    "title": "동절기 자전거 이동수리센터 미운영알림(2026. 12. ~ 2027. 2.)",
    "source": "강남구청",
@@ -1251,6 +1364,17 @@
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110592/view.do?office=3220060&mid=MC031301&pgno=1",
    "summary": "",
    "office": "개포4동 주민센터"
+  },
+  {
+   "id": "lib-gnlib-1761367",
+   "title": "2026년도 하반기 단기 평생학습교실 「코바늘 겨울 뜨개 특강」 수강생 모집 안내(11.3...",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-27",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1761367&manage_idx=27&menu_idx=25",
+   "summary": "2026년 하반기 단기 평생학습교실 강좌에 많은 관심 부탁드립니다 ^^ ★ (붙임파일) 강의 계획서를 참고해 주세요.",
+   "office": "강남도서관"
   },
   {
    "id": "hc-1076745",
@@ -1770,7 +1894,7 @@
    "subSource": "프로그램 안내",
    "category": "육아·보건",
    "publishedAt": "2026-11-11",
-   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1489/view.do?mid=gngfamily_program&pgno=1",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1489/view.do?mid=gngfamily_program&pgno=2",
    "summary": "강남구가족센터에서는 강남세브란스병원과 연계하여 한부모가족의 건강관리와 질병 예방을 위한 무료 건강검진 지원사업 을 진행합니다. 평소 건강검진을 받기 어려웠던 한부모가족의 많은 관심과 신청 바랍니다. 1. 신청 안내 신청기간: 2026. 11. 9.(월) ~ 11…",
    "office": "강남구 가족센터 가족상담팀",
    "apply_url": "https://forms.gle/mpwFjy4StnP4xSpi9",
@@ -2059,7 +2183,7 @@
    "subSource": "프로그램 안내",
    "category": "육아·보건",
    "publishedAt": "2026-10-23",
-   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1480/view.do?mid=gngfamily_program&pgno=2",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1480/view.do?mid=gngfamily_program&pgno=3",
    "summary": "https://forms.gle/qsZLaaxEiBHzfg1a6",
    "office": "강남구 가족센터 공동육아나눔터 개포점"
   },
@@ -2239,21 +2363,6 @@
    "apply_url": "https://forms.gle/xaAJ7mXTfq6fo1HX6",
    "apply_method": "구글폼 설문지 작성 → 참여 확정 안내",
    "target": "강남구에 거주하거나 생활권을 둔 초등학교 1~3학년 위기가족 자녀"
-  },
-  {
-   "id": "fam-p-1470",
-   "title": "[강남구가족센터] 2026 예비부부교실 〈둘이, 하나: 한 걸음 더〉 참여자를 모집합니다.",
-   "source": "강남구 가족센터",
-   "subSource": "프로그램 안내",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-10-19",
-   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1470/view.do?mid=gngfamily_program&pgno=3",
-   "summary": "강남구가족센터 2026년 예비부부교실 <둘이, 하나: 한 걸음 더> 참여 커플을 모집합니다. 예비부부교실 그 후, 우리는 어떻게 달라졌을까요? <둘이, 하나: 한 걸음 더>는 강남구가족센터 예비부부교실 수료한 커플에게만 제공되는 특별 상담 프로그램 으로, 전문 상담사…",
-   "office": "강남구 가족센터 가족교육팀",
-   "apply_url": "https://forms.gle/QTDK1fPedqFbxdud7",
-   "apply_method": "구글폼 접수 > 패밀리넷 등록 > 최종 선정",
-   "target": "강남구가족센터 예비부부교실을 수료한 예비/신혼부부 5쌍(10명)",
-   "period": "10/19(월)~, 선착순 접수"
   },
   {
    "id": "gne-1070965",

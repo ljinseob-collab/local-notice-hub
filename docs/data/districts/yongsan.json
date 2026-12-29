@@ -1,11 +1,13 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "yongsan",
  "name": "용산구",
  "code": "11170",
- "total": 104,
+ "total": 124,
  "sources": [
   "용산구육아종합지원센터",
+  "남산도서관",
+  "용산도서관",
   "보조금24"
  ],
  "categories": [
@@ -16,15 +18,19 @@
  ],
  "counts": {
   "용산구육아종합지원센터": 87,
+  "남산도서관": 10,
+  "용산도서관": 10,
   "보조금24": 17
  },
  "latest": {
   "용산구육아종합지원센터": "2026-12-28",
+  "남산도서관": "2026-12-17",
+  "용산도서관": "2026-12-18",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 0,
-  "행사·이벤트": 7,
+  "공지": 11,
+  "행사·이벤트": 16,
   "혜택·지원": 24,
   "육아·보건": 73
  },
@@ -145,6 +151,61 @@
    "rank": 205
   },
   {
+   "id": "lib-yslib-1763012",
+   "title": "2026년 정기구입 제6차 청렴 도서 목록 안내",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1763012&manage_idx=997&menu_idx=25",
+   "summary": "용산도서관에서는 청렴문화 확산을 위해 정기도서 구입 시 청렴도서를 선정하여 제공하고 있습니다. 이용에 참고하시기 바랍니다.",
+   "office": "용산도서관 정보자료과"
+  },
+  {
+   "id": "lib-yslib-1763010",
+   "title": "2026년 정기구입 제6차 트렌드 도서 \"스크린셀러(screenseller)\" 관련 도서 ...",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1763010&manage_idx=997&menu_idx=25",
+   "summary": "용산도서관에서는 정기도서 구입 시, 최신 사회‧독서 경향을 반영하여 트렌드 도서, 요즘 이 책을 선정하여 제공하고 있습니다. 이용에 참고하시기 바랍니다. 감사합니다. ▶ 제6차 정기구입 트렌드: 스크린셀러(screenseller) 영화를 뜻하는 스크린…",
+   "office": "용산도서관 정보자료과"
+  },
+  {
+   "id": "lib-nslib-1762844",
+   "title": "2027년 상반기 남산갤러리 대관 심사 결과 및 일정 공지",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-17",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1762844&manage_idx=428&menu_idx=25",
+   "summary": "2027년 남산갤러리 대관 심사 결과 및 일정 공지 드립니다. 남산갤러리에 많은 관심과 성원을 보내주셔서 진심으로 감사드리며, 신청자분들은 아래에 있는 결과와 일정을 확인해주시길 바랍니다. 감사합니다.",
+   "office": "남산도서관 독서문화서비스팀"
+  },
+  {
+   "id": "lib-nslib-1762477",
+   "title": "2026년 남산도서관 서평집 「남산책담」 발간",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1762477&manage_idx=428&menu_idx=25",
+   "summary": "2026년 남산책담을 소개합니다. 남산도서관에서 독서회 회원들과 함께 책에 대한 감상과 다양한 이야기를 나눈 「2026년 남산책담」을 발간하였습니다. 이번 남산책담은 별도의 인쇄물 없이 온라인 형태로 발간되었으며, 홈페이지를 통해 만나보실 수 있습니다. 서로 다른…",
+   "office": "남산도서관 정보자료과"
+  },
+  {
+   "id": "lib-yslib-1762448",
+   "title": "2027. 1. 1. 용산도서관 특수운영직군(미화원) 채용공고",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1762448&manage_idx=997&menu_idx=25",
+   "summary": "2027. 1. 1. 용산도서관 특수운영직군(미화원)을 채용하고자 다음과 같이 공고합니다. 1. 채용분야 및 인원: 특수운영직군(미화원) 1명 2. 접수기간: 2026. 12. 14. 17:00 ~ 12. 20. 23:00 3. 근무기간: 2027. 1. 1. ~…",
+   "office": "용산도서관 행정지원과"
+  },
+  {
    "id": "seoulapi-yschldcrnotice-25766",
    "title": "서울 용산구육아종합지원센터 이용약관 공지",
    "source": "용산구육아종합지원센터",
@@ -158,6 +219,39 @@
    "rank": 159
   },
   {
+   "id": "lib-yslib-1762346",
+   "title": "[용산도서관 SNS 이벤트] '내 곁의 영화 한 편' 댓글 이벤트 당첨자 발...",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-11",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1762346&manage_idx=997&menu_idx=25",
+   "summary": "",
+   "office": "용산도서관 독서문화진흥과"
+  },
+  {
+   "id": "lib-yslib-1762294",
+   "title": "[용산도서관 SNS 이벤트] 창의학습공간 「초성 퀴즈 이벤트」 당첨자 발표",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-10",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1762294&manage_idx=997&menu_idx=25",
+   "summary": "",
+   "office": "용산도서관 독서문화진흥과"
+  },
+  {
+   "id": "lib-yslib-1762085",
+   "title": "2027년 겨울독서교실 <전쟁으로 배우는 우리 역사> (초등4학년)",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-04",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1762085&manage_idx=997&menu_idx=25",
+   "summary": "○ 기간 : 2027. 1. 6.( 수 ) ~ 1. 8.( 금 ) 09:30~12:00 [3 일간 ] ○ 대상 : 초등학교 4 학년 어린이 20 명 ○ 장소 : 3 강의실 (4 층 ) ○ 강사 : 염지혜 ( 초등한국사 강사 ) ○ 내용 : 우리 역사 속 주요 전쟁과…",
+   "office": "용산도서관"
+  },
+  {
    "id": "seoulapi-yschldcrnotice-25758",
    "title": "[영등포구장애인복지관] 「발달이 느린 우리 아이, 발견부터 실제 양육까지」 교육 안내",
    "source": "용산구육아종합지원센터",
@@ -169,6 +263,63 @@
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
    "rank": 213
+  },
+  {
+   "id": "lib-yslib-1761769",
+   "title": "2026년 12월 행사달력",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-01",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1761769&manage_idx=997&menu_idx=25",
+   "summary": "",
+   "office": "용산도서관 독서문화진흥과"
+  },
+  {
+   "id": "lib-yslib-1761588",
+   "title": "[용산도서관 SNS 이벤트] '내 곁의 영화 한 편' 댓글 이벤트",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-30",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1761588&manage_idx=997&menu_idx=25",
+   "summary": "",
+   "office": "용산도서관 독서문화진흥과"
+  },
+  {
+   "id": "lib-yslib-1761491",
+   "title": "[채용공고] 2027년 용산도서관 개관시간연장 열람실 운영지원 인력 채용 공고",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1761491&manage_idx=997&menu_idx=25",
+   "summary": "2027년 용산도서관 개관시간연장 열람실 운영지원 인력 채용을 다음과 같이 실시합니다. 1. 채용인원 : 1 명 2. 근무기간 : 2027. 1. 1.~12. 31.(1년 ) 3. 담당업무 : 자율학습실 열람 지도 , 안내실 민원 응대 , 기타 도서관장이 지정하는…",
+   "office": "용산도서관 행정지원과",
+   "period": "2026. 11. 30.(월) ~ 12. 4.(금)",
+   "deadline": "2026-12-04"
+  },
+  {
+   "id": "lib-nslib-1761455",
+   "title": "(공고)2027년 남산도서관 열람실 개관운영지원 인력 채용",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1761455&manage_idx=428&menu_idx=25",
+   "summary": "1. 2027년 서울특별시교육청남산도서관 열람실 개관운영지원 인력 채용을 위해 아래와 같이 공고합니다 . 가 . 채용인원 및 담당업무 직종 채용인원 근무 기간 담당 업무 도서관 열람실 운영지원 인력 1 명 2027 . 1. 1. ~ 12. 31. (12개월) ∘…",
+   "office": "남산도서관 행정지원과"
+  },
+  {
+   "id": "lib-nslib-1761362",
+   "title": "2026년 남산도서관 12월 행사달력",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-27",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1761362&manage_idx=428&menu_idx=25",
+   "summary": "",
+   "office": "남산도서관 독서문화서비스팀"
   },
   {
    "id": "seoulapi-yschldcrnotice-25744",
@@ -221,6 +372,28 @@
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
    "rank": 164
+  },
+  {
+   "id": "lib-yslib-1761095",
+   "title": "(최종합격자 발표 완료)2027년 자료실 주말 단시간 근로자 채용 공고(~11월 28일)",
+   "source": "용산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-24",
+   "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1761095&manage_idx=997&menu_idx=25",
+   "summary": "서울특별시교육청용산도서관 공고 제 2026 - 12 호 2027 년 자료실 주말 단시간 근로자 채용 공고 1. 채용내용 가 . 채용분야 : 2027 년 자료실 주말 단시간 근로자 나 . 채용인원 : 5 명 다 . 근무장소 : 서울특별시교육청용산도서관 자료실 라…",
+   "office": "용산도서관 정보자료과"
+  },
+  {
+   "id": "lib-nslib-1761025",
+   "title": "2027년도 서울특별시교육청남산도서관 자료실 단시간 근로자(주중, 주말) 지원인력 채용공고",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-23",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1761025&manage_idx=428&menu_idx=25",
+   "summary": "2027 년도 서울특별시교육청 남산도서관 자료실 단시간 근로자 [ 주중 , 주말 ] 채용 공고 서울특별시교육청 남산도서관에서는 자료실 업무를 보조할 주중 , 주말 단시간 근로자를 채용하고자 아래와 같이 공고합니다 . 2026 년 11 월 23 일…",
+   "office": "남산도서관 정보자료과"
   },
   {
    "id": "seoulapi-yschldcrnotice-25735",
@@ -314,6 +487,40 @@
    "rank": 142
   },
   {
+   "id": "lib-nslib-1760511",
+   "title": "2027년 평생학습교실 강사 공개모집 공고(~11/26(목))",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-12",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1760511&manage_idx=428&menu_idx=25",
+   "summary": "",
+   "office": "남산도서관 독서문화서비스팀"
+  },
+  {
+   "id": "lib-nslib-1760332",
+   "title": "남산도서관 12월 임시휴관 안내 [임시휴관일: 12.8.(화)]",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-11",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1760332&manage_idx=428&menu_idx=25",
+   "summary": "남산도서관 임시 휴관 안내 남산도서관 노후수배전반 교체에 따라 전력공급 중단으로 시설이용이 불가하여 다음과 같이 임시 휴관하오니 , 시민 여러분의 많은 협조와 양해 부탁드립니다 . ○ 휴관시설 : 남산도서관 전체 ○ 휴관기간 : 2026. 12. 8.( 화 ) ○…",
+   "office": "남산도서관"
+  },
+  {
+   "id": "lib-nslib-1760244",
+   "title": "2026년 남산도서관 디지털라운지·연속간행물 이용 만족도 조사(종료)",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-10",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1760244&manage_idx=428&menu_idx=25",
+   "summary": "남산도서관 디지털라운지 운영 관련하여 이용자 여러분의 소중한 의견을 듣고 향후 정책 수립에 반영하기 위해 만족도 조사를 실시합니다. 여러분의 의견이 디지털라운지의 발전에 큰 힘이 됩니다. 많은 참여 부탁드립니다. ○ 설문기간: 2026. 11. 10.(화) ~ 11…",
+   "office": "남산도서관 디지털미디어서비스팀",
+   "apply_method": "아래 링크 클릭(온라인) 또는 디지털라운지 카운터에 비치된 설문지 작성(오프라인)"
+  },
+  {
    "id": "seoulapi-yschldcrnotice-25703",
    "title": "[문화행사] 2026년 반갑다! 용산 센터클로스",
    "source": "용산구육아종합지원센터",
@@ -377,6 +584,28 @@
    "office": "용산구육아종합지원센터",
    "agencyId": "yongsan-childcare-center",
    "rank": 184
+  },
+  {
+   "id": "lib-nslib-1759526",
+   "title": "2026년 11월 가족과 함께하는 도서관 DAY: 출석 스탬프 응모 이벤트 안내(재연장)",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-31",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1759526&manage_idx=428&menu_idx=25",
+   "summary": "📖가족과 함께하는 도서관 DAY 출석 스탬프 응모 이벤트 연장📖 출석 스탬프 응모 이벤트에 보다 많은 분들이 참여하실 수 있도록 브로슈어 제출기간을 11월 14일(토)까지 연장하고자 합니다. 부디 많은 참여 부탁드립니다! <출석 스탬프 응모 이벤트> 출석 스탬프 3회…",
+   "office": "남산도서관 독서문화서비스팀"
+  },
+  {
+   "id": "lib-nslib-1759452",
+   "title": "2026년 남산도서관 11월 행사달력",
+   "source": "남산도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-10-30",
+   "url": "https://nslib.sen.go.kr/nslib/board/view.do?board_idx=1759452&manage_idx=428&menu_idx=25",
+   "summary": "",
+   "office": "남산도서관 독서문화서비스팀"
   },
   {
    "id": "seoulapi-yschldcrnotice-25682",

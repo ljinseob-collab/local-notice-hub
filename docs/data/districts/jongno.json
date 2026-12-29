@@ -1,13 +1,16 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "jongno",
  "name": "종로구",
  "code": "11110",
- "total": 88,
+ "total": 118,
  "sources": [
   "종로구청",
   "종로구 보건소",
   "종로구육아종합지원센터",
+  "어린이도서관",
+  "정독도서관",
+  "종로도서관",
   "보조금24"
  ],
  "categories": [
@@ -20,17 +23,23 @@
   "종로구청": 6,
   "종로구 보건소": 20,
   "종로구육아종합지원센터": 8,
+  "어린이도서관": 10,
+  "정독도서관": 10,
+  "종로도서관": 10,
   "보조금24": 54
  },
  "latest": {
   "종로구청": "2026-12-28",
   "종로구 보건소": "2026-12-28",
   "종로구육아종합지원센터": "2026-12-01",
+  "어린이도서관": "2026-12-18",
+  "정독도서관": "2026-12-29",
+  "종로도서관": "2026-12-29",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 6,
-  "행사·이벤트": 5,
+  "공지": 23,
+  "행사·이벤트": 18,
   "혜택·지원": 48,
   "육아·보건": 29
  },
@@ -95,6 +104,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "lib-jnlib-1763543",
+   "title": "[모집] 2027년 상반기 평생학습교실 수강생 모집",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-29",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1763543&manage_idx=1092&menu_idx=25",
+   "summary": "접수하러가기 ☞ 에버러닝(everlearning.sen.go.kr) ﻿ 종로도서관 2027년 상반기 평생학습교실수강생을 모집합니다. 강좌에 관한 자세한 내용은 첨부된 강의계획서를 참고해주세요. ※ 접수기간 : 2027. 1. 18.(월) 09:00 ~ 강좌 개강…",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-jdlib-1763545",
+   "title": "2027년 정독도서관 주말단시간근로자 채용 공고",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-29",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1763545&manage_idx=1039&menu_idx=25",
+   "summary": "2027년 정독도서관 주말단시간근로자 채용 을 붙임과 같이 공고합니다. <응시원서 제출 관련 안내사항> ○응시원서 접수기간: 2026. 12. 29.(화)~2027. 1. 2.(토) 18:00까지 ○채용인원: 2명 ○제출방법: 전자메일(jdlib@sen.go.kr)…",
+   "office": "정독도서관 행정지원과"
+  },
   {
    "id": "sl-jongno-hc-4816",
    "title": "비대면진료 시범사업 종료 및 제도 시행 안내",
@@ -184,6 +215,83 @@
    "category": "공지"
   },
   {
+   "id": "lib-jdlib-1763331",
+   "title": "2027년 희망도서 신청 안내",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-23",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1763331&manage_idx=1039&menu_idx=25",
+   "summary": "2027년 희망도서 신청을 안내드립니다. 신청시작일: 2027. 1. 1.(금)~",
+   "office": "정독도서관"
+  },
+  {
+   "id": "lib-jdlib-1763228",
+   "title": "[전시] 2026년 서울 온 가족 북웨이브 100일 챌린지 <명예의 전당> 운영 안...",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-23",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1763228&manage_idx=1039&menu_idx=25",
+   "summary": "2026년 서울 온 가족 북웨이브 100일 챌린지 <명예의 전당> 전시를 오늘(23일)부터 운영합니다. 100일 챌린지 완주를 진심으로 축하드립니다! 🥳🎉 내년에도 많은 관심과 참여 부탁드립니다~ ★ 오셔서 인증 사진을 남길 수 있도록 촬영용 완주 인증서 와 메달…",
+   "office": "정독도서관 어린이자료실"
+  },
+  {
+   "id": "lib-jnlib-1763043",
+   "title": "2026년 12월 31일(목) 종로도서관 운영시간 조정 안내",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1763043&manage_idx=1092&menu_idx=25",
+   "summary": "",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-childlib-1762989",
+   "title": "2026.12.31. 어린이도서관 운영시간 조정 실시",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-18",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1762989&manage_idx=893&menu_idx=25",
+   "summary": "한 해동안 우리 도서관을 이용해주셔서 감사합니다. 2026년 업무 종료 및 2027년 새해맞이 환경정비로 2026년 12월 31일(목) 어린이도서관 이용시간이 다음과 같이 조정 되오니, 이용에 참고하시길 바랍니다. 모두 새해 복 많이 받으세요. 🥰",
+   "office": "어린이도서관 정보자료과"
+  },
+  {
+   "id": "lib-childlib-1762848",
+   "title": "(예비 초등 3~4학년) 2027년 겨울 독서교실 「보물보다 소중한 이야기를 찾아, 겨울 ...",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-17",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1762848&manage_idx=893&menu_idx=25",
+   "summary": "2027년 겨울 독서교실 「보물보다 소중한 이야기를 찾아, 겨울 그림책 여행」 모집 1. 일시: 2027. 1. 19.(화) ~ 1. 21.(목) 9:30~11:50, (총 3회) 2. 대상: 예비 초등 3~4학년 20명 (2027학년도 기준) 3. 내용: 옛이야기의…",
+   "office": "어린이도서관"
+  },
+  {
+   "id": "lib-jnlib-1762479",
+   "title": "서울특별시 교육청 도서관 , 평생학습관 방학벽 장비 취약점 조치 안내",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1762479&manage_idx=1092&menu_idx=25",
+   "summary": "",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-jdlib-1762437",
+   "title": "2026년 「가족과 함께하는 도서관 DAY: 출석 스탬프 챌린지」 당첨자 안내",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1762437&manage_idx=1039&menu_idx=25",
+   "summary": "당첨을 축하드립니다! 기념품은 정독도서관 어린이자료실(1동 1층)에 방문하셔서 수령하시길 바랍니다! ※ 어린이자료실 운영시간 내에 방문 부탁드립니다~! (당첨자에게는 개별 문자로 안내하였습니다.) 어린이자료실 운영시간: 평일(월~금)-오전 9시~오후 6시 /…",
+   "office": "정독도서관 어린이자료실"
+  },
+  {
    "id": "sl-jongno-hc-4814",
    "title": "C형간염 진단·치료 연계기관 안내",
    "source": "종로구 보건소",
@@ -193,6 +301,17 @@
    "summary": "",
    "office": "종로구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "lib-childlib-1762377",
+   "title": "[크리스마스 이벤트] 유아책누리 「두근두근 산타의 선물 보따리」​",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-11",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1762377&manage_idx=893&menu_idx=25",
+   "summary": "[크리스마스 이벤트] 유아책누리 「두근두근 산타의 선물 보따리」​ 🎅 산타가 유아책누리에 특별한 크리스마스 선물을 준비했어요! 새로 들어온 책도 읽고, 크리스마스 인형 키링도 받아 가세요. 귀엽고 사랑스러운 인형과 함께 즐거운 연말을 보내 보세요! 🎄🎁✨ 🎄운영기간:…",
+   "office": "어린이도서관"
   },
   {
    "id": "sl-jongno-hc-4813",
@@ -217,6 +336,150 @@
    "category": "공지"
   },
   {
+   "id": "lib-jnlib-1762286",
+   "title": "2027년 종로도서관 주말 단시간 근로자 채용 공고",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-09",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1762286&manage_idx=1092&menu_idx=25",
+   "summary": "2027년 종로도서관 주말 단시간 근로자 다음과 같이 채용하고자 합니다. 가. 채용인원: 주말 사서 보조 1명 나. 근무기간: 2027. 1. 1.(금)~12. 31.(금)﻿ 다. 근무시간: 주 2일(토,일) 09:00~17:00 (무급 휴게시간 1시간 포함) 라…",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-jnlib-1762245",
+   "title": "[북Que 연계] 독서퀴즈 이벤트 「책 제목을 맞혀라」 당첨자 안내(수정)",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-09",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1762245&manage_idx=1092&menu_idx=25",
+   "summary": "독서퀴즈 이벤트 「북Que, 책 제목을 맞혀라」에 참여해 주신 모든 분들께 감사드립니다. 앞으로도 종로도서관 북큐(Que)레이션에 많은 관심과 참여 부탁드리며, 따뜻하고 즐거운 연말 보내시기 바랍니다~☃️ ※ 기존 당첨자 중 경품 수령 의사가 없는 것으로 확인된…",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-childlib-1762237",
+   "title": "[문화가 있는 날] 톡톡! 우드블럭 창작놀이터(12. 23. 오후3시) 참여자 모집🎉",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-09",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1762237&manage_idx=893&menu_idx=25",
+   "summary": "[문화가 있는 날] 12월 강좌 신청 오픈! 12월 9일(수) 오전 9시 부터, 에버러닝에서 선착순 모집이 시작됩니다! 많은 신청 바랍니다. 신청하기 (에버러닝 로그인 후 '우드블럭' 검색) ▶ https://everlearning.sen.go.kr",
+   "office": "어린이도서관"
+  },
+  {
+   "id": "lib-jnlib-1762192",
+   "title": "경복궁역 「스마트한 종로도서관」 4차 신착 도서 안내",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1762192&manage_idx=1092&menu_idx=25",
+   "summary": "안녕하세요. 경복궁역 「스마트한 종로도서관」에 4차 신간·인기 도서가 도착하였습니다! ▼아래 이미지를 클릭하시면 신착 도서 목록을 확인할 수 있습니다▼ ◎ 운영 장소: 경복궁역(3호선) 지하 2층 중앙 개찰구 옆 ◎ 대출 권수: 1인 5권(본관 대출 권수 미포함) ◎…",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-jnlib-1762152",
+   "title": "[북큐(Que) 레이션] 2026년 종로 북큐(Que) 레이션 이용자 설문조사",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1762152&manage_idx=1092&menu_idx=25",
+   "summary": "",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-jdlib-1762187",
+   "title": "「2026년 스마트도서관 이용자 만족도 조사 결과 및 설문조사 당첨자 발표」",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1762187&manage_idx=1039&menu_idx=25",
+   "summary": "2026년 스마트도서관 이용자 만족도 조사 결과 및 설문조사 이벤트 당첨자 명단을 붙임과 같이 게시합니다. 정독도서관은 앞으로도 이용자의 목소리에 귀 기울이며, 보다 편리하고 만족도 높은 도서관 서비스를 제공하기 위해 지속적으로 노력하겠습니다. 감사합니다.",
+   "office": "정독도서관 어문학·족보실"
+  },
+  {
+   "id": "lib-jdlib-1762186",
+   "title": "2027년 겨울 독서교실 「북촌 시간 탐험대: 한양의 중심에서 만나는 한국사」 수강생 모집",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-07",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1762186&manage_idx=1039&menu_idx=25",
+   "summary": "경복궁과 창덕궁 사이에 자리한 '북촌(종로)'을 배경으로 지리·공간, 인물·역사, 문화·생활을 종합적으로 탐구하는 한국사 인문학 수업이 찾아왔어요! 한국사 그리고 책과 함께 유쾌한 겨울방학을 보내고 싶은 어린이 여러분의 많은 신청 부탁드립니다 :) ★ (2027년…",
+   "office": "정독도서관 어린이자료실"
+  },
+  {
+   "id": "lib-jdlib-1762184",
+   "title": "2026년 정독도서관 이용만족도 조사 당첨자 안내",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1762184&manage_idx=1039&menu_idx=25",
+   "summary": "2026년도 정독도서관 이용만족도 조사 에 참여해주셔서 감사드리며 당첨자 명단을 아래와 같이 공지합니다. - 상품: 모바일 쿠폰(기프티콘) - 발송 예정: 2026. 12. 8.~12. 9. 입력하신 번호로 순차 발송 예정 - 휴대전화 번호 오기입 등으로 인한 오발송…",
+   "office": "정독도서관"
+  },
+  {
+   "id": "lib-jnlib-1762093",
+   "title": "[북큐(Que) 레이션] 2026년 종로 북큐(Que) 레이션 도서 목록 배포",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-04",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1762093&manage_idx=1092&menu_idx=25",
+   "summary": "",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-childlib-1762005",
+   "title": "[크리스마스 이벤트] 책누리2실 「산타의 책장에 토퍼가 내려요!」🎁",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-03",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1762005&manage_idx=893&menu_idx=25",
+   "summary": "[크리스마스 이벤트] 책누리2실 「산타의 책장에 토퍼가 내려요!」​ 🎅 산타가 책누리2실에 특별한 크리스마스 선물을 준비했어요! 새로 들어온 책도 읽고, 크리스마스 토퍼도 받아 가세요. 알록달록 나만의 크리스마스 토퍼를 꾸미며 즐거운 연말을 보내 보세요! 🎄…",
+   "office": "어린이도서관",
+   "period": "2026. 12. 4.(금) ~ 소진 시 종료"
+  },
+  {
+   "id": "lib-jnlib-1761919",
+   "title": "(종료) [이벤트] 독서퀴즈 「북QUE, 책 제목을 맞혀라」",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-02",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1761919&manage_idx=1092&menu_idx=25",
+   "summary": "▼▼이미지를 클릭하시면 정답 제출 페이지로 이동합니다▼▼ (홈페이지 메뉴> 정보&큐레이션> 종로 북큐(Que)레이션에 정답이 숨겨져 있습니다 Hohoho...)Oo🎅",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-jdlib-1761890",
+   "title": "2026년 북웨이브 100일 챌린지 인증서 수령 안내",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-01",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1761890&manage_idx=1039&menu_idx=25",
+   "summary": "2026년 서울 온 가족 북웨이브 100일 챌린지에 참여해주신 여러분께 다시한번 진심으로 감사드립니다! 100일 챌린지 인증서를 배부하오니 잊지마시고 정독도서관에 오셔서 꼭 찾아가시기 바랍니다 :) ※ 수령 대상자에 한해 안내문자 발송 완료",
+   "office": "정독도서관 어린이자료실"
+  },
+  {
+   "id": "lib-childlib-1761889",
+   "title": "도전! 스마트 다독왕 11월 선정자 안내 🎉",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-01",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1761889&manage_idx=893&menu_idx=25",
+   "summary": "",
+   "office": "어린이도서관"
+  },
+  {
    "id": "care-jongno-618CE036A12BD960E063A602216202C0",
    "title": "[종로구육아종합지원센터] 12월 프로그램 안내",
    "source": "종로구육아종합지원센터",
@@ -230,6 +493,83 @@
    "apply_place": "종로구육아종합지원센터 온라인 신청",
    "apply_url": "https://www.jnccic.or.kr/main/main.php?categoryid=05&menuid=02&groupid=00",
    "apply_method": "온라인 신청"
+  },
+  {
+   "id": "lib-jnlib-1761558",
+   "title": "2027년 종로도서관 열람실 운영지원(열람지도) 인력 채용 공고",
+   "source": "종로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1761558&manage_idx=1092&menu_idx=25",
+   "summary": "2027년 종로도서관 열람실 운영지원(열람지도) 인력 채용 공고입니다. 1. 서류접수기간: 2026. 11. 30.~12.4.(18:00) 2. 접수방법: 이메일(jnlib@sen.go.kr) - 제목: 열람지도 붙임 2027년 개관시간 연장운영 지원인력(열람지도)…",
+   "office": "종로도서관"
+  },
+  {
+   "id": "lib-jdlib-1761530",
+   "title": "[2026년 정독도서관 홈페이지 이용자 만족도 설문조사] 이벤트 당첨자 발표",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-30",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1761530&manage_idx=1039&menu_idx=25",
+   "summary": "정독도서관 홈페이지 발전을 위해 소중한 의견을 보내주신 모든 이용자분들께 진심으로 감사드립니다. 추첨을 통해 선정된 30명의 당첨자를 발표합니다! ✔️ 당첨자 확인 : 게시물 이미지 내 휴대전화 번호 뒷자리 확인 ✔️ 경품 발송 : 2026. 12. 1.(화)까지…",
+   "office": "정독도서관 디지털자료실"
+  },
+  {
+   "id": "lib-jdlib-1761469",
+   "title": "2027년 정독도서관 열람실 운영지원인력 채용 공고",
+   "source": "정독도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1761469&manage_idx=1039&menu_idx=25",
+   "summary": "2027년 정독도서관 열람실 운영지원 채용을 붙임과 같이 공고합니다. <응시원서 제출 관련 안내 사항> ❍ 응시원서 접수기간: 2026. 11. 30.(월) ~ 2026. 12. 4.(금) 18:00까지 ❍ 채용 인원: 2명 ❍ 응시원서 제출방법:…",
+   "office": "정독도서관 행정지원과"
+  },
+  {
+   "id": "lib-childlib-1761663",
+   "title": "2026년 12월 독서문화프로그램 안내 🤗",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-30",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1761663&manage_idx=893&menu_idx=25",
+   "summary": "2026년 12월 독서문화프로그램 일정을 안내드립니다. 달력으로 한눈에 확인하고, 관심 있는 프로그램에 참여해 보세요! 🍀☺️🎅",
+   "office": "어린이도서관"
+  },
+  {
+   "id": "lib-childlib-1761654",
+   "title": "어린이도서관 소식지 <월간 가족애서> 2026년 겨울호(194호)",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1761654&manage_idx=893&menu_idx=25",
+   "summary": "가족애서 2026년 겨울호 전자책 형태로 보기 → https://ebookhsd.co.kr/seoulchildlib 과월호 소식지 보기 → https://link24.kr/1GMfSSk",
+   "office": "어린이도서관"
+  },
+  {
+   "id": "lib-childlib-1761438",
+   "title": "🏅어린이도서관 100일 챌린지 완주자 메달 및 인증서 배부 안내",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-29",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1761438&manage_idx=893&menu_idx=25",
+   "summary": "「서울 온 가족 북웨이브 100일 챌린지」 완주 메달 및 인증서 수령 안내 100일 동안 차곡차곡 독서 기록을 쌓아 온 어린이와 가족 여러분, 완주를 축하드립니다! 기다려 주신 완주자 여러분께 감사드리며, 완주 메달🏅과 인증서📜 수령 방법을 안내드립니다. 수령 대상…",
+   "office": "어린이도서관"
+  },
+  {
+   "id": "lib-childlib-1761376",
+   "title": "[서울 온 가족 북웨이브 100일 챌린지 이벤트] 「100일의 여정을 빛낸 독서기록장」",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-27",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1761376&manage_idx=893&menu_idx=25",
+   "summary": "[서울 온 가족 북웨이브 100일 챌린지]의 성공적 마무리를 기념하고 그동안의 챌린지 성과를 공유하기 위해 다음과 같이 「100일의 여정을 빛낸 독서기록장」 이벤트를 운영하오니 여러분의 많은 참여 바랍니다. ▶기간 : 2026. 12. 1.( 화 ) ~ 12. 7.(…",
+   "office": "어린이도서관 정보자료과"
   },
   {
    "id": "sl-jongno-hc-4811",

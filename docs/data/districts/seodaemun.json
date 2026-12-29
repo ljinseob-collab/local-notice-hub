@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "seodaemun",
  "name": "서대문구",
  "code": "11410",
- "total": 58,
+ "total": 68,
  "sources": [
   "서대문구청",
   "서대문구 보건소",
+  "서대문도서관",
   "보조금24"
  ],
  "categories": [
@@ -18,16 +19,18 @@
  "counts": {
   "서대문구청": 20,
   "서대문구 보건소": 20,
+  "서대문도서관": 10,
   "보조금24": 18
  },
  "latest": {
-  "서대문구청": "2026-12-28",
-  "서대문구 보건소": "2026-12-11",
+  "서대문구청": "2026-12-29",
+  "서대문구 보건소": "2026-12-29",
+  "서대문도서관": "2026-12-22",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 10,
-  "행사·이벤트": 8,
+  "공지": 16,
+  "행사·이벤트": 12,
   "혜택·지원": 18,
   "육아·보건": 22
  },
@@ -94,6 +97,39 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seodaemun-hc-13801",
+   "title": "체력인증센터 야간운영 일정 변경안내",
+   "source": "서대문구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.sdm.go.kr/health/board/1/13801",
+   "summary": "",
+   "office": "서대문구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seodaemun-gu-319191",
+   "title": "체력인증센터 야간운영 일정 변경안내",
+   "source": "서대문구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=319191",
+   "summary": "",
+   "office": "서대문구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seodaemun-gu-319190",
+   "title": "마을활력소 기간제근로자 최종 합격자 공고",
+   "source": "서대문구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=319190",
+   "summary": "",
+   "office": "서대문구청",
+   "category": "공지"
+  },
   {
    "id": "sl-seodaemun-gu-319184",
    "title": "[2회차 잔여석·~12.31. 마감] 연세대학교와 함께하는「청소년 AI 미래역량 증진 프로그램」모집",
@@ -271,6 +307,17 @@
    "category": "공지"
   },
   {
+   "id": "lib-sdmlib-1763168",
+   "title": "[서대문역 스마트도서관] 새 책이 들어왔어요.(2026.12.22.입고)",
+   "source": "서대문도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-22",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1763168&manage_idx=749&menu_idx=25",
+   "summary": "2026년 12월 22일 서대문역 스마트도서관에 올해의 마지막 새 책이 들어왔습니다.^^ (아동서 포함 총 34권)",
+   "office": "서대문도서관"
+  },
+  {
    "id": "sl-seodaemun-gu-318993",
    "title": "연세대 선배에게 직접 듣는「청소년을 위한 전공 탐색 특강」 참여자 모집 (선착순 50명)",
    "source": "서대문구청",
@@ -293,26 +340,38 @@
    "category": "행사·이벤트"
   },
   {
-   "id": "sl-seodaemun-gu-318986",
-   "title": "서대문문화체육회관 2027년 이브닝 생활체육 프로그램 수강생 모집",
-   "source": "서대문구청",
+   "id": "lib-sdmlib-1762856",
+   "title": "2026년 12월 31일 서대문도서관 운영시간 조정 안내",
+   "source": "서대문도서관",
    "subSource": "공지사항",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318986",
+   "category": "공지",
+   "publishedAt": "2026-12-17",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762856&manage_idx=749&menu_idx=25",
    "summary": "",
-   "office": "서대문구청",
-   "category": "행사·이벤트"
+   "office": "서대문도서관"
   },
   {
-   "id": "sl-seodaemun-gu-318975",
-   "title": "서대문01 마을버스 노선조정 알림",
-   "source": "서대문구청",
+   "id": "lib-sdmlib-1762849",
+   "title": "2027년도 제1기 평생학습교실 운영 안내",
+   "source": "서대문도서관",
    "subSource": "공지사항",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318975",
-   "summary": "",
-   "office": "서대문구청",
-   "category": "공지"
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-17",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762849&manage_idx=749&menu_idx=25",
+   "summary": "안녕하세요. 서대문도서관 2027년도 제1기 평생학습교실 운영 안내드립니다. 모집기간: 2027. 1. 12.(화) 14시부터 모집방법: 에버러닝 선착순 접수 운영기간: 2027. 2. 1.(월) ~ 7. 10.(토) [20회차] 강의내용: 에버러닝 강의 정보 및…",
+   "office": "서대문도서관",
+   "period": "2027. 1. 12.(화) 14시부터"
+  },
+  {
+   "id": "lib-sdmlib-1762442",
+   "title": "★서대문도서관 개관40주년 기념 전시★",
+   "source": "서대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-14",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762442&manage_idx=749&menu_idx=25",
+   "summary": "1986년 문을 연 서대문도서관이 올해로 40번째 생일을 맞았습니다. 그동안 도서관을 찾아 주신 여러분과 함께 지난 시간을 돌아보고, 다가올 미래를 그려 보는 작은 전시를 준비했습니다. □ 기간: 2026. 12. 14.(월) ~ 12. 20.(일) □ 장소: 도서관…",
+   "office": "서대문도서관"
   },
   {
    "id": "sl-seodaemun-hc-13786",
@@ -335,6 +394,54 @@
    "summary": "",
    "office": "서대문구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "lib-sdmlib-1762309",
+   "title": "❄️ [마감](★일정연기) (초등3학년) 2027년 겨울 독서교실 <역사 속 마음을 만...",
+   "source": "서대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-10",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762309&manage_idx=749&menu_idx=25",
+   "summary": "다가오는 겨울방학을 맞이하여 초등학생 친구들이 그림책과 함께 우리 역사를 쉽고 재미있게 이해할 수 있는 「2027년 겨울 독서교실」 을 운영합니다. 역사 속 인물들의 마음을 만나고 다양한 만들기 체험도 함께하는 뜻깊은 겨울방학 프로그램에 어린이 여러분의 많은 관심과…",
+   "office": "서대문도서관",
+   "target": "초등 3학년 어린이, 15명",
+   "apply_method": "에버러닝 바로가기"
+  },
+  {
+   "id": "lib-sdmlib-1762241",
+   "title": "🎄[개관40주년] 서대문도서관 개관 40주년 기념주간 행사 안내",
+   "source": "서대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-09",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762241&manage_idx=749&menu_idx=25",
+   "summary": "​ 🎄🎅개관40주년 기념 이벤트 페이지 바로가기 🎁🧣 : https://sdmlib40th.netlify.app/ 1986년 12월 18일 문을 연 서대문도서관이 올해로 개관 40주년을 맞았습니다. 그동안 도서관을 아껴 주신 이용자 여러분께 감사드리며, 기념주간 동안…",
+   "office": "서대문도서관",
+   "target": "초등 저학년 자녀를 둔 가족 15팀",
+   "apply_url": "https://sdmlib40th.netlify.app/"
+  },
+  {
+   "id": "lib-sdmlib-1762176",
+   "title": "2026년 겨울철 공공기관 에너지이용 합리화 추진방안",
+   "source": "서대문도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762176&manage_idx=749&menu_idx=25",
+   "summary": "",
+   "office": "서대문도서관"
+  },
+  {
+   "id": "lib-sdmlib-1762111",
+   "title": "[서대문역 스마트도서관] 스마트도서관 대출활성화 이벤트 당첨자 안내",
+   "source": "서대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-04",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1762111&manage_idx=749&menu_idx=25",
+   "summary": "",
+   "office": "서대문도서관"
   },
   {
    "id": "sl-seodaemun-hc-13774",
@@ -381,6 +488,17 @@
    "category": "육아·보건"
   },
   {
+   "id": "lib-sdmlib-1761952",
+   "title": "🎅[개관 40주년 기념] 「포근포근, 마음이 따뜻해지는 크리스마스」 북큐레이션 제공 안내...",
+   "source": "서대문도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-02",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1761952&manage_idx=749&menu_idx=25",
+   "summary": "서대문도서관의 40번째 생일과 다가오는 크리스마스를 기념하기 위해 어린이자료실에서 특별 북큐레이션을 준비했습니다!✨ 크리스마스에는 어떤 즐거운 일들이 기다리고 있을까요?🎁 우리 함께 재미있는 책을 읽으면서 따뜻한 크리스마스를 미리 느껴 보아요~🎄 서대문도서관에서…",
+   "office": "서대문도서관"
+  },
+  {
    "id": "sl-seodaemun-hc-13770",
    "title": "[움직임이 즐거운 서대문구 12월호] 건강 운동 챌린지",
    "source": "서대문구 보건소",
@@ -390,6 +508,17 @@
    "summary": "",
    "office": "서대문구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "lib-sdmlib-1761768",
+   "title": "2027년 서대문도서관 열람실 운영지원인력 채용 공고",
+   "source": "서대문도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-01",
+   "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1761768&manage_idx=749&menu_idx=25",
+   "summary": "2027년 서대문도서관 열람실 운영지원 채용을 붙임과 같이 공고합니다. <응지원서 제출 관련 안내 사항> ○ 응시원서 접수기간: 2026. 12. 1.(화)~2026. 12. 4.(금) 18:00까지 ○ 채용 인원: 1명 ○ 응시원서 제출방법:…",
+   "office": "서대문도서관"
   },
   {
    "id": "sl-seodaemun-hc-13766",
@@ -519,17 +648,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-11-03",
    "url": "https://www.sdm.go.kr/health/board/1/13732",
-   "summary": "",
-   "office": "서대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-seodaemun-hc-13731",
-   "title": "2026년 11월 음식점 위생 및 원산지 지도서비스 추진안내",
-   "source": "서대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-02",
-   "url": "https://www.sdm.go.kr/health/board/1/13731",
    "summary": "",
    "office": "서대문구 보건소",
    "category": "육아·보건"

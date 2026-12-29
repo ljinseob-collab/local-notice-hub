@@ -1,13 +1,14 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "dongdaemun",
  "name": "동대문구",
  "code": "11230",
- "total": 130,
+ "total": 140,
  "sources": [
   "동대문구청",
   "동대문구 보건소",
   "동대문구육아종합지원센터",
+  "동대문도서관",
   "보조금24"
  ],
  "categories": [
@@ -20,17 +21,19 @@
   "동대문구청": 20,
   "동대문구 보건소": 20,
   "동대문구육아종합지원센터": 20,
+  "동대문도서관": 10,
   "보조금24": 70
  },
  "latest": {
   "동대문구청": "2026-12-28",
   "동대문구 보건소": "2026-12-28",
   "동대문구육아종합지원센터": "2026-12-22",
+  "동대문도서관": "2026-12-18",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 11,
-  "행사·이벤트": 6,
+  "공지": 15,
+  "행사·이벤트": 12,
   "혜택·지원": 67,
   "육아·보건": 46
  },
@@ -243,6 +246,17 @@
    "category": "행사·이벤트"
   },
   {
+   "id": "lib-ddmlib-1762972",
+   "title": "12월 31일 도서관 운영시간 조정 안내",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1762972&manage_idx=577&menu_idx=25",
+   "summary": "12월 31일 동대문도서관 운영시간이 다음과 같이 조정됩니다. 이용에 참고하여 주시기 바랍니다.",
+   "office": "동대문도서관"
+  },
+  {
    "id": "sl-dongdaemun-gu-198184",
    "title": "장안1 수변공원 중랑천 징검다리 통제 안내(2026.12.17)",
    "source": "동대문구청",
@@ -307,6 +321,39 @@
    "summary": "",
    "office": "동대문구청",
    "category": "공지"
+  },
+  {
+   "id": "lib-ddmlib-1762451",
+   "title": "[어린이실] 미리 메리크리스마스!이벤트 안내",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-14",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1762451&manage_idx=577&menu_idx=25",
+   "summary": "어린이실에서는 크리스마스를 맞이하여 이벤트를 진행합니다. 미로를 풀고 크리스마스와 관련된 책 제목을 맞힌 어린이에게 선물을 드립니다. 어린이 여러분의 많은 참여 바랍니다.",
+   "office": "동대문도서관 어린이실"
+  },
+  {
+   "id": "lib-ddmlib-1762447",
+   "title": "2027년(제114회) 겨울 독서교실 참여자 모집 안내(초등 3~4학년)",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-14",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1762447&manage_idx=577&menu_idx=25",
+   "summary": "2027년(제114회) 겨울 독서교실 ☞ [수강신청하러 가기] ※ 에버러닝 강좌명 검색 → 동대문도서관 어린이 겨울방학을 맞이하여 초등학교 3~4학년(26년 기준) 어린이를 대상으로 겨울 독서교실을 운영합니다. 관심 있는 어린이 여러분의 많은 신청 부탁드립니다.",
+   "office": "동대문도서관 어린이실"
+  },
+  {
+   "id": "lib-ddmlib-1762428",
+   "title": "도서관 전산 서비스 순간적 접속 중단 안내(12/21)",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1762428&manage_idx=577&menu_idx=25",
+   "summary": "도서관 및 평생학습관 서비스가 아래와 같이 순간적 접속 중단 또는 일시중단될 예정입니다. 너른 양해 부탁드립니다. 📢도서관 및 평생학습관 서비스 일시 중단 📆작업시간: 12/21(월) 18:00 ~ 19:00 ※작업시간은 상황에 따라 변동 가능 ✅작업내용: 방화벽…",
+   "office": "동대문도서관"
   },
   {
    "id": "sl-dongdaemun-gu-198111",
@@ -408,6 +455,30 @@
    "category": "육아·보건"
   },
   {
+   "id": "lib-ddmlib-1762090",
+   "title": "[이벤트] 2026 올해의 DDM 인문 아카데미에 투표해주세요(~12/9)",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-04",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1762090&manage_idx=577&menu_idx=25",
+   "summary": "2026년 한 해 동안 운영한 DDM 인문 아카데미 강의 중 여러분의 마음에 남은 강의는 무엇인가요? 올해 수강하지 못하셨더라도 괜찮습니다! 관심 있는 강의에 투표하고, 내년에 듣고 싶은 강의 주제도 자유롭게 남겨 주세요. 보내주신 의견은 차년도 프로그램 운영에…",
+   "office": "동대문도서관 독서문화진흥과",
+   "target": "2026년 DDM 인문 아카데미 수강생 및 인문학 강의에 관심 있는 이용자",
+   "apply_method": "아래 참여 링크에서 강의에 투표하고 의견 제출"
+  },
+  {
+   "id": "lib-ddmlib-1761998",
+   "title": "[채용완료] 2027년 동대문도서관 주말 단시간 근로자 채용 공고",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-03",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1761998&manage_idx=577&menu_idx=25",
+   "summary": "12. 16.(수) 17:00 최종합격자 개별 통보 완료 제출서류는 아래의 hwp 첨부파일을 확인해주세요. 감사합니다.",
+   "office": "동대문도서관 정보자료과"
+  },
+  {
    "id": "care-dongdaemun-61B08FB2F0598EB5E063A60221627438",
    "title": "[서울동대문구육아종합지원센터] 서울형키즈카페 2026년 12월 알·콩·달·콩 프로그램 안내문",
    "source": "동대문구육아종합지원센터",
@@ -428,6 +499,17 @@
    "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=61B0121258D3490DE063A60221629CAF",
    "office": "동대문구육아종합지원센터",
    "agencyId": "dongdaemun-childcare-center"
+  },
+  {
+   "id": "lib-ddmlib-1761638",
+   "title": "2027년 동대문도서관 열람실 운영지원 인력 채용 공고",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1761638&manage_idx=577&menu_idx=25",
+   "summary": "2027 년 동대문도서관 열람실 운영지원 인력 채용을 아래와 같이 공고합니다 . 1. 서류접수 : 2026. 11. 30.( 월 ) ~ 12. 4.( 금 ) 18:00 까지 도착분에 한함 2. 접수방법 : 전자메일 (honeybeat@sen.go.kr) 3. 근무기간…",
+   "office": "동대문도서관 행정지원과"
   },
   {
    "id": "sl-dongdaemun-hc-197090",
@@ -461,6 +543,17 @@
    "summary": "",
    "office": "동대문구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "lib-ddmlib-1760961",
+   "title": "2027년 평생학습교실 강사 공개 모집(~11/29(일))",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-20",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1760961&manage_idx=577&menu_idx=25",
+   "summary": "",
+   "office": "동대문도서관 독서문화진흥과"
   },
   {
    "id": "sl-dongdaemun-hc-196731",
@@ -518,6 +611,17 @@
    "agencyId": "dongdaemun-childcare-center"
   },
   {
+   "id": "lib-ddmlib-1760305",
+   "title": "제4회 북세통 독서디베이트 대회 최종 수상팀 안내",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-11",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1760305&manage_idx=577&menu_idx=25",
+   "summary": "",
+   "office": "동대문도서관 정보자료과"
+  },
+  {
    "id": "sl-dongdaemun-hc-196461",
    "title": "2026년 11월 14일 세계 뇌졸중의 날 기념 <2차 퀴즈 챌린지> ★모바일 편의점 상품권 지급",
    "source": "동대문구 보건소",
@@ -527,6 +631,17 @@
    "summary": "",
    "office": "동대문구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "lib-ddmlib-1760043",
+   "title": "2026년 평생학습교실 수강생 작품전시회 개최 안내",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-06",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1760043&manage_idx=577&menu_idx=25",
+   "summary": "많은 관심과 관람 부탁드립니다 :)",
+   "office": "동대문도서관 독서문화진흥과"
   },
   {
    "id": "sl-dongdaemun-hc-196327",

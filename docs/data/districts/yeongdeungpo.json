@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "yeongdeungpo",
  "name": "영등포구",
  "code": "11560",
- "total": 134,
+ "total": 136,
  "sources": [
   "영등포구청",
   "영등포구 보건소",
+  "영등포평생학습관",
   "보조금24"
  ],
  "categories": [
@@ -18,17 +19,19 @@
  "counts": {
   "영등포구청": 90,
   "영등포구 보건소": 6,
+  "영등포평생학습관": 2,
   "보조금24": 38
  },
  "latest": {
   "영등포구청": "2026-12-24",
   "영등포구 보건소": "2026-10-23",
+  "영등포평생학습관": "2026-12-22",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
   "공지": 45,
   "행사·이벤트": 20,
-  "혜택·지원": 57,
+  "혜택·지원": 59,
   "육아·보건": 12
  },
  "windowDays": 180,
@@ -155,6 +158,28 @@
    "summary": "2027 년 모랫말어르신복지센터 상반기 평생교육 정규강좌 프로그램 참여자 모집을 진행합니다 . =================== ★ 수강신청 바로가기 링크 https://www.20388846.com/member/login?n=eduClasseduClass2…",
    "office": "영등포구청 어르신복지과",
    "agencyId": "yeongdeungpo-gu-office"
+  },
+  {
+   "id": "lib-ydpllc-1763172",
+   "title": "2027학년도 중학학력인정 문해교육 학습자 모집",
+   "source": "영등포평생학습관",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-22",
+   "url": "https://ydpllc.sen.go.kr/ydpllc/board/view.do?board_idx=1763172&manage_idx=1322&menu_idx=120",
+   "summary": "",
+   "office": "영등포평생학습관 평생학습과"
+  },
+  {
+   "id": "lib-ydpllc-1763171",
+   "title": "2027학년도 초등학력인정 문해교육 학습자 모집",
+   "source": "영등포평생학습관",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-22",
+   "url": "https://ydpllc.sen.go.kr/ydpllc/board/view.do?board_idx=1763171&manage_idx=1322&menu_idx=120",
+   "summary": "",
+   "office": "영등포평생학습관 평생학습과"
   },
   {
    "id": "seoulapi-ydpnewsnoticelist-422701",

@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "nowon",
  "name": "노원구",
  "code": "11350",
- "total": 133,
+ "total": 143,
  "sources": [
   "노원구청",
   "노원구 보건소",
+  "노원평생학습관",
   "보조금24"
  ],
  "categories": [
@@ -18,17 +19,19 @@
  "counts": {
   "노원구청": 20,
   "노원구 보건소": 92,
+  "노원평생학습관": 10,
   "보조금24": 21
  },
  "latest": {
   "노원구청": "2026-12-28",
   "노원구 보건소": "2026-12-24",
+  "노원평생학습관": "2026-12-28",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 15,
-  "행사·이벤트": 13,
-  "혜택·지원": 32,
+  "공지": 17,
+  "행사·이벤트": 19,
+  "혜택·지원": 34,
   "육아·보건": 73
  },
  "windowDays": 180,
@@ -107,6 +110,28 @@
    "category": "행사·이벤트"
   },
   {
+   "id": "lib-nwllc-1763512",
+   "title": "2027학년도 학력인정 성인문해교육 노원행복학교 초등과정 학습자 모집",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-28",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1763512&manage_idx=471&menu_idx=25",
+   "summary": "",
+   "office": "노원평생학습관 평생학습과"
+  },
+  {
+   "id": "lib-nwllc-1763439",
+   "title": "2027년 1월 노원평생학습관 행사 달력",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-28",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1763439&manage_idx=471&menu_idx=25",
+   "summary": "",
+   "office": "노원평생학습관 정보자료과"
+  },
+  {
    "id": "sl-nowon-hc-20261224134801916",
    "title": "2027년 농식품 바우처 사업 신청 안내",
    "source": "노원구 보건소",
@@ -127,6 +152,17 @@
    "summary": "",
    "office": "노원구청",
    "category": "혜택·지원"
+  },
+  {
+   "id": "lib-nwllc-1763396",
+   "title": "2027년 새해맞이 두 배 대출 (2027. 1. 4. ~ 2. 28.)",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-24",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1763396&manage_idx=471&menu_idx=25",
+   "summary": "",
+   "office": "노원평생학습관 문헌정보실"
   },
   {
    "id": "sl-nowon-gu-20261223095247209",
@@ -151,6 +187,17 @@
    "category": "공지"
   },
   {
+   "id": "lib-nwllc-1763236",
+   "title": "2027년 제114회 겨울 독서교실",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-23",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1763236&manage_idx=471&menu_idx=25",
+   "summary": "",
+   "office": "노원평생학습관 어린이실"
+  },
+  {
    "id": "sl-nowon-hc-20261222093141161",
    "title": "2027년 노원구 1월 건강식단",
    "source": "노원구 보건소",
@@ -171,6 +218,17 @@
    "summary": "",
    "office": "노원구청",
    "category": "공지"
+  },
+  {
+   "id": "lib-nwllc-1763176",
+   "title": "2027년 평생학습교실 1기 수강생 모집",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-22",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1763176&manage_idx=471&menu_idx=25",
+   "summary": "https://everlearning.sen.go.kr/intro.do 노원평생학습관 2027년 평생학습교실 1기 수강생을 모집합니다. 학습자님들의 많은 관심 바랍니다.",
+   "office": "노원평생학습관 평생학습과"
   },
   {
    "id": "sl-nowon-gu-20261218175815959",
@@ -215,6 +273,17 @@
    "summary": "",
    "office": "노원구청",
    "category": "공지"
+  },
+  {
+   "id": "lib-nwllc-1762364",
+   "title": "<사색> 성인 독서동아리 회원 모집(마감)",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-11",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1762364&manage_idx=471&menu_idx=25",
+   "summary": "",
+   "office": "노원평생학습관 어린이실"
   },
   {
    "id": "sl-nowon-gu-20261210135048703",
@@ -283,6 +352,17 @@
    "category": "행사·이벤트"
   },
   {
+   "id": "lib-nwllc-1762022",
+   "title": "2026년 꼬마 과학자의 실험실 - 내 손 안에 담긴 밤하늘(12.19. 운영)",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-04",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1762022&manage_idx=471&menu_idx=25",
+   "summary": "",
+   "office": "노원평생학습관 정보자료과"
+  },
+  {
    "id": "sl-nowon-gu-20261203174803185",
    "title": "의무관리대상 공동주택 종이팩 분리배출제도 시행 안내",
    "source": "노원구청",
@@ -316,6 +396,20 @@
    "category": "공지"
   },
   {
+   "id": "lib-nwllc-1761974",
+   "title": "2027년 평생학습교실 강사 공모 추가 안내",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-03",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1761974&manage_idx=471&menu_idx=25",
+   "summary": "서울특별시교육청노원평생학습관에서는 2027년 평생학습교실 프로그램의 능력 있는 강사를 추가 선발하고자 하오니 관심 있는 분들의 많은 지원 바랍니다. 접수기간 :2026.12. 3.(목)~ 12. 7.(월) 18:00 접수방법 : e메일 (bjs24@sen.go.kr)…",
+   "office": "노원평생학습관 평생학습과",
+   "period": "2026.12. 3.(목)~ 12. 7.(월) 18:00",
+   "apply_method": "e메일 (bjs24@sen.go.kr) 접수",
+   "deadline": "2026-12-07"
+  },
+  {
    "id": "sl-nowon-hc-20261201153420624",
    "title": "비만치료제(GLP-1 계열) 안전사용 안내",
    "source": "노원구 보건소",
@@ -336,6 +430,28 @@
    "summary": "",
    "office": "노원구청",
    "category": "혜택·지원"
+  },
+  {
+   "id": "lib-nwllc-1761466",
+   "title": "2027년 열람실 운영지원 인력 채용 안내(지원기간: 11.30.~12.4.)",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1761466&manage_idx=471&menu_idx=25",
+   "summary": "서울특별시교육청노원평생학습관 공고 제 2026- 0012 호 2027 년 노원평생학습관 열람실 운영지원 인력 채용 공고 서울특별시교육청노원평생학습관의 2027 년 도서관 열람실 운영지원 인력을 채용하고자 아래와 같이 공고합니다 . 2026 년 11 월 30 일…",
+   "office": "노원평생학습관 행정지원과"
+  },
+  {
+   "id": "lib-nwllc-1761264",
+   "title": "2026년 12월 노원평생학습관 행사 달력",
+   "source": "노원평생학습관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-26",
+   "url": "https://nwllc.sen.go.kr/nwllc/board/view.do?board_idx=1761264&manage_idx=471&menu_idx=25",
+   "summary": "",
+   "office": "노원평생학습관 정보자료과"
   },
   {
    "id": "sl-nowon-gu-20261124133620568",

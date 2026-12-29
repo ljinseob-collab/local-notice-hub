@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "dobong",
  "name": "도봉구",
  "code": "11320",
- "total": 58,
+ "total": 68,
  "sources": [
   "도봉구청",
   "도봉구 보건소",
+  "도봉도서관",
   "보조금24"
  ],
  "categories": [
@@ -18,17 +19,19 @@
  "counts": {
   "도봉구청": 20,
   "도봉구 보건소": 20,
+  "도봉도서관": 10,
   "보조금24": 18
  },
  "latest": {
-  "도봉구청": "2026-12-28",
+  "도봉구청": "2026-12-29",
   "도봉구 보건소": "2026-12-17",
+  "도봉도서관": "2026-12-21",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 10,
-  "행사·이벤트": 4,
-  "혜택·지원": 24,
+  "공지": 15,
+  "행사·이벤트": 8,
+  "혜택·지원": 25,
   "육아·보건": 20
  },
  "windowDays": 180,
@@ -92,6 +95,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-dobong-gu-12748979",
+   "title": "- 도봉구 쌍문1동 471번지 일대 - 주택재개발사업 추진을 위한 동의서 번호부여 요청 구역 공개",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748979&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dobong-gu-12748978",
+   "title": "2027년 도봉구 유아숲체험원 정기이용기관 모집",
+   "source": "도봉구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748978&code=10008769",
+   "summary": "",
+   "office": "도봉구청",
+   "category": "육아·보건"
+  },
   {
    "id": "sl-dobong-gu-12748973",
    "title": "2027년 지역사회서비스투자사업(아동청소년 및 부모성장 심리지원서비스) 바우처 이용 대상자 모집",
@@ -181,6 +206,50 @@
    "category": "공지"
   },
   {
+   "id": "lib-dblib-1763073",
+   "title": "2026년(제20회) 독서마라톤대회 완주자 및 우수 참여자 명단 안내﻿",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-21",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1763073&manage_idx=530&menu_idx=25",
+   "summary": "2026년(제20회) 독서마라톤대회에 참여해 주셔서 감사합니다. 올해 운영 결과 및 완주자를 다음과 같이 안내드립니다. - 참여인원: 87명 - 완주인원: 24명(가족 3팀) * 완주자 명단은 아래 첨부문서 확인 - 우수참여자: 10명 * 완주자에게는 독서인증서와…",
+   "office": "도봉도서관"
+  },
+  {
+   "id": "lib-dblib-1763050",
+   "title": "2026년 올해의 독서왕",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1763050&manage_idx=530&menu_idx=25",
+   "summary": "",
+   "office": "도봉도서관 종합자료실"
+  },
+  {
+   "id": "lib-dblib-1763011",
+   "title": "(서류합격자 발표 완료) 2027년 도봉도서관 주중 단시간 근로자(사서보조)채용 공고",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1763011&manage_idx=530&menu_idx=25",
+   "summary": "",
+   "office": "도봉도서관 정보자료과"
+  },
+  {
+   "id": "lib-dblib-1762994",
+   "title": "2026년 기후환경교육 우수도서관 선정",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-18",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1762994&manage_idx=530&menu_idx=25",
+   "summary": "",
+   "office": "도봉도서관 정보자료과"
+  },
+  {
    "id": "sl-dobong-hc-12748750",
    "title": "보건소 어린이 예방접종 업무 종료 안내",
    "source": "도봉구 보건소",
@@ -197,10 +266,21 @@
    "source": "도봉구청",
    "subSource": "공지사항",
    "publishedAt": "2026-12-17",
-   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748767&code=10008769",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748767&code=10008769&intPage=2",
    "summary": "",
    "office": "도봉구청",
    "category": "공지"
+  },
+  {
+   "id": "lib-dblib-1762742",
+   "title": "2026년 12월 이달의 독서왕",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-17",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1762742&manage_idx=530&menu_idx=25",
+   "summary": "",
+   "office": "도봉도서관 종합자료실"
   },
   {
    "id": "sl-dobong-hc-12748721",
@@ -219,10 +299,21 @@
    "source": "도봉구청",
    "subSource": "공지사항",
    "publishedAt": "2026-12-16",
-   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748717&code=10008769",
+   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748717&code=10008769&intPage=2",
    "summary": "",
    "office": "도봉구청",
    "category": "혜택·지원"
+  },
+  {
+   "id": "lib-dblib-1762470",
+   "title": "방화벽 PHP 보안 취약점 조치에 따른 시스템 중단 안내: 2026.12.21.(월) 18...",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1762470&manage_idx=530&menu_idx=25",
+   "summary": "도서관 방화벽 장비의 PHP 보안 취약점 조치 작업으로 도서관 및 평생학습관 서비스가 아래와 같이 순간적 접속 중단 또는 일시중단될 예정입니다. 이용자 분들의 너른 양해 부탁드립니다. 📢도서관 및 평생학습관 서비스 일시 중단 📆작업시간: 12/21(월) 18:00 ~…",
+   "office": "도봉도서관"
   },
   {
    "id": "sl-dobong-gu-12748654",
@@ -245,6 +336,17 @@
    "summary": "",
    "office": "도봉구청",
    "category": "혜택·지원"
+  },
+  {
+   "id": "lib-dblib-1762434",
+   "title": "[★종료★] 「크리스마스 팥이(PARTY)」 이벤트 운영 안내",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-14",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1762434&manage_idx=530&menu_idx=25",
+   "summary": "★재료 소진으로 조기 종료되었습니다.★ 어린이실에서는 12.17.(목)~12.24.(목) 기간에 '크리스마스 팥이(PARTY)' 이벤트를 진행합니다. 어린이실 운영 시간(평일 9~18시, 주말 9~17시, 23.(수) 휴관일 제외)에 참여 가능하며, 재료 소지 시…",
+   "office": "도봉도서관 어린이실"
   },
   {
    "id": "sl-dobong-gu-12748627",
@@ -291,6 +393,28 @@
    "category": "행사·이벤트"
   },
   {
+   "id": "lib-dblib-1762224",
+   "title": "2026년(제20회) 독서마라톤대회 11월 우수 서평 선정자 안내",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-08",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1762224&manage_idx=530&menu_idx=25",
+   "summary": "★ 2026년(제20회) 독서마라톤대회 공지 ★ 독서마라톤대회에 참여해 주신 모든 분께 감사드립니다. 📌 주요 안내사항 1. 이달의 서평 마감 2026년 11월 선정자를 마지막으로 올해 이달의 서평을 마감합니다. 2. 2027년 독서마라톤 운영 안내 2027년부터…",
+   "office": "도봉도서관"
+  },
+  {
+   "id": "lib-dblib-1762197",
+   "title": "「월간도봉」 소식지 11월호 이벤트 당첨자 발표",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-08",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1762197&manage_idx=530&menu_idx=25",
+   "summary": "",
+   "office": "도봉도서관"
+  },
+  {
    "id": "sl-dobong-hc-12748485",
    "title": "도봉구 어린이·사회복지급식관리지원센터 직원모집 공고 안내",
    "source": "도봉구 보건소",
@@ -335,26 +459,15 @@
    "category": "육아·보건"
   },
   {
-   "id": "sl-dobong-gu-12748360",
-   "title": "도봉구 건축위원회 명단(2026.12.01. 기준)",
-   "source": "도봉구청",
+   "id": "lib-dblib-1761848",
+   "title": "2026년 11월 이달의 독서왕",
+   "source": "도봉도서관",
    "subSource": "공지사항",
-   "publishedAt": "2026-12-02",
-   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748360&code=10008769&intPage=2",
+   "category": "공지",
+   "publishedAt": "2026-12-01",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1761848&manage_idx=530&menu_idx=25",
    "summary": "",
-   "office": "도봉구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dobong-gu-12748350",
-   "title": "2026년 도봉구 보건소 성범죄 경력자 취업 점검, 확인결과 공개",
-   "source": "도봉구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-02",
-   "url": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12748350&code=10008769&intPage=2",
-   "summary": "",
-   "office": "도봉구청",
-   "category": "육아·보건"
+   "office": "도봉도서관 종합자료실"
   },
   {
    "id": "sl-dobong-hc-12748230",

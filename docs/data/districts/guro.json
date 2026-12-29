@@ -1,13 +1,15 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "guro",
  "name": "구로구",
  "code": "11530",
- "total": 95,
+ "total": 115,
  "sources": [
   "구로구청",
   "구로구 보건소",
   "구로구육아종합지원센터",
+  "고척도서관",
+  "구로도서관",
   "보조금24"
  ],
  "categories": [
@@ -20,18 +22,22 @@
   "구로구청": 20,
   "구로구 보건소": 20,
   "구로구육아종합지원센터": 10,
+  "고척도서관": 10,
+  "구로도서관": 10,
   "보조금24": 45
  },
  "latest": {
-  "구로구청": "2026-12-28",
+  "구로구청": "2026-12-29",
   "구로구 보건소": "2026-12-17",
   "구로구육아종합지원센터": "2026-11-16",
+  "고척도서관": "2026-12-18",
+  "구로도서관": "2026-12-24",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 14,
-  "행사·이벤트": 10,
-  "혜택·지원": 43,
+  "공지": 22,
+  "행사·이벤트": 19,
+  "혜택·지원": 46,
   "육아·보건": 28
  },
  "windowDays": 180,
@@ -95,6 +101,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-guro-gu-243262",
+   "title": "청년 AI 성장권 지원사업 신청 안내",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243262&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-guro-gu-243259",
+   "title": "2027 구로구-말레이시아 청소년교류 참가자 모집( ~12.30.까지)",
+   "source": "구로구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243259&&pageUnit=10&key=1790&pageIndex=1",
+   "summary": "",
+   "office": "구로구청",
+   "category": "혜택·지원"
+  },
   {
    "id": "sl-guro-gu-243254",
    "title": "길고양이 돌봄활동가 공개 모집 안내",
@@ -184,12 +212,23 @@
    "category": "행사·이벤트"
   },
   {
+   "id": "lib-grlib-1763354",
+   "title": "2027년 희망도서 운영 안내",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-24",
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1763354&manage_idx=388&menu_idx=25",
+   "summary": "",
+   "office": "구로도서관 정보자료과"
+  },
+  {
    "id": "sl-guro-gu-243147",
    "title": "구로사회적경제통합지원센터 매니저 채용 공고",
    "source": "구로구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-23",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243147&&pageUnit=10&key=1790&pageIndex=1",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243147&&pageUnit=10&key=1790&pageIndex=2",
    "summary": "",
    "office": "구로구청",
    "category": "공지"
@@ -200,7 +239,7 @@
    "source": "구로구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-23",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243144&&pageUnit=10&key=1790&pageIndex=1",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243144&&pageUnit=10&key=1790&pageIndex=2",
    "summary": "",
    "office": "구로구청",
    "category": "공지"
@@ -294,15 +333,49 @@
    "category": "공지"
   },
   {
-   "id": "sl-guro-gu-243073",
-   "title": "[울산광역시 중구]행정대집행 계고서 공시송달 공고(2차)",
-   "source": "구로구청",
-   "subSource": "새소식",
+   "id": "lib-grlib-1763148",
+   "title": "2027년 겨울 독서교실 운영 및 수강생 모집 안내 (접수: 1.4.(월) 14:00~ 에...",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
    "publishedAt": "2026-12-21",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243073&&pageUnit=10&key=1790&pageIndex=2",
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1763148&manage_idx=388&menu_idx=25",
+   "summary": "구로도서관 어린이자료실에서는 겨울방학을 맞이하여 2027년 겨울 독서교실을 운영합니다. 과학 관련 주제도서를 함께 읽고, 재미있는 실험도 하며 사건을 해결해 보는 시간! 겨울 독서교실 「어린이 CSI 과학수사대」에 관심 있는 분들의 많은 참여 부탁드립니다. - 대상:…",
+   "office": "구로도서관 어린이자료실",
+   "target": "초등 예비 3~4학년 20명"
+  },
+  {
+   "id": "lib-grlib-1763026",
+   "title": "[빅데이터 활용] 2026년 AI가 골라주는 연말 책정산 DVD",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-20",
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1763026&manage_idx=388&menu_idx=25",
    "summary": "",
-   "office": "구로구청",
-   "category": "공지"
+   "office": "구로도서관 디지털간행물실"
+  },
+  {
+   "id": "lib-gclib-1763003",
+   "title": "[평생학습교실] 2027년 상반기 평생학습교실 수강생 모집 안내",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-18",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1763003&manage_idx=312&menu_idx=25",
+   "summary": "2027년 상반기 평생학습교실 수강생을 모집합니다. 성인 및 청소년 강좌는 2027년 1월 21일 목요일 오전 9시 부터 어린이 강좌는 2027년 1월 21일 목요일 오전 11시 부터 접수는 에버러닝 홈페이지(…",
+   "office": "고척도서관"
+  },
+  {
+   "id": "lib-gclib-1762968",
+   "title": "2026. 12. 31.(목) 도서관 운영시간 단축 안내",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1762968&manage_idx=312&menu_idx=25",
+   "summary": "",
+   "office": "고척도서관 행정지원과"
   },
   {
    "id": "sl-guro-hc-243022",
@@ -316,15 +389,26 @@
    "category": "육아·보건"
   },
   {
-   "id": "sl-guro-gu-243021",
-   "title": "구로구 견인차량보관소 장기 미 반환차량 공매 입찰공고",
-   "source": "구로구청",
-   "subSource": "새소식",
+   "id": "lib-grlib-1762747",
+   "title": "2026년 12월 31일(목) 도서관 운영시간 조정 안내",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
    "publishedAt": "2026-12-17",
-   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&nttNo=243021&&pageUnit=10&key=1790&pageIndex=2",
-   "summary": "",
-   "office": "구로구청",
-   "category": "공지"
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1762747&manage_idx=388&menu_idx=25",
+   "summary": "2026 년도 업무 종료 및 2027 년도 새해맞이 환경 정비를 위하여 도서관 운영 시간을 다음과 같이 조정하니 이용에 참고하여 주시기 바랍니다 . 1. 조정사항 가 . 조정일 : 2026.12.31.( 목 ) 나 . 조정내용 2. 조정사유 : 2026 년도 업무…",
+   "office": "구로도서관 행정지원과"
+  },
+  {
+   "id": "lib-gclib-1762741",
+   "title": "[모집-2027년 겨울독서교실] “나는야 북 크리에이터!”어린이 북트레일러 프로젝트 참가자...",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-17",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1762741&manage_idx=312&menu_idx=25",
+   "summary": "2027 년 겨울 독서교실 ☞ [ 신청하러가기 ] * 겨울방학을 맞아 초등학교 4학년 어린이를 대상으로 「나는야 북 크리에이터!」 겨울독서교실을 운영합니다. 관심 있는 어린이 여러분의 많은 참여 바랍니다. * 어떤 수업인가요? 책을 읽고 싶게 만드는 ‘책 예고편’…",
+   "office": "고척도서관 어린이청소년서비스팀"
   },
   {
    "id": "sl-guro-hc-242966",
@@ -338,6 +422,29 @@
    "category": "공지"
   },
   {
+   "id": "lib-grlib-1762721",
+   "title": "2027년 상반기 평생학습교실 수강생 모집 안내(접수: 1/5(화) 14:00~)",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-16",
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1762721&manage_idx=388&menu_idx=25",
+   "summary": "★수강료 감면은 연 1회, 1강좌에 한합니다.★ 접수기간: 2027년 1월 5일 오후 2시~ 에버러닝 주소 ▶ https://everlearning.sen.go.kr/intro.do",
+   "office": "구로도서관 정보자료과",
+   "period": "2027년 1월 5일 오후 2시~ 에버러닝 주소 ▶"
+  },
+  {
+   "id": "lib-grlib-1762482",
+   "title": "온라인 서비스 일시 중단 안내: 12.21.(월) 18시~19시",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1762482&manage_idx=388&menu_idx=25",
+   "summary": "",
+   "office": "구로도서관 디지털간행물실"
+  },
+  {
    "id": "sl-guro-hc-242793",
    "title": "구로구 월간 감염병 소식지(12월호)",
    "source": "구로구 보건소",
@@ -347,6 +454,39 @@
    "summary": "",
    "office": "구로구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "lib-grlib-1762223",
+   "title": "[빅데이터 활용] 2026년 종합자료실 인기 도서 소개",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-08",
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1762223&manage_idx=388&menu_idx=25",
+   "summary": "안녕하세요, 올 한 해 도서관과 함께해 주신 모든 분께 감사드립니다. 2026년 종합자료실 인기 도서를 소개합니다. 책을 통해 따뜻한 위로 받으시고, 행복한 연말 보내시길 바랍니다. 감사합니다~^^",
+   "office": "구로도서관 종합자료실"
+  },
+  {
+   "id": "lib-grlib-1762181",
+   "title": "[책 읽는 연말] 대출권수 확대 이벤트 실시('26.12.17.~12.27.}",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-07",
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1762181&manage_idx=388&menu_idx=25",
+   "summary": "",
+   "office": "구로도서관"
+  },
+  {
+   "id": "lib-grlib-1762116",
+   "title": "2026년 겨울방학에 읽기 좋은 책(어린이자료실)",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-04",
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1762116&manage_idx=388&menu_idx=25",
+   "summary": "2026년 겨울방학에 읽기 좋은 어린이 책을 소개합니다. 올 한 해 구로도서관 어린이자료실에서 가장 많이 대출된 인기도서 8권(글책 4권, 그림책 4권)입니다. 책과 함께 즐거운 연말 보내세요!",
+   "office": "구로도서관 어린이자료실"
   },
   {
    "id": "sl-guro-hc-242524",
@@ -360,6 +500,39 @@
    "category": "육아·보건"
   },
   {
+   "id": "lib-grlib-1761465",
+   "title": "2027년 열람실 운영지원 인력 채용(서류접수 11. 30.~12. 4.)",
+   "source": "구로도서관",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-11-30",
+   "url": "https://grlib.sen.go.kr/grlib/board/view.do?board_idx=1761465&manage_idx=388&menu_idx=25",
+   "summary": "2027 년 열람실 운영지원 인력 채용을 다음과 같이 공고합니다. 1. 채용분야 및 인원 : 도서관 열람실 운영지원 인력 1 명 2. 서류접수 : 2026. 11. 30.( 월 ) ∼ 12 . 4.( 금 ) 3. 접수방법 : 전자메일…",
+   "office": "구로도서관 행정지원과"
+  },
+  {
+   "id": "lib-gclib-1761542",
+   "title": "2026년 12월 독서문화행사달력",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-30",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1761542&manage_idx=312&menu_idx=25",
+   "summary": "고척도서관의 12월 독서문화행사 달력을 안내드립니다. 고척 도서관 이용에 참고해주시기 바랍니다.",
+   "office": "고척도서관"
+  },
+  {
+   "id": "lib-gclib-1761518",
+   "title": "2027년 고척도서관 열람실 운영지원 인력 채용 공고",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-30",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1761518&manage_idx=312&menu_idx=25",
+   "summary": "2027년 고척도서관 열람실 운영지원 인력을 채용하고자 다음과 같이 공고합니다. 1. 채용 예정 인원 및 담당업무 직 종 인원 근무 기간 담당업무 도서관 열람실 운영지원 인력 1 명 2027. 1. 1.~12. 31. (1 년 ) ◦ 자율학습실 등 관내 열람 지도 ◦…",
+   "office": "고척도서관 행정지원과"
+  },
+  {
    "id": "sl-guro-hc-242408",
    "title": "구로구보건소 기간제근로자(민원안내보안관) 채용 공고",
    "source": "구로구 보건소",
@@ -369,6 +542,28 @@
    "summary": "",
    "office": "구로구 보건소",
    "category": "공지"
+  },
+  {
+   "id": "lib-gclib-1761078",
+   "title": "전기공사로 인한 도서관 휴관(12.9(수)~11(금)) *인근 대체 도서관 안내",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-23",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1761078&manage_idx=312&menu_idx=25",
+   "summary": "해당 기간 도서관 모든 시설 불가피하게 운영 중단되오니 양해바랍니다. ※휴관중 대체 도서관 안내 (사전 개별 도서관 휴관일 확인 필요) >교육청 소속 구로도서관 ( 대림역 ) 양천도서관 ( 오목교역 ) 영등포평생학습관 ( 영등포시장역 ) 강서도서관 ( 등촌역 )…",
+   "office": "고척도서관"
+  },
+  {
+   "id": "lib-gclib-1761047",
+   "title": "2027년 고척도서관 단시간 근로자(주중야간, 주말) 채용 공고",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-23",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1761047&manage_idx=312&menu_idx=25",
+   "summary": "★ 면접일시 , 서류 마감 시간 등 공고문 필독 후 지원 부탁 드립니다 . ★ 응시서류는 반드시 하나의 PDF 파일 로 작성 후 정해진 제목으로 발송 하셔야 합니다. 2027년 고척도서관 단시간근로자(주중야간, 주말)를 채용하고자 다음과 같이 공고합니다. 1. 채용…",
+   "office": "고척도서관 행정지원과"
   },
   {
    "id": "care-guro-605D9CC86142D1C6E063A6022162F97E",
@@ -381,6 +576,17 @@
    "summary": "💡[키움뜰 부모-자녀 체험프로그램] 12월 퍼포먼스놀이 '신비한 과학놀이터' 안내 📢다가오는 연말, 아이와 함께 잊지 못할 추억을 만들고 싶으신가요? 구로구육아종합지원센터에서 가족들과 함께하는 퍼포먼스놀이 프로그램을 준비했어요. 빛과 그림자놀이, 별별 우주놀이를 통해…",
    "office": "구로구육아종합지원센터",
    "agencyId": "guro-childcare-center"
+  },
+  {
+   "id": "lib-gclib-1760365",
+   "title": "참여형 테마도서 이벤트 '따뜻한 책, 온기를 나누다.' 안내",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-12",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1760365&manage_idx=312&menu_idx=25",
+   "summary": "",
+   "office": "고척도서관 행정지원과"
   },
   {
    "id": "sl-guro-hc-242044",
@@ -403,6 +609,28 @@
    "summary": "",
    "office": "구로구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "lib-gclib-1759952",
+   "title": "평생학습교실 특강 「춤추는 펜드로잉」 수강생 모집",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-05",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1759952&manage_idx=312&menu_idx=25",
+   "summary": "★에버러닝 바로가기(클릭) ★ ○ 수강신청일: 2026. 11. 9.(월) 11:00~ 에버러닝 선착순 접수 ○ 수업개강일: 2026. 11. 26.(목) 11:00~13:00 ○ 수강료: 25,000원 ○ 준비물(개별 준비): 펜( 미쯔비시 유니볼 시그노…",
+   "office": "고척도서관"
+  },
+  {
+   "id": "lib-gclib-1759917",
+   "title": "2027년 평생학습교실 강사 공개모집 공고(마감)",
+   "source": "고척도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-11-05",
+   "url": "https://gclib.sen.go.kr/gclib/board/view.do?board_idx=1759917&manage_idx=312&menu_idx=25",
+   "summary": "",
+   "office": "고척도서관"
   },
   {
    "id": "sl-guro-hc-241702",

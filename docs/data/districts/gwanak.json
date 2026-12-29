@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "gwanak",
  "name": "관악구",
  "code": "11620",
- "total": 160,
+ "total": 197,
  "sources": [
   "관악구청",
   "관악구 보건소",
+  "관악구 주민센터",
   "관악구육아종합지원센터",
   "보조금24"
  ],
@@ -19,18 +20,20 @@
  "counts": {
   "관악구청": 20,
   "관악구 보건소": 20,
+  "관악구 주민센터": 37,
   "관악구육아종합지원센터": 90,
   "보조금24": 30
  },
  "latest": {
   "관악구청": "2026-12-28",
   "관악구 보건소": "2026-12-23",
+  "관악구 주민센터": "2026-12-24",
   "관악구육아종합지원센터": "2026-12-24",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 18,
-  "행사·이벤트": 17,
+  "공지": 45,
+  "행사·이벤트": 27,
   "혜택·지원": 34,
   "육아·보건": 91
  },
@@ -156,6 +159,30 @@
    "agencyId": "gwanak-childcare-center"
   },
   {
+   "id": "seoulapi-gwanakdongnewslist-219725",
+   "title": "다중운집 인파사고 대비 국민행동요령",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-24",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=219725&parentSeq=219725",
+   "summary": "(다중운집 인파사고 대비 국민행동요령)",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-219721",
+   "title": "2027년 중앙동 자치회관 캘리그라피 수강생 모집 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-24",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=219721&parentSeq=219721",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
    "id": "sl-gwanak-hc-218921",
    "title": "서울특별시 관악구보건소 감염병예방사업 기간제근로자(임상병리사, 방사선사) 채용 최종합격자 공고",
    "source": "관악구 보건소",
@@ -213,6 +240,18 @@
    "agencyId": "gwanak-childcare-center"
   },
   {
+   "id": "seoulapi-gwanakdongnewslist-218953",
+   "title": "2026년 겨울철 재난·안전 집중신고제",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-23",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218953&parentSeq=218953",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
    "id": "seoulapi-gwanakedunewslist-218889",
    "title": "[관악구육아종합지원센터] 2026년 크리스마스 트리케이크 만들기 후기",
    "source": "관악구육아종합지원센터",
@@ -247,6 +286,66 @@
    "category": "공지"
   },
   {
+   "id": "seoulapi-gwanakdongnewslist-218858",
+   "title": "2027년 1분기 미성동 자치회관 프로그램 추첨 결과 공고",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-21",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218858&parentSeq=218858",
+   "summary": "우리 동 2027년 1분기 자치회관 프로그램 추첨결과를 붙임와 같이 공고합니다.",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218833",
+   "title": "자치회관 프로그램(에어로빅) 강사 공개모집 재공고",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-21",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218833&parentSeq=218833",
+   "summary": "성현동 공고 제2026-51호 자치회관 프로그램(에어로빅) 강사 공개모집 재공고 「서울특별시 관악구 주민자치회 및 자치회관 설치 ㆍ운영에 관한 조례」 제36조 및 같은 조례 시행규칙 제12조 에 의거해, 자치회관 프로그램 강사 공개모집 사항 을 붙임과 같이…",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218832",
+   "title": "주민등록번호 변경 결정 외의 결정 공고",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218832&parentSeq=218832",
+   "summary": "「주민등록법」 제7조4 및 제7조5의 규정에 따라 주민등록번호 변경 결정 외의 결정 통지서를 발송하였으나 폐문부재 등의 사유로 송달이 불가하여 「행정절차법」 제14조제4항에 따라 붙임과 같이 공고합니다.",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218831",
+   "title": "2027년 1분기 자치회관 프로그램 수강생 모집(라인댄스)",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-21",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218831&parentSeq=218831",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218830",
+   "title": "「관악1인가구 동행톡」 만족도 및 수요조사 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-21",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218830&parentSeq=218830",
+   "summary": "관악구에서는 1인가구에게 유용한 정보를 제공하는 카카오톡 채널 「관악1인가구 동행톡」의 운영 개선을 위해 만족도 및 수요조사를 실시합니다. 1인가구 주민 여러분의 많은 참여 바랍니다. -조사기간: 2026. 12. 18.(금) ~ 12. 29.(화) -참여방법: 홍보…",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
    "id": "sl-gwanak-hc-218826",
    "title": "서울특별시 관악구 보건소 건강관리센터 기간제근로자(체육지도자) 채용 공고",
    "source": "관악구 보건소",
@@ -256,6 +355,54 @@
    "summary": "",
    "office": "관악구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218825",
+   "title": "무단투기 단속용 이동형 감시카메라(CCTV) 이전 설치에 따른 행정예고 공고",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-20",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218825&parentSeq=218825",
+   "summary": "관악 구 신사동 관내 쓰레기 무단투기 예방을 위해 무단투기 계도, 단속용 이동형 감시카메라(CCTV) 이전 설치에 앞서 『 개인정보 보호법 제25조 및 같은 법 시행령 제23조 』 , 『 행정절차법 제46조 』 에 의하여 아래와 같이 행정예고를 아래와 같이 공고하고자…",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218799",
+   "title": "주방용 오물분쇄기 불법 사용 근절 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-18",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218799&parentSeq=218799",
+   "summary": "주방용 오물분쇄기 불법 사용 근절과 관련하여 포스터를 아래와 같이 게시하오니, 주민 분들께서는 적극 동참하여 주시기 바랍니다.",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218769",
+   "title": "주방용 오물분쇄기 불법 사용 근절 홍보",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-17",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218769&parentSeq=218769",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218755",
+   "title": "주방용 오물 분쇄기 구입시 꼭 확인하세요",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-17",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218755&parentSeq=218755",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
   },
   {
    "id": "sl-gwanak-hc-218728",
@@ -338,6 +485,54 @@
    "agencyId": "gwanak-childcare-center"
   },
   {
+   "id": "seoulapi-gwanakdongnewslist-218735",
+   "title": "2027년 1분기 대학동 자치회관 프로그램 수강생 모집",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-16",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218735&parentSeq=218735",
+   "summary": "2027. 1 분기 대학동 자치회관 프로그램 수강생 모집 <모집개요> ○ 운영기간 : 2027. 1. 1. ~ 3. 31. (3 개월 ) ○ 접수기간 : 2026. 12. 23.(수 ) 09:00 ~ 마감시 까지 ( 선착순 접수 ) ？ 신청서를 미리 교부받아 작성해…",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218732",
+   "title": "신규 주민등록증 발급 통지 공고(2009년 12월생)",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-16",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218732&parentSeq=218732",
+   "summary": "「주민등록법」제24조제1항 및 같은 법 시행령 제36조제1항에 의거, 만 17세가 된 신규 주민등록증 발급대상자 중 폐문부재 등의 사유로 주민등록증 발급통지서를 교부할 수 없는 대상자에 대하여 붙임과 같이 공고하고자 합니다.",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218731",
+   "title": "신규 주민등록증 발급 통지 공고(2009년 11월생)",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-16",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218731&parentSeq=218731",
+   "summary": "「주민등록법」제24조제1항 및 같은 법 시행령 제36조제1항에 의거, 만 17세가 된 신규 주민등록증 발급대상자 중 폐문부재 등의 사유로 주민등록증 발급통지서를 교부할 수 없는 대상자에 대하여 붙임과 같이 공고하고자 합니다.",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218686",
+   "title": "주방용 오물분쇄기 불법 사용 근절",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-16",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218686&parentSeq=218686",
+   "summary": "주방용 오물분쇄기 불법 사용 근절!!",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
    "id": "sl-gwanak-hc-218664",
    "title": "서울특별시 관악구 결핵관리사업 기간제근로자 서류전형 합격자 명단 및 면접시험 공고",
    "source": "관악구 보건소",
@@ -371,6 +566,42 @@
    "summary": "안녕하세요. 관악구육아종합지원센터입니다. 모바일 웹진 '아이가 자랍니다 69호 겨울 소식지'가 발행되었습니다. 아래의 웹진 주소를 클릭하시면 확인 가능합니다. 많은 관심바랍니다. https://gwanak.mnz.co.kr/g0eX 감사합니다.",
    "office": "관악구육아종합지원센터",
    "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218658",
+   "title": "겨울철 재난·안전 집중신고제 홍보 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218658&parentSeq=218658",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218657",
+   "title": "생활공구 대여 서비스 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218657&parentSeq=218657",
+   "summary": "[신림동] 생활공구 대여 서비스 안내 신림동 주민센터에서는 주민들의 생활 편의를 높이고 가계 부담을 줄이기 위해 생활공구 대여 서비스를 운영하고 있습니다. 가정에서 자주 사용하지 않아 구입하기 부담스러웠던 생활공구를 저렴한 비용으로 빌려 쓰실 수 있으니 주민 여러분의…",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218652",
+   "title": "겨울철 재난 · 안전위험요소 집중신고기간",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-15",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218652&parentSeq=218652",
+   "summary": "겨울철 재난 · 안전위험요소 집중신고기간 안내",
+   "office": "관악구 주민센터",
+   "agencyId": null
   },
   {
    "id": "sl-gwanak-hc-218575",
@@ -418,6 +649,30 @@
    "agencyId": "gwanak-childcare-center"
   },
   {
+   "id": "seoulapi-gwanakdongnewslist-218614",
+   "title": "겨울 스포츠 안전수칙 준수",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218614&parentSeq=218614",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-218573",
+   "title": "신규 주민등록증 발급통지 공고(2009년 12월생)",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-14",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=218573&parentSeq=218573",
+   "summary": "서울특별시 관악구 중앙동 제 2026-55 호 신규 주민등록증 발급통지 공고 「 주민등록법 」 제 24 조제 1 항 및 같은 법 시행령 제 36 조제 1 항 규정에 따라 다음과 같이 신규주민등록증 발급대상자임을 공고합니다 . 2026. 12. 14 . 서울특별시…",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
    "id": "seoulapi-gwanakedunewslist-218555",
    "title": "[서울형키즈카페 은천동점] 12월 프로그램 안내",
    "source": "관악구육아종합지원센터",
@@ -451,6 +706,42 @@
    "summary": "",
    "office": "관악구육아종합지원센터",
    "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-217102",
+   "title": "자치회관 프로그램 강사 공개모집 공고(탁구)",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-11",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=217102&parentSeq=217102",
+   "summary": "「서울특별시 관악구 주민자치회 및 자치회관 설치·운영에 관한 조례 시행규칙」제12조에 의거하여, 자치회관 프로그램(탁구) 강사를 아래와 같이 공개모집하고자 합니다. 1. 모집대상: 탁구 2. 모집인원: 1명 3. 접수기간: 2026. 12. 11.(금) ~ 12…",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-217097",
+   "title": "찾아가는 자치구 새빛주택 상담서비스 운영 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-11",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=217097&parentSeq=217097",
+   "summary": "사업 내용 및 신청서 첨부",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-217093",
+   "title": "주방용 오물분쇄기 불법 사용 근절",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-11",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=217093&parentSeq=217093",
+   "summary": "주방용 오물분쇄기 불법 사용 근절",
+   "office": "관악구 주민센터",
+   "agencyId": null
   },
   {
    "id": "sl-gwanak-hc-216982",
@@ -509,6 +800,78 @@
    "summary": "안녕하세요. 관악구육아종합지원센터입니다. 센터에서는 크리스마스를 맞아 가족이 함께 참여하고 즐길 수 잇는 다양한 체험 프로그램을 마련하였습니다. 센터를 방문하시는 모든 분들이 즐겁고 따뜻한 추억이 되길 바라며, 많은 관심과 참여 바랍니다.",
    "office": "관악구육아종합지원센터",
    "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-217053",
+   "title": "2026년 겨울철 재난·안전 집중신고제",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=217053&parentSeq=217053",
+   "summary": "< 2026년 겨울철 재난·안전 집중신고제 >",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-217036",
+   "title": "주방용 오물분쇄기 불법 사용 근절",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=217036&parentSeq=217036",
+   "summary": "< 주방용 오 물분쇄기 불 법 사용 근절 >",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-217018",
+   "title": "2026년 겨울철 재난·안전 집중신고제 홍보",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=217018&parentSeq=217018",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-217003",
+   "title": "주방용 오물분쇄기 불법 사용 근절 홍보",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=217003&parentSeq=217003",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-216998",
+   "title": "2027년 1분기 청룡동 자치회관 프로그램 수강생 모집 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=216998&parentSeq=216998",
+   "summary": "“ 2027 년 1 분기 ” 청룡동 자치회관 프로그램 수강생 모집 안내 1. 수강기간: 2027. 1. 1. ~ 2027. 3. 31. (3개월간) - 예비군훈련 인한 휴강(2주) ※ \"어린이 영어회화\"와 \"헬스\"는 정상운영 2. 접수기간 - 1차(온라인):…",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-216993",
+   "title": "주방용 오물분쇄기 불법 사용 근절 홍보 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-10",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=216993&parentSeq=216993",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
   },
   {
    "id": "sl-gwanak-hc-216918",
@@ -604,6 +967,18 @@
    "agencyId": "gwanak-childcare-center"
   },
   {
+   "id": "seoulapi-gwanakdongnewslist-216837",
+   "title": "'서울특별시 경전철 노선명 체계 마련'을 위한 설문조사 참여 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-08",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=216837&parentSeq=216837",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
    "id": "sl-gwanak-hc-216661",
    "title": "서울특별시 관악구보건소 건강관리센터(간호사,영양사) 기간제 채용공고",
    "source": "관악구 보건소",
@@ -647,6 +1022,66 @@
    "summary": "2026년 현장 의견 수렴 이벤트 「빈틈을 잇는 한마디」 많은 참여 부탁드립니다. 출처: 한국영유아보육·교육진흥원",
    "office": "관악구육아종합지원센터",
    "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-216683",
+   "title": "'서울특별시 경전철 노선명 체계 마련'을 위한 설문조사 참여 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=216683&parentSeq=216683",
+   "summary": "경전철 노선명",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-216678",
+   "title": "자치회관 프로그램 강사 모집 공고(라인댄스)",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-07",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=216678&parentSeq=216678",
+   "summary": "※ 신청서류 서식은 해당 페이지 상단에서 다운로드 할 수 있습니다. ※ 반명함 사진은 온라인 신청 시 스캔 파일 첨부, 방문 신청 시 신청서류와 함께 제출",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-216675",
+   "title": "'27년 1/4분기 행운동 자치회관 수강생 모집 공고",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "공지",
+   "publishedAt": "2026-12-07",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=216675&parentSeq=216675",
+   "summary": "1. 접수기간 : 2026. 12. 8.(화) 08:30 ~ 정원 마감 시 [☆선착순 접수☆] (온라인신청 09:00) 2. 접수장소 : 행운동 주민센터 1층 대형폐기물 창구 3. 접수방법 : 본인 방문접수 원칙 (신분증, 결제수단 지참) 4. 운영기간 : 2027…",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-216660",
+   "title": "2027년 1분기 중앙동 자치회관 프로그램 수강생 모집 안내",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-07",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=216660&parentSeq=216660",
+   "summary": "",
+   "office": "관악구 주민센터",
+   "agencyId": null
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-216649",
+   "title": "2027년 1분기 자치회관 프로그램 수강생 모집",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-07",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=216649&parentSeq=216649",
+   "summary": "2027년 1분기 자치회관 프로그램 수강생을 아래와 같이 모집합니다.",
+   "office": "관악구 주민센터",
+   "agencyId": null
   },
   {
    "id": "seoulapi-gwanakedunewslist-216540",
@@ -730,6 +1165,18 @@
    "summary": "육아 한 스푼- 기저귀 졸업 프로젝트! 출처: 한국보육 진흥원",
    "office": "관악구육아종합지원센터",
    "agencyId": "gwanak-childcare-center"
+  },
+  {
+   "id": "seoulapi-gwanakdongnewslist-216265",
+   "title": "2027년 1분기 자치회관 프로그램 수강생 모집",
+   "source": "관악구 주민센터",
+   "subSource": "주민센터 소식",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-04",
+   "url": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=366&bcIdx=216265&parentSeq=216265",
+   "summary": "2027 년 제1 분기 보라매동 자치회관 수강생 모집 ◆ 방문 · 온라인 신청 : 2026.12.14.( 월 ) ~ 선착순 마감 ㅇ온라인 신청 - 강좌별 정원의 20% *수강료 감면대상자의 경우 방문접수만 가능 ◆ 수강과목 : 경기민요 , 감성캘리그라피 , 천아트…",
+   "office": "관악구 주민센터",
+   "agencyId": null
   },
   {
    "id": "sl-gwanak-hc-215822",

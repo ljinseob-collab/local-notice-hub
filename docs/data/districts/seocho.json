@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:56:38+09:00",
+ "generatedAt": "2026-12-29T10:10:39+09:00",
  "scope": "seocho",
  "name": "서초구",
  "code": "11650",
@@ -22,14 +22,14 @@
  },
  "latest": {
   "서초구청": "2026-12-28",
-  "서초구 보건소": "2026-12-28",
+  "서초구 보건소": "2026-12-29",
   "보조금24": "2026-12-29"
  },
  "categoryCounts": {
-  "공지": 22,
+  "공지": 21,
   "행사·이벤트": 2,
   "혜택·지원": 25,
-  "육아·보건": 16
+  "육아·보건": 17
  },
  "windowDays": 180,
  "agencies": [
@@ -96,6 +96,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seocho-hc-413449",
+   "title": "의무팀 기간제 근로자(양한방진료실) 채용 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413449",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-hc-413446",
+   "title": "방문건강관리사업 기간제근로자(치과위생사) 채용 재공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-29",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413446",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
   {
    "id": "sl-seocho-hc-413425",
    "title": "서초구 생애초기건강관리사업 시간선택제임기제공무원(다급) 채용 재공고",
@@ -510,28 +532,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-12-08",
    "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413129",
-   "summary": "",
-   "office": "서초구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-seocho-hc-413126",
-   "title": "건강증진팀 기간제근로자(운동사, 영양사) 채용 공고",
-   "source": "서초구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-08",
-   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413126",
-   "summary": "",
-   "office": "서초구 보건소",
-   "category": "공지"
-  },
-  {
-   "id": "sl-seocho-hc-413095",
-   "title": "2026년 의료기관 세탁물 처리 실적 제출 요청",
-   "source": "서초구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-07",
-   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413095",
    "summary": "",
    "office": "서초구 보건소",
    "category": "육아·보건"
