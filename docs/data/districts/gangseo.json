@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "gangseo",
  "name": "강서구",
  "code": "11500",
@@ -26,14 +26,14 @@
  },
  "latest": {
   "강서구청": "2026-12-28",
-  "강서구 보건소": "2026-12-24",
+  "강서구 보건소": "2026-12-30",
   "가양도서관": "2026-12-09",
-  "강서도서관": "2026-12-16",
+  "강서도서관": "2026-12-30",
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
-  "공지": 24,
-  "행사·이벤트": 6,
+  "공지": 23,
+  "행사·이벤트": 7,
   "혜택·지원": 38,
   "육아·보건": 24
  },
@@ -100,6 +100,39 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gangseo-hc-327148",
+   "title": "감염병 예방뉴스 12호 (2027년 1월)",
+   "source": "강서구 보건소",
+   "subSource": "공지/새소식",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.gangseo.seoul.kr/health/ht060701/327148?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "summary": "",
+   "office": "강서구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gangseo-hc-327147",
+   "title": "노로바이러스 감염증 전파차단방법 홍보영상 안내(예방법 , 소독방법)",
+   "source": "강서구 보건소",
+   "subSource": "공지/새소식",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.gangseo.seoul.kr/health/ht060701/327147?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "summary": "",
+   "office": "강서구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "lib-gslib-1763754",
+   "title": "강서도서관 2027년 1월 독서문화행사",
+   "source": "강서도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-30",
+   "url": "https://gslib.sen.go.kr/gslib/board/view.do?board_idx=1763754&manage_idx=96&menu_idx=25",
+   "summary": "",
+   "office": "강서도서관 디지털자료실"
+  },
   {
    "id": "sl-gangseo-gu-327097",
    "title": "강서구 마곡동 422번지 일대 공공재개발사업 추진을 위한 동의서 번호부여 요청 구역 공개",
@@ -521,7 +554,7 @@
    "source": "강서구 보건소",
    "subSource": "공지/새소식",
    "publishedAt": "2026-11-24",
-   "url": "https://www.gangseo.seoul.kr/health/ht060701/326003?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "url": "https://www.gangseo.seoul.kr/health/ht060701/326003?srchCtgry=&srchStdg=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
    "summary": "",
    "office": "강서구 보건소",
    "category": "육아·보건"
@@ -628,23 +661,12 @@
    "deadline": "2027-03-15"
   },
   {
-   "id": "lib-gslib-1760224",
-   "title": "📚 [가족 책 소리] 우리 가족의 목소리로 완성된 따뜻한 이야기, 지금 만나보세요! 👨...",
-   "source": "강서도서관",
-   "subSource": "공지사항",
-   "category": "공지",
-   "publishedAt": "2026-11-10",
-   "url": "https://gslib.sen.go.kr/gslib/board/view.do?board_idx=1760224&manage_idx=96&menu_idx=25",
-   "summary": "🔗 서울시교육청TV 유튜브 영상 바로가기 안녕하세요, 여러분! 👋 혼자가 아닌 함께 소리 내어 책을 읽으며 서로의 온기를 느끼고, 잊지 못할 추억을 만들어간 우리 가족들의 다정한 목소리 기억하시나요? 🎧📖 많은 가족분들이 진심을 다해 참여해 주신 최종 결과물이 드디어…",
-   "office": "강서도서관"
-  },
-  {
    "id": "sl-gangseo-hc-325459",
    "title": "에볼라 바이러스병 중점검역관리지역 변경 안내",
    "source": "강서구 보건소",
    "subSource": "공지/새소식",
    "publishedAt": "2026-11-09",
-   "url": "https://www.gangseo.seoul.kr/health/ht060701/325459?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "url": "https://www.gangseo.seoul.kr/health/ht060701/325459?srchCtgry=&srchStdg=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
    "summary": "",
    "office": "강서구 보건소",
    "category": "공지"
@@ -733,28 +755,6 @@
    "subSource": "공지/새소식",
    "publishedAt": "2026-10-19",
    "url": "https://www.gangseo.seoul.kr/health/ht060701/324694?srchCtgry=&srchStdg=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-   "summary": "",
-   "office": "강서구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangseo-hc-324469",
-   "title": "2026년 하반기 마약류취급자 교육 공지",
-   "source": "강서구 보건소",
-   "subSource": "공지/새소식",
-   "publishedAt": "2026-10-07",
-   "url": "https://www.gangseo.seoul.kr/health/ht060701/324469?srchCtgry=&srchStdg=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-   "summary": "",
-   "office": "강서구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangseo-hc-324428",
-   "title": "식품 등의 표시광고에 관한 법률 위반업소 공표",
-   "source": "강서구 보건소",
-   "subSource": "공지/새소식",
-   "publishedAt": "2026-10-06",
-   "url": "https://www.gangseo.seoul.kr/health/ht060701/324428?srchCtgry=&srchStdg=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
    "summary": "",
    "office": "강서구 보건소",
    "category": "육아·보건"

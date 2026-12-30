@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "songpa",
  "name": "송파구",
  "code": "11710",
@@ -23,15 +23,15 @@
   "보조금24": 18
  },
  "latest": {
-  "송파구청": "2026-12-29",
+  "송파구청": "2026-12-30",
   "송파구 보건소": "2026-12-24",
   "송파도서관": "2026-12-17",
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
-  "공지": 28,
+  "공지": 27,
   "행사·이벤트": 5,
-  "혜택·지원": 17,
+  "혜택·지원": 18,
   "육아·보건": 18
  },
  "windowDays": 180,
@@ -97,6 +97,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-songpa-gu-19281366",
+   "title": "[서울시] 청년 AI 성장권 지원사업 참여자 모집",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281366&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "혜택·지원"
+  },
   {
    "id": "sl-songpa-gu-19281355",
    "title": "2026년 겨울철 재난·안전 집중신고제 운영 알림",
@@ -234,7 +245,7 @@
    "source": "송파구청",
    "subSource": "공지사항",
    "publishedAt": "2026-12-14",
-   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281095&&pageUnit=10&key=2775&pageIndex=1",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281095&&pageUnit=10&key=2775&pageIndex=2",
    "summary": "",
    "office": "송파구청",
    "category": "공지"
@@ -390,17 +401,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-11-27",
    "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280705&&pageUnit=10&key=2775&pageIndex=2",
-   "summary": "",
-   "office": "송파구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-songpa-gu-19280695",
-   "title": "공군 야간 비행 훈련 안내 (12월 1주)",
-   "source": "송파구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-27",
-   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280695&&pageUnit=10&key=2775&pageIndex=2",
    "summary": "",
    "office": "송파구청",
    "category": "공지"

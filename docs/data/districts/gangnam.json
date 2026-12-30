@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "gangnam",
  "name": "강남구",
  "code": "11680",
@@ -41,8 +41,8 @@
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
-  "공지": 72,
-  "행사·이벤트": 54,
+  "공지": 73,
+  "행사·이벤트": 53,
   "혜택·지원": 61,
   "육아·보건": 77
  },
@@ -264,7 +264,6 @@
    "category": "공지",
    "publishedAt": "2026-12-29",
    "url": "https://www.gangnam.go.kr/board/B_000001/1076776/view.do?mid=ID05_040101",
-   "summary": "",
    "office": "강남구청 혁신전략과"
   },
   {
@@ -457,16 +456,6 @@
    "url": "https://www.gangnam.go.kr/board/B_000001/1076775/view.do?mid=ID05_040101&pgno=1&lists=30",
    "summary": "○ 도시·건축공동위원회 분과위원회 개최 결과 - 일 시: 2026. 12. 17.(목) - 안 건: 7건(심의 6, 자문 1) - 개 최 결 과: 붙임 파일 참조",
    "office": "강남구청 도시계획과"
-  },
-  {
-   "id": "gnn-1076773",
-   "title": "2027년 새해 해맞이 행사",
-   "source": "강남구청",
-   "subSource": "공지사항",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-12-24",
-   "url": "https://www.gangnam.go.kr/board/B_000001/1076773/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "office": "강남구청 문화도시과"
   },
   {
    "id": "hc-1076772",
@@ -1635,6 +1624,17 @@
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110444/view.do?office=3220060&mid=MC031301&pgno=2",
    "summary": "",
    "office": "개포4동 주민센터"
+  },
+  {
+   "id": "gnn-1076738",
+   "title": "폐배터리 수거함 관리방법 안내",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076738/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "",
+   "office": "강남구청 자원순환과"
   },
   {
    "id": "fam-p-1495",

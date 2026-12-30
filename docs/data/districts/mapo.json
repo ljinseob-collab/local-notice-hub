@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "mapo",
  "name": "마포구",
  "code": "11440",
@@ -26,16 +26,16 @@
  },
  "latest": {
   "마포구청": "2026-12-24",
-  "마포구 보건소": "2026-12-28",
+  "마포구 보건소": "2026-12-30",
   "마포아현분관": "2026-12-23",
   "마포평생학습관": "2026-12-23",
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
-  "공지": 34,
+  "공지": 33,
   "행사·이벤트": 15,
   "혜택·지원": 32,
-  "육아·보건": 11
+  "육아·보건": 12
  },
  "windowDays": 180,
  "agencies": [
@@ -100,6 +100,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-mapo-hc-8369",
+   "title": "「예방접종의 실시기준 및 방법」 일부 개정 및 시행 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8369?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-mapo-hc-8368",
+   "title": "2027년 자살예방사업 기간제근로자 채용 공고",
+   "source": "마포구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8368?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구 보건소",
+   "category": "공지"
+  },
   {
    "id": "sl-mapo-hc-8367",
    "title": "2027년 모자보건센터 기간제근로자 채용 재공고",
@@ -361,7 +383,7 @@
    "source": "마포구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-12-17",
-   "url": "https://www.mapo.go.kr/site/health/board/notice/8355?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8355?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
    "summary": "",
    "office": "마포구 보건소",
    "category": "공지"
@@ -372,7 +394,7 @@
    "source": "마포구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-12-17",
-   "url": "https://www.mapo.go.kr/site/health/board/notice/8354?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "url": "https://www.mapo.go.kr/site/health/board/notice/8354?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
    "summary": "",
    "office": "마포구 보건소",
    "category": "육아·보건"
@@ -604,28 +626,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-12-07",
    "url": "https://www.mapo.go.kr/site/health/board/notice/8346?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
-   "summary": "",
-   "office": "마포구 보건소",
-   "category": "공지"
-  },
-  {
-   "id": "sl-mapo-hc-8345",
-   "title": "2027년 건강돌봄센터 기간제근로자(간호사,영양사) 채용 공고",
-   "source": "마포구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-07",
-   "url": "https://www.mapo.go.kr/site/health/board/notice/8345?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
-   "summary": "",
-   "office": "마포구 보건소",
-   "category": "공지"
-  },
-  {
-   "id": "sl-mapo-hc-8343",
-   "title": "2027년 건강증진사업 기간제근로자 채용 공고",
-   "source": "마포구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-07",
-   "url": "https://www.mapo.go.kr/site/health/board/notice/8343?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
    "summary": "",
    "office": "마포구 보건소",
    "category": "공지"

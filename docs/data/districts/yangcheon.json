@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "yangcheon",
  "name": "양천구",
  "code": "11470",
@@ -31,7 +31,7 @@
   "양천구 보건소": "2027-01-05",
   "양천구 주민센터": "2026-12-24",
   "양천구육아종합지원센터": "2026-12-24",
-  "양천도서관": "2026-12-22",
+  "양천도서관": "2026-12-30",
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
@@ -115,6 +115,17 @@
    "office": "양천구 보건소",
    "agencyId": "yangcheon-health-center",
    "period": "2027-01-28"
+  },
+  {
+   "id": "lib-yclib-1763684",
+   "title": "[공지] 1월 양천도서관 행사달력",
+   "source": "양천도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-30",
+   "url": "https://yclib.sen.go.kr/yclib/board/view.do?board_idx=1763684&manage_idx=843&menu_idx=25",
+   "summary": "",
+   "office": "양천도서관"
   },
   {
    "id": "sl-yangcheon-gu-317313",
@@ -1043,17 +1054,6 @@
    "office": "양천구청 주택과",
    "agencyId": "yangcheon-gu-office",
    "rank": 122
-  },
-  {
-   "id": "lib-yclib-1760858",
-   "title": "[공지] 2027년상반기 양천갤러리 전시 선정 명단",
-   "source": "양천도서관",
-   "subSource": "공지사항",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-11-18",
-   "url": "https://yclib.sen.go.kr/yclib/board/view.do?board_idx=1760858&manage_idx=843&menu_idx=25",
-   "summary": "❍ 전시 내용 - 문화예술 발전에 기여할 수 있는 작품 - 회화, 서예, 사진 등 갤러리 시설이 허용하는 범위 내의 작품 - 전시작품이 일반 상식에서 벗어나거나 영리 목적, 특정 종교 포교를 위한 전시 등으로 판단될 경우에는 전시 신청을 반려하거나 전시 기간 중에도…",
-   "office": "양천도서관"
   },
   {
    "id": "seoulapi-ycnotice-316261",

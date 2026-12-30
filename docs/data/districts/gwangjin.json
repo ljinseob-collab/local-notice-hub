@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "gwangjin",
  "name": "광진구",
  "code": "11215",
@@ -29,8 +29,8 @@
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
-  "공지": 9,
-  "행사·이벤트": 10,
+  "공지": 10,
+  "행사·이벤트": 9,
   "혜택·지원": 75,
   "육아·보건": 25
  },
@@ -107,6 +107,17 @@
    "summary": "",
    "office": "광진구청",
    "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-gu-6639955",
+   "title": "2027년 1월 공휴일 생활쓰레기 배출일정 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639955&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
   },
   {
    "id": "sl-gwangjin-gu-6639792",
@@ -191,7 +202,7 @@
    "source": "광진구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-23",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639683&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639683&menuNo=200190&pSiteId=portal&pageIndex=2",
    "summary": "",
    "office": "광진구청",
    "category": "혜택·지원"
@@ -305,17 +316,6 @@
    "summary": "",
    "office": "광진구청",
    "category": "공지"
-  },
-  {
-   "id": "sl-gwangjin-gu-6639493",
-   "title": "다음주(12/21~12/27) 문화행사 안내",
-   "source": "광진구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639493&menuNo=200190&pSiteId=portal&pageIndex=2",
-   "summary": "",
-   "office": "광진구청",
-   "category": "행사·이벤트"
   },
   {
    "id": "sl-gwangjin-hc-6637985",

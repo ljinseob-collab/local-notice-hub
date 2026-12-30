@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "gwanak",
  "name": "관악구",
  "code": "11620",
@@ -25,15 +25,15 @@
   "보조금24": 30
  },
  "latest": {
-  "관악구청": "2026-12-29",
+  "관악구청": "2026-12-30",
   "관악구 보건소": "2026-12-23",
   "관악구 주민센터": "2026-12-29",
   "관악구육아종합지원센터": "2026-12-28",
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
-  "공지": 43,
-  "행사·이벤트": 23,
+  "공지": 42,
+  "행사·이벤트": 24,
   "혜택·지원": 36,
   "육아·보건": 90
  },
@@ -101,6 +101,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gwanak-gu-219838",
+   "title": "[이벤트 당첨 발표] 첫 겨울을 맞이한 1인가구 청년의 겨울나기",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=219838",
+   "summary": "",
+   "office": "관악구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwanak-gu-219837",
+   "title": "[이벤트 당첨 발표] 소원명당 관악산에 새해소원을 외쳐보세요",
+   "source": "관악구청",
+   "subSource": "관악소식",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=219837",
+   "summary": "",
+   "office": "관악구청",
+   "category": "행사·이벤트"
+  },
   {
    "id": "sl-gwanak-gu-219803",
    "title": "「민선9기 관악구 일자리대책 종합계획」 수립 안내",
@@ -1348,17 +1370,6 @@
    "category": "공지"
   },
   {
-   "id": "sl-gwanak-gu-214727",
-   "title": "2026년 관악소리 11월호 퀴즈이벤트 당첨자 안내",
-   "source": "관악구청",
-   "subSource": "관악소식",
-   "publishedAt": "2026-11-23",
-   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=214727",
-   "summary": "",
-   "office": "관악구청",
-   "category": "행사·이벤트"
-  },
-  {
    "id": "seoulapi-gwanakedunewslist-214497",
    "title": "[관악구육아종합지원센터 장난감도서관 신사동점] 새 장난감 입고안내",
    "source": "관악구육아종합지원센터",
@@ -1441,17 +1452,6 @@
    "summary": "관악구육아종합지원센터 직원 ( 서울형키즈카페 돌봄요원 , 안전관리요원 , 운영요원 ) 서류전형 합격자 안내 관악구육아종합지원센터 채용관련 안내입니다 . 1 차 서류전형 합격자 명단을 알려드립니다 . 2026 년 11 월 17 일 관악구육아종합지원센터장 ○ 1 차…",
    "office": "관악구육아종합지원센터",
    "agencyId": "gwanak-childcare-center"
-  },
-  {
-   "id": "sl-gwanak-gu-214072",
-   "title": "개인하수처리시설 청소수수료 변경 및 적용기준 안내",
-   "source": "관악구청",
-   "subSource": "관악소식",
-   "publishedAt": "2026-11-13",
-   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=214072",
-   "summary": "",
-   "office": "관악구청",
-   "category": "공지"
   },
   {
    "id": "seoulapi-gwanakedunewslist-214033",

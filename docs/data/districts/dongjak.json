@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "dongjak",
  "name": "동작구",
  "code": "11590",
@@ -23,7 +23,7 @@
   "보조금24": 51
  },
  "latest": {
-  "동작구청": "2026-12-29",
+  "동작구청": "2026-12-30",
   "동작구 보건소": "2026-12-24",
   "동작도서관": "2026-12-23",
   "보조금24": "2026-12-30"
@@ -95,6 +95,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-dongjak-gu-10759673",
+   "title": "2026년 하반기 지역주택조합 실태조사 결과",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759673&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "공지"
+  },
   {
    "id": "sl-dongjak-gu-10759662",
    "title": "주간구인 - 502호",
@@ -232,7 +243,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-22",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759150&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759150&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "공지"
@@ -356,17 +367,6 @@
    "summary": "",
    "office": "동작구청",
    "category": "혜택·지원"
-  },
-  {
-   "id": "sl-dongjak-gu-10758610",
-   "title": "제안서평가위원회 평가결과 공개(2027년 정보통신시스템 통합유지관리 용역)",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-15",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10758610&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "공지"
   },
   {
    "id": "lib-djlib-1762433",

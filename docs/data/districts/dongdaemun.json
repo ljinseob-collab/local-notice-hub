@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "dongdaemun",
  "name": "동대문구",
  "code": "11230",
@@ -25,15 +25,15 @@
   "보조금24": 70
  },
  "latest": {
-  "동대문구청": "2026-12-29",
+  "동대문구청": "2026-12-30",
   "동대문구 보건소": "2026-12-29",
   "동대문구육아종합지원센터": "2026-12-29",
-  "동대문도서관": "2026-12-29",
+  "동대문도서관": "2026-12-30",
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
-  "공지": 15,
-  "행사·이벤트": 10,
+  "공지": 18,
+  "행사·이벤트": 7,
   "혜택·지원": 68,
   "육아·보건": 48
  },
@@ -102,6 +102,39 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-dongdaemun-gu-198557",
+   "title": "「2027 우리동네 재활용품 교환데이」 1~3월 일정 안내",
+   "source": "동대문구청",
+   "subSource": "구정소식",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198557&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "summary": "",
+   "office": "동대문구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dongdaemun-gu-198556",
+   "title": "대설 대비 행동요령 안내",
+   "source": "동대문구청",
+   "subSource": "구정소식",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198556&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "summary": "",
+   "office": "동대문구청",
+   "category": "공지"
+  },
+  {
+   "id": "lib-ddmlib-1763755",
+   "title": "[중단] 종합자료2실 복합기 교체 및 개선 작업으로 인한 출력, 복사 서비스 중단 안내(1...",
+   "source": "동대문도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-30",
+   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1763755&manage_idx=577&menu_idx=25",
+   "summary": "",
+   "office": "동대문도서관 종합자료2실"
+  },
   {
    "id": "sl-dongdaemun-hc-198538",
    "title": "2027년 임산부 및 영유아 영양플러스사업 신규대상자 모집 안내",
@@ -176,7 +209,6 @@
    "category": "육아·보건",
    "publishedAt": "2026-12-29",
    "url": "https://umppa.seoul.go.kr/hmpg/kium/cult/bordContDetail.do?bbs_no=13&pst_no=63C20FC33E1526CBE063A6022162D0BD",
-   "summary": "",
    "office": "동대문구육아종합지원센터",
    "agencyId": "dongdaemun-childcare-center"
   },
@@ -340,7 +372,7 @@
    "source": "동대문구청",
    "subSource": "구정소식",
    "publishedAt": "2026-12-17",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198184&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198184&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
    "summary": "",
    "office": "동대문구청",
    "category": "공지"
@@ -362,7 +394,7 @@
    "source": "동대문구청",
    "subSource": "구정소식",
    "publishedAt": "2026-12-16",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198179&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198179&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
    "summary": "",
    "office": "동대문구청",
    "category": "혜택·지원"
@@ -451,28 +483,6 @@
    "subSource": "구정소식",
    "publishedAt": "2026-12-12",
    "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198110&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198098",
-   "title": "2027년 상반기 청년 행정체험단 선발 결과 및 등록 안내",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-11",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198098&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-   "summary": "",
-   "office": "동대문구청",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-dongdaemun-gu-198090",
-   "title": "[교육지원센터] 탐구과목 학습법 특강 안내",
-   "source": "동대문구청",
-   "subSource": "구정소식",
-   "publishedAt": "2026-12-11",
-   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198090&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
    "summary": "",
    "office": "동대문구청",
    "category": "행사·이벤트"
@@ -588,16 +598,6 @@
    "summary": "",
    "office": "동대문구 보건소",
    "category": "육아·보건"
-  },
-  {
-   "id": "lib-ddmlib-1760961",
-   "title": "2027년 평생학습교실 강사 공개 모집(~11/29(일))",
-   "source": "동대문도서관",
-   "subSource": "공지사항",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-11-20",
-   "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1760961&manage_idx=577&menu_idx=25",
-   "office": "동대문도서관 독서문화진흥과"
   },
   {
    "id": "sl-dongdaemun-hc-196731",

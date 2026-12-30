@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "seocho",
  "name": "서초구",
  "code": "11650",
@@ -21,7 +21,7 @@
   "보조금24": 25
  },
  "latest": {
-  "서초구청": "2026-12-29",
+  "서초구청": "2026-12-30",
   "서초구 보건소": "2026-12-29",
   "보조금24": "2026-12-30"
  },
@@ -96,6 +96,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seocho-gu-413472",
+   "title": "2026년 서초2동 제4회 통장심사위원회 회의록 공개",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413472",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seocho-gu-413471",
+   "title": "2027년 서초구부동산가격공시위원회 회의록",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413471",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
   {
    "id": "sl-seocho-hc-413449",
    "title": "의무팀 기간제 근로자(양한방진료실) 채용 공고",
@@ -405,17 +427,6 @@
    "category": "공지"
   },
   {
-   "id": "sl-seocho-gu-413316",
-   "title": "2026년 제4회 잠원동 통장심사위원회 회의록 공개",
-   "source": "서초구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-20",
-   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413316",
-   "summary": "",
-   "office": "서초구청",
-   "category": "공지"
-  },
-  {
    "id": "sl-seocho-hc-413305",
    "title": "2027년 심리상담 바우처 사업 기간제근로자 채용 최종합격자 공고",
    "source": "서초구 보건소",
@@ -425,17 +436,6 @@
    "summary": "",
    "office": "서초구 보건소",
    "category": "혜택·지원"
-  },
-  {
-   "id": "sl-seocho-gu-413303",
-   "title": "반포종합운동장 배드민턴장 2027년 상반기 코트 정기배정 결과 안내",
-   "source": "서초구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413303",
-   "summary": "",
-   "office": "서초구청",
-   "category": "공지"
   },
   {
    "id": "sl-seocho-hc-413284",

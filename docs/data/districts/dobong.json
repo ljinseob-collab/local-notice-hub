@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "dobong",
  "name": "도봉구",
  "code": "11320",
@@ -25,12 +25,12 @@
  "latest": {
   "도봉구청": "2026-12-29",
   "도봉구 보건소": "2026-12-17",
-  "도봉도서관": "2026-12-21",
+  "도봉도서관": "2026-12-30",
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
-  "공지": 17,
-  "행사·이벤트": 6,
+  "공지": 16,
+  "행사·이벤트": 7,
   "혜택·지원": 25,
   "육아·보건": 20
  },
@@ -95,6 +95,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "lib-dblib-1763698",
+   "title": "2027년 1월 독서 문화 프로그램 달력",
+   "source": "도봉도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-30",
+   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1763698&manage_idx=530&menu_idx=25",
+   "summary": "",
+   "office": "도봉도서관 정보자료과"
+  },
   {
    "id": "sl-dobong-gu-12748999",
    "title": "도봉구 민선 9기 일자리대책 종합계획 공시",
@@ -452,16 +463,6 @@
    "summary": "",
    "office": "도봉구 보건소",
    "category": "육아·보건"
-  },
-  {
-   "id": "lib-dblib-1761848",
-   "title": "2026년 11월 이달의 독서왕",
-   "source": "도봉도서관",
-   "subSource": "공지사항",
-   "category": "공지",
-   "publishedAt": "2026-12-01",
-   "url": "https://dblib.sen.go.kr/dblib/board/view.do?board_idx=1761848&manage_idx=530&menu_idx=25",
-   "office": "도봉도서관 종합자료실"
   },
   {
    "id": "sl-dobong-hc-12748230",

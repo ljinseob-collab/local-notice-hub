@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "seodaemun",
  "name": "서대문구",
  "code": "11410",
@@ -23,16 +23,16 @@
   "보조금24": 18
  },
  "latest": {
-  "서대문구청": "2026-12-29",
-  "서대문구 보건소": "2026-12-29",
+  "서대문구청": "2026-12-30",
+  "서대문구 보건소": "2026-12-30",
   "서대문도서관": "2026-12-22",
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
-  "공지": 17,
-  "행사·이벤트": 11,
-  "혜택·지원": 18,
-  "육아·보건": 22
+  "공지": 16,
+  "행사·이벤트": 10,
+  "혜택·지원": 19,
+  "육아·보건": 23
  },
  "windowDays": 180,
  "agencies": [
@@ -98,8 +98,30 @@
  ],
  "notices": [
   {
+   "id": "sl-seodaemun-hc-13809",
+   "title": "2027년 산모신생아 건강관리 지원사업 서비스 가격 안내표 및 서비스 이용안내문",
+   "source": "서대문구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.sdm.go.kr/health/board/1/13809",
+   "summary": "",
+   "office": "서대문구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seodaemun-gu-319239",
+   "title": "「청년 AI 성장권」지원사업 신청 안내",
+   "source": "서대문구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=319239",
+   "summary": "",
+   "office": "서대문구청",
+   "category": "혜택·지원"
+  },
+  {
    "id": "sl-seodaemun-hc-13801",
-   "title": "체력인증센터 야간운영 일정 변경안내",
+   "title": "[2027년 서대문구보건소 체력인증센터 운영 안내]",
    "source": "서대문구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-12-29",
@@ -121,14 +143,14 @@
   },
   {
    "id": "sl-seodaemun-gu-319191",
-   "title": "체력인증센터 야간운영 일정 변경안내",
+   "title": "[2027년 서대문구보건소 체력인증센터 운영 안내]",
    "source": "서대문구청",
    "subSource": "공지사항",
    "publishedAt": "2026-12-29",
    "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=319191",
    "summary": "",
    "office": "서대문구청",
-   "category": "공지"
+   "category": "육아·보건"
   },
   {
    "id": "sl-seodaemun-gu-319190",
@@ -327,17 +349,6 @@
    "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1763168&manage_idx=749&menu_idx=25",
    "summary": "2026년 12월 22일 서대문역 스마트도서관에 올해의 마지막 새 책이 들어왔습니다.^^ (아동서 포함 총 34권)",
    "office": "서대문도서관"
-  },
-  {
-   "id": "sl-seodaemun-gu-318993",
-   "title": "연세대 선배에게 직접 듣는「청소년을 위한 전공 탐색 특강」 참여자 모집 (선착순 50명)",
-   "source": "서대문구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318993",
-   "summary": "",
-   "office": "서대문구청",
-   "category": "행사·이벤트"
   },
   {
    "id": "lib-sdmlib-1762856",
@@ -634,17 +645,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-11-05",
    "url": "https://www.sdm.go.kr/health/board/1/13736",
-   "summary": "",
-   "office": "서대문구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-seodaemun-hc-13732",
-   "title": "에볼라바이러스병(분디부교형) 바로 알기!",
-   "source": "서대문구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-03",
-   "url": "https://www.sdm.go.kr/health/board/1/13732",
    "summary": "",
    "office": "서대문구 보건소",
    "category": "육아·보건"

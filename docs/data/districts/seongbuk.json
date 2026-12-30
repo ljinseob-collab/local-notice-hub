@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:54:03+09:00",
+ "generatedAt": "2026-12-30T11:50:04+09:00",
  "scope": "seongbuk",
  "name": "성북구",
  "code": "11290",
@@ -21,14 +21,14 @@
   "보조금24": 61
  },
  "latest": {
-  "성북구청": "2026-12-29",
+  "성북구청": "2026-12-30",
   "성북구 보건소": "2026-12-28",
   "보조금24": "2026-12-30"
  },
  "categoryCounts": {
   "공지": 16,
-  "행사·이벤트": 3,
-  "혜택·지원": 56,
+  "행사·이벤트": 2,
+  "혜택·지원": 57,
   "육아·보건": 26
  },
  "windowDays": 180,
@@ -93,6 +93,17 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seongbuk-gu-9586544",
+   "title": "2026년 문화누리카드 지원금 사용 마감기한 안내(~'26.12.31.)",
+   "source": "성북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586544&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "summary": "",
+   "office": "성북구청",
+   "category": "혜택·지원"
+  },
   {
    "id": "sl-seongbuk-gu-9586541",
    "title": "(지역일자리공시제) 성북구 민선9기 일자리대책 종합계획 공시",
@@ -242,7 +253,7 @@
    "source": "성북구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-24",
-   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586488&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586488&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
    "summary": "",
    "office": "성북구청",
    "category": "공지"
@@ -356,17 +367,6 @@
    "summary": "",
    "office": "성북구청",
    "category": "공지"
-  },
-  {
-   "id": "sl-seongbuk-gu-9586459",
-   "title": "2026학년도 겨울방학 성신여자대학교와 함께하는 원어민 영어캠프 수강생 모집 [12.23.(수) 오전 10:00 ~ 선착순 모집]",
-   "source": "성북구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586459&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=2",
-   "summary": "",
-   "office": "성북구청",
-   "category": "행사·이벤트"
   },
   {
    "id": "sl-seongbuk-hc-9586447",
