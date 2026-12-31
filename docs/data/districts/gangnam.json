@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:48:24+09:00",
+ "generatedAt": "2027-01-01T07:59:30+09:00",
  "scope": "gangnam",
  "name": "강남구",
  "code": "11680",
@@ -36,15 +36,15 @@
   "개포동 주민센터": "2026-12-31",
   "강남구육아종합지원센터": "2026-10-22",
   "강남구 가족센터": "2026-12-29",
-  "강남도서관": "2026-12-11",
+  "강남도서관": "2026-12-31",
   "개포도서관": "2026-12-28",
-  "보조금24": "2026-12-31"
+  "보조금24": "2027-01-01"
  },
  "categoryCounts": {
-  "공지": 74,
-  "행사·이벤트": 52,
-  "혜택·지원": 60,
-  "육아·보건": 77
+  "공지": 78,
+  "행사·이벤트": 51,
+  "혜택·지원": 56,
+  "육아·보건": 78
  },
  "windowDays": 180,
  "agencies": [
@@ -235,6 +235,61 @@
  ],
  "notices": [
   {
+   "id": "lib-gnlib-1763993",
+   "title": "2027년 디지털·연속간행물실 구독 연속간행물 안내",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-31",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1763993&manage_idx=27&menu_idx=25",
+   "summary": "2027년도 디지털·연속간행물실 구독 연속간행물을 다음과 같이 안내해드립니다. 이용에 참고 바랍니다.",
+   "office": "강남도서관 디지털.연속간행물실"
+  },
+  {
+   "id": "lib-gnlib-1763949",
+   "title": "「도전! 12월의 독서왕」 선정 결과 안내",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-31",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1763949&manage_idx=27&menu_idx=25",
+   "summary": "😀「도전! 12월의 독서왕」에 선정되신 네 분들[일반(성인), 청소년, 어린이, 스마트도서관 이용자]을 안내드립니다. 12월 한달간 열심히 책을 읽어주신 분들께 감사 인사를 드리며, 진심으로 축하드립니다.🎉",
+   "office": "강남도서관 종합자료실"
+  },
+  {
+   "id": "lib-gnlib-1763913",
+   "title": "2027년 1월 행사 달력",
+   "source": "강남도서관",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-31",
+   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1763913&manage_idx=27&menu_idx=25",
+   "summary": "",
+   "office": "강남도서관"
+  },
+  {
+   "id": "gp4-1110894",
+   "title": "「2027 강남구 해맞이 축제」행사 취소 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포4동",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110894/view.do?office=3220060&mid=MC031301&pgno=1",
+   "summary": "",
+   "office": "개포4동 주민센터"
+  },
+  {
+   "id": "gp3-1110890",
+   "title": "공동주택 종이팩 분리배출제 의무시행",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110890/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
    "id": "gp3-1110883",
    "title": "「서울특별시 강남구 기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본 조례」 일부개정안 입법예고",
    "source": "개포동 주민센터",
@@ -257,6 +312,17 @@
    "office": "개포3동 주민센터"
   },
   {
+   "id": "gp1-1110892",
+   "title": "강남구 평생학습센터 「2027년 1차 학습자 모집」 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "공지",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110892/view.do?office=3220057&mid=MC011301&pgno=1",
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
    "id": "gnn-1076776",
    "title": "수서역세권 공공주택지구 지구계획 변경(10차) 승인(국토교통부고시 제2026-857호)",
    "source": "강남구청",
@@ -266,6 +332,17 @@
    "url": "https://www.gangnam.go.kr/board/B_000001/1076776/view.do?mid=ID05_040101&pgno=1&lists=30",
    "summary": "1. 국토교통부고시 제 2026-300 호 (2026.6.26.) 로 지구계획 변경 (9 차 ) 승인 고시된 수서역세권 공공주택지구에 대하여「공공주택 특별법」 제 17 조에 따라 수서역세권 공공주택지구 지구계획 변경 (10 차 ) 을 승인 고시하며 , 「토지이용규제…",
    "office": "강남구청 혁신전략과"
+  },
+  {
+   "id": "gnn-1076773",
+   "title": "2027년 새해 해맞이 행사 취소 안내",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "행사·이벤트",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076773/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "",
+   "office": "강남구청 문화도시과"
   },
   {
    "id": "gp1-1110881",
@@ -413,17 +490,6 @@
    "url": "https://gplib.sen.go.kr/gplib/board/view.do?board_idx=1763429&manage_idx=145&menu_idx=25",
    "summary": "2026년 개포도서관 온라인 소식지 겨울호(Vol.59)가 발간되어 안내드립니다. 지난 소식지는 개포도서관 SNS 계정과 홈페이지 발간자료 메뉴에서 확인 가능합니다. 개포도서관의 주요 근황, 프로그램 모집 일정, 추천 도서 등 다양한 정보를 소식지를 통해 한 눈에…",
    "office": "개포도서관 정보자료과"
-  },
-  {
-   "id": "gp4-1110850",
-   "title": "「2027 강남구 해맞이 축제」개최 안내",
-   "source": "개포동 주민센터",
-   "subSource": "개포4동",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-12-25",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110850/view.do?office=3220060&mid=MC031301&pgno=1",
-   "summary": "",
-   "office": "개포4동 주민센터"
   },
   {
    "id": "gp1-1110823",
@@ -671,7 +737,7 @@
    "subSource": "개포1동",
    "category": "혜택·지원",
    "publishedAt": "2026-12-18",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110779/view.do?office=3220057&mid=MC011301&pgno=1",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110779/view.do?office=3220057&mid=MC011301&pgno=2",
    "summary": "",
    "office": "개포1동 주민센터"
   },
@@ -1080,17 +1146,6 @@
    "office": "강남구청 의약과"
   },
   {
-   "id": "gnn-1076754",
-   "title": "「2026년 강남구 미취업 청년 어학·자격시험 응시료 지원사업」 신청 마감 안내",
-   "source": "강남구청",
-   "subSource": "공지사항",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-07",
-   "url": "https://www.gangnam.go.kr/board/B_000001/1076754/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "「 2026 년 강남구 미취업 청년 어학 · 자격시험 응시료 지원사업 」 의 예산이 소진됨에 따라 , 2026. 12. 7. 자로 신청 · 접수가 마감되었음을 알려드립니다 . 12 월 신청 건은 접수순에 따라 예산 범위 내에서 지원금을 지급할 예정이며 , 예산 소진…",
-   "office": "강남구청 일자리정책과"
-  },
-  {
    "id": "lib-gnlib-1762127",
    "title": "2026년 12월 행사 달력",
    "source": "강남도서관",
@@ -1191,24 +1246,13 @@
    "office": "강남구청 질병관리과"
   },
   {
-   "id": "hc-1076750",
-   "title": "건강할 때 더 건강하게! 인플루엔자(독감) 예방접종 하세요!",
-   "source": "강남구 보건소",
-   "subSource": "보건소 공지",
-   "category": "육아·보건",
-   "publishedAt": "2026-12-02",
-   "url": "https://health.gangnam.go.kr/web/community/notice/1076750/view.do?pgno=1",
-   "summary": "독감 유행이 지속되고 있습니다. 강남구는 건강한 겨울나기를 위해 어린이, 임신부, 65세 이상 어르신 및 강남구 거주 취약계층을 대상으로 인플루엔자(독감) 무료 예방접종을 실시하고 있습니다. 접종 대상자께서는 아래 내용을 참고하시어 예방접종에 적극 참여해 주시기…",
-   "office": "강남구 보건소"
-  },
-  {
    "id": "hc-1076749",
    "title": "비만치료제는 다이어트 보조제가 아닙니다! GLP-1 계열 비만치료제 안전사용법",
    "source": "강남구 보건소",
    "subSource": "보건소 공지",
    "category": "육아·보건",
    "publishedAt": "2026-12-02",
-   "url": "https://health.gangnam.go.kr/web/community/notice/1076749/view.do?pgno=2",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076749/view.do?pgno=1",
    "summary": "[비만치료제, 전문의약품입니다] GLP-1 계열 비만치료제는 다이어트 보조제가 아닌 전문의약품으로, 반드시 의사의 처방을 받아 사용해야 합니다. [비만치료제, 누가 사용할 수 있나요?] - 성인: 초기 체질량지수(BMI)가 30 kg/㎡ 이상이거나, BMI 27…",
    "office": "강남구 보건소"
   },
@@ -1255,28 +1299,6 @@
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110644/view.do?office=3220057&mid=MC011301&pgno=2",
    "summary": "",
    "office": "개포1동 주민센터"
-  },
-  {
-   "id": "gp1-1110643",
-   "title": "수원당수 B-3블록 서울시 장애인 특별공급 기관추천 안내",
-   "source": "개포동 주민센터",
-   "subSource": "개포1동",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-02",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110643/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": "",
-   "office": "개포1동 주민센터"
-  },
-  {
-   "id": "gnn-1076750",
-   "title": "건강할 때 더 건강하게! 인플루엔자(독감) 예방접종 하세요!",
-   "source": "강남구청",
-   "subSource": "공지사항",
-   "category": "육아·보건",
-   "publishedAt": "2026-12-02",
-   "url": "https://www.gangnam.go.kr/board/B_000001/1076750/view.do?mid=ID05_040101&pgno=1&lists=30",
-   "summary": "독감 유행이 지속되고 있습니다. 강남구는 건강한 겨울나기를 위해 어린이, 임신부, 65세 이상 어르신 및 강남구 거주 취약계층을 대상으로 인플루엔자(독감) 무료 예방접종을 실시하고 있습니다. 접종 대상자께서는 아래 내용을 참고하시어 예방접종에 적극 참여해 주시기…",
-   "office": "강남구청 질병관리과"
   },
   {
    "id": "gnn-1076749",
@@ -1340,7 +1362,7 @@
    "subSource": "개포3동",
    "category": "공지",
    "publishedAt": "2026-12-01",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110615/view.do?office=3220272&mid=MC211301&pgno=1",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110615/view.do?office=3220272&mid=MC211301&pgno=2",
    "summary": "",
    "office": "개포3동 주민센터"
   },
@@ -1378,27 +1400,6 @@
    "office": "강남구 가족센터 가족교육팀"
   },
   {
-   "id": "lib-gnlib-1761683",
-   "title": "12월 연말 맞이 두배 대출 이벤트",
-   "source": "강남도서관",
-   "subSource": "공지사항",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-11-30",
-   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1761683&manage_idx=27&menu_idx=25",
-   "office": "강남도서관 종합자료실"
-  },
-  {
-   "id": "lib-gnlib-1761536",
-   "title": "2027년 강남도서관 열람실 운영지원 인력 채용 공고",
-   "source": "강남도서관",
-   "subSource": "공지사항",
-   "category": "공지",
-   "publishedAt": "2026-11-30",
-   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1761536&manage_idx=27&menu_idx=25",
-   "summary": "서울특별시교육청강남도서관 공고 제 2026-13 호 2027 년 강남도서관 열람실 운영지원 인력 채용 공고 서울특별시교육청강남도서관의 2027 년 상반기 열람실 운영지원 인력을 채용하고자 아래와 같이 공고합니다 . 2026 년 11 월 30 일…",
-   "office": "강남도서관 행정지원과"
-  },
-  {
    "id": "gnn-1076747",
    "title": "동절기 자전거 이동수리센터 미운영알림(2026. 12. ~ 2027. 2.)",
    "source": "강남구청",
@@ -1430,17 +1431,6 @@
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110592/view.do?office=3220060&mid=MC031301&pgno=1",
    "summary": "",
    "office": "개포4동 주민센터"
-  },
-  {
-   "id": "lib-gnlib-1761367",
-   "title": "2026년도 하반기 단기 평생학습교실 「코바늘 겨울 뜨개 특강」 수강생 모집 안내(11.3...",
-   "source": "강남도서관",
-   "subSource": "공지사항",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-11-27",
-   "url": "https://gnlib.sen.go.kr/gnlib/board/view.do?board_idx=1761367&manage_idx=27&menu_idx=25",
-   "summary": "2026년 하반기 단기 평생학습교실 강좌에 많은 관심 부탁드립니다 ^^ ★ (붙임파일) 강의 계획서를 참고해 주세요.",
-   "office": "강남도서관"
   },
   {
    "id": "hc-1076745",
@@ -1516,17 +1506,6 @@
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110542/view.do?office=3220058&mid=MC021301&pgno=1",
    "summary": "",
    "office": "개포2동 주민센터"
-  },
-  {
-   "id": "gp1-1110544",
-   "title": "디에이치 반포124 서울시 장애인 특별공급 기관추천 일정 1차 변경 안내",
-   "source": "개포동 주민센터",
-   "subSource": "개포1동",
-   "category": "혜택·지원",
-   "publishedAt": "2026-11-25",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110544/view.do?office=3220057&mid=MC011301&pgno=2",
-   "summary": "",
-   "office": "개포1동 주민센터"
   },
   {
    "id": "hc-1076741",
@@ -1636,6 +1615,17 @@
    "url": "https://www.gangnam.go.kr/center/board/B_000282/1110444/view.do?office=3220060&mid=MC031301&pgno=2",
    "summary": "",
    "office": "개포4동 주민센터"
+  },
+  {
+   "id": "gnn-1076738",
+   "title": "폐배터리 수거함 관리방법 안내",
+   "source": "강남구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-11-20",
+   "url": "https://www.gangnam.go.kr/board/B_000001/1076738/view.do?mid=ID05_040101&pgno=1&lists=30",
+   "summary": "",
+   "office": "강남구청 자원순환과"
   },
   {
    "id": "fam-p-1495",
@@ -1869,6 +1859,17 @@
    "office": "강남구 가족센터 가족상담팀"
   },
   {
+   "id": "gp1-1110304",
+   "title": "26-27절기 인플루엔자(독감) 예방접종 안내",
+   "source": "개포동 주민센터",
+   "subSource": "개포1동",
+   "category": "육아·보건",
+   "publishedAt": "2026-11-12",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110304/view.do?office=3220057&mid=MC011301&pgno=2",
+   "summary": "",
+   "office": "개포1동 주민센터"
+  },
+  {
    "id": "fam-p-1491",
    "title": "[열린마루] 다문화가족 여러분의 의견을 들려주세요!",
    "source": "강남구 가족센터",
@@ -1956,17 +1957,6 @@
    "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3308/view.do?mid=gngfamily_notice&pgno=1",
    "summary": "강남구가족센터 업무추진비 사용내역 (2026.10.1.~2026.10.31.) 계정명 적요 일자 금액 기관운영비 유관기관 개청 축하 화분 발송 2026.10.7. 50,000 원 기관운영비 서울시가족센터 직원교육 운영강사 , 담당직원 간식 구입 2026.10.27…",
    "office": "강남구 가족센터"
-  },
-  {
-   "id": "hc-1076724",
-   "title": "에볼라바이러스병 예방 강화 안내",
-   "source": "강남구 보건소",
-   "subSource": "보건소 공지",
-   "category": "육아·보건",
-   "publishedAt": "2026-11-10",
-   "url": "https://health.gangnam.go.kr/web/community/notice/1076724/view.do?pgno=2",
-   "summary": "최근 콩고민주공화국 (DR 콩고 ) 에서 에볼라바이러스병 유행이 지속되는 가운데 , 케냐에 이어 나이지리아에서도 해외 유입 사례가 확인되었습니다 . 이에 질병관리청은 11 월 9 일부터 나이지리아를 중점검역관리지역으로 추가 지정하고 검역을 강화했습니다…",
-   "office": "강남구 보건소"
   },
   {
    "id": "gp4-1110258",
@@ -2138,18 +2128,6 @@
    "office": "강남구 가족센터 다문화팀"
   },
   {
-   "id": "hc-1076708",
-   "title": "서울체력장 강남센터 무료 체력측정 및 맞춤형 운동처방 안내",
-   "source": "강남구 보건소",
-   "subSource": "보건소 공지",
-   "category": "혜택·지원",
-   "publishedAt": "2026-11-02",
-   "url": "https://health.gangnam.go.kr/web/community/notice/1076708/view.do?pgno=2",
-   "summary": "서울체력장 강남센터 운영 안내 내 체력은 어느 정도일까요? 서울체력장 강남센터에서 체력을 측정하고 나에게 맞는 운동 방법을 알아보세요! 과학적인 체력측정과 개인별 맞춤형 운동 상담을 제공하는 서울체력장 강남센터 를 운영하오니 많은 관심과 참여 바랍니다. ■ 이용 대상…",
-   "office": "강남구 보건소",
-   "target": "만 19세 이상 서울시민"
-  },
-  {
    "id": "fam-p-1484",
    "title": "★강남구가족센터 온라인 홍보 캠페인★",
    "source": "강남구 가족센터",
@@ -2183,6 +2161,17 @@
    "summary": "추운 겨울 바람이 드는 11월, 가족과 함께 맛있는 간식을 만들면서 가족사랑을 실천할 강남구 거주 및 생활권 가족들을 모집합니다! ★ 신청링크 : https://forms.gle/fqWn2ahLtEo47be9A ★ 문의. 070-7458-2243 가족교육팀",
    "office": "강남구 가족센터 가족교육팀",
    "apply_url": "https://forms.gle/fqWn2ahLtEo47be9A"
+  },
+  {
+   "id": "hc-1076706",
+   "title": "2026년 의원급 의료기관(의원,치과의원,한의원) 감염관리 실태조사 실시 안내",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-27",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076706/view.do?pgno=2",
+   "summary": "* 질병관리청에서 '2026 년 의원급 의료기관 ( 의원 , 치과의원 , 한의원 ) 감염관리 실태조사 ' 를 다음과 같이 실시할 예정이오니 참고하시기 바랍니다 . □ 목적 ○ 의원급 의료기관의 감염관리 현황 및 장애요인을 파악하여 의료관련감염 예방 · 관리와 감염관리…",
+   "office": "강남구 보건소"
   },
   {
    "id": "fam-p-1482",
@@ -2219,6 +2208,28 @@
    "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1480/view.do?mid=gngfamily_program&pgno=3",
    "summary": "https://forms.gle/qsZLaaxEiBHzfg1a6",
    "office": "강남구 가족센터 공동육아나눔터 개포점"
+  },
+  {
+   "id": "hc-1076702",
+   "title": "AI활용 불법 마약류 근절·예방 홍보 콘텐츠 공모전 수상작: 카드뉴스 (2)",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-22",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076702/view.do?pgno=2",
+   "summary": "🥈 우수상 「 한 알의 호기심 , 평생의 후회 」 ( 김 ○ 영 ) \" 시험 기간인데 딱 한 번만 … ?\" 그 한 알이 어디까지 이어질지 따라가 봅니다 . ADHD 치료제와 다이어트약 오남용 , 온라인 불법 거래까지 가벼운 호기심이 중독과 건강 악화로 번지는 과정을…",
+   "office": "강남구 보건소"
+  },
+  {
+   "id": "hc-1076701",
+   "title": "AI활용 불법 마약류 근절·예방 홍보 콘텐츠 공모전 수상작: 카드뉴스",
+   "source": "강남구 보건소",
+   "subSource": "보건소 공지",
+   "category": "육아·보건",
+   "publishedAt": "2026-10-22",
+   "url": "https://health.gangnam.go.kr/web/community/notice/1076701/view.do?pgno=2",
+   "summary": "🏆 최우수상 「 나의 미래를 위해 , 불법 마약은 수취 거부합시다 ! 」 ( 최 ○ 희 ) 잠깐의 호기심으로 인터넷 · 텔레그램에서 정체불명의 약물을 구입한다고 ? 그 제품 , 불법 마약일 수도 있습니다 . 정답은 하나 , 나에게 오는 불법 마약은 ' 수취 거부 '!…",
+   "office": "강남구 보건소"
   },
   {
    "id": "gne-1070966",
@@ -2430,17 +2441,6 @@
    "publishedAt": "2026-10-12",
    "url": "https://www.gangnam.go.kr/board/B_000045/1070964/view.do?mid=ID05_040103&pgno=1&lists=30",
    "office": "강남구청 장애인복지과"
-  },
-  {
-   "id": "gp3-1109746",
-   "title": "11월 주민 자전거 교실 수강생 모집",
-   "source": "개포동 주민센터",
-   "subSource": "개포3동",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-10-08",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1109746/view.do?office=3220272&mid=MC211301&pgno=2",
-   "summary": "",
-   "office": "개포3동 주민센터"
   },
   {
    "id": "gncare-5D5006DD2869032BE063A6022162F3B5",
@@ -3023,7 +3023,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000591&bnefType=all&svcId=322000000103",
    "summary": "소비자에게 할인 및 소득공제 혜택, 가맹점에 수수료 절감 혜택 등 제공",
@@ -3068,7 +3068,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005237&bnefType=all&svcId=322000000118",
    "summary": "기초생활보장수급자 및 차상위계층 가구에 명절위문금 지원",
@@ -3113,7 +3113,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 임신·출산",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001448&bnefType=all&svcId=322000000107",
    "summary": "산모신생아 건강관리 바우처 이용이 끝난 출산가정에 본인부담금 지원",
@@ -3160,7 +3160,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 임신·출산",
    "category": "육아·보건",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003224&bnefType=all&svcId=322000000109",
    "summary": "출산양육지원금을 자녀순위에 따라 지원",
@@ -3208,7 +3208,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 생활안정",
    "category": "육아·보건",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005213&bnefType=all&svcId=322000000116",
    "summary": "아동양육시설 입소아동을 위해 명절 위문금 지급",
@@ -3253,7 +3253,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 임신·출산",
    "category": "육아·보건",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001751&bnefType=all&svcId=322000000108",
    "summary": "난임부부 중 남성에게 검진 비용 지원",
@@ -3298,7 +3298,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004822&bnefType=all&svcId=322000000114",
    "summary": "강남구 보훈예우수당, 참전유공자 배우자 복지수당, 사망위로금, 장례서비스 등 지원",
@@ -3344,7 +3344,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004378&bnefType=all&svcId=322000000112",
    "summary": "아동,청소년, 노인, 장애인 등에게 구강보건서비스 지원",
@@ -3389,7 +3389,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 보육·교육",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004460&bnefType=all&svcId=322000000113",
    "summary": "입양 및 가정위탁아동을 위해 양육수당, 의료비, 위문비 등을 지원",
@@ -3435,7 +3435,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001447&bnefType=all&svcId=322000000106",
    "summary": "취약계층을 대상으로 ICT 스마트기기를 통한 돌봄서비스 제공",
@@ -3480,7 +3480,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 임신·출산",
    "category": "육아·보건",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005801&bnefType=all&svcId=322000000120",
    "summary": "출산한 장애인가정에 출산지원금 지급",
@@ -3526,7 +3526,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004825&bnefType=all&svcId=322000000115",
    "summary": "저소득 노인가구에 건강보험료 지원",
@@ -3571,7 +3571,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128746&bnefType=all&svcId=322000000123",
    "summary": "재난이나 그밖의 각종 사고로 피해가 발생한 경우 그 피해를 보상",
@@ -3615,7 +3615,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000431&bnefType=all&svcId=322000000102",
    "summary": "저소득 장애인에게 무료급식 제공",
@@ -3660,7 +3660,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005238&bnefType=all&svcId=322000000119",
    "summary": "전동보조기기를 사용하는 장애인에게 휠체어 수리비 지원",
@@ -3705,7 +3705,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 보건·의료",
    "category": "육아·보건",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153337&bnefType=all&svcId=322000000124",
    "summary": "영유아 건강 관리를 위한 발달 정밀검사비 지원",
@@ -3751,7 +3751,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 보육·교육",
    "category": "육아·보건",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163816&bnefType=all&svcId=322000000125",
    "summary": "휴직기간당 월 30만원, 최대 1년 1개월 미만 기간은 일할계산(1일 지급액=1만원 기준)",
@@ -3799,7 +3799,7 @@
    "source": "보조금24",
    "subSource": "강남구 · 임신·출산",
    "category": "혜택·지원",
-   "publishedAt": "2026-12-31",
+   "publishedAt": "2027-01-01",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2186919&bnefType=all&svcId=322000000127",
    "summary": "출산가정 모유수유 지원을 위한 유축기 대여사업",
