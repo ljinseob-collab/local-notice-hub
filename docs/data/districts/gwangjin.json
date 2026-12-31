@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "gwangjin",
  "name": "광진구",
  "code": "11215",
@@ -24,15 +24,15 @@
  },
  "latest": {
   "광진구청": "2027-01-03",
-  "광진구 보건소": "2026-12-30",
+  "광진구 보건소": "2026-12-31",
   "광진구육아종합지원센터": "2026-09-14",
   "보조금24": "2026-12-31"
  },
  "categoryCounts": {
   "공지": 8,
-  "행사·이벤트": 11,
-  "혜택·지원": 75,
-  "육아·보건": 25
+  "행사·이벤트": 10,
+  "혜택·지원": 74,
+  "육아·보건": 27
  },
  "windowDays": 180,
  "agencies": [
@@ -107,6 +107,39 @@
    "summary": "",
    "office": "광진구청",
    "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-gwangjin-hc-6640009",
+   "title": "2월 행복한 출산준비 교실(예비 엄마를 위한 출산, 육아 교육)",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6640009&menuNo=300240&pSiteId=health&pageIndex=1",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-gu-6640009",
+   "title": "2월 행복한 출산준비 교실(예비 엄마를 위한 출산, 육아 교육)",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6640009&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-gu-6640008",
+   "title": "지역일자리 공시제 민선 9기 광진구 일자리대책 종합계획(2027~2030)",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6640008&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "공지"
   },
   {
    "id": "sl-gwangjin-hc-6639962",
@@ -202,7 +235,7 @@
    "source": "광진구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-23",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639741&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639741&menuNo=200190&pSiteId=portal&pageIndex=2",
    "summary": "",
    "office": "광진구청",
    "category": "행사·이벤트"
@@ -213,7 +246,7 @@
    "source": "광진구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-23",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639732&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639732&menuNo=200190&pSiteId=portal&pageIndex=2",
    "summary": "",
    "office": "광진구청",
    "category": "공지"
@@ -296,17 +329,6 @@
    "category": "혜택·지원"
   },
   {
-   "id": "sl-gwangjin-gu-6639573",
-   "title": "주간행사예정표(2026. 12. 21. ~ 12. 27.)",
-   "source": "광진구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639573&menuNo=200190&pSiteId=portal&pageIndex=2",
-   "summary": "",
-   "office": "광진구청",
-   "category": "행사·이벤트"
-  },
-  {
    "id": "sl-gwangjin-gu-6639593",
    "title": "「광진&세종사이버대 AI스마트 라이프아카데미」 강좌 오픈",
    "source": "광진구청",
@@ -316,17 +338,6 @@
    "summary": "",
    "office": "광진구청",
    "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-gwangjin-gu-6639571",
-   "title": "매장유산 출토유물 공고 알림(해남 전라우수영 정비사업부지 내 유적)",
-   "source": "광진구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639571&menuNo=200190&pSiteId=portal&pageIndex=2",
-   "summary": "",
-   "office": "광진구청",
-   "category": "공지"
   },
   {
    "id": "sl-gwangjin-hc-6637985",
@@ -422,7 +433,7 @@
    "source": "광진구 보건소",
    "subSource": "보건소소식",
    "publishedAt": "2026-10-29",
-   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6632450&menuNo=300240&pSiteId=health&pageIndex=1",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6632450&menuNo=300240&pSiteId=health&pageIndex=2",
    "summary": "",
    "office": "광진구 보건소",
    "category": "육아·보건"
@@ -514,17 +525,6 @@
    "summary": "",
    "office": "광진구 보건소",
    "category": "육아·보건"
-  },
-  {
-   "id": "sl-gwangjin-hc-6626640",
-   "title": "2026년 서울형 「어르신 방문진료 본인부담금 지원사업(의과, 한의)」 참여 의료기관 선정결과 발표",
-   "source": "광진구 보건소",
-   "subSource": "보건소소식",
-   "publishedAt": "2026-09-30",
-   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6626640&menuNo=300240&pSiteId=health&pageIndex=2",
-   "summary": "",
-   "office": "광진구 보건소",
-   "category": "혜택·지원"
   },
   {
    "id": "sl-gwangjin-hc-6626297",

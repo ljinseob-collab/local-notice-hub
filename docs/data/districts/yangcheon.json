@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "yangcheon",
  "name": "양천구",
  "code": "11470",
@@ -31,12 +31,12 @@
   "양천구 보건소": "2027-01-05",
   "양천구 주민센터": "2026-12-24",
   "양천구육아종합지원센터": "2026-12-30",
-  "양천도서관": "2026-12-30",
+  "양천도서관": "2026-12-31",
   "보조금24": "2026-12-31"
  },
  "categoryCounts": {
-  "공지": 89,
-  "행사·이벤트": 24,
+  "공지": 90,
+  "행사·이벤트": 23,
   "혜택·지원": 62,
   "육아·보건": 104
  },
@@ -115,6 +115,18 @@
    "office": "양천구 보건소",
    "agencyId": "yangcheon-health-center",
    "period": "2027-01-28"
+  },
+  {
+   "id": "lib-yclib-1763881",
+   "title": "[공지] 2027년 희망도서 서비스 재개 안내",
+   "source": "양천도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-31",
+   "url": "https://yclib.sen.go.kr/yclib/board/view.do?board_idx=1763881&manage_idx=843&menu_idx=25",
+   "summary": "2026년 희망도서 서비스를 재개하오니, 이용에 참고해주시기 바랍니다. \"희망도서 서비스\"는 도서관이 소장하고 있지 않은 도서를 신청받아 신청자에게 우선 대출하여 드리는 서비스입니다. - 신청일: 1월 ~ 예산소진시기 (11월 중순쯤) ** 1월 신청분의 경우, 비치…",
+   "office": "양천도서관",
+   "apply_method": "양천도서관 홈페이지 > 자료검색 > '희망도서 신청'"
   },
   {
    "id": "seoulapi-ycchldcrnotice-25446",
@@ -875,17 +887,6 @@
    "office": "양천구청 교육과",
    "agencyId": "yangcheon-gu-office",
    "rank": 380
-  },
-  {
-   "id": "lib-yclib-1761374",
-   "title": "[공지] 양천도서관 챗봇 이벤트 안내",
-   "source": "양천도서관",
-   "subSource": "공지사항",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-11-27",
-   "url": "https://yclib.sen.go.kr/yclib/board/view.do?board_idx=1761374&manage_idx=843&menu_idx=25",
-   "summary": "카카오톡 채널 바로가기",
-   "office": "양천도서관"
   },
   {
    "id": "seoulapi-ycnotice-316476",

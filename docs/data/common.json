@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "common",
  "total": 237,
  "sources": [
@@ -85,6 +85,28 @@
  ],
  "notices": [
   {
+   "id": "seoul-582701",
+   "title": "지방보조금으로 취득한 중요재산 취득 및 변동현황(2026. 12월 기준)",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-31",
+   "url": "https://news.seoul.go.kr/gov/archives/582701",
+   "summary": "지방보조금으로 취득한 중요재산의 변동현황(2026.12월 기준)",
+   "office": "서울시 재정기획관 재정담당관"
+  },
+  {
+   "id": "seoul-582697",
+   "title": "2027년 서울형 품셈 2.0",
+   "source": "서울시",
+   "subSource": "행정",
+   "category": "공지",
+   "publishedAt": "2026-12-31",
+   "url": "https://news.seoul.go.kr/gov/archives/582697",
+   "summary": "2027년 서울형 품셈 2.0",
+   "office": "서울시 재무국 계약심사과"
+  },
+  {
    "id": "seoul-582680",
    "title": "내 일상에 닿는 서울의 변화 67가지, 「2027 달라지는 서울생활」",
    "source": "서울시",
@@ -96,6 +118,17 @@
    "office": "서울시 정책기획관 기획담당관"
   },
   {
+   "id": "seoul-544912",
+   "title": "휴먼타운 2.0 특별건축구역(구로구 개봉동) 관련 서류",
+   "source": "서울시",
+   "subSource": "주택",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-31",
+   "url": "https://news.seoul.go.kr/citybuild/archives/544912",
+   "summary": "구로구 개봉동 288-7번지 일대는 주거환경 개선을 위한 휴먼타운 2.0 특별건축구역입니다. 조경·용적률·대지 안의 공지 등에 조건부 특례가 적용되는 구역입니다. 특례 적용을 위해서는 계획서와 디자인가이드라인을 참고한 건축위원회 심의가 필요합니다.",
+   "office": "서울시 건축기획관 모아주택과"
+  },
+  {
    "id": "umppa-63D8907B77412933E063A6022162DA9B",
    "title": "2027년 「자녀출산 무주택가구 주거비 지원사업」 상반기 모집공고",
    "source": "탄생육아 몽땅정보통",
@@ -103,7 +136,6 @@
    "category": "혜택·지원",
    "publishedAt": "2026-12-30",
    "url": "https://umppa.seoul.go.kr/hmpg/info/noti/bordContDetail.do?bbs_no=1&pst_no=63D8907B77412933E063A6022162DA9B",
-   "summary": "",
    "office": "서울시 탄생육아 몽땅정보통"
   },
   {
@@ -519,41 +551,6 @@
    "url": "https://news.seoul.go.kr/gov/archives/582623",
    "summary": "서울특별시 후원기관 명칭 사용승인 업무지침",
    "office": "서울시 행정국 시민협력과"
-  },
-  {
-   "id": "seoul-544804",
-   "title": "서울시 및 자치구 도시계획 관련 주요 열람공고 및 결정고시(12월 3주)",
-   "source": "서울시",
-   "subSource": "주택",
-   "category": "공지",
-   "publishedAt": "2026-12-22",
-   "url": "https://news.seoul.go.kr/citybuild/archives/544804",
-   "summary": "서울시 및 자치구 도시계획 관련 주요 열람공고 및 결정고시(12월 3주)",
-   "office": "서울시 도시공간본부 도시계획상임기획과"
-  },
-  {
-   "id": "seoul-544776",
-   "title": "서울오르락 3단계 대상지 시민 공모(우리동네 급경사 계단을 찾아주세요!)",
-   "source": "서울시",
-   "subSource": "주택",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-21",
-   "url": "https://news.seoul.go.kr/citybuild/archives/544776",
-   "summary": "서울시는 고지대 급경사 계단과 보행로로 인한 시민들의 이동 불편을 해소하기 위해 「서울오르락 3단계 대상지 시민공모」를 실시합니다.",
-   "office": "서울시 균형발전기획관 균형발전정책과",
-   "apply_method": "「내 손안에 서울」 공모전 이벤트 페이지에서 QR신청",
-   "target": "서울시 거주자 및 생활권자 누구나"
-  },
-  {
-   "id": "seoul-544756",
-   "title": "휴먼타운 2.0 특별건축구역(강서구 화곡2동) 관련 서류",
-   "source": "서울시",
-   "subSource": "주택",
-   "category": "혜택·지원",
-   "publishedAt": "2026-12-21",
-   "url": "https://news.seoul.go.kr/citybuild/archives/544756",
-   "summary": "강서구 화곡2동 167-10번지 일대는 개별 필지 정비를 위한 휴먼타운 2.0 특별건축구역입니다. 조경·건폐율·용적률·대지 안의 공지는 조건부 완화 대상입니다. 특례 적용을 위해서는 계획서와 디자인 가이드라인을 참고한 건축위원회 심의 신청이 필요합니다.",
-   "office": "서울시 건축기획관 모아주택과"
   },
   {
    "id": "umppa-6215F4F97C8723F0E063A60221627762",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "jongno",
  "name": "종로구",
  "code": "11110",
@@ -30,9 +30,9 @@
  },
  "latest": {
   "종로구청": "2026-12-30",
-  "종로구 보건소": "2026-12-28",
+  "종로구 보건소": "2026-12-31",
   "종로구육아종합지원센터": "2026-12-01",
-  "어린이도서관": "2026-12-29",
+  "어린이도서관": "2026-12-31",
   "정독도서관": "2026-12-30",
   "종로도서관": "2026-12-29",
   "보조금24": "2026-12-31"
@@ -104,6 +104,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-jongno-hc-4817",
+   "title": "2027년 공공심야약국 변경 운영 안내",
+   "source": "종로구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4817",
+   "summary": "",
+   "office": "종로구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "lib-childlib-1763850",
+   "title": "2027년 희망도서 신청 개시 안내",
+   "source": "어린이도서관",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-31",
+   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1763850&manage_idx=893&menu_idx=25",
+   "summary": "2027년 희망도서 신청을 2027. 1. 4.(월)부터 개시합니다. 이용자 여러분의 많은 관심 바랍니다.",
+   "office": "어린이도서관 정보자료과"
+  },
   {
    "id": "sl-jongno-gu-255983",
    "title": "2027년 겨울방학 대학생 행정체험단 1차 선발 결과 안내",
@@ -555,17 +577,6 @@
    "office": "어린이도서관"
   },
   {
-   "id": "lib-childlib-1761438",
-   "title": "🏅어린이도서관 100일 챌린지 완주자 메달 및 인증서 배부 안내",
-   "source": "어린이도서관",
-   "subSource": "공지사항",
-   "category": "공지",
-   "publishedAt": "2026-11-29",
-   "url": "https://childlib.sen.go.kr/childlib/board/view.do?board_idx=1761438&manage_idx=893&menu_idx=25",
-   "summary": "「서울 온 가족 북웨이브 100일 챌린지」 완주 메달 및 인증서 수령 안내 100일 동안 차곡차곡 독서 기록을 쌓아 온 어린이와 가족 여러분, 완주를 축하드립니다! 기다려 주신 완주자 여러분께 감사드리며, 완주 메달🏅과 인증서📜 수령 방법을 안내드립니다. 수령 대상…",
-   "office": "어린이도서관"
-  },
-  {
    "id": "sl-jongno-hc-4811",
    "title": "2026년 11월 식품접객업소 민관합동 교차점검(야간) 사전예고",
    "source": "종로구 보건소",
@@ -820,17 +831,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-07-14",
    "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4787",
-   "summary": "",
-   "office": "종로구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-jongno-hc-4786",
-   "title": "2026년 아동학대 신고의무자 교육 안내(응급구조사)",
-   "source": "종로구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-07-14",
-   "url": "https://jongno.go.kr/health/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000548&menuNo=401376&menuId=401376&nttId=4786",
    "summary": "",
    "office": "종로구 보건소",
    "category": "육아·보건"

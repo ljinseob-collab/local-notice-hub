@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "gangbuk",
  "name": "강북구",
  "code": "11305",
- "total": 61,
+ "total": 51,
  "sources": [
   "강북구청",
   "강북구 보건소",
@@ -17,19 +17,19 @@
  ],
  "counts": {
   "강북구청": 20,
-  "강북구 보건소": 20,
+  "강북구 보건소": 10,
   "보조금24": 21
  },
  "latest": {
-  "강북구청": "2026-12-30",
+  "강북구청": "2026-12-31",
   "강북구 보건소": "2026-12-30",
   "보조금24": "2026-12-31"
  },
  "categoryCounts": {
-  "공지": 17,
+  "공지": 15,
   "행사·이벤트": 3,
-  "혜택·지원": 21,
-  "육아·보건": 20
+  "혜택·지원": 22,
+  "육아·보건": 11
  },
  "windowDays": 180,
  "agencies": [
@@ -95,6 +95,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-gangbuk-gu-188284",
+   "title": "2027년 강북사랑상품권 페이백률 조정 안내",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188284",
+   "summary": "",
+   "office": "강북구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-gangbuk-gu-188279",
+   "title": "2027년 아동청소년 배움디자인사업 참여자 추가모집",
+   "source": "강북구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=188279",
+   "summary": "",
+   "office": "강북구청",
+   "category": "혜택·지원"
+  },
   {
    "id": "sl-gangbuk-hc-188242",
    "title": "2027년 새해 강북구민 건강 응원, 대사증후군 검진 이벤트",
@@ -338,17 +360,6 @@
    "category": "공지"
   },
   {
-   "id": "sl-gangbuk-hc-187989",
-   "title": "일반임기제공무원(진료의사) 경력경쟁임용시험 서류전형 합격자 발표 및 면접시험 일정 안내 공고",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187989",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "육아·보건"
-  },
-  {
    "id": "sl-gangbuk-hc-187985",
    "title": "2027년 미숙아 호흡기세포융합바이러스(RSV) 예방접종비 지원",
    "source": "강북구 보건소",
@@ -371,28 +382,6 @@
    "category": "공지"
   },
   {
-   "id": "sl-gangbuk-hc-187955",
-   "title": "강북구보건소 방역취약지역 소독 관리 기간제근로자 채용 최종합격자 공고",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187955",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangbuk-hc-187927",
-   "title": "수유보건지소 기간제근로자(청사관리) 채용 최종합격자 공고",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-18",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187927",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "육아·보건"
-  },
-  {
    "id": "sl-gangbuk-gu-187940",
    "title": "강북구 소식지 명예기자 모집 결과 안내",
    "source": "강북구청",
@@ -413,105 +402,6 @@
    "summary": "",
    "office": "강북구청",
    "category": "공지"
-  },
-  {
-   "id": "sl-gangbuk-hc-187875",
-   "title": "2027년 대상포진 예방접종 지원 안내",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187875",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangbuk-hc-187868",
-   "title": "강북구보건소 모자보건사업 기간제근로자(간호사) 채용 공고",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187868",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangbuk-hc-187857",
-   "title": "서울특별시 강북구 시간선택제임기제공무원(응급의료관리, 지역재난의료지원센터 운영) 경력경쟁임용시험 공고",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187857",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangbuk-hc-187856",
-   "title": "시간선택제임기제공무원 라급(자살예방사업 전담요원) 경력경쟁임용시험 서류전형 합격자 발표 및 면접시험 일정안내 공고",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187856",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "공지"
-  },
-  {
-   "id": "sl-gangbuk-gu-187880",
-   "title": "2027년도 강북구 소식지 제작 및 발행 용역 제안서 평가결과 공개",
-   "source": "강북구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187880",
-   "summary": "",
-   "office": "강북구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-gangbuk-gu-187870",
-   "title": "2027년도 정보통신시설 및 정보보안시스템 통합유지관리 용역 제안서평가위원회 평가결과 공개",
-   "source": "강북구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.gangbuk.go.kr/portal/bbs/B0000145/view.do?menuNo=200081&nttId=187870",
-   "summary": "",
-   "office": "강북구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-gangbuk-hc-187761",
-   "title": "자살예방사업 시간선택제임기제공무원(라급) 최종합격자 발표(26.11.26. 면접건)",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-14",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187761",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangbuk-hc-187758",
-   "title": "강북구보건소 시간선택제임기제공무원(운동사) 경력경쟁임용시험 공고",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-14",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187758",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-gangbuk-hc-187755",
-   "title": "강북구 보건소 기간제근로자(청사관리, 구내식당) 최종합격자 공고",
-   "source": "강북구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-14",
-   "url": "https://www.gangbuk.go.kr/health/bbs/B0000208/view.do?menuNo=400125&nttId=187755",
-   "summary": "",
-   "office": "강북구 보건소",
-   "category": "육아·보건"
   },
   {
    "id": "sl-gangbuk-hc-185041",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "gangseo",
  "name": "강서구",
  "code": "11500",
@@ -25,16 +25,16 @@
   "보조금24": 34
  },
  "latest": {
-  "강서구청": "2026-12-30",
+  "강서구청": "2026-12-31",
   "강서구 보건소": "2026-12-30",
   "가양도서관": "2026-12-30",
   "강서도서관": "2026-12-30",
   "보조금24": "2026-12-31"
  },
  "categoryCounts": {
-  "공지": 24,
+  "공지": 25,
   "행사·이벤트": 8,
-  "혜택·지원": 40,
+  "혜택·지원": 39,
   "육아·보건": 22
  },
  "windowDays": 180,
@@ -101,6 +101,17 @@
  ],
  "notices": [
   {
+   "id": "sl-gangseo-gu-327172",
+   "title": "[지역일자리 공시제] 강서구 민선9기 일자리대책 종합계획(2027~2030) 공시",
+   "source": "강서구청",
+   "subSource": "공지·새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gangseo.seoul.kr/gs040101/327172?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "summary": "",
+   "office": "강서구청",
+   "category": "공지"
+  },
+  {
    "id": "sl-gangseo-hc-327157",
    "title": "강서구 공공심야약국 안내",
    "source": "강서구 보건소",
@@ -163,7 +174,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-12-30",
    "url": "https://gylib.sen.go.kr/gylib/board/view.do?board_idx=1763761&manage_idx=2438&menu_idx=23",
-   "summary": "",
    "office": "가양도서관"
   },
   {
@@ -281,7 +291,7 @@
    "source": "강서구청",
    "subSource": "공지·새소식",
    "publishedAt": "2026-12-16",
-   "url": "https://www.gangseo.seoul.kr/gs040101/326744?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "url": "https://www.gangseo.seoul.kr/gs040101/326744?srchCtgry=&srchStdg=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
    "summary": "",
    "office": "강서구청",
    "category": "공지"
@@ -480,17 +490,6 @@
    "subSource": "공지·새소식",
    "publishedAt": "2026-12-03",
    "url": "https://www.gangseo.seoul.kr/gs040101/326369?srchCtgry=&srchStdg=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-   "summary": "",
-   "office": "강서구청",
-   "category": "혜택·지원"
-  },
-  {
-   "id": "sl-gangseo-gu-326363",
-   "title": "제4회 전국동시조합장선거 공정선거지원단 모집 안내문 게시",
-   "source": "강서구청",
-   "subSource": "공지·새소식",
-   "publishedAt": "2026-12-03",
-   "url": "https://www.gangseo.seoul.kr/gs040101/326363?srchCtgry=&srchStdg=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
    "summary": "",
    "office": "강서구청",
    "category": "혜택·지원"

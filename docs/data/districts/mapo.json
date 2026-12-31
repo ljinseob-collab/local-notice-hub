@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "mapo",
  "name": "마포구",
  "code": "11440",
@@ -25,15 +25,15 @@
   "보조금24": 32
  },
  "latest": {
-  "마포구청": "2026-12-30",
+  "마포구청": "2026-12-31",
   "마포구 보건소": "2026-12-30",
   "마포아현분관": "2026-12-23",
   "마포평생학습관": "2026-12-30",
   "보조금24": "2026-12-31"
  },
  "categoryCounts": {
-  "공지": 34,
-  "행사·이벤트": 14,
+  "공지": 33,
+  "행사·이벤트": 15,
   "혜택·지원": 32,
   "육아·보건": 12
  },
@@ -101,6 +101,17 @@
  ],
  "notices": [
   {
+   "id": "sl-mapo-gu-280017",
+   "title": "2027년 신년 해맞이축제 취소 및 안전관리 안내",
+   "source": "마포구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/280017?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "summary": "",
+   "office": "마포구청",
+   "category": "행사·이벤트"
+  },
+  {
    "id": "sl-mapo-hc-8371",
    "title": "국민건강증진법 위반과태료 독촉고지서 반송분 공시송달 공고",
    "source": "마포구 보건소",
@@ -163,7 +174,6 @@
    "category": "행사·이벤트",
    "publishedAt": "2026-12-30",
    "url": "https://mpllc.sen.go.kr/mpllc/board/view.do?board_idx=1763838&manage_idx=699&menu_idx=25",
-   "summary": "",
    "office": "마포평생학습관 평생학습과"
   },
   {
@@ -405,7 +415,7 @@
    "source": "마포구청",
    "subSource": "공지사항",
    "publishedAt": "2026-12-18",
-   "url": "https://www.mapo.go.kr/site/main/board/notice/279901?cp=1&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+   "url": "https://www.mapo.go.kr/site/main/board/notice/279901?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
    "summary": "",
    "office": "마포구청",
    "category": "행사·이벤트"
@@ -662,17 +672,6 @@
    "url": "https://mpllc.sen.go.kr/mpllc/board/view.do?board_idx=1762095&manage_idx=699&menu_idx=25",
    "summary": "11월 문헌정보실 독서왕 및 스마트도서관 다독자로 선정되신 분들께 진심으로 축하의 말씀을 전합니다. 선정자 경품(모바일 상품권)은 12월 둘째 주 중으로 문자 발송 예정입니다. 책을 사랑하는 마음으로 우리 학습관을 꾸준히 이용해 주신 모든 분께 감사드리며, 앞으로도…",
    "office": "마포평생학습관 문헌정보실"
-  },
-  {
-   "id": "sl-mapo-gu-279531",
-   "title": "마포중앙도서관 내 근린생활시설 입찰 결과(2차) 알림 및 공고문(3차)",
-   "source": "마포구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-03",
-   "url": "https://www.mapo.go.kr/site/main/board/notice/279531?cp=2&sortOrder=BA_REGDATE&sortDirection=DESC&listType=list&bcId=notice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
-   "summary": "",
-   "office": "마포구청",
-   "category": "공지"
   },
   {
    "id": "lib-mpllc-1761953",

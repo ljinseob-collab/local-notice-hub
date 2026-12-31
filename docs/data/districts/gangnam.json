@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "gangnam",
  "name": "강남구",
  "code": "11680",
@@ -41,8 +41,8 @@
   "보조금24": "2026-12-31"
  },
  "categoryCounts": {
-  "공지": 73,
-  "행사·이벤트": 53,
+  "공지": 74,
+  "행사·이벤트": 52,
   "혜택·지원": 60,
   "육아·보건": 77
  },
@@ -235,6 +235,17 @@
  ],
  "notices": [
   {
+   "id": "gp3-1110883",
+   "title": "「서울특별시 강남구 기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본 조례」 일부개정안 입법예고",
+   "source": "개포동 주민센터",
+   "subSource": "개포3동",
+   "category": "공지",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110883/view.do?office=3220272&mid=MC211301&pgno=1",
+   "summary": "",
+   "office": "개포3동 주민센터"
+  },
+  {
    "id": "gp3-1110866",
    "title": "「서울특별시 강남구 주차장 설치 및 관리 조례」 일부개정안 입법예고",
    "source": "개포동 주민센터",
@@ -346,17 +357,6 @@
    "summary": "의료용 마약류의 오남용을 예방하고 환자의 안전한 의약품 사용을 지원하기 위해 「의료법」 제18조의2에 따라 2026. 12. 24.(목)부터 「마약류 의약품 DUR 확인 의무화 제도」가 시행되었습니다. 관내 의료기관의 의사·치과의사께서는 마약 또는 향정신성의약품을…",
    "office": "강남구 보건소",
    "target": "의약품: 마약 및 향정신성의약품 (경구제, 주사제, 패취제 등 모든 제형)"
-  },
-  {
-   "id": "gp3-1110860",
-   "title": "2027 강남구 해맞이 축제",
-   "source": "개포동 주민센터",
-   "subSource": "개포3동",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-12-28",
-   "url": "https://www.gangnam.go.kr/center/board/B_000282/1110860/view.do?office=3220272&mid=MC211301&pgno=1",
-   "summary": "",
-   "office": "개포3동 주민센터"
   },
   {
    "id": "gp3-1110859",
@@ -2089,7 +2089,7 @@
    "subSource": "공지사항",
    "category": "혜택·지원",
    "publishedAt": "2026-11-06",
-   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3306/view.do?mid=gngfamily_notice&pgno=2",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3306/view.do?mid=gngfamily_notice&pgno=1",
    "summary": "<강남구가족센터 제2회 우수 후기 공모> 2026년 강남구가족센터와 함께였다면 누구나 가능합니다! 강남구가족센터와 함께한 추억을 나눠주세요:)",
    "office": "강남구 가족센터"
   },
@@ -2561,7 +2561,7 @@
    "subSource": "공지사항",
    "category": "공지",
    "publishedAt": "2026-09-21",
-   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3301/view.do?mid=gngfamily_notice&pgno=1",
+   "url": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_notice/3301/view.do?mid=gngfamily_notice&pgno=2",
    "summary": "강남구가족센터 놀이치료사(비상근) 채용 최종 합격자 발표 강남구가족센터 놀이치료사(비상근) 채용에 관심을 가져주시고, 참여해 주신 모든 분들께 진심으로 감사드리며 아래와 같이 최종합격자를 발표합니다. [채용결과] 최종합격자명 (휴대전화 뒷번호) 유*서 (4109)",
    "office": "강남구 가족센터"
   },

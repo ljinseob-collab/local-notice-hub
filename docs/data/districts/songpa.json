@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "songpa",
  "name": "송파구",
  "code": "11710",
@@ -23,8 +23,8 @@
   "보조금24": 18
  },
  "latest": {
-  "송파구청": "2026-12-30",
-  "송파구 보건소": "2026-12-24",
+  "송파구청": "2026-12-31",
+  "송파구 보건소": "2026-12-31",
   "송파도서관": "2026-12-30",
   "보조금24": "2026-12-31"
  },
@@ -98,6 +98,28 @@
  ],
  "notices": [
   {
+   "id": "sl-songpa-hc-19281407",
+   "title": "골밀도 검사 한시적 운영 미실시 안내",
+   "source": "송파구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19281407&&pageUnit=10&key=4713&pageIndex=1",
+   "summary": "",
+   "office": "송파구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-songpa-gu-19281403",
+   "title": "2027 롯데월드타워 더 카운트다운 관련 버스 임시우회 알림",
+   "source": "송파구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281403&&pageUnit=10&key=2775&pageIndex=1",
+   "summary": "",
+   "office": "송파구청",
+   "category": "공지"
+  },
+  {
    "id": "sl-songpa-gu-19281377",
    "title": "[상시접수] 송파구 주거안전취약계층 안심물품 지원 사업 신청 안내",
    "source": "송파구청",
@@ -127,7 +149,6 @@
    "category": "공지",
    "publishedAt": "2026-12-30",
    "url": "https://splib.sen.go.kr/splib/board/view.do?board_idx=1763773&manage_idx=800&menu_idx=25",
-   "summary": "",
    "office": "송파도서관"
   },
   {
@@ -234,7 +255,7 @@
    "source": "송파구청",
    "subSource": "공지사항",
    "publishedAt": "2026-12-16",
-   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281146&&pageUnit=10&key=2775&pageIndex=1",
+   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281146&&pageUnit=10&key=2775&pageIndex=2",
    "summary": "",
    "office": "송파구청",
    "category": "공지"
@@ -406,17 +427,6 @@
    "category": "육아·보건"
   },
   {
-   "id": "sl-songpa-gu-19280705",
-   "title": "초미세먼지 주의보 발령 알림(2026. 11. 27.(금) 20시)",
-   "source": "송파구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-11-27",
-   "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280705&&pageUnit=10&key=2775&pageIndex=2",
-   "summary": "",
-   "office": "송파구청",
-   "category": "공지"
-  },
-  {
    "id": "lib-splib-1761302",
    "title": "[개관 32주년 기념] 「송파 책장(冊場)」 현장스케치",
    "source": "송파도서관",
@@ -531,7 +541,7 @@
    "source": "송파구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-10-23",
-   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279852&&pageUnit=10&key=4713&pageIndex=1",
+   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279852&&pageUnit=10&key=4713&pageIndex=2",
    "summary": "",
    "office": "송파구 보건소",
    "category": "육아·보건"
@@ -631,17 +641,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-09-16",
    "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279163&&pageUnit=10&key=4713&pageIndex=2",
-   "summary": "",
-   "office": "송파구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-songpa-hc-19279062",
-   "title": "2026년 취약계층 인플루엔자(독감) 무료 예방접종 안내(장애인, 국가유공자, 의료급여수급자)",
-   "source": "송파구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-09-14",
-   "url": "https://www.songpa.go.kr/ehealth/selectBbsNttView.do?bbsNo=179&nttNo=19279062&&pageUnit=10&key=4713&pageIndex=2",
    "summary": "",
    "office": "송파구 보건소",
    "category": "육아·보건"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "seodaemun",
  "name": "서대문구",
  "code": "11410",
@@ -23,7 +23,7 @@
   "보조금24": 18
  },
  "latest": {
-  "서대문구청": "2026-12-30",
+  "서대문구청": "2026-12-31",
   "서대문구 보건소": "2026-12-30",
   "서대문도서관": "2026-12-30",
   "보조금24": "2026-12-31"
@@ -98,6 +98,28 @@
  ],
  "notices": [
   {
+   "id": "sl-seodaemun-gu-319285",
+   "title": "2027년 서대문구 어린이축구단 입단테스트 최종합격자 공지",
+   "source": "서대문구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=319285",
+   "summary": "",
+   "office": "서대문구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-seodaemun-gu-319278",
+   "title": "2027 서대문 안산 해맞이 행사취소 안내",
+   "source": "서대문구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=319278",
+   "summary": "",
+   "office": "서대문구청",
+   "category": "행사·이벤트"
+  },
+  {
    "id": "sl-seodaemun-hc-13811",
    "title": "2027년 우리가족 체력측정 참여 안내",
    "source": "서대문구 보건소",
@@ -160,7 +182,6 @@
    "category": "공지",
    "publishedAt": "2026-12-30",
    "url": "https://sdmlib.sen.go.kr/sdmlib/board/view.do?board_idx=1763768&manage_idx=749&menu_idx=25",
-   "summary": "",
    "office": "서대문도서관"
   },
   {
@@ -349,28 +370,6 @@
    "summary": "",
    "office": "서대문구청",
    "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-seodaemun-gu-319011",
-   "title": "천연동 어린이 창작놀이공간 1월 프로그램 신청 안내(12/28부터~)",
-   "source": "서대문구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=319011",
-   "summary": "",
-   "office": "서대문구청",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-seodaemun-gu-319003",
-   "title": "마을활력소 (천연옹달샘, 하하호호홍제) 기간제근로자(공간지기) 채용 면접심사 대상자 공고",
-   "source": "서대문구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=319003",
-   "summary": "",
-   "office": "서대문구청",
-   "category": "공지"
   },
   {
    "id": "lib-sdmlib-1763168",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "dongjak",
  "name": "동작구",
  "code": "11590",
@@ -23,16 +23,16 @@
   "보조금24": 51
  },
  "latest": {
-  "동작구청": "2026-12-30",
-  "동작구 보건소": "2026-12-24",
+  "동작구청": "2026-12-31",
+  "동작구 보건소": "2026-12-31",
   "동작도서관": "2026-12-30",
   "보조금24": "2026-12-31"
  },
  "categoryCounts": {
   "공지": 18,
-  "행사·이벤트": 4,
-  "혜택·지원": 49,
-  "육아·보건": 30
+  "행사·이벤트": 6,
+  "혜택·지원": 48,
+  "육아·보건": 29
  },
  "windowDays": 180,
  "agencies": [
@@ -95,6 +95,61 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-dongjak-hc-10759707",
+   "title": "2027년 장애인 재활운동 신규 참여자 모집",
+   "source": "동작구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10759707&siteSe=healthcare&menuNo=300169&pageIndex=1",
+   "summary": "",
+   "office": "동작구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-dongjak-gu-10759711",
+   "title": "2026 겨울방학 동작수학놀이터 프로그램 안내",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759711&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "행사·이벤트"
+  },
+  {
+   "id": "sl-dongjak-gu-10759707",
+   "title": "2027년 장애인 재활운동 신규 참여자 모집",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759707&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-dongjak-gu-10759702",
+   "title": "(지역일자리공시제)민선9기 일자리대책 종합계획",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759702&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "공지"
+  },
+  {
+   "id": "sl-dongjak-gu-10759701",
+   "title": "제28회 사격캠프 개최[2027. 1. 9.(토) 10시, 11시]",
+   "source": "동작구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759701&menuNo=200641&pageIndex=1",
+   "summary": "",
+   "office": "동작구청",
+   "category": "행사·이벤트"
+  },
   {
    "id": "sl-dongjak-gu-10759695",
    "title": "2027년 국내 입양가정 심리정서지원사업 이용자 모집",
@@ -179,7 +234,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-28",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759625&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759625&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "공지"
@@ -190,7 +245,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-28",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759624&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759624&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "공지"
@@ -212,7 +267,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-24",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759589&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759589&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "육아·보건"
@@ -223,7 +278,7 @@
    "source": "동작구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-24",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759587&menuNo=200641&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759587&menuNo=200641&pageIndex=2",
    "summary": "",
    "office": "동작구청",
    "category": "공지"
@@ -316,17 +371,6 @@
    "category": "공지"
   },
   {
-   "id": "sl-dongjak-gu-10759076",
-   "title": "2027년 1월 동작구 AI디지털배움터(오후반) 교육수강생 모집",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-17",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759076&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "혜택·지원"
-  },
-  {
    "id": "lib-djlib-1762861",
    "title": "[12.31.(목)] 동작도서관 운영시간 조정 안내",
    "source": "동작도서관",
@@ -346,39 +390,6 @@
    "summary": "",
    "office": "동작구 보건소",
    "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongjak-gu-10759062",
-   "title": "2026년 구민(국민)제안 심사결과 알림",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759062&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-dongjak-gu-10759058",
-   "title": "음식뿐 아니라 사람 간 전파도 가능! 최근 5년간 유행규모 커지는 <노로바이러스> 예방수칙 준수로 이겨내요!",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759058&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongjak-gu-10759054",
-   "title": "2027년 서울청년정책네트워크 참여자 모집",
-   "source": "동작구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-16",
-   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759054&menuNo=200641&pageIndex=2",
-   "summary": "",
-   "office": "동작구청",
-   "category": "혜택·지원"
   },
   {
    "id": "lib-djlib-1762433",
@@ -528,7 +539,7 @@
    "source": "동작구 보건소",
    "subSource": "공지사항",
    "publishedAt": "2026-11-16",
-   "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10758125&siteSe=healthcare&menuNo=300169&pageIndex=1",
+   "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10758125&siteSe=healthcare&menuNo=300169&pageIndex=2",
    "summary": "",
    "office": "동작구 보건소",
    "category": "육아·보건"
@@ -628,17 +639,6 @@
    "subSource": "공지사항",
    "publishedAt": "2026-10-12",
    "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10757558&siteSe=healthcare&menuNo=300169&pageIndex=2",
-   "summary": "",
-   "office": "동작구 보건소",
-   "category": "육아·보건"
-  },
-  {
-   "id": "sl-dongjak-hc-10757446",
-   "title": "동작구민 건강대학 : 전문의 초빙 건강특강 『뇌종양 의심증상 오해와 진실』",
-   "source": "동작구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-10-02",
-   "url": "https://www.dongjak.go.kr/healthcare/bbs/B0000022/view.do?nttId=10757446&siteSe=healthcare&menuNo=300169&pageIndex=2",
    "summary": "",
    "office": "동작구 보건소",
    "category": "육아·보건"

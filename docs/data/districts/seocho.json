@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:56:10+09:00",
+ "generatedAt": "2026-12-31T11:48:24+09:00",
  "scope": "seocho",
  "name": "서초구",
  "code": "11650",
@@ -21,15 +21,15 @@
   "보조금24": 25
  },
  "latest": {
-  "서초구청": "2026-12-30",
-  "서초구 보건소": "2026-12-30",
+  "서초구청": "2026-12-31",
+  "서초구 보건소": "2026-12-31",
   "보조금24": "2026-12-31"
  },
  "categoryCounts": {
   "공지": 22,
   "행사·이벤트": 2,
-  "혜택·지원": 25,
-  "육아·보건": 16
+  "혜택·지원": 24,
+  "육아·보건": 17
  },
  "windowDays": 180,
  "agencies": [
@@ -96,6 +96,28 @@
   }
  ],
  "notices": [
+  {
+   "id": "sl-seocho-hc-413495",
+   "title": "2027년 방역소독 기간제근로자 채용 최종합격자 공고",
+   "source": "서초구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413495",
+   "summary": "",
+   "office": "서초구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-seocho-gu-413497",
+   "title": "방배2동 통장 임명사항 공고(제1,2,3,4,5,6,18,19,23,24,26통)",
+   "source": "서초구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413497",
+   "summary": "",
+   "office": "서초구청",
+   "category": "공지"
+  },
   {
    "id": "sl-seocho-hc-413481",
    "title": "2027년 건강돌봄센터 기간제근로자 채용 최종합격자 및 예비합격자 공고",
@@ -427,17 +449,6 @@
    "category": "공지"
   },
   {
-   "id": "sl-seocho-gu-413338",
-   "title": "2026년 반포4동 제6회 통장심사위원회 회의록 공개",
-   "source": "서초구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413338",
-   "summary": "",
-   "office": "서초구청",
-   "category": "공지"
-  },
-  {
    "id": "sl-seocho-hc-413305",
    "title": "2027년 심리상담 바우처 사업 기간제근로자 채용 최종합격자 공고",
    "source": "서초구 보건소",
@@ -524,17 +535,6 @@
    "summary": "",
    "office": "서초구 보건소",
    "category": "육아·보건"
-  },
-  {
-   "id": "sl-seocho-hc-413157",
-   "title": "2027년 심리상담 바우처 사업 기간제근로자 서류합격자 및 면접일정 공고",
-   "source": "서초구 보건소",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-09",
-   "url": "https://www.seocho.go.kr/site/sh/ex/bbs/View.do?cbIdx=91&bcIdx=413157",
-   "summary": "",
-   "office": "서초구 보건소",
-   "category": "혜택·지원"
   },
   {
    "id": "gov24-321000000117",
