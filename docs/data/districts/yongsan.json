@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:59:30+09:00",
+ "generatedAt": "2027-01-01T11:50:40+09:00",
  "scope": "yongsan",
  "name": "용산구",
  "code": "11170",
@@ -106,7 +106,6 @@
    "category": "공지",
    "publishedAt": "2026-12-31",
    "url": "https://yslib.sen.go.kr/yslib/board/view.do?board_idx=1763986&manage_idx=997&menu_idx=25",
-   "summary": "",
    "office": "용산도서관"
   },
   {

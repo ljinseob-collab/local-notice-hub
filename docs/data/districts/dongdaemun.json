@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:59:30+09:00",
+ "generatedAt": "2027-01-01T11:50:40+09:00",
  "scope": "dongdaemun",
  "name": "동대문구",
  "code": "11230",
@@ -132,7 +132,6 @@
    "category": "공지",
    "publishedAt": "2026-12-31",
    "url": "https://ddmlib.sen.go.kr/ddmlib/board/view.do?board_idx=1763952&manage_idx=577&menu_idx=25",
-   "summary": "",
    "office": "동대문도서관 종합자료2실"
   },
   {

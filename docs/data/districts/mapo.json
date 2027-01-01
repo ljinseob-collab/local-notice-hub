@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:59:30+09:00",
+ "generatedAt": "2027-01-01T11:50:40+09:00",
  "scope": "mapo",
  "name": "마포구",
  "code": "11440",
@@ -130,7 +130,6 @@
    "category": "공지",
    "publishedAt": "2026-12-31",
    "url": "https://ahyon.sen.go.kr/ahyon/board/view.do?board_idx=1763920&manage_idx=656&menu_idx=25",
-   "summary": "",
    "office": "마포아현분관 문헌정보실"
   },
   {

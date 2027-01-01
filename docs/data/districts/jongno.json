@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:59:30+09:00",
+ "generatedAt": "2027-01-01T11:50:40+09:00",
  "scope": "jongno",
  "name": "종로구",
  "code": "11110",
@@ -134,7 +134,6 @@
    "category": "공지",
    "publishedAt": "2026-12-31",
    "url": "https://jnlib.sen.go.kr/jnlib/board/view.do?board_idx=1763923&manage_idx=1092&menu_idx=25",
-   "summary": "",
    "office": "종로도서관"
   },
   {
@@ -145,7 +144,6 @@
    "category": "공지",
    "publishedAt": "2026-12-31",
    "url": "https://jdlib.sen.go.kr/jdlib/board/view.do?board_idx=1763990&manage_idx=1039&menu_idx=25",
-   "summary": "",
    "office": "정독도서관 행정지원과"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:59:30+09:00",
+ "generatedAt": "2027-01-01T11:50:40+09:00",
  "scope": "gwangjin",
  "name": "광진구",
  "code": "11215",
@@ -23,16 +23,16 @@
   "보조금24": 74
  },
  "latest": {
-  "광진구청": "2027-01-03",
+  "광진구청": "2027-01-04",
   "광진구 보건소": "2026-12-31",
   "광진구육아종합지원센터": "2026-09-14",
   "보조금24": "2027-01-01"
  },
  "categoryCounts": {
-  "공지": 8,
+  "공지": 7,
   "행사·이벤트": 10,
-  "혜택·지원": 74,
-  "육아·보건": 27
+  "혜택·지원": 76,
+  "육아·보건": 26
  },
  "windowDays": 180,
  "agencies": [
@@ -98,12 +98,23 @@
  ],
  "notices": [
   {
+   "id": "sl-gwangjin-gu-6640069",
+   "title": "주간행사예정표(2027.1.4.~2027.1.10.)",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2027-01-04",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6640069&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "행사·이벤트"
+  },
+  {
    "id": "sl-gwangjin-gu-6639803",
    "title": "주간행사예정표(2026.12.28.~2027.1.3.)",
    "source": "광진구청",
    "subSource": "새소식",
    "publishedAt": "2027-01-03",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639803&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639803&menuNo=200190&pSiteId=portal&pageIndex=2",
    "summary": "",
    "office": "광진구청",
    "category": "행사·이벤트"
@@ -118,6 +129,28 @@
    "summary": "",
    "office": "광진구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-gu-6640067",
+   "title": "2027년 청년 어학·자격시험 응시료 지원사업 신청 안내",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6640067&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-gwangjin-gu-6640024",
+   "title": "광진경제허브센터 3D프린터 무료 개방",
+   "source": "광진구청",
+   "subSource": "새소식",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6640024&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "summary": "",
+   "office": "광진구청",
+   "category": "혜택·지원"
   },
   {
    "id": "sl-gwangjin-gu-6640009",
@@ -213,7 +246,7 @@
    "source": "광진구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-27",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639792&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639792&menuNo=200190&pSiteId=portal&pageIndex=2",
    "summary": "",
    "office": "광진구청",
    "category": "공지"
@@ -224,7 +257,7 @@
    "source": "광진구청",
    "subSource": "새소식",
    "publishedAt": "2026-12-24",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6635478&menuNo=200190&pSiteId=portal&pageIndex=1",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6635478&menuNo=200190&pSiteId=portal&pageIndex=2",
    "summary": "",
    "office": "광진구청",
    "category": "공지"
@@ -302,39 +335,6 @@
    "subSource": "새소식",
    "publishedAt": "2026-12-23",
    "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6637934&menuNo=200190&pSiteId=portal&pageIndex=2",
-   "summary": "",
-   "office": "광진구청",
-   "category": "행사·이벤트"
-  },
-  {
-   "id": "sl-gwangjin-gu-6639626",
-   "title": "[서울시] 소규모주택정비사업 초기사업비 융자 조건 확인서 제출 및 융자 대출의향서 발급 안내",
-   "source": "광진구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-22",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639626&menuNo=200190&pSiteId=portal&pageIndex=2",
-   "summary": "",
-   "office": "광진구청",
-   "category": "공지"
-  },
-  {
-   "id": "sl-gwangjin-gu-6639625",
-   "title": "2027년도 국민기초생활수급자 선정기준 변경 및 신청 안내",
-   "source": "광진구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-21",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639625&menuNo=200190&pSiteId=portal&pageIndex=2",
-   "summary": "",
-   "office": "광진구청",
-   "category": "혜택·지원"
-  },
-  {
-   "id": "sl-gwangjin-gu-6639593",
-   "title": "「광진&세종사이버대 AI스마트 라이프아카데미」 강좌 오픈",
-   "source": "광진구청",
-   "subSource": "새소식",
-   "publishedAt": "2026-12-20",
-   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639593&menuNo=200190&pSiteId=portal&pageIndex=2",
    "summary": "",
    "office": "광진구청",
    "category": "행사·이벤트"
@@ -461,17 +461,6 @@
    "category": "육아·보건"
   },
   {
-   "id": "sl-gwangjin-hc-6631804",
-   "title": "광진구 공공심야약국 운영 안내",
-   "source": "광진구 보건소",
-   "subSource": "보건소소식",
-   "publishedAt": "2026-10-16",
-   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6631804&menuNo=300240&pSiteId=health&pageIndex=2",
-   "summary": "",
-   "office": "광진구 보건소",
-   "category": "육아·보건"
-  },
-  {
    "id": "sl-gwangjin-hc-6631756",
    "title": "<2026. 중장년 1인 가구를 위한 행복한 밥상 4기 참여자 모집>",
    "source": "광진구 보건소",
@@ -525,6 +514,17 @@
    "summary": "",
    "office": "광진구 보건소",
    "category": "육아·보건"
+  },
+  {
+   "id": "sl-gwangjin-hc-6626640",
+   "title": "2026년 서울형 「어르신 방문진료 본인부담금 지원사업(의과, 한의)」 참여 의료기관 선정결과 발표",
+   "source": "광진구 보건소",
+   "subSource": "보건소소식",
+   "publishedAt": "2026-09-30",
+   "url": "https://www.gwangjin.go.kr/health/bbs/B0000001/view.do?nttId=6626640&menuNo=300240&pSiteId=health&pageIndex=2",
+   "summary": "",
+   "office": "광진구 보건소",
+   "category": "혜택·지원"
   },
   {
    "id": "sl-gwangjin-hc-6626297",
