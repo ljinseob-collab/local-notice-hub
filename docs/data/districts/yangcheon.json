@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T11:50:40+09:00",
+ "generatedAt": "2027-01-02T07:53:29+09:00",
  "scope": "yangcheon",
  "name": "양천구",
  "code": "11470",
@@ -27,17 +27,17 @@
   "보조금24": 38
  },
  "latest": {
-  "양천구청": "2026-12-30",
+  "양천구청": "2026-12-31",
   "양천구 보건소": "2027-01-05",
   "양천구 주민센터": "2026-12-30",
   "양천구육아종합지원센터": "2026-12-31",
   "양천도서관": "2026-12-31",
-  "보조금24": "2027-01-01"
+  "보조금24": "2027-01-02"
  },
  "categoryCounts": {
   "공지": 90,
-  "행사·이벤트": 23,
-  "혜택·지원": 64,
+  "행사·이벤트": 22,
+  "혜택·지원": 65,
   "육아·보건": 106
  },
  "windowDays": 180,
@@ -127,7 +127,29 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 51
+   "rank": 71
+  },
+  {
+   "id": "sl-yangcheon-gu-317426",
+   "title": "난방에너지 절감 시민 실천 참여자 모집(2026. 12. ~ 2027. 3.)",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=317426",
+   "summary": "",
+   "office": "양천구청",
+   "category": "혜택·지원"
+  },
+  {
+   "id": "sl-yangcheon-gu-316892",
+   "title": "8차 미세먼지 계절관리제 시행(2026. 12. ~ 2027. 3.)",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-31",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316892",
+   "summary": "",
+   "office": "양천구청",
+   "category": "공지"
   },
   {
    "id": "lib-yclib-1763881",
@@ -142,19 +164,6 @@
    "apply_method": "양천도서관 홈페이지 > 자료검색 > '희망도서 신청'"
   },
   {
-   "id": "seoulapi-ycnotice-317400",
-   "title": "양천구보건소 개울건강센터 2027-1기 순환운동 참여자 모집 안내",
-   "source": "양천구청",
-   "subSource": "공지사항",
-   "category": "육아·보건",
-   "publishedAt": "2026-12-30",
-   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=317400",
-   "summary": "양천구보건소 개울건강센터2027년 순환운동 프로그램 1기 참여자 모집▣ 참여대상: 20~80세~48년생) 양천구민 및 관내 직장인※ 주 2회 모두 참석 가능한 분만 신청▣ 운영장소: 개울건강센터(중앙로52길 56, 개울건강도서관 3층)▣ 운영기간: 2027년 2월…",
-   "office": "양천구청 지역보건과",
-   "agencyId": "yangcheon-gu-office",
-   "rank": 382
-  },
-  {
    "id": "seoulapi-ycchldcrnotice-25446",
    "title": "[양천센터] 직원 채용 공고",
    "source": "양천구육아종합지원센터",
@@ -165,20 +174,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 138
-  },
-  {
-   "id": "seoulapi-ycpbhlthnews-317364",
-   "title": "2027년 사람유두종바이러스(HPV) 국가예방접종 지원사업 안내",
-   "source": "양천구 보건소",
-   "subSource": "공지사항",
-   "category": "육아·보건",
-   "publishedAt": "2026-12-30",
-   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=317364",
-   "summary": "□ 2027년 사람유두종바이러스(HPV) 국가예방접종 지원사업 안내▶사업대상 hv 사업 대상 지원 연령 출생 연도 남성청소년 12세 ~ 13세 (건강상담비 미지원) 2014년 ~ 2015년 출생자 여성청소년 12세 ~ 17세 2009년 ~ 2015년 출생자…",
-   "office": "양천구 보건소 지역보건과",
-   "agencyId": "yangcheon-health-center",
-   "rank": 69
+   "rank": 172
   },
   {
    "id": "seoulapi-ycchldcrnotice-25447",
@@ -191,7 +187,7 @@
    "summary": "2026 년 중앙육아종합지원센터 이용자 만족도 조사 결과를 아래와 같이 안내드립니다 . ○ 조사기간 : 2026. 11. 17. ~ 12. 7. ○ 조사대상 : 전국 육아종합지원센터 이용자 ( 보육교직원 , 부모 ) ○ 조사내용 : 육아종합지원센터 홈페이지 이용 및…",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 63
+   "rank": 67
   },
   {
    "id": "seoulapi-ycdongnews-317377",
@@ -204,7 +200,7 @@
    "summary": "lt시각장애인 안마서비스 모집 안내gt가. 모집기간: 2027. 1. 4.(월) ~ 1.7.(목) [4일간]나. 지원 자격 요건: 1) 기준중위소득 140% 이하 및 2) 다음 가구 특성 중 1가지 해당 (소득과 가구 특성 모두 충족) -…",
    "office": "양천구 주민센터",
    "agencyId": null,
-   "rank": 10
+   "rank": 13
   },
   {
    "id": "seoulapi-ycdongnews-317348",
@@ -218,6 +214,28 @@
    "office": "양천구 주민센터",
    "agencyId": null,
    "rank": 5
+  },
+  {
+   "id": "sl-yangcheon-hc-317364",
+   "title": "2027년 사람유두종바이러스(HPV) 국가예방접종 지원사업 안내",
+   "source": "양천구 보건소",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=317364",
+   "summary": "",
+   "office": "양천구 보건소",
+   "category": "육아·보건"
+  },
+  {
+   "id": "sl-yangcheon-gu-317400",
+   "title": "양천구보건소 개울건강센터 2027-1기 순환운동 참여자 모집 안내",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "publishedAt": "2026-12-30",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=317400",
+   "summary": "",
+   "office": "양천구청",
+   "category": "육아·보건"
   },
   {
    "id": "lib-yclib-1763840",
@@ -317,7 +335,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 404
+   "rank": 419
   },
   {
    "id": "seoulapi-ycdongnews-317230",
@@ -437,7 +455,7 @@
    "summary": "공 고 양천구육아종합지원센터의 2026년 5차 추가경정 세입 ·세출 예산 및 2027년 세입 ·세출 예산 을 공고합니다 . 자세한 내용은 첨부된 파일을 참조하여 주시기 바랍니다 . 2026. 12. 18. 양천구육아종합지원센터장 * 본 첨부파일은 20 일간 게시되며…",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 250
+   "rank": 258
   },
   {
    "id": "sl-yangcheon-gu-317091",
@@ -486,7 +504,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 495
+   "rank": 526
   },
   {
    "id": "seoulapi-ycdongnews-317037",
@@ -582,7 +600,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 598
+   "rank": 607
   },
   {
    "id": "sl-yangcheon-hc-316939",
@@ -605,17 +623,6 @@
    "summary": "",
    "office": "양천구청",
    "category": "육아·보건"
-  },
-  {
-   "id": "sl-yangcheon-gu-316892",
-   "title": "8차 미세먼지 계절관리제 시행(2026. 12. ~ 2027. 3.)",
-   "source": "양천구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-10",
-   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316892",
-   "summary": "",
-   "office": "양천구청",
-   "category": "공지"
   },
   {
    "id": "sl-yangcheon-gu-316872",
@@ -694,7 +701,20 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 1114
+   "rank": 1123
+  },
+  {
+   "id": "seoulapi-ycnotice-316726",
+   "title": "2027년 1월 양천교육지원센터 임시 휴관 및 비대면 상담 안내(2층 목동미래교육센터 포함)",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "category": "혜택·지원",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316726",
+   "summary": "ltlt 양천교육지원센터 임시 휴관 및 비대면 상담 안내(2층 목동미래교육센터 포함) gtgt양천교육지원센터는 환경개선 공사로 2027. 1. 1.(금)부터 2. 8.(월)까지 전 층 임시 휴관합니다.2층 목동미래교육센터도 같은 기간 운영을 중단하며,공사 중 안전사고…",
+   "office": "양천구청 교육과",
+   "agencyId": "yangcheon-gu-office",
+   "rank": 374
   },
   {
    "id": "seoulapi-ycnotice-316709",
@@ -710,6 +730,19 @@
    "rank": 156
   },
   {
+   "id": "seoulapi-ycnotice-316721",
+   "title": "제안서 평가위원회 개최 결과 공개(2027~2028년 양천구 홈페이지 개선 및 유지관리)",
+   "source": "양천구청",
+   "subSource": "공지사항",
+   "category": "공지",
+   "publishedAt": "2026-12-03",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316721",
+   "summary": "제안서 평가위원회 개최 결과 공개26년 양천구 정보화교육 운영)「지방자치단체 입찰시 낙찰자 결정기준(행정안전부 예규)」에 따라 제안서 평가위원회 평가 결과를 붙임과 같이 공개합니다.",
+   "office": "양천구청 홍보과",
+   "agencyId": "yangcheon-gu-office",
+   "rank": 110
+  },
+  {
    "id": "seoulapi-ycdongnews-316717",
    "title": "6 · 25 전사자의 유가족을 찾습니다.",
    "source": "양천구 주민센터",
@@ -721,28 +754,6 @@
    "office": "양천구 주민센터",
    "agencyId": null,
    "rank": 5
-  },
-  {
-   "id": "sl-yangcheon-gu-316726",
-   "title": "2027년 1월 양천교육지원센터 임시 휴관 및 비대면 상담 안내(2층 목동미래교육센터 포함)",
-   "source": "양천구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-03",
-   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316726",
-   "summary": "",
-   "office": "양천구청",
-   "category": "혜택·지원"
-  },
-  {
-   "id": "sl-yangcheon-gu-316721",
-   "title": "제안서 평가위원회 개최 결과 공개(2027~2028년 양천구 홈페이지 개선 및 유지관리)",
-   "source": "양천구청",
-   "subSource": "공지사항",
-   "publishedAt": "2026-12-03",
-   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=316721",
-   "summary": "",
-   "office": "양천구청",
-   "category": "공지"
   },
   {
    "id": "seoulapi-ycnotice-316679",
@@ -817,7 +828,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 861
+   "rank": 862
   },
   {
    "id": "seoulapi-ycchldcrnotice-25289",
@@ -830,7 +841,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 324
+   "rank": 327
   },
   {
    "id": "seoulapi-ycpbhlthhealth-L00019834",
@@ -938,7 +949,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 473
+   "rank": 476
   },
   {
    "id": "seoulapi-ycnotice-316544",
@@ -1040,7 +1051,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 518
+   "rank": 521
   },
   {
    "id": "seoulapi-ycnotice-316367",
@@ -1066,7 +1077,7 @@
    "summary": "어린이집:<보육교직원 회원용> https://forms.gle/iDc37ebm6u6Ls6Xh9 가정:<가족 회원용> https://forms.gle/944mkHnKpxXmNPBh9",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 574
+   "rank": 577
   },
   {
    "id": "seoulapi-ycnotice-316321",
@@ -1118,7 +1129,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 287
+   "rank": 290
   },
   {
    "id": "seoulapi-ycnotice-316284",
@@ -1220,7 +1231,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 623
+   "rank": 625
   },
   {
    "id": "seoulapi-ycnotice-316164",
@@ -1270,7 +1281,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 438
+   "rank": 440
   },
   {
    "id": "seoulapi-ycnotice-316131",
@@ -1942,7 +1953,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 106
+   "rank": 107
   },
   {
    "id": "sl-yangcheon-hc-315410",
@@ -2253,19 +2264,6 @@
    "period": "2026-11-05"
   },
   {
-   "id": "seoulapi-ycnotice-315068",
-   "title": "?가을 양천, 어디까지 즐겨봤어?!? X 양천구 SNS 채널 가입 이벤트",
-   "source": "양천구청",
-   "subSource": "공지사항",
-   "category": "행사·이벤트",
-   "publishedAt": "2026-10-12",
-   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/View.do?cbIdx=254&bcIdx=315068",
-   "summary": "[? 가을 양천 어디까지 즐겨봤어?? ]가을 문화,축제,행사 참여하고 경품받자! X 양천구 SNS 팔로우 EVENT? 가을 축제도 즐겼는데, 선물까지 준다고요??9~10월 양천구 가을 행사 다녀오셨다면? 혹은방문계획이라면?!! 지금 바로주목해주세요~! 참여 인증과함께…",
-   "office": "양천구청 홍보과",
-   "agencyId": "yangcheon-gu-office",
-   "rank": 148
-  },
-  {
    "id": "seoulapi-ycpbhlthhealth-L00019797",
    "title": "11월 1:1 모유수유 클리닉(9차)",
    "source": "양천구 보건소",
@@ -2416,15 +2414,17 @@
    "rank": 343
   },
   {
-   "id": "sl-yangcheon-hc-314536",
+   "id": "seoulapi-ycpbhlthnews-314536",
    "title": "추석연휴 운영 코로나19 치료제 처방 및 조제기관 안내",
    "source": "양천구 보건소",
    "subSource": "공지사항",
+   "category": "육아·보건",
    "publishedAt": "2026-09-23",
    "url": "https://www.yangcheon.go.kr/site/health/ex/bbs/View.do?cbIdx=723&bcIdx=314536",
-   "summary": "",
-   "office": "양천구 보건소",
-   "category": "육아·보건"
+   "summary": "추석연휴 운영 코로나19 치료제 처방 및 조제기관을 붙임과 같이 안내합니다. 치료제가 조기 소진될 수 있으므로, 기관 방문 전 반드시 유선으로 재고 보유 현황을 확인하시기 바랍니다. 감사합니다.",
+   "office": "양천구 보건소 보건행정과",
+   "agencyId": "yangcheon-health-center",
+   "rank": 25
   },
   {
    "id": "seoulapi-ycpbhlthhealth-L00019761",
@@ -2764,7 +2764,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 340
+   "rank": 341
   },
   {
    "id": "seoulapi-ycpbhlthhealth-L00019721",
@@ -2856,7 +2856,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 375
+   "rank": 376
   },
   {
    "id": "seoulapi-ycpbhlthhealth-L00019717",
@@ -3093,7 +3093,7 @@
    "summary": "",
    "office": "양천구육아종합지원센터",
    "agencyId": "yangcheon-childcare-center",
-   "rank": 571
+   "rank": 572
   },
   {
    "id": "seoulapi-ycchldcrnotice-24838",
@@ -3206,7 +3206,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006107&bnefType=all&svcId=314000000121",
    "summary": "차상위계층 및 기초생활 보장가구에 명절위문금 지원",
@@ -3249,7 +3249,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004183&bnefType=all&svcId=314000000115",
    "summary": "국가보훈대상자에게 보훈예우수당 월7만원 지원",
@@ -3293,7 +3293,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004931&bnefType=all&svcId=314000000117",
    "summary": "양천사랑상품권 구매자를 위한 할인 혜택 지원",
@@ -3335,7 +3335,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004754&bnefType=all&svcId=314000000116",
    "summary": "저소득 한부모가정에 명절 위문금 지급",
@@ -3378,7 +3378,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001746&bnefType=all&svcId=314000000109",
    "summary": "15세 이하 천식, 아토피 환자 중 취약계층 의료비(진료비, 약제비, 진단검사비 등) 지원",
@@ -3422,7 +3422,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보육·교육",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001744&bnefType=all&svcId=314000000107",
    "summary": "초·중·고·대학생에게 장학금 지원",
@@ -3466,7 +3466,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164916&bnefType=all&svcId=314000000270",
    "summary": "생계지원,의료지원,주거지원,이사비지원,특별의료비지원",
@@ -3509,7 +3509,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000041&bnefType=all&svcId=314000000101",
    "summary": "100세 이상 부모 등을 부양하고 있는 가정에 효도수당 지급",
@@ -3553,7 +3553,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001724&bnefType=all&svcId=314000000103",
    "summary": "보훈대상자(유족증 소지자 포함) 사망 시 사망위로금 20만원 지급",
@@ -3597,7 +3597,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167120&bnefType=all&svcId=314000000274",
    "summary": "양천구민이 자전거 사고를 당했을 때(사망, 상해 등) 보험 지원",
@@ -3639,7 +3639,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004977&bnefType=all&svcId=314000000118",
    "summary": "저소득 1인 가구 음료배달서비스 지원 (안부확인 목적)",
@@ -3682,7 +3682,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 주거·자립",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003758&bnefType=all&svcId=314000000114",
    "summary": "중증 장애인가정에 주거환경 개선 지원 -저소득 장애인 가정의 장애 유형별 맞춤형 집수리 지",
@@ -3725,7 +3725,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001747&bnefType=all&svcId=314000000110",
    "summary": "보훈대상자에게 호국보훈의 달 위문금 지원",
@@ -3768,7 +3768,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 문화·환경",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005147&bnefType=all&svcId=314000000119",
    "summary": "단독주택 대상으로 태양광미니발전소 설치비 지원",
@@ -3813,7 +3813,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001750&bnefType=all&svcId=314000000112",
    "summary": "저소득노인 세대에 국민건강보험료 지원",
@@ -3855,7 +3855,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002657&bnefType=all&svcId=314000000113",
    "summary": "저소득 중증장애인에게 유료방송 이용요금 지원",
@@ -3899,7 +3899,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 임신·출산",
    "category": "육아·보건",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001749&bnefType=all&svcId=314000000111",
    "summary": "출산 장애인가정에 출산지원금 지급",
@@ -3945,7 +3945,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001726&bnefType=all&svcId=314000000105",
    "summary": "장애인활동지원 이용자에게 추가로 돌봄시간 지원",
@@ -3989,7 +3989,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000592&bnefType=all&svcId=314000000102",
    "summary": "장기요양 등급외 판정을 받은 저소득 어르신에게 보행기 지원",
@@ -4033,7 +4033,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001725&bnefType=all&svcId=314000000104",
    "summary": "장애인활동지원 이용자에게 추가로 돌봄시간 지원",
@@ -4076,7 +4076,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167122&bnefType=all&svcId=314000000275",
    "summary": "2년이상 연속 거주한 양천구민에게 전기자전거 구입비용을 최대 30만원 지원함",
@@ -4121,7 +4121,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164739&bnefType=all&svcId=314000000271",
    "summary": "사회적 고립가구 중 결식우려 1인가구을 위한 밑반찬 지원 사업",
@@ -4164,7 +4164,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "육아·보건",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165716&bnefType=all&svcId=314000000272",
    "summary": "야간에도 긴급하게 보육수요 발생시 공백 없는 보육서비스 제공",
@@ -4209,7 +4209,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164747&bnefType=all&svcId=314000000273",
    "summary": "36주 미만 미숙아 대상 RSV 예방접종 주사료(본인부담금) 전액 지원",
@@ -4253,7 +4253,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 주거·자립",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2161216&bnefType=all&svcId=314000000255",
    "summary": "거래금액 1억원 이하 주택에 대하여 임대차 계약을 한 기초수급자를 대상으로 중개보수를 지원",
@@ -4296,7 +4296,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 고용·창업",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2160062&bnefType=all&svcId=314000000254",
    "summary": "양천구 거주 미취업 청년에게 생애 1회 국가자격시험 응시료 실비 지원 (최대 20만)",
@@ -4341,7 +4341,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2161852&bnefType=all&svcId=314000000263",
    "summary": "양천구 청력(정밀)검사 지원사업과 연계하여 보청기 구입비용 지원(본인부담금 10%)",
@@ -4384,7 +4384,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2161849&bnefType=all&svcId=314000000261",
    "summary": "양천구 공항소음피해지역 3년 이상 거주 주민 청력(정밀)검사 지원",
@@ -4429,7 +4429,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2160616&bnefType=all&svcId=314000000253",
    "summary": "법률(민사, 형사,가사 등) 및 세무(양도, 증여, 상속 등) 상담 서비스 제공",
@@ -4473,7 +4473,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163817&bnefType=all&svcId=314000000257",
    "summary": "양천구 거주 국가보훈대상자 및 선순위 유족에게 설,명절 각 3만원 지원",
@@ -4516,7 +4516,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 고용·창업",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164716&bnefType=all&svcId=314000000267",
    "summary": "청년 취업 교육 프로그램 운영 및 취업 연계 지원",
@@ -4560,7 +4560,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보건·의료",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164516&bnefType=all&svcId=314000000265",
    "summary": "항공기 소음 피해지역 거주 주민 대상 심리상담 서비스 지원",
@@ -4605,7 +4605,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2161826&bnefType=all&svcId=314000000256",
    "summary": "양천구 신규 전입세대 생활용품 지원 (세대편입 불가)",
@@ -4650,7 +4650,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 행정·안전",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163822&bnefType=all&svcId=314000000259",
    "summary": "보장내역 - 상해의료비: 1인당 15만원 한도 - 상해장례비: 1인당 500만원 한도",
@@ -4692,7 +4692,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2161848&bnefType=all&svcId=314000000260",
    "summary": "양천구 1년 이상 거주한 기초생활수급자 어르신 대상으로 대상포진 예방접종 1회 무료 지원",
@@ -4735,7 +4735,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163818&bnefType=all&svcId=314000000258",
    "summary": "취약계층 대형세탁물 수거·세탁·배달서비스 제공해 주거환경 개선 및 삶의 질 향상에 기여",
@@ -4779,7 +4779,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 생활안정",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2161862&bnefType=all&svcId=314000000266",
    "summary": "김포공항 출발 국내선(4천원), 국제선(17천원) 공항이용료 지원[1인당 연4회]",
@@ -4824,7 +4824,7 @@
    "source": "보조금24",
    "subSource": "양천구 · 보호·돌봄",
    "category": "혜택·지원",
-   "publishedAt": "2027-01-01",
+   "publishedAt": "2027-01-02",
    "hideDate": true,
    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164416&bnefType=all&svcId=314000000264",
    "summary": "관내 장기요양기관 요양보호사 소속 요양보호사 중 지급기준에 해당하는자 연 1회 수당 지원",
