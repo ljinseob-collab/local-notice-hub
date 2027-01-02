@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T07:53:29+09:00",
+ "generatedAt": "2027-01-02T11:51:47+09:00",
  "scope": "seongdong",
  "name": "성동구",
  "code": "11200",
@@ -2542,14 +2542,14 @@
    "agencyId": null
   },
   {
-   "id": "seoulapi-seongdongnewslist16-361308",
-   "title": "하반기 찾아가는 자전거 이동수리센터 운영",
+   "id": "seoulapi-seongdongnewslist16-361307",
+   "title": "2027년 협치의제 온라인 주민투표",
    "source": "성동구 주민센터",
    "subSource": "행당제1동",
    "category": "행사·이벤트",
    "publishedAt": "2026-09-10",
-   "url": "https://www.sd.go.kr/haengdang1/selectBbsNttView.do?key=2642&bbsNo=286&nttNo=361308",
-   "summary": "○ 기 간: 2026년 10월 13:00 ~ 17:00 ※총 7회 운영(매주 수·금요일 예정) ※1일 3 ~ 4시간(기상악화 시 휴무) ○ 운영장소: 주민센터 3개소(왕십리도선동, 성수2가1동, 송정동), 용비쉼터, 청계천어린이꿈놀이터, 독서당인문아카데미…",
+   "url": "https://www.sd.go.kr/haengdang1/selectBbsNttView.do?key=2642&bbsNo=286&nttNo=361307",
+   "summary": "1) 투표기간: 2026. 9. 7.(월) ~ 9. 16.(수) 2) 투표자격: 성동구민 누구나(소재 직장인, 대학생 포함) 3) 주요내용: 2027년 협치의제 선호도 의견 수렴 4) 투표방법: 서울시 엠보팅 활용(1인 1회, 최대 3개 의제 선택) - 엠보팅…",
    "office": "성동구 주민센터",
    "agencyId": null
   },
